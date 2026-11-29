@@ -5,8 +5,8 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AI GridWatch (https://aigridwatch.com)",
   "source_page": "https://aigridwatch.com/projects",
-  "count": 291,
-  "verified_count": 290,
+  "count": 292,
+  "verified_count": 291,
   "caveat": "A working set of identified proposals a community can track, not a census — most of the country's activity is not in here yet. Pennsylvania is the exception: its rows are synced from PA DEP's own data-center permit tracker, so the state's coverage is close to complete and carries the permit trail with it.\n\n**Each row carries its own provenance.** Rows showing a verification date link to reporting or the governing body's own record and were read on that date; rows marked *unverified* have no source on record — a lead to check, not a fact to cite.\n\n**Stage is derived, not asserted.** *Hearing scheduled*, *Awaiting decision*, *Approved* and *Withdrawn* are computed from each row's milestone dates on every rebuild, so a hearing date that has passed stops reading 'scheduled'. Hearings get moved and projects re-file under new names — treat a scheduled date as the earliest to act by, and confirm with the clerk before relying on it. Leads are mined into data/project_candidates.json and promoted here only after a human reads a primary source.",
   "schema": {
     "id": "Stable slug, unique per project.",
@@ -21652,6 +21652,111 @@
       "as_of": "2026-11-25",
       "verified": true,
       "events": []
+    },
+    {
+      "id": "sentinel-south-brunswick-nj",
+      "name": "Sentinel Data Centers PN-DC1 (4405 Route 1, former Princeton Nurseries)",
+      "operator": "Sentinel Data Centers",
+      "owner": "",
+      "tenant": "Bloomberg LP",
+      "filing_llc": "WRV Nurseries South Brunswick Owner LLC",
+      "locality": "South Brunswick (Middlesex County)",
+      "state": "NJ",
+      "lat": 40.38,
+      "lon": -74.56,
+      "size_mw": 30,
+      "acres": 143,
+      "announced": "",
+      "rezoning_filed": "",
+      "hearing_date": "",
+      "decided_date": "2025-05-01",
+      "outcome": "approved",
+      "stage": "Approved",
+      "days_to_hearing": null,
+      "note": "341,000 sq ft data center, mostly built but not yet operational; township Planning Board approved it in May 2025 (month only reported). Still live on the state side: NJDEP's draft air permit for 12 diesel emergency generators (PI 19525 / PCP250001) closed for comment Nov 9, 2026, and no final decision or timetable had been announced as of Nov 23. Federal and state lawmakers and Princeton's council have asked NJDEP to deny or withhold it. Bloomberg says peak load is 30 MW and the site is not an AI facility; a Sierra Club speaker put it near 70 MW, so size is disputed. A court appeal of the redevelopment designation is pending; construction can continue unless a court orders a stay.",
+      "source": "https://princetoninfo.com/business/south-brunswick-data-center-fuels-growing-regional-backlash/",
+      "as_of": "2026-11-29",
+      "verified": true,
+      "events": [
+        {
+          "date": "2024-01-01",
+          "kind": "filing",
+          "summary": "Princeton University's sale of the former Princeton Nurseries land to WRV Nurseries South Brunswick Owner LLC reportedly closed in January 2024 for $21.7 million (month only; Patch says 'reportedly').",
+          "source": "https://patch.com/new-jersey/southbrunswick/global-media-giant-confirms-it-s-behind-south-brunswick-data-center"
+        },
+        {
+          "date": "2024-05-01",
+          "kind": "lawsuit",
+          "summary": "Neighbors Mark and Katherine Smith sued South Brunswick and WRV, challenging the township's designation of the land as an area in need of redevelopment (filed May 2024).",
+          "source": "https://patch.com/new-jersey/southbrunswick/global-media-giant-confirms-it-s-behind-south-brunswick-data-center"
+        },
+        {
+          "date": "2025-05-01",
+          "kind": "approval",
+          "summary": "South Brunswick Planning Board approved the 341,000 sq ft data center (month only reported). The mayor says it was a permitted use under a 2005 township/Princeton University/state agreement.",
+          "source": "https://patch.com/new-jersey/southbrunswick/global-media-giant-confirms-it-s-behind-south-brunswick-data-center"
+        },
+        {
+          "date": "2026-08-01",
+          "kind": "ruling",
+          "summary": "A Middlesex County Superior Court judge dismissed the Smiths' suit in August 2026 (day not reported); their attorney appealed within hours.",
+          "source": "https://patch.com/new-jersey/southbrunswick/global-media-giant-confirms-it-s-behind-south-brunswick-data-center"
+        },
+        {
+          "date": "2026-08-20",
+          "kind": "permit",
+          "summary": "NJDEP posted draft air permit materials for Sentinel's PN-DC1 facility: 12 diesel emergency generators at 3,620 kW each, testing capped at 28 hours a year; NJDEP's health risk assessment called air-toxics risk 'negligible'. Comment period opened Aug 27.",
+          "source": "https://www.towntopics.com/2026/10/14/njdep-extends-data-center-comment-period-to-nov-9/"
+        },
+        {
+          "date": "2026-09-23",
+          "kind": "hearing",
+          "summary": "NJDEP public hearing on the draft air permit at the Princeton Marriott at Forrestal: about 200 attended, about 30 testified.",
+          "source": "https://www.towntopics.com/2026/10/14/njdep-extends-data-center-comment-period-to-nov-9/"
+        },
+        {
+          "date": "2026-10-02",
+          "kind": "vote",
+          "summary": "Princeton's mayor and council asked NJDEP to deny the air permit in its present form, citing emissions crossing municipal lines and two elementary schools. The same day, Sen. Zwicker and Assembly members Freiman and Drulis asked NJDEP to extend the comment period.",
+          "source": "https://www.towntopics.com/2026/10/14/njdep-extends-data-center-comment-period-to-nov-9/"
+        },
+        {
+          "date": "2026-10-14",
+          "kind": "permit",
+          "summary": "NJDEP revised its public notice, extending the air-permit comment deadline from Oct 7 to Nov 9, 2026. No date announced for the final determination.",
+          "source": "https://www.towntopics.com/2026/10/14/njdep-extends-data-center-comment-period-to-nov-9/"
+        },
+        {
+          "date": "2026-10-28",
+          "kind": "announcement",
+          "summary": "Bloomberg LP confirmed it is the tenant, saying the facility is not AI or hyperscale and will peak at 30 MW. Sentinel confirmed it is building the facility for Bloomberg.",
+          "source": "https://patch.com/new-jersey/southbrunswick/global-media-giant-confirms-it-s-behind-south-brunswick-data-center"
+        },
+        {
+          "date": "2026-11-02",
+          "kind": "public-comment",
+          "summary": "U.S. Rep. Bonnie Watson Coleman and state Sen. Andrew Zwicker wrote to NJDEP Commissioner Ed Potosnak (letter dated Nov 2, announced Nov 9) asking the agency not to issue the air permit in its current form: recalculate emissions assuming at least 500 operating hours a year per generator, and explain why the draft covers 12 generators when public statements reference as many as 20.",
+          "source": "https://www.towntopics.com/2026/11/11/lawmakers-urge-pause-on-data-center-air-permit/"
+        },
+        {
+          "date": "2026-11-06",
+          "kind": "meeting",
+          "summary": "About 150 people attended a town hall at Christ Congregation in Princeton organized by the Climate Revolution Action Network. Its director said 'We will sue' if the permit is not blocked; no specific legal challenge was announced. Town Topics describes the building as mostly complete but not yet operational.",
+          "source": "https://www.towntopics.com/2026/11/11/lawmakers-urge-pause-on-data-center-air-permit/"
+        },
+        {
+          "date": "2026-11-09",
+          "kind": "public-comment",
+          "summary": "NJDEP's extended comment period on draft air permit PCP250001 closed. NJDEP has said it will issue a response-to-comments document with its final decision; no timetable announced.",
+          "source": "https://www.towntopics.com/2026/11/11/lawmakers-urge-pause-on-data-center-air-permit/"
+        },
+        {
+          "date": "2026-11-23",
+          "kind": "coverage",
+          "summary": "Princeton Info reports the air permit still pending with no decision date, construction continuing, and the Smiths' appeal unresolved. Assemblywoman Tennille McCoy (LD14, Plainsboro) separately called on NJDEP to deny the permit, citing a 950-unit development approved next door in Plainsboro.",
+          "source": "https://princetoninfo.com/business/south-brunswick-data-center-fuels-growing-regional-backlash/"
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-21",
+ "as_of": "2026-11-29",
  "election_date": "2026-11-03",
  "note": "Winners as read from the cited page on the as_of date. 'called' means a news organisation's call or projection, not a state certification.",
  "senate": {
@@ -17,11 +17,12 @@
   "AL": {
    "winner": "Barry Moore",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://political.org/2026/11/04/2026-senate-results-how-every-race-compares-with-the-last-10-elections/",
-   "source_kind": "press",
-   "as_of": "2026-11-21",
-   "vote_note": "54.7%–45.2%"
+   "status": "certified",
+   "source": "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "54.68%–45.20% (918,207 to 759,018)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "AR": {
    "winner": "Tom Cotton",
@@ -75,12 +76,13 @@
   "IA": {
    "winner": "Josh Turek",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://political.org/2026/11/04/2026-senate-results-how-every-race-compares-with-the-last-10-elections/",
-   "source_kind": "press",
-   "as_of": "2026-11-21",
+   "status": "certified",
+   "source": "https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
    "flip": true,
-   "vote_note": "50.5%–46.4%"
+   "vote_note": "50.51%–46.30% (688,613 to 631,276)",
+   "note": "The state certified its results on 2026-11-24."
   },
   "ID": {
    "winner": "Jim Risch",
@@ -291,11 +293,12 @@
   "SD": {
    "winner": "Mike Rounds",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://www.dakotanewsnow.com/2026/11/04/mike-rounds-wins-re-election-us-senate/",
-   "source_kind": "press",
-   "as_of": "2026-11-21",
-   "vote_note": "60.5%–39.5%"
+   "status": "certified",
+   "source": "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "60.50%–39.50% (184,590 to 120,513)",
+   "note": "The state certified its results on 2026-11-10."
   },
   "TN": {
    "winner": "Bill Hagerty",
@@ -349,10 +352,11 @@
   "AK-AL": {
    "winner": "Nick Begich III",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://www.elections.alaska.gov/enr/26GENR/results/RCV-USRep.pdf",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The Division of Elections lists the 2026 general election as certified."
   },
   "AL-1": {
    "winner": "Jerry Carl",
@@ -647,13 +651,14 @@
    "flip": true
   },
   "CA-23": {
-   "winner": null,
-   "winner_party": null,
-   "status": "uncalled",
-   "source": "https://api.sos.ca.gov/returns/us-rep/district/all",
-   "source_kind": "state",
-   "as_of": "2026-11-28",
-   "note": "Rep. Jay Obernolte (R) led Tessa Lynn Hodge (D) 110,239 to 107,332 (50.7%–49.3%) in the state's Nov. 27 count, with all precincts reporting; no call or certification had been recorded here."
+   "winner": "Jay Obernolte",
+   "winner_party": "Republican",
+   "status": "called",
+   "source": "https://patch.com/california/banning-beaumont/obernolte-victory-ie-elected-half-cas-gop-congressional-delegation",
+   "source_kind": "press",
+   "as_of": "2026-11-29",
+   "vote_note": "50.7%–49.3% (110,239 to 107,332)",
+   "note": "Patch reported on Nov. 18 that the AP had called the race. Vote totals are the state's Nov. 27 count with all precincts reporting; the state had not certified when read."
   },
   "CA-24": {
    "winner": "Salud Carbajal",
@@ -949,69 +954,85 @@
   "CO-1": {
    "winner": "Melat Kiros",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://ballotpedia.org/United_States_House_of_Representatives_elections_in_Colorado,_2026",
-   "source_kind": "reference",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "78.35%–14.12% (239,082 to 43,070)",
+   "note": "The state certified its results on 2026-11-27."
   },
   "CO-2": {
    "winner": "Joe Neguse",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://ballotpedia.org/United_States_House_of_Representatives_elections_in_Colorado,_2026",
-   "source_kind": "reference",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "74.68%–23.42% (278,547 to 87,372)",
+   "note": "The state certified its results on 2026-11-27."
   },
   "CO-3": {
    "winner": "Jeff Hurd",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://ballotpedia.org/Colorado's_3rd_Congressional_District_election,_2026",
-   "source_kind": "reference",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "49.25%–47.47% (165,502 to 159,516)",
+   "note": "The state certified its results on 2026-11-27."
   },
   "CO-4": {
    "winner": "Eileen Laubacher",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://www.kunc.org/politics/2026-11-17/lauren-boebert-lost-one-of-the-most-pro-trump-districts-any-house-republican-lost-this-year",
-   "source_kind": "press",
-   "as_of": "2026-11-21",
-   "flip": true
+   "status": "certified",
+   "source": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "flip": true,
+   "vote_note": "48.79%–47.87% (187,752 to 184,226)",
+   "note": "The state certified its results on 2026-11-27. Totals are from the certified statewide abstract; the margin was 3,526 votes."
   },
   "CO-5": {
    "winner": "Jessica Killin",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://www.kunc.org/news/2026-11-05/jessica-killin-flips-colorados-5th-congressional-district-becomes-first-democrat-to-win",
-   "source_kind": "press",
-   "as_of": "2026-11-21",
-   "flip": true
+   "status": "certified",
+   "source": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "flip": true,
+   "vote_note": "50.66%–45.58% (157,803 to 141,986)",
+   "note": "The state certified its results on 2026-11-27."
   },
   "CO-6": {
    "winner": "Jason Crow",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://ballotpedia.org/United_States_House_of_Representatives_elections_in_Colorado,_2026",
-   "source_kind": "reference",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "65.73%–31.11% (195,047 to 92,314)",
+   "note": "The state certified its results on 2026-11-27."
   },
   "CO-7": {
    "winner": "Brittany Pettersen",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://ballotpedia.org/United_States_House_of_Representatives_elections_in_Colorado,_2026",
-   "source_kind": "reference",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "60.71%–36.15% (230,042 to 136,990)",
+   "note": "The state certified its results on 2026-11-27."
   },
   "CO-8": {
    "winner": "Manny Rutinel",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://www.coloradopolitics.com/2026/11/03/gabe-evans-manny-rutinel-colorado-cd8-election-results/",
-   "source_kind": "press",
-   "as_of": "2026-11-21",
-   "flip": true
+   "status": "certified",
+   "source": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "flip": true,
+   "vote_note": "55.51%–40.60% (160,955 to 117,709)",
+   "note": "The state certified its results on 2026-11-27."
   },
   "CT-1": {
    "winner": "Luke Bronin",
@@ -1064,10 +1085,12 @@
   "DE-AL": {
    "winner": "Sarah McBride",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://www.fox29.com/news/sarah-mcbride-wins-reelection-delawares-u-s-house-race-ap-projects",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://elections.delaware.gov/results/enr/GE2026.html",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "64.35%–35.65% (243,687 to 135,016)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "FL-1": {
    "winner": "Jimmy Patronis",
@@ -1081,9 +1104,10 @@
    "winner": "Maxwell Frost",
    "winner_party": "Democratic",
    "status": "called",
-   "source": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida",
-   "source_kind": "reference",
-   "as_of": "2026-11-21"
+   "source": "https://dos.elections.myflorida.com/candidates/CanList.asp?elecid=20261103-GEN",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "note": "Elected unopposed per the Division of Elections candidate listing; the state's official results page carries no row for the district, so no vote count exists."
   },
   "FL-11": {
    "winner": "Joe Strada",
@@ -1468,18 +1492,22 @@
   "ID-1": {
    "winner": "Russ Fulcher",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://idahonews.com/news/local/idaho-2026-general-election-results",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://results.voteidaho.gov/results/public/id/elections/nov2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "64.17%–28.87% (244,717 to 110,112)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "ID-2": {
    "winner": "Mike Simpson",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://idahonews.com/news/local/idaho-2026-general-election-results",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://results.voteidaho.gov/results/public/id/elections/nov2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "51.67%–40.27% (170,868 to 133,156)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "IL-1": {
    "winner": "Jonathan Jackson",
@@ -1774,34 +1802,38 @@
   "LA-1": {
    "winner": "Steve Scalise",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://voterportal.sos.la.gov/graphical",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The Secretary of State's results page is headed Official Election Results; no dated certification announcement was found."
   },
   "LA-2": {
    "winner": "Troy Carter",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://voterportal.sos.la.gov/graphical",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The Secretary of State's results page is headed Official Election Results; no dated certification announcement was found."
   },
   "LA-3": {
    "winner": "Clay Higgins",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://voterportal.sos.la.gov/graphical",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The Secretary of State's results page is headed Official Election Results; no dated certification announcement was found."
   },
   "LA-4": {
    "winner": "Mike Johnson",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://voterportal.sos.la.gov/graphical",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The Secretary of State's results page is headed Official Election Results; no dated certification announcement was found."
   },
   "LA-5": {
    "winner": null,
@@ -1979,109 +2011,135 @@
   "MI-1": {
    "winner": "Jack Bergman",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://bridgemi.com/?p=82751",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "53.77%–44.23% (217,741 to 179,114)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-10": {
    "winner": "Christina Hines",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://bridgemi.com/?p=82751",
-   "source_kind": "press",
-   "as_of": "2026-11-21",
-   "flip": true
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "flip": true,
+   "vote_note": "52.45%–45.25% (188,207 to 162,380)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-11": {
    "winner": "Jeremy Moss",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://bridgemi.com/?p=82751",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "60.87%–36.83% (238,953 to 144,570)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-12": {
    "winner": "Rashida Tlaib",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://bridgemi.com/?p=82751",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "75.97%–21.20% (247,682 to 69,133)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-13": {
    "winner": "Donavan McKinney",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://bridgemi.com/?p=82751",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "76.52%–19.83% (210,380 to 54,516)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-2": {
    "winner": "John Moolenaar",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://bridgemi.com/?p=82751",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "61.47%–36.96% (220,696 to 132,695)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-3": {
    "winner": "Hillary Scholten",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://ballotpedia.org/United_States_House_of_Representatives_elections_in_Michigan,_2026",
-   "source_kind": "reference",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "57.17%–41.39% (211,664 to 153,247)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-4": {
    "winner": "Sean McCann",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://bridgemi.com/?p=82751",
-   "source_kind": "press",
-   "as_of": "2026-11-21",
-   "flip": true
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "flip": true,
+   "vote_note": "50.12%–48.34% (184,338 to 177,785)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-5": {
    "winner": "Tim Walberg",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://bridgemi.com/?p=82751",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "59.12%–38.56% (199,538 to 130,126)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-6": {
    "winner": "Debbie Dingell",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://bridgemi.com/?p=82751",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "67.46%–30.30% (274,871 to 123,438)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-7": {
    "winner": "William Lawrence",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://bridgemi.com/?p=82751",
-   "source_kind": "press",
-   "as_of": "2026-11-21",
-   "flip": true
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "flip": true,
+   "vote_note": "51.05%–47.70% (202,800 to 189,500)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-8": {
    "winner": "Kristen McDonald Rivet",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://www.michiganpublic.org/politics-government/2026-11-04/mcdonald-rivet-wins-reelection-in-michigans-8th-congressional-district",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "55.52%–41.91% (195,946 to 147,908)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MI-9": {
    "winner": "Lisa McClain",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://ballotpedia.org/United_States_House_of_Representatives_elections_in_Michigan,_2026",
-   "source_kind": "reference",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-3-2026",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "62.64%–34.71% (247,845 to 137,349)",
+   "note": "The state certified its results on 2026-11-23."
   },
   "MN-1": {
    "winner": null,
@@ -2273,10 +2331,11 @@
   "NC-1": {
    "winner": "Don Davis",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-10": {
    "winner": "Pat Harrigan",
@@ -2291,62 +2350,69 @@
   "NC-11": {
    "winner": "Jamie Ager",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21",
-   "flip": true
+   "as_of": "2026-11-28",
+   "flip": true,
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-12": {
    "winner": "Alma Adams",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-13": {
    "winner": "Paul Barringer",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21",
-   "flip": true
+   "as_of": "2026-11-28",
+   "flip": true,
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-14": {
    "winner": "Lakesha Womack",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21",
-   "flip": true
+   "as_of": "2026-11-28",
+   "flip": true,
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-2": {
    "winner": "Deborah Ross",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-3": {
    "winner": "Raymond Smith Jr.",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21",
-   "flip": true
+   "as_of": "2026-11-28",
+   "flip": true,
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-4": {
    "winner": "Valerie Foushee",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-5": {
    "winner": "Chuck Hubbard",
@@ -2362,36 +2428,40 @@
   "NC-6": {
    "winner": "Cyril Jefferson",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21",
-   "flip": true
+   "as_of": "2026-11-28",
+   "flip": true,
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-7": {
    "winner": "David Rouzer",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-8": {
    "winner": "Mark Harris",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-28",
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "NC-9": {
    "winner": "Richard Ojeda",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "source_kind": "state",
-   "as_of": "2026-11-21",
-   "flip": true
+   "as_of": "2026-11-28",
+   "flip": true,
+   "note": "The State Board certified its results on 2026-11-24 (ncsbe.gov release); the winner is read from the board's results file."
   },
   "ND-AL": {
    "winner": "Julie Fedorchak",
@@ -2543,26 +2613,32 @@
   "NM-1": {
    "winner": "Melanie Stansbury",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://www.nbcnews.com/politics/2026-elections/new-mexico-us-house-district-1-results",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "63.64%–36.36% (179,880 to 102,788)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "NM-2": {
    "winner": "Gabe Vasquez",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://www.nbcnews.com/politics/2026-elections/new-mexico-us-house-district-2-results",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "58.76%–41.24% (123,757 to 86,875)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "NM-3": {
    "winner": "Teresa Leger Fernández",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://www.nbcnews.com/politics/2026-elections/new-mexico-us-house-district-3-results",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY&eid=2917",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "61.67%–38.33% (141,512 to 87,969)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "NV-1": {
    "winner": "Dina Titus",
@@ -2932,42 +3008,52 @@
   "OK-1": {
    "winner": "Mark Tedford",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://www.news9.com/oklahoma-politics/oklahomas-2026-election-results-breakdown-from-mazzei-to-local-races-heres-what-stands-out",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://results.okelections.gov/OKER/?elecDate=20261103",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "52.30%–47.70% (121,397 to 110,707)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "OK-2": {
    "winner": "Josh Brecheen",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://okcfox.com/news/local/republican-josh-brecheen-wins-reelection-to-oks-2nd-congressional-district",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://results.okelections.gov/OKER/?elecDate=20261103",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "67.96%–28.97% (144,054 to 61,409)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "OK-3": {
    "winner": "Frank Lucas",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://okcfox.com/news/local/republican-josh-brecheen-wins-reelection-to-oks-2nd-congressional-district",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://results.okelections.gov/OKER/?elecDate=20261103",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "63.96%–36.04% (122,181 to 68,832)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "OK-4": {
    "winner": "Tom Cole",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://okcfox.com/news/local/republican-josh-brecheen-wins-reelection-to-oks-2nd-congressional-district",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://results.okelections.gov/OKER/?elecDate=20261103",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "57.60%–39.48% (125,631 to 86,108)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "OK-5": {
    "winner": "Stephanie Bice",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://www.news9.com/oklahoma-politics/oklahomas-2026-election-results-breakdown-from-mazzei-to-local-races-heres-what-stands-out",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://results.okelections.gov/OKER/?elecDate=20261103",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "49.48%–48.22% (131,023 to 127,687)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "OR-1": {
    "winner": "Suzanne Bonamici",
@@ -3160,75 +3246,93 @@
   "RI-1": {
    "winner": "Gabe Amo",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://electionresults.ri.gov/results/public/rhodeisland/elections/2026StatewideGeneralElection",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "68.59%–27.47% (112,112 to 44,902)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "RI-2": {
    "winner": "Seth Magaziner",
    "winner_party": "Democratic",
-   "status": "called",
-   "source": "https://bostonglobe.com/2026/11/03/metro/ri-election-representatives-amo-magaziner-senator-reed-whitehouse",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://electionresults.ri.gov/results/public/rhodeisland/elections/2026StatewideGeneralElection",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "61.92%–37.82% (121,027 to 73,909)",
+   "note": "The state election authority labels these results official; no dated certification announcement was found."
   },
   "SC-1": {
    "winner": "Nancy Lacore",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary",
    "source_kind": "state",
-   "as_of": "2026-11-21",
-   "flip": true
+   "as_of": "2026-11-29",
+   "flip": true,
+   "vote_note": "49.66%–48.63% (162,103 to 158,751)",
+   "note": "The state certified its results on 2026-11-11."
   },
   "SC-2": {
    "winner": "Joe Wilson",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://www.enr-scvotes.org/SC/127592/",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-29",
+   "vote_note": "49.80%–48.85% (147,785 to 144,945)",
+   "note": "The state certified its results on 2026-11-11. A recount of this district is complete: the state's recount results, labelled official, show Wilson ahead 147,785 to 144,945 (originally 147,791 to 144,865)."
   },
   "SC-3": {
    "winner": "Sheri Biggs",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-29",
+   "vote_note": "63.68%–34.39% (173,960 to 93,955)",
+   "note": "The state certified its results on 2026-11-11."
   },
   "SC-4": {
    "winner": "William Timmons",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-29",
+   "vote_note": "51.71%–45.65% (146,944 to 129,742)",
+   "note": "The state certified its results on 2026-11-11."
   },
   "SC-5": {
    "winner": "Wes Climer",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-29",
+   "vote_note": "52.81%–47.13% (151,497 to 135,203)",
+   "note": "The state certified its results on 2026-11-11."
   },
   "SC-6": {
    "winner": "Jim Clyburn",
    "winner_party": "Democratic",
-   "status": "called",
+   "status": "certified",
    "source": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-29",
+   "vote_note": "69.31%–30.57% (181,118 to 79,898)",
+   "note": "The state certified its results on 2026-11-11."
   },
   "SC-7": {
    "winner": "Russell Fry",
    "winner_party": "Republican",
-   "status": "called",
+   "status": "certified",
    "source": "https://www.enr-scvotes.org/SC/127300/web.345435/#/summary",
    "source_kind": "state",
-   "as_of": "2026-11-21"
+   "as_of": "2026-11-29",
+   "vote_note": "56.71%–43.23% (172,439 to 131,445)",
+   "note": "The state certified its results on 2026-11-11."
   },
   "SD-AL": {
    "winner": "Marty Jackley",
@@ -3923,10 +4027,12 @@
   "WY-AL": {
    "winner": "Chuck Gray",
    "winner_party": "Republican",
-   "status": "called",
-   "source": "https://cowboystatedaily.com/2026/11/04/harshman-gets-most-votes-in-contested-statewide-races-chuck-gray-least/",
-   "source_kind": "press",
-   "as_of": "2026-11-21"
+   "status": "certified",
+   "source": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Candidates_Summary.pdf",
+   "source_kind": "state",
+   "as_of": "2026-11-29",
+   "vote_note": "54.22%–33.48% (99,906 to 61,689)",
+   "note": "The state certified its results on 2026-11-10."
   }
  }
 }
