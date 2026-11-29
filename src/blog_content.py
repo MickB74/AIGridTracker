@@ -72,6 +72,176 @@ decisions should be informed by public data.
 
 BLOG_STORIES = [
     {
+        "id": "south-park-city-endings-data-center-finale-2026",
+        "art": "media",
+        "section": "stories",
+        "title": "South Park Ended Its Season on a Secret Data Center Deal. The Town Got Its Power Back and Nothing Else.",
+        "seo_title": "South Park Data Center Episode: What It Gets Right",
+        "date": _dt.date(2026, 11, 29),
+        "author": "GridWatch AI",
+        "tags": ["South Park", "media", "public opinion", "Colorado", "Nashville",
+                 "secret deals", "moratorium", "polling"],
+        "summary": "South Park's season finale, \"City Endings,\" aired November 25 and closed a data center storyline the show opened in September: blackouts, a mayor's secret deal with billionaires, and a scapegoat. The ending is the useful part. The deal is exposed and the town settles for having the lights back on. Here is what the episode gets right, what it exaggerates, and what real towns have won that South Park did not.",
+        "body": """
+South Park's season finale aired on Comedy Central on Wednesday, November 25.
+It is called "City Endings," and the
+[official synopsis](https://southpark.cc.com/news/nv7o3y/city-endings) says
+only that mysterious power outages hit the town, residents fear a Chinese
+cyberattack, and the boys have to work out what is really happening.
+
+What is really happening is data centers. This is the second time in a
+six-episode season the show has built an episode around them, and the finale
+is the sharper of the two. If you are a few weeks from a zoning vote, the
+plot will feel familiar, and the ending is worth thinking about before your
+own hearing.
+
+A note on sourcing: this post describes the episode from published recaps
+and the official synopsis, not from a transcript. Where the recaps differ, we
+say so.
+
+## What happens in the episode
+
+According to
+[SoapCentral's recap](https://www.soapcentral.com/shows/south-park-season-29-ending-breakdown-kenny-s-resurrection-gang-unravel-ai-data-center-conspiracy),
+the town is absorbed in a new video game when the power starts cutting out.
+Residents first blame the mayor. Then a crowd decides the outages are a
+foreign cyberattack and turns on a local business owner, and officials go
+along with it.
+
+The actual cause, in the recap's telling, is that the mayor and the
+government made a deal with a group of billionaires to build AI data centers
+in town, and those data centers are using much of the town's power. The boys
+find out, walk into City Hall and expose the deal in front of everyone. The
+mayor admits to taking bribes and looking the other way. She also argues the
+data centers still have to be built, because of an AI race with China. One
+resident points out that the whole town shares the blame.
+
+Then it ends. The
+[Wikipedia episode summary](https://en.wikipedia.org/wiki/South_Park_season_29)
+(user-edited, so treat it as a recap and not a record) describes a second
+deal: the billionaires supply the town's power, and in exchange the
+scapegoat is banished. Power comes back and everyone returns to the game.
+Neither recap says the data centers stop. SoapCentral's account of the
+mayor's speech suggests they do not.
+
+So the secret deal is exposed, nobody loses office in either recap, the
+person who was wrongly blamed is the one who pays, and the town's whole
+settlement is getting back the electricity it had before.
+
+## The first episode: data centers in the backyard
+
+The storyline started on September 30 with the season's second episode,
+"Billionaire Weenietown." A synopsis
+[shared with Forbes](https://www.yahoo.com/entertainment/tv/articles/south-park-target-stupid-billionaires-174635331.html)
+said Butters is unhappy about the data centers billionaires are building in
+residents' backyards.
+[IGN's review](https://www.yahoo.com/entertainment/tv/articles/south-park-season-29-episode-155251576.html)
+describes a power-hungry data center going up in his yard, and notes that the
+show mocks tech billionaires as a type without putting any real one on
+screen. [Bubbleblabber's review](https://www.bubbleblabber.com/2026/10/review-south-park-billionaire-weenietown/)
+says an exterminator diagnoses the town's problem as a new strain of
+billionaire, and that Butters solves it by shipping them to Nashville.
+
+That is the oldest move in siting politics, played as a joke: the problem is
+not solved, it is sent to somebody else's town.
+
+## What the show gets right
+
+**The mood.** South Park did not invent this anger. A
+[Pew Research Center survey](https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/)
+of 10,548 U.S. adults, published eight days before the first episode, found
+60% would be not too or not at all comfortable with a new data center
+operating in their area. The share calling data centers mostly bad for home
+energy costs rose from 38% in January to 50%, and the share calling them
+mostly bad for nearby residents' quality of life rose from 30% to 49%.
+
+A separate
+[NBC News Decision Desk poll](https://www.nbcnewyork.com/news/national-international/trump-data-centers-voters-key-midterm-races/),
+which asked a different question, found 69% opposed to AI data centers being
+built in their local area, including a majority of Republicans. These are two
+polls with two wordings, and the numbers should not be added together or
+swapped.
+
+**The argument officials make.** The mayor's defense, that the buildout has
+to happen regardless of what it costs the town, has a real counterpart. The
+same NBC report quotes a Truth Social post from President Trump at the end of
+August saying communities would only refuse data centers if they wanted to
+end up "backwards and poor."
+
+**The deal nobody saw.** The plot runs on an agreement made before residents
+knew there was anything to agree to. That part is not satire. Three days ago
+we wrote about a Virginia judge who
+[halted a Google project](botetourt-google-foia-ruling-walk-on-vote-2026)
+over a vote the county never described on its agenda.
+
+## What the show exaggerates
+
+The episode's version of the harm is a town-wide blackout caused directly by
+the data centers. Take that as a cartoon. The Pew numbers above measure what
+people believe about costs and quality of life, not what a specific project
+has done to a specific grid. At a hearing, argue from your utility's own
+filings and the project's own load request, not from a TV plot. Our
+[permit paper trail](/projects) shows where those records live for each
+project we track.
+
+## What real towns won that South Park did not
+
+The show is set in Colorado, and real Colorado has not settled for getting
+the lights back. Our [moratorium tracker](/moratoriums) currently lists 19
+Colorado localities: 13 with a pause or ban in effect, 5 proposed and 1
+rejected. A few of them:
+
+- **Boulder County** replaced its moratorium with a
+  [permanent code amendment](https://bouldercounty.gov/property-and-land/land-use/planning/land-use-code-update/dc-26-0003/)
+  prohibiting data centers above 50 kW of IT load in the unincorporated
+  county. See the [Boulder County briefing](/communities/boulder-county-co.html).
+- **Lochbuie** approved a
+  [five-year moratorium](https://www.rmpbs.org/news/government/lochbuie-approves-five-year-data-center-moratorium),
+  the longest active one in the state. See the
+  [Lochbuie briefing](/communities/lochbuie-co.html).
+- **Aurora** is the messier case, which we covered
+  [yesterday](aurora-colorado-moratorium-trident-vantage-2026).
+
+Nationally the tracker holds 889 rows, 706 of them currently in effect across
+47 states. The full Colorado picture is on the
+[Colorado state page](/states/colorado.html).
+
+## And the real Nashville
+
+The town the billionaires were shipped to has its own fight. Nashville's
+Metro Council passed data center regulations and a permit moratorium in July,
+with an amendment
+[holding the pause to December 1](https://nashvillebanner.com/2026/07/21/nashville-data-center-regulations-moratorium/).
+That date is Tuesday. What replaces the pause is the open question, and the
+[Nashville briefing](/communities/nashville-tn.html) tracks it.
+
+## The takeaway for your hearing
+
+In the episode, the town learns everything and changes nothing. The exposure
+is the climax, and then the people in the room accept the first offer that
+ends the inconvenience.
+
+Finding out about the deal is the start of a negotiation, not the end of
+one. If your council is at that point now:
+
+- **[The 26-question checklist](questions-to-ask-data-center-checklist-2026)**
+  covers what to put on the record before any vote.
+- **[Model CBA clauses](/cba-clauses)** shows the language communities have
+  actually won.
+- **[Start here](/start-here)** builds a meeting brief for your specific
+  hearing.
+
+*Sources: [South Park Studios](https://southpark.cc.com/news/nv7o3y/city-endings);
+[SoapCentral](https://www.soapcentral.com/shows/south-park-season-29-ending-breakdown-kenny-s-resurrection-gang-unravel-ai-data-center-conspiracy);
+[Wikipedia](https://en.wikipedia.org/wiki/South_Park_season_29);
+[IGN via Yahoo](https://www.yahoo.com/entertainment/tv/articles/south-park-season-29-episode-155251576.html);
+[Bubbleblabber](https://www.bubbleblabber.com/2026/10/review-south-park-billionaire-weenietown/);
+[Forbes via Yahoo](https://www.yahoo.com/entertainment/tv/articles/south-park-target-stupid-billionaires-174635331.html);
+[Pew Research Center](https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/);
+[NBC News](https://www.nbcnewyork.com/news/national-international/trump-data-centers-voters-key-midterm-races/)*
+""",
+    },
+    {
         "id": "madison-wisconsin-data-center-size-cap-moratorium-ends-2026",
         "art": "moratorium",
         "section": "stories",
