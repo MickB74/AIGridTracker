@@ -3,10 +3,10 @@
   "generated": "2026-11-29",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
-  "count": 889,
+  "count": 894,
   "states": 49,
-  "enacted": 706,
-  "proposed": 86,
+  "enacted": 710,
+  "proposed": 87,
   "official_sourced": 71,
   "by_state": {
     "CO": {
@@ -120,13 +120,13 @@
       "proposed": 3
     },
     "KY": {
-      "total": 29,
-      "enacted": 29,
+      "total": 30,
+      "enacted": 30,
       "proposed": 0
     },
     "NJ": {
-      "total": 77,
-      "enacted": 73,
+      "total": 78,
+      "enacted": 74,
       "proposed": 4
     },
     "IN": {
@@ -135,8 +135,8 @@
       "proposed": 2
     },
     "AR": {
-      "total": 9,
-      "enacted": 6,
+      "total": 10,
+      "enacted": 7,
       "proposed": 0
     },
     "OR": {
@@ -150,9 +150,14 @@
       "proposed": 0
     },
     "SC": {
-      "total": 15,
+      "total": 16,
       "enacted": 10,
-      "proposed": 5
+      "proposed": 6
+    },
+    "ID": {
+      "total": 6,
+      "enacted": 5,
+      "proposed": 1
     },
     "VA": {
       "total": 14,
@@ -232,11 +237,6 @@
     "DE": {
       "total": 4,
       "enacted": 2,
-      "proposed": 1
-    },
-    "ID": {
-      "total": 5,
-      "enacted": 4,
       "proposed": 1
     },
     "NH": {

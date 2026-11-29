@@ -23650,7 +23650,7 @@
       "guess_state": null,
       "query": "data center ban zoning ordinance town board",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-11-29",
       "status": "new",
       "origin": "news-scan"
     },
@@ -30242,8 +30242,10 @@
       "tier": 1,
       "first_seen": "2026-10-17",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Hackettstown, NJ (Enacted)"
     },
     {
       "title": "The March for a Moratorium in Grandin Village is about data centers",
@@ -31893,8 +31895,10 @@
       "tier": 1,
       "first_seen": "2026-10-23",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Hackettstown, NJ (Enacted)"
     },
     {
       "title": "Data Center Restrictions Will Hurt Small Business the Most",
@@ -31945,8 +31949,10 @@
       "tier": 1,
       "first_seen": "2026-10-23",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Hackettstown, NJ (Enacted)"
     },
     {
       "title": "One South Shore town has paused data center development. What's next",
@@ -32244,8 +32250,10 @@
       "tier": 1,
       "first_seen": "2026-10-25",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Hackettstown, NJ (Enacted)"
     },
     {
       "title": "Parsippany Council Rejects Buffer Reduction, Advances Data Center Restrictions and Route 10 Redevelopment Changes at Tuesday's Meeting",
@@ -32959,8 +32967,10 @@
       "tier": 1,
       "first_seen": "2026-10-28",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Mountain Home, ID (Enacted)"
     },
     {
       "title": "Mountain Home City Council passes emergency moratorium on data center projects after packed public meeting",
@@ -32972,8 +32982,10 @@
       "tier": 1,
       "first_seen": "2026-10-28",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Mountain Home, ID (Enacted)"
     },
     {
       "title": "City Pauses Data Centers But Exempts Approved Project In East Bay",
@@ -33206,8 +33218,10 @@
       "tier": 1,
       "first_seen": "2026-10-28",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Mountain Home, ID (Enacted)"
     },
     {
       "title": "Mountain Home City Council passes emergency moratorium on data center projects after packed public meeting",
@@ -33219,8 +33233,10 @@
       "tier": 1,
       "first_seen": "2026-10-28",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Mountain Home, ID (Enacted)"
     },
     {
       "title": "Singapore-linked data center projects face growing rejection in Indonesia",
@@ -34194,8 +34210,10 @@
       "tier": 1,
       "first_seen": "2026-11-02",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Florida Dem gubernatorial candidate pledges hyperscale data center moratorium first day in office",
@@ -34272,8 +34290,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Pickens County weighs data center moratorium",
@@ -34285,8 +34305,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Petersburg Borough Assembly to discuss data center moratorium on Monday",
@@ -34324,8 +34346,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "SRP board members weighing benefits of data center moratorium",
@@ -34363,8 +34387,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Pickens Co. council holds first reading of proposed data center moratorium",
@@ -34376,8 +34402,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Students divided as more than 100 towns in NJ ban data centers",
@@ -34415,8 +34443,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Hermiston supports city of Umatilla in opposing data center moratorium",
@@ -34441,8 +34471,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Pickens Co. council holds first reading of proposed data center moratorium",
@@ -34454,8 +34486,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Pickens Co. introduces 6-month data center moratorium",
@@ -34467,8 +34501,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Pickens Co. council holds first reading of proposed data center moratorium",
@@ -34480,8 +34516,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Pickens Co. council holds first reading of proposed data center moratorium",
@@ -34493,8 +34531,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Toms River moves to ban data centers; no one is looking to build one | Exclusive",
@@ -34571,8 +34611,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Pickens Co. council holds first reading of proposed data center moratorium",
@@ -34584,8 +34626,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Pickens Co. council holds first reading of proposed data center moratorium",
@@ -34597,8 +34641,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Pickens Co. council holds first reading of proposed data center moratorium",
@@ -34610,8 +34656,10 @@
       "tier": 1,
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Estherville Sets Public Hearing for Proposed Data Center Ordinance",
@@ -34688,8 +34736,10 @@
       "tier": 1,
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Toms River Votes To Ban Data Centers Even Though Nobody's Proposed One Yet",
@@ -34779,8 +34829,10 @@
       "tier": 1,
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Data center ban passes with strong voter support in Piqua",
@@ -34818,8 +34870,10 @@
       "tier": 1,
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Pickens Co. council holds first reading of proposed data center moratorium",
@@ -34831,8 +34885,10 @@
       "tier": 1,
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Federal Judge Denies Motion by xAI to Dismiss NAACP Lawsuit Against Data Center",
@@ -34857,8 +34913,10 @@
       "tier": 1,
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Lafayette council OKs new data center restrictions",
@@ -34883,8 +34941,10 @@
       "tier": 1,
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "City of Mexico seeks more input on proposed data center ordinance",
@@ -34922,8 +34982,10 @@
       "tier": 1,
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Local data center moratoria, limits, and restrictions voted in across the US",
@@ -34961,8 +35023,10 @@
       "tier": 1,
       "first_seen": "2026-11-05",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "RC recommends continuance on data center ordinance",
@@ -35039,8 +35103,10 @@
       "tier": 1,
       "first_seen": "2026-11-05",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Casey County, KY (Enacted)"
     },
     {
       "title": "Newly elected PSC member supports data center moratorium",
@@ -35481,8 +35547,10 @@
       "tier": 1,
       "first_seen": "2026-11-06",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Guilford County leaders consider data center moratorium after residents seek more time",
@@ -35741,8 +35809,10 @@
       "tier": 1,
       "first_seen": "2026-11-06",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Casey County, KY (Enacted)"
     },
     {
       "title": "Cecil moves toward enacting data center ordinance",
@@ -36053,8 +36123,10 @@
       "tier": 1,
       "first_seen": "2026-11-08",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "Boise Mayor seeks pause on data centers: ‘They don’t belong anywhere in Idaho’",
@@ -36079,8 +36151,10 @@
       "tier": 1,
       "first_seen": "2026-11-08",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Pickens County, SC (Proposed)"
     },
     {
       "title": "US voters back data center restrictions amid backlash over artificial intelligence expansion",
@@ -37366,8 +37440,10 @@
       "tier": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Wynne, AR (Enacted)"
     },
     {
       "title": "Land Use Commission recommends data center moratorium, urban farm proposal",
@@ -37444,8 +37520,10 @@
       "tier": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Wynne, AR (Enacted)"
     },
     {
       "title": "Hopewell Township Moves to Ban Data Centers as Regional Concerns Grow",
@@ -37457,8 +37535,10 @@
       "tier": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Hopewell Township (Mercer Co.), NJ (Proposed)"
     },
     {
       "title": "Voters restricted data centers in all but one of 41 local midterm ballot measures — by an average margin of 49 points",
@@ -37548,8 +37628,10 @@
       "tier": 1,
       "first_seen": "2026-11-14",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Wynne, AR (Enacted)"
     },
     {
       "title": "Vineland data center reveals why we need a moratorium now",
@@ -37691,8 +37773,10 @@
       "tier": 1,
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Wynne, AR (Enacted)"
     },
     {
       "title": "Backup generator use clarified in Luzerne County’s proposed data center zoning ordinance",
@@ -39524,8 +39608,10 @@
       "tier": 1,
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Mountain Home, ID (Enacted)"
     },
     {
       "title": "Data Center Moratorium Frequently Asked Questions",
@@ -40096,8 +40182,10 @@
       "tier": 1,
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-29",
-      "status": "new",
-      "origin": "archive-sweep"
+      "status": "promoted",
+      "origin": "archive-sweep",
+      "resolved": "2026-11-29",
+      "reason": "promoted as Hopewell Township (Mercer Co.), NJ (Proposed)"
     },
     {
       "title": "MONDAY PUBLIC HEARING TO ALLOW COMMENT ON PROPOSED DATA CENTER ORDINANCE",
@@ -41502,6 +41590,19 @@
       "last_seen": "2026-11-29",
       "status": "new",
       "origin": "archive-sweep"
+    },
+    {
+      "title": "Bulloch commissioners poised to extend data center moratorium another 6 months",
+      "outlet": "Statesboro Herald",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaVJNalNBM2JsbDFkQW5SaU5xenAzcW81eDIzNW9CbVhSME44U3VJWFJUWmlfWDJZY2ZLb0tCUWo4NjRfZWVvRVhGMlg1M3l0RmZrNTVmN2tsT3VsV2JPRXFvUVVqaWU5VTVYZW9XZ19FbUtIQzB5MWZRWERhTjhhQUFGdkFXSERnT2pORjNZUGJ4V3NETXZkdXZJTWtOVWtjc1hzNTkxcGN2VlZwQXZid0VJTC1ISENEdmc?oc=5",
+      "published": "Fri, 27 Nov 2026",
+      "guess_locality": null,
+      "guess_state": null,
+      "query": "data center moratorium county commission approved",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "new",
+      "origin": "news-scan"
     },
     {
       "title": "Marion County Commissioners Direct Staff to Begin 12-Month Data Center Moratorium After Workshop Debate",

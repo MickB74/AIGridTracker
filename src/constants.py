@@ -2031,6 +2031,61 @@ MORATORIUMS = [
      "lat": 40.30, "lon": -74.73, "expires": None, "as_of": "2026-11-29",
      "source": "https://princetoninfo.com/business/township-council-puts-ordinance-banning-data-centers-on-hold-pending-further-review/",
      "term": "standing"},
+    {"locality": "Hackettstown", "state": "NJ", "level": "Local",
+     "status": "Enacted", "when": "Oct 8, 2026",
+     "note": "Town Council passed an ordinance on Oct 8 amending the Land "
+             "Development Ordinance to make data centers a prohibited use in "
+             "every zoning district, including associated substations, "
+             "generators and cooling equipment. Exception for facilities used "
+             "primarily for the internal operations of licensed health care "
+             "providers, so long as they do not sell colocation or data "
+             "processing to unaffiliated entities. Cites the 2018 Master Plan "
+             "Reexamination and the Highlands Regional Master Plan",
+     "lat": 40.85, "lon": -74.83, "expires": None, "as_of": "2026-11-29",
+     "source": "https://wrnjradio.com/hackettstown-council-passes-ordinance-banning-data-centers/",
+     "term": "standing"},
+    {"locality": "Pickens County", "state": "SC", "level": "County",
+     "status": "Proposed", "when": "Nov 2, 2026",
+     "note": "County Council held first reading on Nov 2 of a six-month "
+             "moratorium on new data center development; council was still "
+             "working out the definition of a data center. First reading "
+             "only: no date for second reading had been announced, and no "
+             "later reading has been found",
+     "lat": 34.88, "lon": -82.72, "expires": None, "as_of": "2026-11-29",
+     "source": "https://www.foxcarolina.com/2026/11/03/pickens-county-council-holds-first-reading-six-month-data-center-moratorium/",
+     "term": "fixed_undated"},
+    {"locality": "Wynne", "state": "AR", "level": "City",
+     "status": "Enacted", "when": "Nov 2026",
+     "note": "City Council approved a one-year moratorium on data centers "
+             "inside city limits, citing water and electricity availability "
+             "for future growth. The mayor said no data center has approached "
+             "the city. The local paper reported it Nov 11 without giving the "
+             "meeting date, so the start and end of the year are not recorded",
+     "lat": 35.22, "lon": -90.79, "expires": None, "as_of": "2026-11-29",
+     "source": "https://thewynneprogress.com/wynne-city-council-approves-one-year-moratorium-on-data-centers/",
+     "term": "fixed_undated"},
+    {"locality": "Casey County", "state": "KY", "level": "County",
+     "status": "Enacted", "when": "Nov 4, 2026",
+     "note": "Fiscal Court adopted a 12-month moratorium on data centers at "
+             "a special-called meeting on Nov 4. The only report read is a "
+             "brief TV item; the order's text and effective date were not "
+             "read, so no end date is recorded",
+     "lat": 37.32, "lon": -84.93, "expires": None, "as_of": "2026-11-29",
+     "source": "https://www.wkyt.com/2026/11/04/casey-county-fiscal-court-approves-data-center-moratorium/",
+     "term": "fixed_undated"},
+    {"locality": "Mountain Home", "state": "ID", "level": "City",
+     "status": "Enacted", "when": "Oct 27, 2026",
+     "note": "City Council unanimously passed an emergency moratorium on "
+             "Oct 27 barring the city from accepting applications or "
+             "approving data center projects for six months, a week after a "
+             "developer dropped off plans for a four-building campus near "
+             "the municipal airport. Contested: in a Nov 9 letter the "
+             "developer's attorney argues it was not legally adopted (added "
+             "to the agenda mid-meeting, no written finding of imminent "
+             "peril) and that the plans were filed first. No court has ruled",
+     "lat": 43.13, "lon": -115.69, "expires": None, "as_of": "2026-11-29",
+     "source": "https://www.ktvb.com/article/news/investigations/7-investigates/mountain-home-data-center-developer-challenges-citys-moratorium-saying-may-not-have-been-approved-legally/277-cc329fb1-8440-4484-abf2-d37c777a073b",
+     "term": "fixed_undated"},
     {"locality": "Loudoun County", "state": "VA", "level": "Local",
      "status": "Proposed", "when": "Jul 22, 2026",
      "note": "Board of Supervisors passed Supervisor Briskman's motion 6-1-2 "

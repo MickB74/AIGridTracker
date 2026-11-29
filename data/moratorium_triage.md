@@ -1,19 +1,19 @@
 # Moratorium candidate triage
 
-2023 distinct candidates not already tracked (504 dropped as already published; repeat coverage collapsed).
+2121 distinct candidates not already tracked (512 dropped as already published; repeat coverage collapsed).
 
 A trailing `?` on a state is inferred from the headline, not confirmed — worth a glance before you search.
 
 | Tier | Meaning | Count |
 |---|---|---|
-| A | cited — link or named document in hand | 343 |
+| A | cited — link or named document in hand | 363 |
 | B | structured — dated, active, upstream-verified; source still to find | 1 |
 | C | thin — structured but unverified, pending, or undated | 91 |
-| D | unlocated — headline with no resolvable locality | 1588 |
+| D | unlocated — headline with no resolvable locality | 1666 |
 
-## Tier A — cited — link or named document in hand (343)
+## Tier A — cited — link or named document in hand (363)
 
-States: unknown 328, MD? 5, CO? 2, FL? 1, KY? 1, MI? 1, MN? 1, MT? 1, NJ? 1, OH? 1, UT? 1
+States: unknown 347, MD? 5, CO? 2, FL? 1, IN? 1, KY? 1, MI? 1, MN? 1, MT? 1, NJ? 1, OH? 1, UT? 1
 
 - **Pickens Co.** · 22 outlets — google-news redirect, locality 'Pickens Co.'
   - Pickens Co. council holds first reading of proposed data center moratorium
@@ -24,9 +24,6 @@ States: unknown 328, MD? 5, CO? 2, FL? 1, KY? 1, MI? 1, MN? 1, MT? 1, NJ? 1, OH?
 - **Wynne** · 4 outlets — google-news redirect, locality 'Wynne'
   - Wynne City Council approves one-year moratorium on new data centers
   - https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2Vwb1BjTnRyZXltclYyLVZZV3BoMDBYSTdFTUZQbkNoeU9BU3pHY3VCUmZQUHFucnRBN2RGQTFKbGJGUEVhZUtQUDdUUGJlaTRZY0gzRk1YY0xHVkZELV9zWGVVeURpVGtJVGpvdUpOdDlRZmxkRXVpdUFKbjVKczFxdmZLYzJjaVoyX08zMzFjdUtfZE03VVViZWtrYlXSAbMBQVVfeXFMTUxxa1NfMlB6NHZ5R2NKN2hTTmxvVVNlVF9WOWxGNUtmNmk5cmZuRVlyWDQ0N3dhOTFsN3RBWWhQT255QlVLWEkyazM5Q25jRnRIRjFqclFZdkFwTXlwVEppeUVKUnpiOEdLWUhZaXBwS2NrNmtTQVgzNEZLb3YzdVJoaDJIVmZiQTVpNWhXYTJtclEyV1hudGpmT3lCVWNwUUpJLXFCd3BLLUpxcU5JWXh6QUk?oc=5
-- **Boise** · 3 outlets — google-news redirect, locality 'Boise'
-  - Boise City Council approves 6-month moratorium on large data center construction
-  - https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUNOSG03MFByMXJEOGhlTmxEYVBfbG9fS3pUM2lySUNsaWw4V18tZ0lScmlNTDR4MzA2R3dwQWVZaGpQZThiNmI0dmlKaVRmRFZ4ZnB1bUMtc3JtTXhncFFZdTRBdzh2WFRCYlh5NWNOWUFOczNnbDJKeUtsakxYQkFiSENBZ3JnX0Y2YmFxbXFfUHNoc1V1RGwxV0M2dnlvbG1oWjJjUFkxWVkyVFVXUHBESjN0aTh2a09vQw?oc=5
 - **Hudson** · 3 outlets — google-news redirect, locality 'Hudson'
   - Scenic Hudson president praises Gov. Hochul's moratorium on data centers
   - https://news.google.com/rss/articles/CBMixwFBVV95cUxNUVF5ZUQ1MTQycGdJdktTRUlyVGFWaU0wTV85WXE2UDJuSUlpSWtiajNNMWF6N0c0aFZjWkZ1aGlqRzl4bzByYWRVSzIwZ2ZnSUFxcGdjRE03cXdzckNDdzg2UUVwRXl5M1lUcUxPUzRkNU03XzM5cG1fUFhsRGRGZFMxTUU3NTlVY2xLeC01MVFwSzlJU3RMTXlIT1lsWDcxRXNEY2ZsN1FFRkt3a0FYZE5hTElkSVR0cHZFeWNrZU9uQU1Nd1Zj?oc=5
@@ -42,12 +39,21 @@ States: unknown 328, MD? 5, CO? 2, FL? 1, KY? 1, MI? 1, MN? 1, MT? 1, NJ? 1, OH?
 - **Butler. Twp.** · 2 outlets — google-news redirect, locality 'Butler. Twp.'
   - Butler. Twp. supervisors to consider data center ordinance on Oct. 13
   - https://news.google.com/rss/articles/CBMirwFBVV95cUxPOUFoNEVzSXJuZlI3SXZ0RFQ5ZVFLbVB0TnQ2SjAxeGFkbmRxRGRWN1FEdzROOFJ2UDBiakxmcHJObnQxUHBoLXR2SUtfOHBiQ01qakFpRkFBSlU2ZFVPb25IcFlDTnNLOFlKanVsajRYNXhYYUhsOTJadURlM281ZENYUlpNWjRSUmU5a1Q1ak9TY1pkR1JqVGxOQ2xRSGtXTnNjdjItLUtSaDBLU2dr?oc=5
+- **Cameron** · 2 outlets — google-news redirect, locality 'Cameron'
+  - Cameron County rejects tax abatement for SpaceX’s $24B data center
+  - https://news.google.com/rss/articles/CBMinwFBVV95cUxQQkpOZkNtN1pyYVdxeFkxUFFQejVyQmF3MXkwSWI3XzJSa0NGOXRzalJPSXdMeXJSbXhGQnhkQkJIYzlkUXppNU9MQWpiR25YUUNGaExEQVUtT1FaeTZwU2FoWlFOaUpqckRzTlZHU01idE9HaWdJNHVyOTFqVXR6d0tIX2ZUZzJ1aF85YjFkdHFzWVV0LVUxaklXR2wtZms?oc=5
+- **Cameron** · 2 outlets — google-news redirect, locality 'Cameron'
+  - Cameron County Rejects SpaceX Data Center Tax Break
+  - https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWEtQVlvMlZTNUl6T2VfNVlwVngzdjM0NHRscmZpdUFzMjNBVFJKbjdMMnFXU1pfMC1NQWUzV0RINVp0SkI4ekQ2bzJFOHYwdlhoWWh2bDFRb1FHT2h0TVhoTkkxUkF3dGtYZ1Z5cWFIMUZyMUNIa2VpMW5YcEEteFlKVEVEMkFoRDJxRHRpRTNpYWNRME5KWUM5V3M?oc=5
 - **Casey** · 2 outlets — google-news redirect, locality 'Casey'
   - Casey County Fiscal Court approves data center moratorium
   - https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUlyNWhvYlNOZTJXTm1PQWw4dzlIUC1yUHc1UVZjU2RjYWNsZFljcVRGekZhSlpsRC1FODNEbmsza0hwdWhiOWRCOWdPYU9BWTE5MVRKdnk5cXJKR2FaWkpocDFiaTE0ZjZNWTQxTDdnaTZLd2owRTg4OVY5ZFFSOWpLOHF0NWpoZjQ2dG1HSmxXU1BN?oc=5
 - **City** · 2 outlets — google-news redirect, locality 'City'
   - City council to vote on data center moratorium
   - https://news.google.com/rss/articles/CBMijwFBVV95cUxPLTU5S0h5Uk5LMV9GNmJyd016UEpzRlQtUHhLdFRwY1FhZGp2YmdnYTVKSzM3Z1RxcGl6YlZZa09mTjFvYzRkWTBVd19UTjhPdFJNQzFfNzlEaVgyUjRqdHo2MGhBV0tuMTNFbzlKMDFBbTNvamZhLVlwZjV2Wm1kZUI4SmdZMmVOX1psU2NpVQ?oc=5
+- **City** · 2 outlets — google-news redirect, locality 'City'
+  - City council passes restrictions on data center growth after public hearing
+  - https://news.google.com/rss/articles/CBMifkFVX3lxTE9nYTZLb19DdGpraXpUMHg3UnJlaU1wX0NPbEV0LU15UWlzbDAxZVVUSDdydkQtRDhnRjhBc1h3bGVqT1ZELUJtU3lSRjQ2c1N3Q19DVnFkdC1pZ2prcmFvaHo2b0ZRbkFGcGhxcWlNY0VVWnFZWWFycUxUX1V1UQ?oc=5
 - **Dalton** · 2 outlets — google-news redirect, locality 'Dalton'
   - UPDATE: Dalton City Council won’t place moratorium on data center development
   - https://news.google.com/rss/articles/CBMi8AFBVV95cUxOM0V5a2k3MEE5c2tGRG92VFBkTnNMZDEzUXY5eXhEQlNEYUFaVkg3b0hPT1dFRGc4UVdGV0FtbExZcldpVlg4T0VWRlBvZzJROG1oZEIyd0Q4aklkN216QURoam5PaFMxOWNad0xhVDRnZFN4R3dIZ3dqaUJPMzQxZDg1NHpJMVltTW9Kejdod19KZTBNUW9oSV83bWRaRlNuVEd2VFlTWHlHSUQ2TUZDbTRsenJwRDVlNHlsVEhlRjhqdGROS0ljUzRtOFNDWHRjUVZZQ3VkSTBTSmN3RTcyZjRaNXNoTUZvSndNejE5MTM?oc=5
@@ -84,13 +90,7 @@ States: unknown 328, MD? 5, CO? 2, FL? 1, KY? 1, MI? 1, MN? 1, MT? 1, NJ? 1, OH?
 - **Pataskala** · 2 outlets — google-news redirect, locality 'Pataskala'
   - Pataskala residents to vote on whether to ban data centers
   - https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2VYSXNpdmZGOHZVSldXQUp0SWp0TjNpeE8tU2t3VlFVcDhwMTU3eG53SFZEaHAzNkdBSlpFU0N1amVkTEZlNmpvdXBFZkpwN2ExS2tZTUlMOW9vYkJPUG00cUVtcVVPM3BmNFZvckhVNDRYTlc4UHZ6U3FJTHJDcjFVVHFOUThfZUlvSzNZalZEcjNJTENrUEpzRVNmS2l1X3NNWW9zdmJCVEtUaGVRaWRLc9IBswFBVV95cUxPN2VYSXNpdmZGOHZVSldXQUp0SWp0TjNpeE8tU2t3VlFVcDhwMTU3eG53SFZEaHAzNkdBSlpFU0N1amVkTEZlNmpvdXBFZkpwN2ExS2tZTUlMOW9vYkJPUG00cUVtcVVPM3BmNFZvckhVNDRYTlc4UHZ6U3FJTHJDcjFVVHFOUThfZUlvSzNZalZEcjNJTENrUEpzRVNmS2l1X3NNWW9zdmJCVEtUaGVRaWRLcw?oc=5
-- **Pickens** · 2 outlets — google-news redirect, locality 'Pickens'
-  - Pickens County weighs data center moratorium
-  - https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LYXJJVmlfWjFZVWQyandFbHBqNWtRcVBhUnpaQnlKOU1UR0RxeTVpejJWQmdYeHBvMVZWY19LdjZMd1BPODhZRjc2UDRFQXU1bk5HMTBPQXN2MUx6cHVURW5OTUszQQ?oc=5
-- **Pitt** · 2 outlets — google-news redirect, locality 'Pitt'
-  - Pitt commissioners approve two-year moratorium on data centers
-  - https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU0VjQUZQSjA3ZXN4UE0yZjlOX09ObWlMOE9Kb0pfNGlGLWZkOG02QU9KOWZKVldQc2dsaUxTTDRGNXdQdmwzV1ByVFEwSmNMTkk3MzgzWkoxMFdmSXlncXlKSHozaGVETk1rT0o3LUtVRjFuNVlBYnc0ZUNsTkU1MmpqNE9hRUZ2V1J5Q2RDLW5URGpETEhINXI0T3FjNGlYT1dFWTFHT0g2emZWa3BwMzIwQWY3MXRBVHdIbkFncnI0WHppcDdNSjZIMjJpN0V3NWZxemFVWkxaUkJORzdVcUxwSQ?oc=5
-- …and 318 more (raise --limit)
+- …and 338 more (raise --limit)
 
 ## Tier B — structured — dated, active, upstream-verified; source still to find (1)
 
