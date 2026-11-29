@@ -1427,6 +1427,10 @@
     "effective_status": "Rejected",
     "expires": null
   },
+  "hopewell-township-mercer-co-nj": {
+    "effective_status": "Proposed",
+    "expires": null
+  },
   "houghton-mi": {
     "effective_status": "Enacted",
     "expires": "2027-07-09"
@@ -1722,6 +1726,10 @@
   "lawrence-ks": {
     "effective_status": "Enacted",
     "expires": "2028-07-14"
+  },
+  "lawrence-township-mercer-co-nj": {
+    "effective_status": "Proposed",
+    "expires": null
   },
   "le-sueur-county-mn": {
     "effective_status": "Enacted",

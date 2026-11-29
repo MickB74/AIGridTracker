@@ -5,8 +5,8 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AI GridWatch (https://aigridwatch.com)",
   "source_page": "https://aigridwatch.com/moratoriums",
-  "count": 887,
-  "verified_count": 887,
+  "count": 889,
+  "verified_count": 889,
   "caveat": "Illustrative rather than exhaustive \u2014 dozens of localities churn weekly, and this tracks the ones we have read a source for.\n\n**Each row carries its own provenance.** Rows showing a verification date link to the ordinance, the enacting body's own page, or a datable report of the vote, and were read on that date. Rows marked *unverified* came from bulk compilation and have not been checked against a primary source \u2014 the locality, the year, and the status may all be off. Verify one of those with the town clerk before citing it as precedent.\n\n**Expiry is derived, not asserted.** A row with a documented end date flips to *Expired* on its own once that date passes. A time-limited moratorium whose start date was never documented keeps showing as enacted \u2014 that is a known gap, not a claim that it is still in force. Moratoriums are also routinely extended, so an expiry date is the earliest it could have ended, not proof that it did.",
   "schema": {
     "id": "Stable row id, derived from locality + state \u2014 matches the community-page slug",
@@ -5531,6 +5531,76 @@
       "replaced_by": null,
       "lat": 40.43,
       "lon": -74.42
+    },
+    {
+      "id": "hopewell-township-mercer-co-nj",
+      "locality": "Hopewell Township (Mercer Co.)",
+      "state": "NJ",
+      "level": "Local",
+      "status": "Proposed",
+      "effective_status": "Proposed",
+      "expired": false,
+      "days_left": null,
+      "when": "Nov 9, 2026",
+      "date": "2026-11-09",
+      "date_precision": "day",
+      "expires": null,
+      "term_kind": "standing",
+      "term_label": "No end date by design \u2014 a permanent ban or standing statute",
+      "note": "Township Committee introduced an ordinance on Nov 9 prohibiting data centers township-wide, with exceptions for computing that solely supports a business otherwise permitted on the property and for rehabilitation areas governed by an approved general development plan. The Planning Board found it consistent with the master plan on Nov 19 (7 in favor, 1 abstention). Public hearing set for the Dec 7 committee meeting; not yet adopted. The mayor calls it a pause while the township learns, but the ordinance as described is a prohibition with no end date. The township engineer said a standalone data center at the Princeton West campus could still be sought by use variance",
+      "source": "https://mercerme.com/hopewell-township-planning-board-backs-data-center-ban-as-other-hearings-are-postponed/",
+      "source_kind": "news",
+      "ordinance_url": null,
+      "as_of": "2026-11-29",
+      "verified": true,
+      "threshold": null,
+      "covers": null,
+      "events": [
+        {
+          "date": "2026-11-09",
+          "kind": "proposed",
+          "label": "Proposed",
+          "source": "https://mercerme.com/hopewell-township-planning-board-backs-data-center-ban-as-other-hearings-are-postponed/"
+        }
+      ],
+      "replaced_by": null,
+      "lat": 40.36,
+      "lon": -74.81
+    },
+    {
+      "id": "lawrence-township-mercer-co-nj",
+      "locality": "Lawrence Township (Mercer Co.)",
+      "state": "NJ",
+      "level": "Local",
+      "status": "Proposed",
+      "effective_status": "Proposed",
+      "expired": false,
+      "days_left": null,
+      "when": "Oct 5, 2026",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "expires": null,
+      "term_kind": "standing",
+      "term_label": "No end date by design \u2014 a permanent ban or standing statute",
+      "note": "Township Council unanimously introduced an ordinance on Oct 5 to define data centers and prohibit them in every zoning district. The Planning Board declined to endorse it on Oct 19 and asked for more research; its attorney advised a conditional use with standards instead of an outright ban. The council tabled the ordinance instead of holding the Nov 5 hearing and final vote. Tabled, not adopted and not withdrawn; the outcome of the board's Nov 16 follow-up discussion has not been read",
+      "source": "https://princetoninfo.com/business/township-council-puts-ordinance-banning-data-centers-on-hold-pending-further-review/",
+      "source_kind": "news",
+      "ordinance_url": null,
+      "as_of": "2026-11-29",
+      "verified": true,
+      "threshold": null,
+      "covers": null,
+      "events": [
+        {
+          "date": "2026-10-05",
+          "kind": "proposed",
+          "label": "Proposed",
+          "source": "https://princetoninfo.com/business/township-council-puts-ordinance-banning-data-centers-on-hold-pending-further-review/"
+        }
+      ],
+      "replaced_by": null,
+      "lat": 40.3,
+      "lon": -74.73
     },
     {
       "id": "loudoun-county-va",

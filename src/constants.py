@@ -2002,6 +2002,35 @@ MORATORIUMS = [
      "lat": 40.43, "lon": -74.42, "expires": None, "as_of": "2026-08-30",
      "source": "https://www.roi-nj.com/2026/08/25/industry/energy-utilities/north-brunswick-east-brunswick-and-stafford-township-ban-data-centers/",
      "term": "standing"},
+    {"locality": "Hopewell Township (Mercer Co.)", "state": "NJ", "level": "Local",
+     "status": "Proposed", "when": "Nov 9, 2026",
+     "note": "Township Committee introduced an ordinance on Nov 9 prohibiting "
+             "data centers township-wide, with exceptions for computing that "
+             "solely supports a business otherwise permitted on the property "
+             "and for rehabilitation areas governed by an approved general "
+             "development plan. The Planning Board found it consistent with "
+             "the master plan on Nov 19 (7 in favor, 1 abstention). Public "
+             "hearing set for the Dec 7 committee meeting; not yet adopted. "
+             "The mayor calls it a pause while the township learns, but the "
+             "ordinance as described is a prohibition with no end date. The "
+             "township engineer said a standalone data center at the Princeton "
+             "West campus could still be sought by use variance",
+     "lat": 40.36, "lon": -74.81, "expires": None, "as_of": "2026-11-29",
+     "source": "https://mercerme.com/hopewell-township-planning-board-backs-data-center-ban-as-other-hearings-are-postponed/",
+     "term": "standing"},
+    {"locality": "Lawrence Township (Mercer Co.)", "state": "NJ", "level": "Local",
+     "status": "Proposed", "when": "Oct 5, 2026",
+     "note": "Township Council unanimously introduced an ordinance on Oct 5 "
+             "to define data centers and prohibit them in every zoning "
+             "district. The Planning Board declined to endorse it on Oct 19 "
+             "and asked for more research; its attorney advised a conditional "
+             "use with standards instead of an outright ban. The council "
+             "tabled the ordinance instead of holding the Nov 5 hearing and "
+             "final vote. Tabled, not adopted and not withdrawn; the outcome "
+             "of the board's Nov 16 follow-up discussion has not been read",
+     "lat": 40.30, "lon": -74.73, "expires": None, "as_of": "2026-11-29",
+     "source": "https://princetoninfo.com/business/township-council-puts-ordinance-banning-data-centers-on-hold-pending-further-review/",
+     "term": "standing"},
     {"locality": "Loudoun County", "state": "VA", "level": "Local",
      "status": "Proposed", "when": "Jul 22, 2026",
      "note": "Board of Supervisors passed Supervisor Briskman's motion 6-1-2 "
