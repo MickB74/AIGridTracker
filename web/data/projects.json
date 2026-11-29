@@ -21657,7 +21657,7 @@
       "id": "sentinel-south-brunswick-nj",
       "name": "Sentinel Data Centers PN-DC1 (4405 Route 1, former Princeton Nurseries)",
       "operator": "Sentinel Data Centers",
-      "owner": "",
+      "owner": "WRV Nurseries joint venture (Woodmont Properties, Russo Development, Vision Real Estate Partners)",
       "tenant": "Bloomberg LP",
       "filing_llc": "WRV Nurseries South Brunswick Owner LLC",
       "locality": "South Brunswick (Middlesex County)",
@@ -21673,7 +21673,7 @@
       "outcome": "approved",
       "stage": "Approved",
       "days_to_hearing": null,
-      "note": "341,000 sq ft data center, mostly built but not yet operational; township Planning Board approved it in May 2025 (month only reported). Still live on the state side: NJDEP's draft air permit for 12 diesel emergency generators (PI 19525 / PCP250001) closed for comment Nov 9, 2026, and no final decision or timetable had been announced as of Nov 23. Federal and state lawmakers and Princeton's council have asked NJDEP to deny or withhold it. Bloomberg says peak load is 30 MW and the site is not an AI facility; a Sierra Club speaker put it near 70 MW, so size is disputed. A court appeal of the redevelopment designation is pending; construction can continue unless a court orders a stay.",
+      "note": "341,000 sq ft data center, mostly built but not yet operational; township Planning Board approved it in May 2025 (month only reported). Still live on the state side: NJDEP's draft air permit for 12 diesel emergency generators (PI 19525 / PCP250001) closed for comment Nov 9, 2026, and no final decision or timetable had been announced as of Nov 23. Federal and state lawmakers and Princeton's council have asked NJDEP to deny or withhold it. Bloomberg is the tenant, not the owner: the land is held by the WRV developers' LLC, and Sentinel says it is part of that partnership. Bloomberg says peak load is 30 MW and the site is not an AI facility; a Sierra Club speaker put it near 70 MW, so size is disputed. A court appeal of the redevelopment designation is pending; construction can continue unless a court orders a stay.",
       "source": "https://princetoninfo.com/business/south-brunswick-data-center-fuels-growing-regional-backlash/",
       "as_of": "2026-11-29",
       "verified": true,
@@ -21695,6 +21695,12 @@
           "kind": "approval",
           "summary": "South Brunswick Planning Board approved the 341,000 sq ft data center (month only reported). The mayor says it was a permitted use under a 2005 township/Princeton University/state agreement.",
           "source": "https://patch.com/new-jersey/southbrunswick/global-media-giant-confirms-it-s-behind-south-brunswick-data-center"
+        },
+        {
+          "date": "2025-10-23",
+          "kind": "coverage",
+          "summary": "NJ.com, reporting on the adjoining Plainsboro half of the former nursery, describes the owner WRV Nurseries as a joint venture of Woodmont Properties, Russo Development and Vision Real Estate Partners. That report is about the Plainsboro parcel; the South Brunswick parcel is held by a sibling entity, WRV Nurseries South Brunswick Owner LLC.",
+          "source": "https://www.yahoo.com/news/articles/109-acre-mixed-development-got-160002622.html"
         },
         {
           "date": "2026-08-01",
@@ -21719,6 +21725,12 @@
           "kind": "vote",
           "summary": "Princeton's mayor and council asked NJDEP to deny the air permit in its present form, citing emissions crossing municipal lines and two elementary schools. The same day, Sen. Zwicker and Assembly members Freiman and Drulis asked NJDEP to extend the comment period.",
           "source": "https://www.towntopics.com/2026/10/14/njdep-extends-data-center-comment-period-to-nov-9/"
+        },
+        {
+          "date": "2026-10-09",
+          "kind": "disclosure",
+          "summary": "TAPinto Princeton traced the tenant through NJDEP filings: a Nov 11, 2025 underground-storage-tank registration and an Aug 24, 2026 discharge-prevention inspection both name Bloomberg LP. It reports the WRV holding company included representatives of Woodmont Properties and Russo Development, that the site will store 400,000 gallons of diesel for 20 backup generators (the draft air permit covers 12), and that the mayor said he had not known the tenant and signed no confidentiality agreement.",
+          "source": "https://www.tapinto.net/towns/princeton/sections/around-new-jersey/articles/who-is-the-operator-of-the-controversial-data-center-next-to-princeton-bloomberg-it-appears"
         },
         {
           "date": "2026-10-14",
