@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/week-in-review-2026-11-29",
+      "destination": "/blog/week-in-review-2026-11-29",
+      "permanent": true
+    },
+    {
       "source": "/aurora-colorado-moratorium-trident-vantage-2026",
       "destination": "/blog/aurora-colorado-moratorium-trident-vantage-2026",
       "permanent": true

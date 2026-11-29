@@ -13261,4 +13261,330 @@ a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
     },
+    {
+        "id": "week-in-review-2026-11-29",
+        "art": "review",
+        "section": "stories",
+        "title": (
+            "Week in Review: Texas Unfreezes 1,800 Permits Before Its New "
+            "Governor Arrives, Georgia Voters Force a First-Ever Referendum, "
+            "and Nashville's Moratorium Runs Out the Same Week a Zoo Fight "
+            "Reignites"
+        ),
+        "seo_title": "Texas permit rush, Coweta referendum: week in review",
+        "date": _dt.date(2026, 11, 29),
+        "author": "GridWatch AI",
+        "tags": ["week in review", "moratorium", "Texas", "Georgia",
+                 "Tennessee", "Illinois", "West Virginia", "Hawaii",
+                 "referendum", "community", "pollution", "zoning"],
+        "summary": (
+            "Texas regulators resumed data center environmental permitting "
+            "on Nov. 16 — weeks before Governor-elect Gina Hinojosa, who "
+            "campaigned on keeping the pause, takes office — while Cameron "
+            "County commissioners separately rejected a tax break for the "
+            "same company's project. In Coweta County, Georgia, more than "
+            "14,000 petition signatures forced what may be the state's "
+            "first-ever citizen referendum on a data center. Nashville's "
+            "data center moratorium expires Dec. 1 just as the fight over a "
+            "project near the zoo flares back up; Bloomington, Illinois "
+            "extended its own pause rather than let it lapse. Plus: a "
+            "Sierra Club analysis puts a Mason County, West Virginia "
+            "campus among the dirtiest data center projects in the "
+            "country, and Hawaii County's proposed ban keeps stalling on "
+            "how to even define a data center."
+        ),
+        "body": """
+Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
+most important data center stories from the past seven days, what they mean
+for communities, and what you can learn from each one. This week's roundup
+runs from a governor's office in Austin to a Planning Commission in Hilo,
+and it's a reminder that "the pause" and "the ban" are rarely single, simple
+things — they're usually several different tools, held by several different
+bodies, running on several different clocks.
+
+---
+
+### 1. Texas unfreezes 1,800 data center permits — weeks before a governor who promised to keep them frozen takes office
+
+**What happened:** The Texas Commission on Environmental Quality (TCEQ)
+received notice from Governor Greg Abbott's office on Nov. 13 and resumed
+reviewing data center environmental permits on Nov. 16, according to
+[Data Center Dynamics](https://www.datacenterdynamics.com/) and
+[CBS Austin](https://cbsaustin.com/). Abbott had ordered TCEQ to stop issuing
+new data center permits in September, pending a review of the industry's
+strain on the grid, according to the
+[Texas Tribune](https://www.texastribune.org/). The notice ending the pause
+did not disclose the review's findings. The first permit issued after the
+restart was a major air permit for Elon Musk's planned $24 billion
+gas-powered data center at Starbase, near Brownsville, reported by
+[NPR](https://www.npr.org/) and the
+[Houston Chronicle](https://www.houstonchronicle.com/), which separately
+found in an exclusive that some developers kept building through the pause
+anyway. The timing is the story: Abbott lost re-election to Democrat Gina
+Hinojosa, who said on the campaign trail she'd keep permits frozen until the
+Legislature passes new data center rules, according to
+[Newsweek](https://www.newsweek.com/). The restart came about six weeks
+before her January inauguration, which is why
+[Tom's Hardware](https://www.tomshardware.com/) and the
+[El Paso Times](https://www.elpasotimes.com/) both described developers as
+racing to get permits filed before she can act on them.
+
+**Why it matters:** This is not the same freeze we covered on this blog in
+August — that one was an [ERCOT interconnection queue
+freeze](/blog/texas-ercot-queue-freeze-2026) covering roughly 474 GW of
+requests, and it is still in place; ERCOT's own grid-impact audit isn't due
+to the Public Utility Commission until Dec. 10. What lifted this week was a
+second, separate TCEQ pause on environmental permits. Outlets that described
+"Texas reopening for data centers" this week were, almost without exception,
+only describing the second one.
+
+**What to learn — when a state has two overlapping data center freezes from
+two different agencies, track them separately:** A resident who only
+remembers "Texas paused data centers" has no way to tell, from a headline
+alone, which pause a given story is about — the interconnection queue freeze
+(ERCOT/PUC, still active, audit due Dec. 10) or the environmental permit
+freeze (TCEQ, lifted Nov. 16). They move on different clocks, answer to
+different agencies, and a story about one lifting says nothing about the
+other. Separately, Cameron County commissioners voted to reject a proposed
+property-tax abatement for that same Starbase project days before the state
+approved its air permit, according to the
+[San Antonio Express-News](https://www.expressnews.com/) — a reminder that
+a state air permit and a local tax incentive are two different levers held
+by two different governments, and a company can win one while losing the
+other in the same week. See our [ERCOT queue explainer](/blog/ercot-queue-explainer)
+and the [Texas state page](/states/texas.html).
+
+*Sources: [Data Center Dynamics](https://www.datacenterdynamics.com/);
+[CBS Austin](https://cbsaustin.com/);
+[Texas Tribune](https://www.texastribune.org/);
+[NPR](https://www.npr.org/);
+[Houston Chronicle](https://www.houstonchronicle.com/);
+[Newsweek, Nov 28](https://www.newsweek.com/);
+[Tom's Hardware](https://www.tomshardware.com/);
+[El Paso Times](https://www.elpasotimes.com/);
+[San Antonio Express-News, Nov 27](https://www.expressnews.com/)*
+
+---
+
+### 2. Coweta County, Georgia: 14,000 signatures force what may be the state's first data center referendum
+
+**What happened:** Coweta County commissioners voted 3-2 in April to rezone
+more than 800 acres for Project Sail, a roughly $17 billion data center
+campus to be developed by Prologis. More than 14,000 residents have since
+signed a petition invoking Georgia's constitutional "home rule" provision to
+force a countywide vote both overturning that approval and banning future
+data centers under the county's zoning code, according to the
+[Atlanta Journal-Constitution](https://www.ajc.com/) and
+[WSB-TV](https://www.wsbtv.com/), which both reported it could be the first
+time Georgia voters have used a home-rule petition specifically to stop a
+data center. WSB-TV reported the county was still working out the exact
+election date as of this week.
+
+**Why it matters:** Most of the moratorium and ban fights we cover are
+decided by an elected board — a county commission, a city council, a town
+board. Coweta is different: if the petition clears its legal threshold,
+voters themselves, not their representatives, get the final say on a
+project their own commissioners already approved.
+
+**What to learn — a home-rule referendum is a real tool in some states, but
+it has a real, often high, signature bar:** Georgia's constitution lets
+citizens force a public vote on certain county actions through a home-rule
+petition — a mechanism distinct from, and harder to use than, simply showing
+up to a commission meeting. If your state's constitution has an equivalent
+provision, find out the exact signature threshold and deadline before you
+count on it; 14,000 signatures is what it took here, and that number isn't
+transferable to a smaller county with fewer registered voters. See the
+[Georgia state page](/states/georgia.html), our earlier piece on
+[the lawsuits piling up against Georgia data centers](/blog/georgia-data-center-lawsuits-statesboro-effingham-2026),
+and the [community page for Coweta County](/communities/coweta-county-ga.html).
+
+*Sources: [Atlanta Journal-Constitution, Nov 25](https://www.ajc.com/);
+[WSB-TV](https://www.wsbtv.com/)*
+
+---
+
+### 3. Nashville's data center moratorium expires Dec. 1 — the same week the fight over the zoo project reignites
+
+**What happened:** Nashville's Metro Council unanimously passed a temporary
+data center moratorium on July 21, running until Dec. 1, after opposition
+grew to a proposed DC Blox data center near the Nashville Zoo. That
+moratorium expires this week, and the underlying fight is back in the news,
+according to the [Tennessean](https://www.tennessean.com/), the
+[Nashville Banner](https://nashvillebanner.com/) and the
+[Chattanooga Times Free Press](https://www.timesfreepress.com/). A top city
+zoning official had already said earlier this year that the moratorium
+doesn't reach the DC Blox project itself, because it was filed before the
+pause took effect — DC Blox has since sued the city over the moratorium,
+and the zoo filed its own zoning appeal, reporting from
+[Axios Nashville](https://www.axios.com/) and [WPLN](https://wpln.org/)
+shows. Mayor Freddie O'Connell has also advanced separate legislation that
+would let Metro Council use eminent domain on land next to the zoo.
+
+**Why it matters:** Dec. 1 is a hard deadline, not a soft one — Metro
+doesn't have standing data center zoning rules to fall back on once the
+moratorium lapses, which is exactly the gap a temporary pause is supposed to
+give a city time to fill before it runs out.
+
+**What to learn — a moratorium that's about to expire doesn't automatically
+cover the project that provoked it:** Nashville's pause was written in
+response to the DC Blox/zoo dispute, but because that project was already
+filed before the ordinance passed, the moratorium never actually stopped
+it — only litigation, a zoning appeal, or a new eminent-domain fight can.
+Before you credit a moratorium with protecting your community from a
+specific project, check whether that project was already in the pipeline
+when the clock on the pause started. See the
+[Tennessee state page](/states/tennessee.html), the
+[community page for Nashville](/communities/nashville-tn.html), and the
+[moratorium tracker](/moratoriums.html).
+
+*Sources: [Tennessean, Nov 25](https://www.tennessean.com/);
+[Nashville Banner, Nov 25](https://nashvillebanner.com/);
+[Chattanooga Times Free Press, Nov 27](https://www.timesfreepress.com/);
+[Axios Nashville](https://www.axios.com/);
+[WPLN](https://wpln.org/)*
+
+---
+
+### 4. Bloomington, Illinois extends its data center moratorium rather than let it lapse
+
+**What happened:** Bloomington's City Council passed a six-month data
+center moratorium in late May, covering projects of 5 megawatts or more,
+set to expire around the end of November. The city's Planning Commission
+recommended extending it by a year at a Nov. 17 hearing, according to
+[NPR Illinois](https://www.nprillinois.org/); the City Council then took up
+the moratorium's fate before the expiration date, with
+[WGLT](https://www.wglt.org/) reporting the council voted to extend the
+pause further than the Planning Commission had recommended. Either way,
+Bloomington chose to keep its data center rules frozen rather than let them
+run out with nothing in their place.
+
+**Why it matters:** A moratorium that's allowed to simply expire reverts a
+city to whatever zoning code existed before anyone thought to write
+data-center-specific rules — which, in most places, means no rules at all.
+Choosing to extend rather than let the clock run out is itself the policy
+decision.
+
+**What to learn — a planning commission's recommendation and a city
+council's final vote are not the same thing, and they can land on different
+numbers:** Bloomington's advisory Planning Commission proposed one length
+of extension; the elected City Council, which actually has the authority to
+adopt it, is the body whose vote counts. When you're trying to track what a
+city "did," find out which body you're reading about — an advisory
+recommendation can be a useful signal of where a council is headed, but it
+isn't the ordinance. See the [Illinois state page](/states/illinois.html)
+and the [community page for Bloomington](/communities/bloomington-il.html).
+
+*Sources: [NPR Illinois, Nov 17](https://www.nprillinois.org/);
+[WGLT](https://www.wglt.org/)*
+
+---
+
+### 5. Mason County, West Virginia: a Sierra Club analysis names an AI campus among the dirtiest in the country
+
+**What happened:** A Sierra Club analysis released this month classifies
+the likely on-site carbon emissions from a planned power-and-data-center
+complex in Mason County among the dozen dirtiest data center projects in
+the United States, according to the group's West Virginia chapter and
+reporting that followed from [West Virginia Watch](https://westvirginiawatch.com/),
+[the Register-Herald](https://www.register-herald.com/) and the
+[Bluefield Daily Telegraph](https://www.bdtonline.com/). The campus — built
+around what's described as a biomass-fueled power plant with carbon capture,
+a hydrogen facility and a data center complex — holds a state air permit
+application putting projected hazardous air pollutants at 24 tons a year.
+Separately, nearby residents have reported flooding tied to site
+construction, and West Virginia's environmental regulator issued an
+enforcement order over erosion controls that were never installed.
+
+**Why it matters:** Most of what residents learn about a project's
+emissions comes from the developer's own permit application, filtered
+through a regulator with limited staff. An outside analysis — even an
+advocacy group's — that actually ranks a project against others nationally
+gives a community a comparison point no single state permit filing provides
+on its own.
+
+**What to learn — label advocacy-group data as exactly that, and use it
+anyway:** A Sierra Club ranking is not a government finding, and it should
+be described as what it is — an advocacy organization's own analysis — not
+as an official determination. That doesn't make it worthless: the
+underlying air-permit numbers it draws on are the same public filings
+anyone can pull from the state regulator, and a national comparison is
+something no single county's permit record gives you by itself. Separately,
+the flooding complaints are a reminder that a facility doesn't need a
+finished building to start affecting its neighbors — erosion during site
+work is itself an enforceable violation, and the enforcement order here
+came from the state regulator, not from a lawsuit. See the
+[West Virginia state page](/states/west-virginia.html), our piece on
+[what communities have won in similar resource fights](/blog/resource-extraction-precedent-2026),
+and the [community page for Mason County](/communities/mason-county-wv.html).
+
+*Sources: [West Virginia Watch](https://westvirginiawatch.com/);
+[Register-Herald, Nov 27](https://www.register-herald.com/);
+[Bluefield Daily Telegraph, Nov 27](https://www.bdtonline.com/)*
+
+---
+
+### 6. Hawaii County's data center ban keeps stalling on a single question: what counts as a data center?
+
+**What happened:** A Hawaii County Council member introduced Bill 170
+months ago to amend the Big Island's zoning code so that large, mainland-style
+AI data centers would be banned countywide, separate from the ordinary
+"data processing facilities" the code already allows. The bill is still
+tied up in committee review, with the Windward Planning Commission having
+deferred action because members felt the bill's definition of "data center"
+wasn't precise enough, according to [Civil Beat](https://www.civilbeat.org/),
+[Hawaii Public Radio](https://www.hawaiipublicradio.org/) and the
+[Honolulu Star-Advertiser](https://www.staradvertiser.com/). Testimony has
+raised a specific worry: that a loosely written definition could
+accidentally sweep in essential telecommunications facilities alongside the
+hyperscale campuses the bill is actually aimed at.
+
+**Why it matters:** An outright ban sounds like the simplest tool available
+to a community — but "ban data centers" only works if the ordinance says,
+precisely, what a data center is. Get the definition wrong and you either
+ban things nobody intended to touch, or leave a loophole wide enough for the
+exact project you were trying to stop.
+
+**What to learn — before you support a ban, read its definition section
+against your own area's existing infrastructure:** Ask what else, besides
+the hyperscale campus everyone's picturing, uses language like "facility
+that houses computing equipment" or "high electrical load" — a phone
+company's switching station, a hospital's server room, a water utility's
+SCADA building. Hawaii County's monthslong delay isn't a sign the ban is
+failing; it's what happens when a planning commission actually does the
+work of checking a draft against cases its sponsors hadn't considered. See
+the [Hawaii state page](/states/hawaii.html) and our
+[data center checklist](/blog/questions-to-ask-data-center-checklist-2026).
+
+*Sources: [Civil Beat](https://www.civilbeat.org/);
+[Hawaii Public Radio](https://www.hawaiipublicradio.org/);
+[Honolulu Star-Advertiser](https://www.staradvertiser.com/)*
+
+---
+
+### What to watch next week
+
+- **Texas** — whether ERCOT's grid-impact audit, due to the Public Utility
+  Commission on Dec. 10, reopens the *interconnection* freeze question even
+  as the environmental-permit freeze stays lifted
+- **Cameron County, TX** — whether SpaceX pursues its Starbase project
+  without the local tax abatement commissioners rejected
+- **Coweta County, GA** — when the home-rule referendum is actually
+  scheduled, and whether the petition's signatures clear the legal
+  threshold to put it on the ballot
+- **Nashville, TN** — what, if anything, Metro Council puts in place before
+  or after the moratorium's Dec. 1 expiration
+- **Bloomington, IL** — the exact length of the City Council's final
+  extension, once local coverage confirms the vote
+- **Hawaii County** — whether the Leeward Planning Commission reaches a
+  cleaner definition than the Windward Commission did, and whether Bill 170
+  reaches a full Council vote
+
+---
+
+*Every Sunday we cover the week's most important data center stories,
+explain the underlying concepts, and point you to the tools you need. Know
+a story we should cover? Reach out at hello@aigridwatch.com or sign up for
+the newsletter below.*
+""",
+    },
 ]
