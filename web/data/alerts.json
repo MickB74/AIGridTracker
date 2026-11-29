@@ -1164,19 +1164,6 @@
       "verified": true
     },
     {
-      "id": "mora-WI-madison-2027-01-13",
-      "kind": "moratorium-expiry",
-      "severity": "upcoming",
-      "locality": "Madison",
-      "state": "WI",
-      "expires": "2027-01-13",
-      "days_left": 45,
-      "title": "Madison, WI: data center moratorium expires in 45 days",
-      "body": "The documented term ends 2027-01-13. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
-      "source": "https://www.cityofmadison.com/dpced/about/temporary-data-center-moratorium",
-      "verified": true
-    },
-    {
       "id": "mora-WA-marysville-2027-01-14",
       "kind": "moratorium-expiry",
       "severity": "upcoming",
@@ -1356,6 +1343,19 @@
       "title": "Lyon County, KS: data center moratorium expires in 54 days",
       "body": "The documented term ends 2027-01-22. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
       "source": "https://www.emporiagazette.com/free/article_6a9583e6-0fba-4bb8-a30e-e0bbb928a316.html",
+      "verified": true
+    },
+    {
+      "id": "mora-WI-madison-2027-01-24",
+      "kind": "moratorium-expiry",
+      "severity": "upcoming",
+      "locality": "Madison",
+      "state": "WI",
+      "expires": "2027-01-24",
+      "days_left": 56,
+      "title": "Madison, WI: data center moratorium expires in 56 days",
+      "body": "The documented term ends 2027-01-24. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
+      "source": "https://www.cityofmadison.com/dpced/about/temporary-data-center-moratorium-and-proposed-restrictions",
       "verified": true
     },
     {

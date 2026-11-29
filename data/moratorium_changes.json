@@ -4555,5 +4555,12 @@
     "locality": "Bloomington, IL",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-11-29",
+    "id": "madison-wi",
+    "locality": "Madison, WI",
+    "kind": "extended",
+    "detail": "Now runs to 2027-01-24"
   }
 ]

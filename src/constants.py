@@ -2666,8 +2666,8 @@ MORATORIUMS = [
      "note": "Up to 1-year moratorium on zoning for data centers >10,000 sq ft, "
              "unanimous. Evaluating electricity, water, land use, and community "
              "benefit impacts",
-     "lat": 43.07, "lon": -89.40, "expires": "2027-01-13", "as_of": "2026-08-13",
-     "source": "https://www.cityofmadison.com/dpced/about/temporary-data-center-moratorium"},
+     "lat": 43.07, "lon": -89.40, "expires": "2027-01-24", "as_of": "2026-11-29",
+     "source": "https://www.cityofmadison.com/dpced/about/temporary-data-center-moratorium-and-proposed-restrictions"},
     {"locality": "Town of Cassville", "state": "WI", "level": "Local",
      "status": "Enacted", "when": "Apr 2026",
      "note": "2-year moratorium, unanimous. 36 sq mi in Grant County. "

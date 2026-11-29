@@ -6,6 +6,13 @@
   <description>Analysis and explainers on data center development, grid impact, and community advocacy.</description>
   <atom:link href="https://aigridwatch.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Madison&#x27;s Data Center Moratorium Ends January 24. The City&#x27;s Replacement Is a 75,000-Square-Foot Cap.</title>
+      <link>https://aigridwatch.com/blog/madison-wisconsin-data-center-size-cap-moratorium-ends-2026</link>
+      <guid>https://aigridwatch.com/blog/madison-wisconsin-data-center-size-cap-moratorium-ends-2026</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Madison, Wisconsin is not extending its one-year data center moratorium. It has introduced a zoning ordinance that caps any data center at 75,000 square feet, which is how the city bans hyperscale campuses without naming AI. The ordinance is proposed, not passed, and the council vote is scheduled 12 days before the pause runs out.</description>
+    </item>
+    <item>
       <title>Week in Review: Texas Unfreezes 1,800 Permits Before Its New Governor Arrives, Georgia Voters Force a First-Ever Referendum, and Nashville&#x27;s Moratorium Runs Out the Same Week a Zoo Fight Reignites</title>
       <link>https://aigridwatch.com/blog/week-in-review-2026-11-29</link>
       <guid>https://aigridwatch.com/blog/week-in-review-2026-11-29</guid>
@@ -137,13 +144,6 @@
       <guid>https://aigridwatch.com/blog/vineland-dataone-fine-order-2026</guid>
       <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
       <description>NJDEP&#x27;s order against DataOne is five pages long, and it says more than the headlines about it. The $1,072,000 penalty covers 62 gas engines installed and run without permits. The company has 45 days to file permit applications, and the engines only have to stop if it misses that filing deadline. Here is what the order requires, what it leaves open, and what Vineland residents can check next.</description>
-    </item>
-    <item>
-      <title>Week in Review: New Jersey&#x27;s Record Data Center Fine, Prince William County Ends By-Right Approval, and Palm Beach County Passes a Moratorium — Then Cuts Its Own Resident Task Force</title>
-      <link>https://aigridwatch.com/blog/week-in-review-2026-09-27</link>
-      <guid>https://aigridwatch.com/blog/week-in-review-2026-09-27</guid>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-      <description>This week New Jersey hit a Vineland data center with its largest-ever civil penalty over 62 unpermitted gas generators, Prince William County, Virginia ended by-right approval for new data centers countywide, and Texas&#x27;s attorney general opened an investigation into hundreds of data centers that never answered a mandatory water-use survey. A Republican and a Democrat in Congress each introduced NDA-transparency bills the same week, Memphis-area residents filed two separate lawsuits against an xAI data center in one week, and Palm Beach County passed a year-long moratorium — then scrapped its own resident task force in favor of paid consultants. Plus: nine more communities paused or banned data centers in the past seven days.</description>
     </item>
 </channel>
 </rss>

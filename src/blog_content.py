@@ -72,6 +72,207 @@ decisions should be informed by public data.
 
 BLOG_STORIES = [
     {
+        "id": "madison-wisconsin-data-center-size-cap-moratorium-ends-2026",
+        "art": "moratorium",
+        "section": "stories",
+        "title": (
+            "Madison's Data Center Moratorium Ends January 24. The City's "
+            "Replacement Is a 75,000-Square-Foot Cap."
+        ),
+        "seo_title": "Madison Data Center Ban: A 75,000-Square-Foot Cap",
+        "date": _dt.date(2026, 11, 29),
+        "author": "GridWatch AI",
+        "tags": ["Wisconsin", "Madison", "moratorium", "zoning", "hyperscale",
+                 "size cap", "noise", "local authority"],
+        "summary": (
+            "Madison, Wisconsin is not extending its one-year data center "
+            "moratorium. It has introduced a zoning ordinance that caps any "
+            "data center at 75,000 square feet, which is how the city bans "
+            "hyperscale campuses without naming AI. The ordinance is proposed, "
+            "not passed, and the council vote is scheduled 12 days before the "
+            "pause runs out."
+        ),
+        "body": """
+Madison, Wisconsin's one-year pause on new data centers expires on January 24,
+2027. The city is not asking for more time. On November 24 it introduced a
+permanent zoning ordinance to replace the pause, and the Plan Commission takes
+its first look on Monday, November 30.
+
+Local coverage has called it a hyperscale ban, and the city uses that word
+too. What the ordinance actually contains is a size limit. That difference is
+worth understanding if your town is partway through its own moratorium and
+has to decide what comes after it.
+
+Nothing here is law yet. The ordinance has been introduced and referred to
+committees. The city's own page says the text
+[may change](https://www.cityofmadison.com/dpced/about/temporary-data-center-moratorium-and-proposed-restrictions)
+if amendments are approved along the way.
+
+## How the ban works
+
+The
+[proposed ordinance](https://madison.legistar.com/View.ashx?M=F&ID=16157198&GUID=06E2F543-9ABD-4BBA-95E6-5516B5BC9733)
+never defines "hyperscale." It defines a data center as an establishment "up
+to 75,000 square feet of floor area" used to store, process and transmit
+digital data. Anything larger falls outside the definition, and the drafter's
+analysis states the result plainly: "Data centers larger than 75,000 square
+feet in floor area are not allowed in the City of Madison."
+
+The [Planning Division staff report](https://madison.legistar.com/View.ashx?M=F&ID=16157204&GUID=A4968893-6278-49AC-859C-876DF0A4203B)
+dated November 19 adds that the upper limit "is fixed and there are no
+mechanisms to request larger data centers." Planned Development zoning, the
+usual route for a project that does not fit the code, cannot be used to exceed
+the cap or to alter the other rules.
+
+Below the cap, the ordinance sorts data centers into three sizes:
+
+- **Under 10,000 square feet:** allowed in mixed-use, commercial, downtown,
+  urban and employment districts, plus the airport and campus-institutional
+  districts.
+- **10,000 to 50,000 square feet:** allowed only in employment districts
+  (except Traditional Employment) and the campus-institutional district.
+- **50,000 to 75,000 square feet:** allowed only in the two industrial
+  districts and the airport district, with a 500-foot buffer from districts
+  zoned for housing and a 300-foot buffer from most other non-industrial
+  districts.
+
+No data center of any size is allowed in a residential district. The cap
+applies per lot, not per building, so two buildings on one parcel cannot add
+up to more than the limit.
+
+Two more rules do the work of banning campuses. A data center building over
+10,000 square feet cannot sit within 1,000 feet of a parcel occupied by
+another one that size. And any data center over 10,000 square feet must file a
+Noise Mitigation Plan showing it will meet the city's existing noise ordinance,
+and must enclose its mechanical equipment and emergency generators in solid
+walls. A separate ordinance would raise fines for noise violations.
+
+## Why a size limit and not an AI ban
+
+Because size is what a Wisconsin city is allowed to regulate. Madison's FAQ
+lists what municipalities in the state can control: land uses within a zoning
+district, building size, lot size, lot coverage and setbacks. It then lists
+what they cannot: water usage, energy usage, energy sources, energy rates and
+state building code requirements.
+
+The same page answers the question many residents ask first. Can the city ban
+data centers that support AI specifically? No. The zoning code "cannot
+differentiate between data centers used to support AI models and data centers
+used for other purposes."
+
+So the city is using floor area as a stand-in. Planning Director Meagan Tuttle
+told the Plan Commission that size "is a proxy,"
+[according to the Cap Times](https://captimes.com/news/government/6-key-questions-madison-planners-face-about-regulating-data-centers/article_701bc191-9386-467e-9e24-37a8dd7bd4fa.html).
+The Cap Times also reported her explanation of why the city did not simply
+ban data centers outright: zoning that singles out one type of business, when
+it operates much like others already allowed, risks a legal challenge under
+state law.
+
+For scale, the same report puts the data center under construction in Port
+Washington, Wisconsin at 2.5 million square feet. Madison's cap is 3 percent
+of that.
+
+## The cap moved because residents pushed
+
+The draft framework staff presented in the fall set the maximum at 100,000
+square feet with a 300-foot residential buffer. After a public meeting in
+October where, the Cap Times reported, registrations exceeded capacity and
+residents asked around 70 questions, the staff report records three changes:
+
+- the maximum dropped from 100,000 to 75,000 square feet;
+- the buffer from housing districts for the largest tier rose from 300 to 500
+  feet;
+- a 300-foot buffer was added from other non-industrial districts.
+
+The staff report is candid about where this leads. The changes "would
+significantly limit" where a 50,000-to-75,000-square-foot data center could
+go, and it warns that tightening either number further "may effectively
+prohibit data centers larger than 50,000 sq. ft. in the city." Staff suggest
+that if policymakers want stricter rules, they should consider whether to
+allow that tier at all.
+
+## Why Madison is not just extending the pause
+
+Residents in many towns ask for exactly that. Madison's answer is that it
+legally cannot do so for long. The city FAQ says the Common Council may
+approve "a short extension in order to complete specific objectives," but the
+moratorium "cannot be used to indefinitely prevent development and cannot be
+used to wait for other entities, like the state, to create rules for data
+centers."
+
+That is the city's reading of Wisconsin law, not a universal rule, and it is
+worth checking what your own state allows. But the logic applies widely. A
+moratorium buys time to write rules. If the time runs out and no rules exist,
+the old code comes back. In Madison's case the city says that would mean
+"almost any type of data center development could be allowed" in business
+areas "with very few controls in place."
+
+There is no project waiting behind the pause. The city says there are no
+active proposals and no applications. Staff identified roughly 10 properties
+in Madison with a data center component, three of them with a data center as
+the principal use, and the staff report puts the ones operating today at about
+1,200 to 17,000 square feet. All would be permitted under the new rules.
+
+## What the ordinance does not do
+
+It does not touch water or electricity. Those are outside city authority, and
+the mayor said as much. In a statement
+[reported by WMTV](https://www.wmtv15news.com/2026/11/25/madison-moves-toward-hyperscale-data-center-ban-advocates-call-statewide-protections/),
+Mayor Satya Rhodes-Conway, who sponsored the ordinance with Alder Derek Field,
+urged state lawmakers to pass data center regulation so local governments have
+more tools. Clean Wisconsin told the station it wants a statewide pause on AI
+data center development until protections are in place, and argued that
+city-by-city rules cannot address power demand that crosses city limits.
+
+It also does not bind the neighbors. A campus built just outside Madison would
+draw on the same regional grid. The Cap Times notes that Dane County and Sun
+Prairie have their own moratoriums.
+
+## The schedule
+
+From the city's page, confirmed by
+[WKOW](https://www.wkow.com/news/top-stories/proposed-madison-ordinance-targets-data-centers-over-environmental-concerns/article_f4139e14-3f32-4938-936a-f30d10e9c332.html):
+
+1. **November 30, 2026:** Plan Commission, first review
+2. **December 16, 2026:** Business and Economic Resources Committee
+3. **December 21, 2026:** Sustainable Madison Committee
+4. **January 11, 2027:** Plan Commission, second review
+5. **January 12, 2027:** Common Council
+
+WMTV reports January 12 is the last scheduled council meeting before the
+moratorium expires on January 24. Every committee takes written comment by
+email, and the city says you do not need to attend to submit one.
+
+## If your town is mid-moratorium
+
+Three things from Madison's file are worth borrowing.
+
+First, ask your planning staff for the same two lists Madison published: what
+the municipality can regulate under state law and what it cannot. It ends a
+lot of arguments about bans the town has no power to enact.
+
+Second, look at how the cap is written. Putting the size limit inside the
+definition of the use, and barring planned-development zoning from exceeding
+it, closes the two doors a large project would normally try.
+
+Third, watch the calendar. Madison scheduled its final vote 12 days before
+the pause ends. A moratorium that expires before the replacement passes
+protects no one.
+
+## See also
+
+- [Madison community briefing](/communities/madison-wi.html): who decides,
+  when they meet, and how to comment.
+- [Moratorium tracker](/moratoriums.html): every pause and ban we track, with
+  expiry dates.
+- [Wisconsin state page](/states/wisconsin.html): projects, moratoriums and
+  utility regulators in the state.
+- [Three Southern Cities Let Their Data Center Moratoriums End. Here Is What They Wrote Instead.](/blog/when-the-moratorium-ends-augusta-birmingham-roswell-2026)
+- [Model CBA clauses](/cba-clauses.html): language for the things zoning
+  cannot reach.
+""",
+    },
+    {
         "id": "aurora-colorado-moratorium-trident-vantage-2026",
         "art": "moratorium",
         "section": "stories",
