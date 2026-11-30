@@ -191,13 +191,17 @@ the lights back. Our [moratorium tracker](/moratoriums) currently lists 19
 Colorado localities: 13 with a pause or ban in effect, 5 proposed and 1
 rejected. A few of them:
 
-- **Boulder County** replaced its moratorium with a
-  [permanent code amendment](https://bouldercounty.gov/property-and-land/land-use/planning/land-use-code-update/dc-26-0003/)
-  prohibiting data centers above 50 kW of IT load in the unincorporated
-  county. See the [Boulder County briefing](/communities/boulder-county-co.html).
-- **Lochbuie** approved a
+- **Boulder County** put a six-month moratorium in place on June 2, and on
+  November 10 its commissioners approved a
+  [Land Use Code amendment](https://bouldercounty.gov/property-and-land/land-use/planning/land-use-code-update/dc-26-0003/)
+  that prohibits data centers over 50 kW of IT energy. It applies to the
+  unincorporated county, not to cities such as Boulder or Longmont. See the
+  [Boulder County briefing](/communities/boulder-county-co.html).
+- **Lochbuie** voted 6-1 in July for a
   [five-year moratorium](https://www.rmpbs.org/news/government/lochbuie-approves-five-year-data-center-moratorium),
-  the longest active one in the state. See the
+  which Rocky Mountain PBS reported was the longest active one in the state
+  at the time. No developer had approached the town; the mayor said she
+  wanted the pause in place before one did. See the
   [Lochbuie briefing](/communities/lochbuie-co.html).
 - **Aurora** is the messier case, which we covered
   [yesterday](aurora-colorado-moratorium-trident-vantage-2026).
