@@ -1,4 +1,6 @@
 {
+ "/app": "/",
+ "/blog/week-in-review-2026-10-04": "/blog",
  "/communities/adelanto-ca": "/states/california",
  "/communities/alabama-al": "/states/alabama",
  "/communities/archbald-pa": "/states/pennsylvania",
@@ -13,6 +15,7 @@
  "/communities/colorado-city-tx": "/states/texas",
  "/communities/colorado-co": "/states/colorado",
  "/communities/delaware-de": "/states/delaware",
+ "/communities/do-a-ana-county-nm": "/states/new-mexico",
  "/communities/eagle-creek-township-in": "/states/indiana",
  "/communities/eagle-mountain-ut": "/states/utah",
  "/communities/east-rockhill-township-pa": "/states/pennsylvania",
@@ -68,6 +71,7 @@
  "/communities/osawatomie-ks": "/states/kansas",
  "/communities/owensboro-ky": "/states/kentucky",
  "/communities/petersburg-va": "/states/virginia",
+ "/communities/pinellas-park-fl": "/states/florida",
  "/communities/posey-county-in": "/states/indiana",
  "/communities/prairie-township-oh": "/states/ohio",
  "/communities/schuylkill-county-pa": "/states/pennsylvania",
@@ -77,6 +81,7 @@
  "/communities/sterling-va": "/states/virginia",
  "/communities/tennessee-tn": "/states/tennessee",
  "/communities/texarkana-tx": "/states/texas",
+ "/communities/thurston-ny": "/states/new-york",
  "/communities/tonawanda-ny": "/communities/tonawanda-erie-co-ny",
  "/communities/tonganoxie-ks": "/states/kansas",
  "/communities/tooele-county-ut": "/states/utah",
@@ -101,7 +106,10 @@
  "/communities/yorkville-il": "/states/illinois",
  "/communities/yukon-ok": "/states/oklahoma",
  "/consulting": "/",
+ "/feed.xml": "/changes",
+ "/kWh": "/impact",
  "/la-crosse-wi": "/communities/la-crosse-wi",
+ "/legislation": "/bills",
  "/methodology": "/moratoriums-methodology",
  "/senate-races": "/senate-winners"
 }
