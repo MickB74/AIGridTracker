@@ -8382,7 +8382,7 @@ def build_moratoriums():
             f"{esc(str(m.state))}</a></td>"
             f"<td>{esc(str(m.level))}</td>"
             f"<td>{_mora_status_cell(m)}</td>"
-            f"<td>{esc(str(m.when))}</td>"
+            f"<td>{cell(m.when)}</td>"
             f"<td>{cell(m.note, dash='')}</td>"
             f"<td>{_mora_source_cell(m)}</td>")}
         for m in MORATORIUMS_DF.itertuples()]
@@ -9200,7 +9200,7 @@ def build_community(m, news_group=None):
   <h2>Status today</h2>
   <div class="stats">
     <div class="stat"><b>{_mora_status_cell(m)}</b><span>status</span></div>
-    <div class="stat"><b>{esc(str(m.when))}</b><span>action taken</span></div>
+    <div class="stat"><b>{cell(m.when)}</b><span>action taken</span></div>
     <div class="stat"><b>{esc(str(m.level))}</b><span>level</span></div>
   </div>
   {note_html}
@@ -17176,7 +17176,7 @@ def build_moratorium_embed():
         f"<td>{esc(str(m.locality))}</td><td>{esc(str(m.state))}</td>"
         f'<td><span class="s s-{esc(str(m.effective_status).lower())}">'
         f"{esc(str(m.effective_status))}</span></td>"
-        f"<td>{esc(str(m.when))}</td>"
+        f"<td>{cell(m.when)}</td>"
         f"<td>{'<a href=' + chr(34) + esc(str(m.source)) + chr(34) + ' target=_blank rel=noopener>source</a>' if has_value(m.source) else '<span class=u>unverified</span>'}</td>"
         f"</tr>"
         for m in MORATORIUMS_DF.itertuples())
