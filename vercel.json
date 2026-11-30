@@ -694,6 +694,26 @@
       "permanent": true
     },
     {
+      "source": "/app",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/app.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/week-in-review-2026-10-04",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/week-in-review-2026-10-04.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
       "source": "/communities/adelanto-ca",
       "destination": "/states/california",
       "permanent": true
@@ -831,6 +851,16 @@
     {
       "source": "/communities/delaware-de.html",
       "destination": "/states/delaware",
+      "permanent": true
+    },
+    {
+      "source": "/communities/do-a-ana-county-nm",
+      "destination": "/states/new-mexico",
+      "permanent": true
+    },
+    {
+      "source": "/communities/do-a-ana-county-nm.html",
+      "destination": "/states/new-mexico",
       "permanent": true
     },
     {
@@ -1384,6 +1414,16 @@
       "permanent": true
     },
     {
+      "source": "/communities/pinellas-park-fl",
+      "destination": "/states/florida",
+      "permanent": true
+    },
+    {
+      "source": "/communities/pinellas-park-fl.html",
+      "destination": "/states/florida",
+      "permanent": true
+    },
+    {
       "source": "/communities/posey-county-in",
       "destination": "/states/indiana",
       "permanent": true
@@ -1471,6 +1511,16 @@
     {
       "source": "/communities/texarkana-tx.html",
       "destination": "/states/texas",
+      "permanent": true
+    },
+    {
+      "source": "/communities/thurston-ny",
+      "destination": "/states/new-york",
+      "permanent": true
+    },
+    {
+      "source": "/communities/thurston-ny.html",
+      "destination": "/states/new-york",
       "permanent": true
     },
     {
@@ -1714,6 +1764,26 @@
       "permanent": true
     },
     {
+      "source": "/feed.xml",
+      "destination": "/changes",
+      "permanent": true
+    },
+    {
+      "source": "/feed.xml.html",
+      "destination": "/changes",
+      "permanent": true
+    },
+    {
+      "source": "/kWh",
+      "destination": "/impact",
+      "permanent": true
+    },
+    {
+      "source": "/kWh.html",
+      "destination": "/impact",
+      "permanent": true
+    },
+    {
       "source": "/la-crosse-wi",
       "destination": "/communities/la-crosse-wi",
       "permanent": true
@@ -1721,6 +1791,16 @@
     {
       "source": "/la-crosse-wi.html",
       "destination": "/communities/la-crosse-wi",
+      "permanent": true
+    },
+    {
+      "source": "/legislation",
+      "destination": "/bills",
+      "permanent": true
+    },
+    {
+      "source": "/legislation.html",
+      "destination": "/bills",
       "permanent": true
     },
     {
