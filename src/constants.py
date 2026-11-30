@@ -2086,6 +2086,62 @@ MORATORIUMS = [
      "lat": 43.13, "lon": -115.69, "expires": None, "as_of": "2026-11-29",
      "source": "https://www.ktvb.com/article/news/investigations/7-investigates/mountain-home-data-center-developer-challenges-citys-moratorium-saying-may-not-have-been-approved-legally/277-cc329fb1-8440-4484-abf2-d37c777a073b",
      "term": "fixed_undated"},
+    {"locality": "Venice", "state": "FL", "level": "City",
+     "status": "Enacted", "when": "Oct 27, 2026",
+     "note": "City Council adopted a 12-month moratorium on Oct 27, "
+             "effective immediately, on accepting, reviewing or approving "
+             "applications and permits for large-scale data centers, defined "
+             "as a single location with an anticipated monthly peak load of "
+             "50 MW or more. Ends sooner if the city adopts code changes; "
+             "the council can extend it by ordinance after public hearings. "
+             "End date computed as 12 months from the immediate effective "
+             "date",
+     "lat": 27.10, "lon": -82.45, "expires": "2027-10-27", "as_of": "2026-11-29",
+     "source": "https://www.mysuncoast.com/2026/10/27/venice-city-council-adopts-12-month-moratorium-large-scale-data-center-applications/"},
+    {"locality": "Pittsburg", "state": "CA", "level": "City",
+     "status": "Enacted", "when": "Oct 26, 2026",
+     "note": "City Council voted unanimously on Oct 26 for a 45-day "
+             "moratorium on new data center development, effective "
+             "immediately. It targets the next two phases of the Avaio "
+             "project at the former Delta View Golf Course; the first phase, "
+             "approved in 2024, is not affected. The council could extend it "
+             "before it lapses; no extension has been read. End date "
+             "computed as 45 days from the immediate effective date",
+     "lat": 38.03, "lon": -121.88, "expires": "2026-12-10", "as_of": "2026-11-29",
+     "source": "https://www.nbcbayarea.com/news/local/pittsburg-data-center-moratorium/4165106/"},
+    {"locality": "Florence County", "state": "WI", "level": "County",
+     "status": "Enacted", "when": "Oct 20, 2026",
+     "note": "County Board unanimously passed a moratorium resolution on "
+             "Oct 20 on land uses for data center development, on the zoning "
+             "committee's recommendation. It gives the committee up to 18 "
+             "months, and potentially longer, to revise the county's 20-year "
+             "comprehensive plan and zoning rules. The report also discusses "
+             "battery energy storage; whether the resolution covers it was "
+             "not confirmed",
+     "lat": 45.85, "lon": -88.40, "expires": None, "as_of": "2026-11-29",
+     "source": "https://www.uppermichiganssource.com/2026/10/21/florence-county-board-approves-data-center-moratorium-ends-flock-camera-use/",
+     "term": "fixed_undated"},
+    {"locality": "Alachua", "state": "FL", "level": "City",
+     "status": "Proposed", "when": "Oct 2026",
+     "note": "City of Alachua (not Alachua County). City commissioners "
+             "passed the second reading of a one-year moratorium 5-0 after a "
+             "4-1 first reading earlier in October. It pauses applications "
+             "and non-disclosure agreements involving data centers. The only "
+             "report read says the measure is moving forward and does not "
+             "say whether second reading was final adoption, so it is held "
+             "at Proposed until the ordinance is read",
+     "lat": 29.79, "lon": -82.49, "expires": None, "as_of": "2026-11-29",
+     "source": "https://www.wcjb.com/2026/10/27/alachua-commissioners-vote-advance-one-year-data-center-moratorium/",
+     "term": "fixed_undated"},
+    {"locality": "Delano", "state": "CA", "level": "City",
+     "status": "Rejected", "when": "Nov 16, 2026",
+     "note": "City Council did not adopt the mayor's proposed 45-day "
+             "urgency moratorium on Nov 16. It voted unanimously instead to "
+             "have staff report back within 120 days on the impacts of a "
+             "possible local data center ordinance and on mitigation "
+             "measures that differ from state policy",
+     "lat": 35.77, "lon": -119.25, "expires": None, "as_of": "2026-11-29",
+     "source": "https://www.kget.com/news/delano-city-council-votes-down-45-day-data-center-moratorium-approves-additional-report-highlighting-potential-impacts/"},
     {"locality": "Loudoun County", "state": "VA", "level": "Local",
      "status": "Proposed", "when": "Jul 22, 2026",
      "note": "Board of Supervisors passed Supervisor Briskman's motion 6-1-2 "

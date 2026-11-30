@@ -3,10 +3,10 @@
   "generated": "2026-11-29",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
-  "count": 894,
+  "count": 899,
   "states": 49,
-  "enacted": 710,
-  "proposed": 87,
+  "enacted": 713,
+  "proposed": 88,
   "official_sourced": 71,
   "by_state": {
     "CO": {
@@ -40,8 +40,8 @@
       "proposed": 0
     },
     "WI": {
-      "total": 36,
-      "enacted": 33,
+      "total": 37,
+      "enacted": 34,
       "proposed": 3
     },
     "RI": {
@@ -90,9 +90,9 @@
       "proposed": 2
     },
     "FL": {
-      "total": 39,
-      "enacted": 26,
-      "proposed": 10
+      "total": 41,
+      "enacted": 27,
+      "proposed": 11
     },
     "OH": {
       "total": 63,
@@ -105,8 +105,8 @@
       "proposed": 2
     },
     "CA": {
-      "total": 31,
-      "enacted": 24,
+      "total": 33,
+      "enacted": 25,
       "proposed": 1
     },
     "WA": {
@@ -261,6 +261,7 @@
       "nashville-tn",
       "cumberland-county-nc",
       "snohomish-county-wa",
+      "pittsburg-ca",
       "starke-county-in",
       "johnson-city-tn",
       "coweta-county-ga",
@@ -301,6 +302,7 @@
       "cumberland-county-nc",
       "snohomish-county-wa",
       "colleton-county-sc",
+      "pittsburg-ca",
       "oklahoma-city-ok",
       "starke-county-in",
       "johnson-city-tn",
@@ -401,6 +403,7 @@
       "cobb-county-ga",
       "russellville-ar",
       "louisville-ky",
+      "pittsburg-ca",
       "oklahoma-city-ok",
       "starke-county-in",
       "johnson-city-tn",

@@ -7,6 +7,10 @@
     "effective_status": "Enacted",
     "expires": "2027-06-03"
   },
+  "alachua-fl": {
+    "effective_status": "Proposed",
+    "expires": null
+  },
   "alamance-county-nc": {
     "effective_status": "Enacted",
     "expires": "2027-08-17"
@@ -795,6 +799,10 @@
     "effective_status": "Enacted",
     "expires": null
   },
+  "delano-ca": {
+    "effective_status": "Rejected",
+    "expires": null
+  },
   "delaware-sb-353-de": {
     "effective_status": "Defeated",
     "expires": null
@@ -1066,6 +1074,10 @@
   "flint-mi": {
     "effective_status": "Enacted",
     "expires": "2027-06-08"
+  },
+  "florence-county-wi": {
+    "effective_status": "Enacted",
+    "expires": null
   },
   "floyd-county-ga": {
     "effective_status": "Expired",
@@ -2595,6 +2607,10 @@
     "effective_status": "Enacted",
     "expires": "2027-08-07"
   },
+  "pittsburg-ca": {
+    "effective_status": "Enacted",
+    "expires": "2026-12-10"
+  },
   "pittsfield-township-mi": {
     "effective_status": "Enacted",
     "expires": null
@@ -3250,6 +3266,10 @@
   "upper-township-nj": {
     "effective_status": "Enacted",
     "expires": null
+  },
+  "venice-fl": {
+    "effective_status": "Enacted",
+    "expires": "2027-10-27"
   },
   "vermilion-oh": {
     "effective_status": "Enacted",

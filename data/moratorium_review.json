@@ -475,6 +475,14 @@
     },
     {
       "kind": "undated-term",
+      "locality": "Florence County",
+      "state": "WI",
+      "status": "Enacted",
+      "detail": "note describes a fixed term but no end date is recorded \u2014 the page cannot expire it. Find the adoption date",
+      "source": "https://www.uppermichiganssource.com/2026/10/21/florence-county-board-approves-data-center-moratorium-ends-flock-camera-use/"
+    },
+    {
+      "kind": "undated-term",
       "locality": "Hall County",
       "state": "GA",
       "status": "Enacted",
@@ -1768,6 +1776,14 @@
       "status": "Enacted",
       "detail": "ends 2027-01-07 (39.0d) \u2014 watch for an extension",
       "source": "https://scdailygazette.com/2026/06/26/sc-counties-enacting-data-center-moratoriums/"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Pittsburg",
+      "state": "CA",
+      "status": "Enacted",
+      "detail": "ends 2026-12-10 (11.0d) \u2014 watch for an extension",
+      "source": "https://www.nbcbayarea.com/news/local/pittsburg-data-center-moratorium/4165106/"
     },
     {
       "kind": "expiring",

@@ -1,14 +1,14 @@
 # Moratorium tracker review queue
-_Generated 2026-11-29 · 894/894 tracker rows sourced; 44/44 quotable claims (case studies, benchmarks, concessions) carry a citation and a read date_
+_Generated 2026-11-29 · 899/899 tracker rows sourced; 44/44 quotable claims (case studies, benchmarks, concessions) carry a citation and a read date_
 
 _Link checking skipped (--offline) — nothing below has been confirmed to resolve, let alone to say what the row claims._
 
 | Check | Count |
 |---|---|
 | expired | 52 |
-| undated-term | 83 |
+| undated-term | 84 |
 | unclassified-term | 78 |
-| expiring | 83 |
+| expiring | 84 |
 
 ## expired (52)
 - **Bloomington, IL** (Enacted) — term ran to 2026-11-26; confirm whether it lapsed, was extended, or became permanent zoning · [source](https://www.wglt.org/local-news/2026-05-26/bloomington-approves-6-month-moratorium-on-data-centers)
@@ -64,7 +64,7 @@ _Link checking skipped (--offline) — nothing below has been confirmed to resol
 - **Plainfield, IL** (Enacted) — term ran to 2026-10-18; confirm whether it lapsed, was extended, or became permanent zoning · [source](https://patch.com/illinois/plainfield/data-center-moratorium-imposed-plainfield-after-unanimous-village-board-vote)
 - **Wichita, KS** (Enacted) — term ran to 2026-09-10; confirm whether it lapsed, was extended, or became permanent zoning · [source](https://www.wichita.gov/CivicAlerts.aspx?AID=412)
 
-## undated-term (83)
+## undated-term (84)
 - **Sauk County, WI** (Enacted) — note describes a fixed term but no end date is recorded — the page cannot expire it. Find the adoption date · [source](https://www.co.sauk.wi.us/resolutions/07-2026-0)
 - **Sawyer County, WI** (Enacted) — note describes a fixed term but no end date is recorded — the page cannot expire it. Find the adoption date · [source](https://citizenportal.ai/articles/9605659/Wisconsin/Sawyer-County/Sawyer-County-adopts-18-month-moratorium-on-large-data-centers)
 - **Bangor, ME** (Enacted) — note describes a fixed term but no end date is recorded — the page cannot expire it. Find the adoption date · [source](https://www.wabi.tv/2026/09/29/bangor-city-council-votes-extend-data-center-moratorium/)
@@ -72,6 +72,7 @@ _Link checking skipped (--offline) — nothing below has been confirmed to resol
 - **Wynne, AR** (Enacted) — note describes a fixed term but no end date is recorded — the page cannot expire it. Find the adoption date · [source](https://thewynneprogress.com/wynne-city-council-approves-one-year-moratorium-on-data-centers/)
 - **Casey County, KY** (Enacted) — note describes a fixed term but no end date is recorded — the page cannot expire it. Find the adoption date · [source](https://www.wkyt.com/2026/11/04/casey-county-fiscal-court-approves-data-center-moratorium/)
 - **Mountain Home, ID** (Enacted) — note describes a fixed term but no end date is recorded — the page cannot expire it. Find the adoption date · [source](https://www.ktvb.com/article/news/investigations/7-investigates/mountain-home-data-center-developer-challenges-citys-moratorium-saying-may-not-have-been-approved-legally/277-cc329fb1-8440-4484-abf2-d37c777a073b)
+- **Florence County, WI** (Enacted) — note describes a fixed term but no end date is recorded — the page cannot expire it. Find the adoption date · [source](https://www.uppermichiganssource.com/2026/10/21/florence-county-board-approves-data-center-moratorium-ends-flock-camera-use/)
 - **Hall County, GA** (Enacted) — note describes a fixed term but no end date is recorded — the page cannot expire it. Find the adoption date · [source](https://www.gainesvilletimes.com/news/government/hall-county-imposes-new-moratoriums-on-data-centers-detention-centers-here-are-the-details/)
 - **Columbia, MO** (Enacted) — note describes a fixed term but no end date is recorded — the page cannot expire it. Find the adoption date · [source](https://www.columbiamissourian.com/news/local/city-council-approves-data-center-definition-requests-moratorium/article_064eadce-c84e-4bfc-8f9c-b930741b94af.html)
 - **Washington County, MN** (Enacted) — note describes a fixed term but no end date is recorded — the page cannot expire it. Find the adoption date · [source](https://www.startribune.com/minnesota-counties-data-centers/601857833)
@@ -229,7 +230,7 @@ _Link checking skipped (--offline) — nothing below has been confirmed to resol
 - **Clarendon County, SC** (Enacted) — no end date and no `term` declared — the row could be a permanent ban or an unresearched pause and the page cannot tell the reader which. Read the source and set `term` · [source](http://manninglive.com/stories/data-center-moratorium-advances-amid-questions-about-public-notice,196495)
 - **Easthampton, MA** (Enacted) — no end date and no `term` declared — the row could be a permanent ban or an unresearched pause and the page cannot tell the reader which. Read the source and set `term` · [source](https://gazettenet.com/2026/10/08/easthampton-approves-18-month-moratorium-on-data-centers/)
 
-## expiring (83)
+## expiring (84)
 - **Gates County, NC** (Enacted) — ends 2026-12-17 (18.0d) — watch for an extension · [source](https://gatescountync.gov/vertical/sites/%7BC4993D33-7F3A-4388-B179-2EC1739C7E2E%7D/uploads/Data_Center_Moratorium.pdf)
 - **Nashville, TN** (Enacted) — ends 2026-12-01 (2.0d) — watch for an extension · [source](https://nashvillebanner.com/2026/07/21/nashville-data-center-regulations-moratorium/)
 - **Hays County, TX** (Enacted) — ends 2026-12-31 (32.0d) — watch for an extension · [source](https://www.kxan.com/news/local/hays/hays-county-approves-resolution-to-pause-review-of-data-centers/)
@@ -238,6 +239,7 @@ _Link checking skipped (--offline) — nothing below has been confirmed to resol
 - **Cumberland County, NC** (Enacted) — ends 2026-12-15 (16.0d) — watch for an extension · [source](https://www.cityviewnc.com/stories/cumberland-county-enacts-6-month-data-center-moratorium/)
 - **Snohomish County, WA** (Enacted) — ends 2026-12-24 (25.0d) — watch for an extension · [source](https://www.heraldnet.com/2026/06/25/snohomish-county-council-approves-emergency-data-center-moratorium/)
 - **Colleton County, SC** (Enacted) — ends 2027-01-07 (39.0d) — watch for an extension · [source](https://scdailygazette.com/2026/06/26/sc-counties-enacting-data-center-moratoriums/)
+- **Pittsburg, CA** (Enacted) — ends 2026-12-10 (11.0d) — watch for an extension · [source](https://www.nbcbayarea.com/news/local/pittsburg-data-center-moratorium/4165106/)
 - **Oklahoma City, OK** (Enacted) — ends 2026-12-31 (32.0d) — watch for an extension · [source](https://www.okc.gov/News-articles/Oklahoma-City-Council-approves-moratorium-on-new-data-centers)
 - **Starke County, IN** (Enacted) — ends 2026-12-15 (16.0d) — watch for an extension · [source](https://starke.in.gov/wp-content/uploads/2026/02/ORD-2025-37-Hyperscale-Data-Center-Moratorium.pdf)
 - **Johnson City, TN** (Enacted) — ends 2026-12-03 (4.0d) — watch for an extension · [source](https://www.supertalk929.com/2026/05/22/johnson-city-commission-votes-to-extend-data-center-moratorium/)
