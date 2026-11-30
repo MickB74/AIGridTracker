@@ -1,11 +1,11 @@
 {
   "name": "AI GridWatch moratorium tracker \u2014 summary",
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
   "count": 899,
   "states": 49,
-  "enacted": 713,
+  "enacted": 711,
   "proposed": 88,
   "official_sourced": 71,
   "by_state": {
@@ -61,7 +61,7 @@
     },
     "GA": {
       "total": 46,
-      "enacted": 33,
+      "enacted": 32,
       "proposed": 1
     },
     "NY": {
@@ -81,7 +81,7 @@
     },
     "ME": {
       "total": 12,
-      "enacted": 9,
+      "enacted": 8,
       "proposed": 2
     },
     "NC": {
@@ -284,13 +284,12 @@
       "lycoming-county-pa",
       "orion-township-mi",
       "newton-county-ga",
-      "forest-park-ga",
+      "loudon-county-tn",
       "hazle-township-pa",
       "little-britain-township-pa",
       "peosta-ia",
       "webster-county-mo",
       "spokane-county-wa",
-      "brunswick-me",
       "milford-ut"
     ],
     "60": [
@@ -299,6 +298,7 @@
       "hays-county-tx",
       "baltimore-county-md",
       "paulding-county-ga",
+      "gordon-county-ga",
       "cumberland-county-nc",
       "snohomish-county-wa",
       "colleton-county-sc",
@@ -352,13 +352,13 @@
       "archuleta-county-co",
       "galloway-township-nj",
       "lycoming-county-pa",
+      "savannah-ga",
       "lansing-mi",
       "haring-township-mi",
       "orion-township-mi",
       "bannock-county-id",
       "yankton-county-sd",
       "newton-county-ga",
-      "forest-park-ga",
       "loudon-county-tn",
       "bay-county-fl",
       "frederick-county-md",
@@ -373,8 +373,8 @@
       "webster-county-mo",
       "nodaway-county-mo",
       "spokane-county-wa",
+      "la-conner-wa",
       "pawhuska-ok",
-      "brunswick-me",
       "milford-ut",
       "cherry-county-ne",
       "new-orleans-la"
@@ -454,6 +454,7 @@
       "springfield-oh",
       "waterville-township-oh",
       "ashville-oh",
+      "calvert-county-md",
       "monument-co",
       "cache-county-ut",
       "box-elder-county-ut",
@@ -492,7 +493,6 @@
       "bannock-county-id",
       "yankton-county-sd",
       "newton-county-ga",
-      "forest-park-ga",
       "loudon-county-tn",
       "bay-county-fl",
       "frederick-county-md",
@@ -513,7 +513,6 @@
       "harpersville-al",
       "westover-al",
       "pawhuska-ok",
-      "brunswick-me",
       "milford-ut",
       "cherry-county-ne",
       "buffalo-township-pa",
