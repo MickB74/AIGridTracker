@@ -1,5 +1,5 @@
 # SOURCES review queue
-_Generated 2026-11-24 · 175 keys_
+_Generated 2026-12-01 · 177 keys_
 
 ## dead (3)
 - **`ga_house_2024`** — URLError: <urlopen error timed out> · <https://www.house.ga.gov/>
@@ -22,13 +22,15 @@ _Generated 2026-11-24 · 175 keys_
 - **`usda_quickstats`** — defined but never referenced — delete it or wire it up · <https://quickstats.nass.usda.gov/>
 - **`yahoo_finance`** — defined but never referenced — delete it or wire it up · <https://finance.yahoo.com/>
 
-## flaky (4)
+## flaky (6)
 - **`eia930`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/opendata/browser/electricity/rto/fuel-type-data>
 - **`eia_pilot`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/pressroom/releases/press585.php>
+- **`eia_price_hist`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/electricity/data/state/>
 - **`eia_rates`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a>
+- **`eia_rates_ytd`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b>
 - **`eia_state`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/electricity/state/>
 
-## blocked (13)
+## blocked (12)
 - **`az_hobbs`** — HTTP 403 — check by hand · <https://news.bloombergtax.com/daily-tax-report-state/arizona-data-center-tax-incentive-pause-signed-by-governor-hobbs>
 - **`btm_gas`** — HTTP 405 — check by hand · <https://naturalgasintel.com/news/on-site-natural-gas-generation-gains-favor-with-hyperscalers-as-bridge-to-grid/>
 - **`datacentermap`** — HTTP 429 — check by hand · <https://www.datacentermap.com/usa/>
@@ -38,7 +40,6 @@ _Generated 2026-11-24 · 175 keys_
 - **`gartner`** — HTTP 403 — check by hand · <https://www.gartner.com/en/newsroom/press-releases/2025-11-17-gartner-says-electricity-demand-for-data-centers-to-grow-16-percent-in-2025-and-double-by-2030>
 - **`iea_2025`** — HTTP 403 — check by hand · <https://www.iea.org/reports/energy-and-ai>
 - **`lbnl`** — HTTP 403 — check by hand · <https://eta.lbl.gov/publications/2024-united-states-data-center-energy>
-- **`lbnl_price_trends`** — HTTP 429 — check by hand · <https://eta-publications.lbl.gov/sites/default/files/2025-01/retail_price_and_cost_trends_2024_update_final_v3.pdf>
 - **`reddit`** — HTTP 403 — check by hand · <https://www.reddit.com/>
 - **`sen_fetterman`** — HTTP 403 — check by hand · <https://thehill.com/homenews/senate/5877732-fetterman-ai-data-centers/>
 - **`sp_451`** — HTTP 403 — check by hand · <https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/110525-global-data-center-power-demand-expected-to-almost-double-by-2030>
