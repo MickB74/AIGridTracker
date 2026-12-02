@@ -954,16 +954,6 @@
       "permanent": true
     },
     {
-      "source": "/communities/guadalupe-county-tx",
-      "destination": "/states/texas",
-      "permanent": true
-    },
-    {
-      "source": "/communities/guadalupe-county-tx.html",
-      "destination": "/states/texas",
-      "permanent": true
-    },
-    {
       "source": "/communities/guilderland-ny",
       "destination": "/states/new-york",
       "permanent": true

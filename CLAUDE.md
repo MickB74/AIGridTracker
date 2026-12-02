@@ -461,6 +461,13 @@ published pages are static files.
   a year. A CSS edit changes the hash, so every page's `<head>` changes with
   it — that is expected in the diff, not churn. Per-page `<style>` blocks
   inside builders stay inline; only the shared `CSS` moved.
+- **Sitemap `lastmod` follows a page's own content, not its chrome.**
+  `data/sitemap_hashes.json` hashes each page's `<title>`, meta description
+  and `<main>` with the build date stripped; header, nav, footer and the
+  stylesheet link are excluded. A nav edit therefore rewrites every HTML file
+  but moves no `lastmod`. Before this, adding one menu item on 2026-11-28
+  marked 1,344 of 1,345 URLs as modified. Records carry `"v": 2`; an older
+  record without it is compared against the whole-file hash once.
 - **`changes.html` is the change log's indexable twin.** `changes.xml`
   serves feed readers; `build_changes_page()` renders the same
   `_MORA_CHANGES_LOG` grouped by ISO week at a stable URL, linked from the

@@ -17484,6 +17484,9 @@ def main():
         except (json.JSONDecodeError, OSError):
             pass
     _new_hashes = {}
+    _SITEMAP_MAIN_RE = re.compile(rb'<main id="main">(.*)</main>', re.S)
+    _SITEMAP_HEAD_RE = re.compile(
+        rb'<title>[^<]*</title>|<meta name="description" content="[^"]*">')
     _post_lastmod = {f"blog/{s['id']}": s["date"].isoformat() for s in posts}
     _sitemap_entries = []
     for p in paths:
@@ -17497,16 +17500,38 @@ def main():
             # page whose only change is the date it was regenerated keeps its
             # old lastmod — otherwise ~500 URLs would claim a change daily
             # and the IndexNow ping would submit the whole site every morning.
+            #
+            # Only the page's own content is hashed: its <title>, its meta
+            # description and everything inside <main>. The shared header,
+            # nav, footer and stylesheet link are left out, because a nav
+            # edit is not a change to 1,400 pages. Adding one menu item on
+            # 2026-11-28 marked 1,344 of 1,345 URLs as modified that day,
+            # and a sitemap that says everything is new is one Google stops
+            # believing. A page with no <main> (the embed) hashes whole.
             raw = html_path.read_bytes()
-            stable = (raw.replace(BUILD_DATE.encode(), b"")
-                         .replace(BUILD_DATE_LONG.encode(), b""))
-            _content_hash = hashlib.sha256(stable).hexdigest()[:16]
+            _undated = lambda b: (b.replace(BUILD_DATE.encode(), b"")
+                                   .replace(BUILD_DATE_LONG.encode(), b""))
+            _legacy_hash = hashlib.sha256(_undated(raw)).hexdigest()[:16]
+            _m = _SITEMAP_MAIN_RE.search(raw)
+            if _m:
+                _own = b"\n".join(
+                    [x.group(0) for x in _SITEMAP_HEAD_RE.finditer(raw)]
+                    + [_m.group(1)])
+                _content_hash = hashlib.sha256(_undated(_own)).hexdigest()[:16]
+            else:
+                _content_hash = _legacy_hash
         else:
             raw = b""
-            _content_hash = ""
+            _content_hash = _legacy_hash = ""
         _new_hashes[p] = _content_hash
         prev = _prev_hashes.get(p)
-        if prev and isinstance(prev, dict) and prev.get("hash") == _content_hash:
+        # Records written before the hash was narrowed (no "v") hold a
+        # whole-file hash. Compare those the old way once, so the switch
+        # itself does not stamp today's date on every page.
+        _same = (isinstance(prev, dict) and (
+            prev.get("hash") == _content_hash if prev.get("v") == 2
+            else prev.get("hash") == _legacy_hash))
+        if _same:
             lastmod = prev["lastmod"]
             # Keep the machine-readable modified date consistent with the
             # sitemap: the page says "as of today" (true — the counts were
@@ -17523,7 +17548,7 @@ def main():
         else:
             _sitemap_entries.append((p, _build_date))
     _hash_data = {
-        p: {"hash": _new_hashes[p], "lastmod": lm}
+        p: {"hash": _new_hashes[p], "lastmod": lm, "v": 2}
         for p, lm in _sitemap_entries if p in _new_hashes
     }
     _hash_file.write_text(

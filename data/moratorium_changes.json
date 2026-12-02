@@ -1,68 +1,5 @@
 [
   {
-    "date": "2026-09-02",
-    "id": "charlotte-nc",
-    "locality": "Charlotte, NC",
-    "kind": "status_changed",
-    "detail": "Proposed \u2192 Enacted"
-  },
-  {
-    "date": "2026-09-02",
-    "id": "st-croix-county-wi",
-    "locality": "St. Croix County, WI",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-02",
-    "id": "garfield-township-mi",
-    "locality": "Garfield Township, MI",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-02",
-    "id": "woodland-park-co",
-    "locality": "Woodland Park, CO",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-02",
-    "id": "zephyrhills-fl",
-    "locality": "Zephyrhills, FL",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-02",
-    "id": "monument-co",
-    "locality": "Monument, CO",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-02",
-    "id": "starke-county-in",
-    "locality": "Starke County, IN",
-    "kind": "shortened",
-    "detail": "Now runs to 2026-12-15"
-  },
-  {
-    "date": "2026-09-02",
-    "id": "white-county-in",
-    "locality": "White County, IN",
-    "kind": "extended",
-    "detail": "Now runs to 2026-10-20"
-  },
-  {
-    "date": "2026-09-02",
-    "id": "fulton-county-in",
-    "locality": "Fulton County, IN",
-    "kind": "shortened",
-    "detail": "Now runs to 2027-03-02"
-  },
-  {
     "date": "2026-09-04",
     "id": "birmingham-al",
     "locality": "Birmingham, AL",
@@ -4646,5 +4583,26 @@
     "locality": "Delano, CA",
     "kind": "added",
     "detail": "Added as Rejected"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "nashville-tn",
+    "locality": "Nashville, TN",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "forest-park-ga",
+    "locality": "Forest Park, GA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-02",
+    "id": "brunswick-me",
+    "locality": "Brunswick, ME",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
   }
 ]
