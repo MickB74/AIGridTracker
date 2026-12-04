@@ -16446,6 +16446,22 @@ STATE_DATA_SCHEMA = [
 ]
 
 
+def _json_clean(v):
+    """Replace NaN with None at any depth so the value is valid JSON.
+
+    A missing cell nested inside a list column (an event with no date) is
+    None on pandas 2.x and NaN on 3.x, and json.dumps writes NaN as a bare
+    token no strict parser accepts.
+    """
+    if isinstance(v, dict):
+        return {k: _json_clean(x) for k, x in v.items()}
+    if isinstance(v, (list, tuple)):
+        return [_json_clean(x) for x in v]
+    if isinstance(v, float) and v != v:
+        return None
+    return v
+
+
 def _mora_records():
     """MORATORIUMS_DF as plain JSON-able dicts, nulls where data is missing."""
     cols = [c for c, _ in MORATORIUM_SCHEMA]
@@ -16455,7 +16471,7 @@ def _mora_records():
         for c in cols:
             v = r.get(c)
             if isinstance(v, list):
-                rec[c] = v
+                rec[c] = _json_clean(v)
             elif isinstance(v, (bool, int, float)) and not isinstance(v, bool):
                 rec[c] = None if pd.isna(v) else v
             elif isinstance(v, bool):
@@ -16495,7 +16511,7 @@ def build_moratorium_data():
     }
     (WEB / "data").mkdir(parents=True, exist_ok=True)
     (WEB / "data" / "moratoriums.json").write_text(
-        json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        json.dumps(payload, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
     # A small rollup for embeds and anyone who wants the number without the
     # 386-row table — counts by state and status, plus what's expiring soon.
