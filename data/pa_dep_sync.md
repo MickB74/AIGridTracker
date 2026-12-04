@@ -1,10 +1,10 @@
-# PA DEP data-center tracker sync — 2026-12-03
+# PA DEP data-center tracker sync — 2026-12-04
 
 Source: https://gis.dep.pa.gov/DataCenterPermitTracker/
 
-- DEP projects on file: **78**
-- DEP permit records: **419**
-- Added to projects.json: **0**
+- DEP projects on file: **79**
+- DEP permit records: **420**
+- Added to projects.json: **1**
 - Refreshed: **0**
 - Skipped (already tracked by hand): **16**
 
@@ -28,4 +28,8 @@ Left alone on purpose. If the DEP row carries detail ours lacks (a permit trail,
 - DEP 10000066 *Salem Township Data Center Development (Amazon Web Services) - Phase 2* (Salem Township (Luzerne County)) → `aws-salem-township-pa`
 - DEP 10000067 *Falls Township Data Center Development (Amazon Web Services) - Phase 2* (Falls Township (Bucks County)) → `aws-falls-township-pa`
 - DEP 10000068 *Aligned Data Center - Phase 2* (Shippingport Borough (Beaver County)) → `aligned-shippingport-pa`
+
+## Added
+
+- `hut-8-ventures-hydril-data-center-rochester-township-pa` — Hut 8 Ventures Hydril Data Center, Rochester Township (Beaver County)
 

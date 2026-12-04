@@ -6,12 +6,19 @@
   actions, status changes, and extended or shortened terms. Re-verifications
   with no substantive change are not logged here.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Status changed: Johnson City, TN</title>
+    <link>https://aigridwatch.com/moratoriums#johnson-city-tn</link>
+    <guid isPermaLink="false">johnson-city-tn-2026-12-04-status_changed</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Enacted → Expired</description>
+  </item>
   <item>
     <title>Status changed: Braceville Township, OH</title>
     <link>https://aigridwatch.com/moratoriums#braceville-township-oh</link>
-    <guid isPermaLink="false">braceville-township-oh-2026-12-03-status_changed</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">braceville-township-oh-2026-12-04-status_changed</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     <description>Enacted → Expired</description>
   </item>
   <item>
@@ -699,12 +706,5 @@
     <guid isPermaLink="false">brevard-nc-2026-10-11-extended</guid>
     <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
     <description>Now runs to 2026-07-02</description>
-  </item>
-  <item>
-    <title>Status changed: Hall County, GA</title>
-    <link>https://aigridwatch.com/moratoriums#hall-county-ga</link>
-    <guid isPermaLink="false">hall-county-ga-2026-10-11-status_changed</guid>
-    <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-    <description>Expired → Enacted</description>
   </item>
 </channel></rss>
