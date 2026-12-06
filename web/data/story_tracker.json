@@ -6,7 +6,7 @@
   "attribution": "AI GridWatch (https://aigridwatch.com)",
   "source_page": "https://aigridwatch.com/story-tracker",
   "caveat": "Automated Google News aggregation, not human-verified — locality tags are regex-guessed from the headline and can be wrong. Treat as a lead to check, not a fact to cite.",
-  "count": 18035,
+  "count": 18049,
   "stories": [
     {
       "title": "Bell County passed a data center moratorium. Residents worry that work continues.",
@@ -22061,7 +22061,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-08-15",
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-06"
     },
     {
       "title": "Battle over data centers is reminiscent of battle over electrification",
@@ -54973,7 +54973,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-08-11",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "title": "Warrick County tables data center ordinance, moratorium possible",
@@ -189635,7 +189635,7 @@
       "locality": "Polk County",
       "state": "WI",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "title": "Martin County seeks way to stop massive data center near two schools",
@@ -193738,7 +193738,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-06"
     },
     {
       "title": "Should data centers pay less for water than Cincinnati residents? | Opinion",
@@ -193925,7 +193925,7 @@
       "locality": "Perth",
       "state": "NY",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-06"
     },
     {
       "title": "Rapid City committee to take up data center ordinance Wednesday",
@@ -195608,7 +195608,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-06"
     },
     {
       "title": "Power and Water Disputes Stall U.S. Data Center Construction; South Korea’s Three Major Shipbuilders Seek Solutions Afloat",
@@ -195707,7 +195707,7 @@
       "locality": null,
       "state": "IL",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-06"
     },
     {
       "title": "Massena residents weigh in on proposed data center law",
@@ -195971,7 +195971,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-06"
     },
     {
       "title": "Google acquires property for data center project in Rincon, Georgia",
@@ -198391,6 +198391,160 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Op-ed: San Jose wants to adopt the nation’s strongest data center standards — this ain’t it",
+      "outlet": "San José Spotlight",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDEwT2NBRER1OHRhT0ZVS19nUlFydjF3QkN4SHpmNGllN3dBNkREaXpsTnQ5U20xU1czNUktWlhhcXk2ZzI2QThUZFNCdF9WMnZOcnA4THR4azExV0wzdmhHTVg5V29lZGRkTHlnMGJJZlN0UEJKX0p6YWdodG5ZUWV6ekc0RVFYd2cycGhDX1VWZ2NPdkJTallIalBNMTc2Q2VRcjdzLW5fZnVja1p0MkllR1doM1U?oc=5",
+      "published": "Sun, 06 Dec 2026 20:01:06 GMT",
+      "published_iso": "2026-12-06T20:01:06+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "New Jersey residents sue Microsoft over noise from AI data center",
+      "outlet": "Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDF5ZlJIUHhPWGh1dWJjUUVySjRZb09oUk52VzJOWFVVdlE3ZWtvS1NGbHFERTlXaXMtdFVRWlNWUVdaeHRocVdZVU5UNXU2X1JHTFhOWmVQeXZEb05GWWJickZ3WlZfMFVLN21Ca1dpd3BkOTAwN3FYM2ZLZzhPa1VCb0hfOEU?oc=5",
+      "published": "Sun, 06 Dec 2026 19:04:14 GMT",
+      "published_iso": "2026-12-06T19:04:14+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Windsor approves 12-month data center moratorium",
+      "outlet": "hngnews.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLWFyTDZiYzR1VDdDZEpDSmxCYlFVd1lhcUhYMWZuMEJwZ3k3QVg5YTZCeC1IcExwenVZRi1LZ0VNOTV1VUQ4N1B2SjhpVXhiN2tsTVg1b2F5YzlaUm5SYUJiM0t3cTM3THJ5bllkUkZLNXRZVTlnb1U3MTFwMURRdlFtX1ZXdTVjSHhnQVBOdGdqU0FFMzZObVY3aHI2Sjdkb1l1NHczZDkwUDl5NzhXSGZPYUJNWU5zeFlZWHhSRko0R2V6el9kcDhMbzFjNlFoNF94eG40YVg?oc=5",
+      "published": "Fri, 04 Dec 2026 21:30:00 GMT",
+      "published_iso": "2026-12-04T21:30:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Data centers emerge as hot issue in midterm elections",
+      "outlet": "KUTV",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRXNTeU1jT21tT2gtdHd1aXZvd2JJWUJSbjNvRmtlR3BGWUU1R2FBQ29qWUs3RWNOdHMzTU1BaWpab2pSUjFxTkhCT0xCMnZEeXdnYXdUQnhZVzEwNFBmMTFWam1zM1BDZjRkZ0dYekgxY04welN5RDNPcGctR1ZvbVJvdGpCQkRzQ3JteHdiVTE1TTdXQkI3NWtEanJVcUpvamJCQnVZVm5KY0lQMmFZS3BRaHk0Y3ZKeFNfMTdR?oc=5",
+      "published": "Fri, 04 Dec 2026 22:16:39 GMT",
+      "published_iso": "2026-12-04T22:16:39+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Vineland Lawsuit Puts Microsoft's Nebius Capacity Deal Under the Microscope as Cloud Guidance and Di",
+      "outlet": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQXhES2V1b0N0bmR3N3hPRVgzOU9ZakE2cF90OUx3OGJwRTV2TzhfaVdkQVZHRUoxd0g3U2VYelRLV1d2d3RiMU9NRVdyNUdsSmc4SkhTNXo0MnlhTWh2a2dILXN3TTQ0VDJRbzNTTGNGVjZWOEhJNzhjNmdMdmd1Vkh1X0dzcUYzNkJLcFZhMTZDaFE4c3lDcnhnQWZBNHFoc3MxVjZhY3c5S1h5WDdBRWJRbXl5Znl2RDByS2VxTHYyeU1fcGVlRzM2eFQxSHQ4MWEtZHVSbnRHTnpTQlhCY1RPQjdnT1B0VWpCaVpjd195LUxWZ1E1X0xFbDZFdw?oc=5",
+      "published": "Sun, 06 Dec 2026 12:33:50 GMT",
+      "published_iso": "2026-12-06T12:33:50+00:00",
+      "locality": "Vineland",
+      "state": "NJ",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "The State With The Most Operational Data Centers Probably Isn't Where You Think",
+      "outlet": "Engadget",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SdmMxeklxVXlOcHcwSi1HZVdYRVdzXzFZTEd3X045aG1aYVJMcnFEWkZXZ3Q1VzJpR2R1UGVzNEZ6a3Bwb0g5VWxtU0hWczN2dmktcEtWYnVYejdtaDBhSk1KMUtYY0UtUVp0cV9xRHpMU1prdzRjV040VQ?oc=5",
+      "published": "Sun, 06 Dec 2026 19:30:00 GMT",
+      "published_iso": "2026-12-06T19:30:00+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Why Do Data Centers Use Diesel Generators?",
+      "outlet": "SlashGear",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yRGxLSTV3YkZKcHhSVDZvTzJ4UjJEY1VOTjFFS0Vza1hpdlBTMGZrd3libVRyQlZ0dVQ3b3pxTG5ERkRPUG1pek1lOXR4SFpvSVdXOWdJalJGb1JGVVZDVlRlOHlNS1d6c05hTDczWFlPTjNOS1dlR3FPNjRjUQ?oc=5",
+      "published": "Sun, 06 Dec 2026 17:15:00 GMT",
+      "published_iso": "2026-12-06T17:15:00+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "AI Tied to More Than 200,000 Layoffs Since 2023, New Report Finds",
+      "outlet": "The New York Sun",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNUVvOUhDZ0tpa1JYTDVKSlptY29BdlJaOFJHQnphWUdwMDJWUGJzaXZaVU16d254a2lmdzVnNzg5cnBZbXlSbjliYm01am5tTlBfUHZqczdERXl5WFVyY1pWNUNNNVh3alFZTWk0RjhWeGpnS3VISktoeHgtUlYwYmJ3ZWthUlhSWUxGZlhuVF92UTZnRG43dA?oc=5",
+      "published": "Sun, 06 Dec 2026 14:06:28 GMT",
+      "published_iso": "2026-12-06T14:06:28+00:00",
+      "locality": null,
+      "state": "NY",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Georgia’s economy poised for steady but below-trend growth in 2027",
+      "outlet": "UGA Today",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV2h4TXB6RjVaNElDSV85a2ZSV00tOVdTVFMzaEptcks0T2pWZEs3V0UzZDVHel9RdFBsMWp4cmZNTU1URUtRa0xmbFZSNzVCRW1nQWVjOUlyQUd1WmQ0WWNialdYUWZFWmMxem5UR182azB2dEJ4Wk5hQTdPUWM4SEFwZFI3QU90LWJRTzhZVGk?oc=5",
+      "published": "Fri, 04 Dec 2026 19:57:45 GMT",
+      "published_iso": "2026-12-04T19:57:45+00:00",
+      "locality": null,
+      "state": "GA",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Georgia Coaster Campaign to Promote 988 Lifeline",
+      "outlet": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRnZ0QlNVQjFXbHhPREdNR1NnNDU4SXpDRV9SMEVSZ2wteW5TVGNLOFZhZE05OHN0NHJrdlNSZGljbFUtenJPR01GZTVNVHluTFY2WURQTG9obVJfWmVOblV5SzJIeHVRTEJQMEQya3A1V1pYd0J3N2hRVHI2bjI1Zk5HMUkyVzFidGhraEpLSGM?oc=5",
+      "published": "Sun, 06 Dec 2026 19:44:00 GMT",
+      "published_iso": "2026-12-06T19:44:00+00:00",
+      "locality": null,
+      "state": "GA",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Georgia Southern Joins Sustainable Aviation Fuel Coalition",
+      "outlet": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXVJWUFFVlBHcDczM2hLaUlidFp3UDU5RG5YX0lGUkNkVGUwc1FPWXVpMkk2cHdFdjFPY2NacG1EaUF0QVlSTXJJbU9xS055LV9jVmsyeFBmODNpc3pjLVVTT2Z4Y3FRQzFoZjB5LU9TSzR6MVBfMFhiUm42N3pqOEJUczZKanUtdjVfVzE3RmM5eVhRVXZkZzJ0RXJfN0YtSDVONUFB?oc=5",
+      "published": "Mon, 30 Nov 2026 17:23:43 GMT",
+      "published_iso": "2026-11-30T17:23:43+00:00",
+      "locality": null,
+      "state": "GA",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Texas Makes It Harder to Track Where New Data Centers Are Being Built",
+      "outlet": "Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1VrZmZuMFNIbEsySlBVcFRKU2R4dFl6TnNISWN4UmZUa2NoLUQ2LUNCSjVwd2VtbWZqVGYzdEpFR2FwNW0wckNUNHNTc0EtWkhVUHJuQ0RzWVppc0M1cWF2dHpwTnMwMzJXQnhHOUNrWGoxRVg4UHBqNWRfUGRLY2E4MkRnOEtiWDJuMHRJOEV2UjZt?oc=5",
+      "published": "Sun, 06 Dec 2026 20:12:00 GMT",
+      "published_iso": "2026-12-06T20:12:00+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Data Center Expansion: Who Powers New Locations?",
+      "outlet": "Bisnow",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNblpsSEVtLU5zX1NFUVFGWF9XMzdBT1hxSVpXaDBNRUlpVWhiQl9NYy1CcExDMW10RjJVa051MlZqVlJYeGx3VzFxSE9hd2ZkVUplanEweFNpeVFJVWdkalgxZkM5akxDWVBGMkdFODVFSXFmQkZEY3hVeTZZRWY1UFdBTnFIQTJGbUlsNHNZckZOV2V6YXdMSnBEX2RKWG8tUlBPOTloVmxrUUdRVS1ENFZOWlp6NmswMTNXTDNCRUpCSnM2R29ZMTdXaG9sUm0xdlZV?oc=5",
+      "published": "Sun, 06 Dec 2026 18:33:43 GMT",
+      "published_iso": "2026-12-06T18:33:43+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
+    {
+      "title": "Samsung's Planned Floating Data Center in Texas: 100 MW Project Awaits a Construction Order to Proceed",
+      "outlet": "KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSXVjenRYdE5jak1ZZTdhT1lVX2g4SVJwOFE4TVE2Qk4zSWdjaWxqUlBXaEFSbG5tXzJiU1dMV3J2ZWF6OFY5dHRlZ2JNd3JycWRKbF9UNHV0TWRhTThuZUNBQ2xWSVFmRVhRSm5lWHpQa3ZSZHVBd0tzLW4xLVhuV1lqdEtBU3RDUFV5QzVfbHVTMUlVbUpzY1pweUMzR1FrQ0xJRUFocXVhd3ZTZmp3Q1hhcDVlNVBRZW16Z3BR?oc=5",
+      "published": "Sun, 06 Dec 2026 15:37:54 GMT",
+      "published_iso": "2026-12-06T15:37:54+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-06",
       "last_seen": "2026-12-06"
     }
   ]
