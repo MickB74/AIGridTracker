@@ -13962,4 +13962,350 @@ a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
     },
+    {
+        "id": "week-in-review-2026-12-06",
+        "art": "review",
+        "section": "stories",
+        "title": (
+            "Week in Review: Denton Passes the Data Center Moratorium It "
+            "Promised in August, Vineland Neighbors Sue Over 'Jet-Engine' "
+            "Noise, and Georgia Tightens Zoning the Same Week Google "
+            "Announces $17 Billion"
+        ),
+        "seo_title": "Denton's moratorium, Vineland noise suit: week in review",
+        "date": _dt.date(2026, 12, 6),
+        "author": "GridWatch AI",
+        "tags": ["week in review", "moratorium", "Texas", "New Jersey",
+                 "Georgia", "New Hampshire", "Alabama", "Wisconsin",
+                 "Florida", "lawsuit", "zoning", "community"],
+        "summary": (
+            "Denton, Texas unanimously passed the 90-day data center "
+            "moratorium its council had set a Dec. 2 deadline for back in "
+            "August, citing water and power strain. In Vineland, New "
+            "Jersey, residents filed a class-action lawsuit against "
+            "Microsoft, Nebius and DataOne over noise from the data "
+            "center's backup generators — the city has no moratorium of "
+            "its own, so a lawsuit is the tool left on the table. Google "
+            "announced a $17 billion data center campus in Columbia "
+            "County, Georgia the same week neighboring Augusta delayed a "
+            "separate rezoning vote over air-quality concerns and Columbia "
+            "County itself moved its own zoning crackdown forward. Plus: "
+            "Bow, New Hampshire postpones its moratorium vote, Fairfield, "
+            "Alabama faces a new lawsuit days after extending its own "
+            "pause, Manitowoc County, Wisconsin residents pack a hearing, "
+            "and an Orange County, Florida commissioner votes against the "
+            "moratorium she proposed."
+        ),
+        "body": """
+Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
+most important data center stories from the past seven days, what they mean
+for communities, and what you can learn from each one. This week two stories
+are about tools that finally arrived on schedule, one is about a company's
+announcement landing in the middle of its neighbors' scrutiny, and the rest
+are reminders that a pause and a lawsuit solve different problems.
+
+---
+
+### 1. Denton, Texas unanimously passes the 90-day moratorium its council set a deadline for back in August
+
+**What happened:** Denton's City Council unanimously approved a 90-day
+moratorium on new data center development on Dec. 2, according to
+[WFAA](https://www.wfaa.com/), [NBC 5 Dallas-Fort Worth](https://www.nbcdfw.com/),
+[CBS News](https://www.cbsnews.com/), [FOX 4 Dallas-Fort Worth](https://www.fox4news.com/),
+[Community Impact Newspaper](https://communityimpact.com/),
+[The Dallas Morning News](https://www.dallasnews.com/) and
+[GovTech](https://www.govtech.com/). [Chron](https://www.chron.com/) reported
+the pause was driven by water and power concerns, and NBC 5 reported the
+ordinance carries "additional limitations" beyond the pause itself. This is
+the same council action our own [moratorium tracker](/moratoriums.html) has
+tracked since August, when members voted 4-3 to proceed toward a possible
+90-day moratorium with a final-adoption date pointed at Dec. 2 — this week
+is that date arriving on schedule, and with a unanimous vote instead of the
+narrow one that started the process.
+
+**Why it matters:** A lot of moratorium coverage on this blog is about
+timelines slipping — council votes delayed, hearings postponed, pauses that
+lapse before a replacement is ready. Denton is the opposite case: a city
+government that set itself a deadline four months ago and met it.
+
+**What to learn — a "proposed" moratorium on a tracker is a process with its
+own calendar, not a maybe:** When a local government announces it's
+"considering" or "moving toward" a pause, look for the actual hearing and
+adoption dates attached to that process, the way Denton's were reported back
+in August. Those dates are usually public record well before the final vote,
+and they tell you when to actually show up. See the
+[Texas state page](/states/texas.html) and our explainer on
+[the hidden water cost behind these fights](/blog/hidden-water-cost).
+
+*Sources: [WFAA](https://www.wfaa.com/);
+[NBC 5 Dallas-Fort Worth](https://www.nbcdfw.com/);
+[CBS News, Dec 2](https://www.cbsnews.com/);
+[FOX 4 Dallas-Fort Worth, Dec 2](https://www.fox4news.com/);
+[Community Impact Newspaper, Dec 2](https://communityimpact.com/);
+[The Dallas Morning News, Dec 2](https://www.dallasnews.com/);
+[GovTech, Dec 2](https://www.govtech.com/);
+[Chron, Dec 4](https://www.chron.com/)*
+
+---
+
+### 2. Vineland, New Jersey residents sue Microsoft, Nebius and DataOne over data center generator noise
+
+**What happened:** Residents near the DataOne USA data center on South
+Lincoln Avenue in Vineland filed a lawsuit against Microsoft, Nebius and
+DataOne this week describing noise from the site's backup generators as
+"pervasive and inescapable," according to
+[WHYY](https://whyy.org/), the
+[New Jersey Monitor](https://newjerseymonitor.com/) and
+[6abc Philadelphia](https://6abc.com/). [6abc](https://6abc.com/) reported
+the suit names 62 generators at the site, and local coverage described it as
+a potential class action that could cover thousands of neighboring
+households. The suit was filed by the law firm Lieff Cabraser, according to
+the firm's own release.
+
+**Why it matters:** This isn't Vineland's first run-in with this project.
+New Jersey's environmental regulator fined the same data center $1.07
+million in September and gave it 45 days to fix the violation — not a
+shutdown order, as we
+[covered at the time](/blog/vineland-dataone-fine-order-2026). Vineland's
+own City Council, meanwhile, has never adopted a data center moratorium or
+zoning ban; it approved a $6.2 million municipal loan for the project in
+December 2025. With no local pause in place and a state fine that didn't
+stop the noise, a lawsuit is the tool residents have left.
+
+**What to learn — a regulatory fine and a lawsuit aim at two different
+things:** A state fine for a permit violation is about compliance with the
+terms the agency already granted; it doesn't ask whether the underlying
+noise is tolerable to the people living next to it, and it doesn't come with
+money for anyone who was actually harmed. A private lawsuit is the tool that
+can ask both those questions — but only where a community didn't already
+have a moratorium or siting ordinance to prevent the conflict earlier. See
+the [community page for Vineland](/communities/vineland-nj.html) and the
+[moratorium tracker](/moratoriums.html).
+
+*Sources: [WHYY](https://whyy.org/);
+[New Jersey Monitor, Dec 3](https://newjerseymonitor.com/);
+[6abc Philadelphia, Dec 4](https://6abc.com/)*
+
+---
+
+### 3. Georgia: Google announces $17 billion for Columbia County the same week Augusta delays a different company's rezoning vote
+
+**What happened:** Google announced a $17 billion data center campus in
+Columbia County, Georgia this week, according to
+[Google's own announcement](https://blog.google/) and coverage from the
+[Augusta Chronicle](https://www.augustachronicle.com/),
+[Georgia Public Broadcasting](https://www.gpb.org/) and
+[Quartz](https://qz.com/); Google's post put the project's name as the White
+Oak Data Center Campus and said it would support roughly 450 jobs. The
+announcement landed the same week Columbia County's own commission moved a
+separate zoning ordinance tightening data center rules forward, according to
+[WRDW](https://www.wrdw.com/) and the
+[Augusta Chronicle](https://www.augustachronicle.com/) — a process the
+county had already started in August with a proposed 180-day moratorium.
+Next door in Augusta-Richmond County, commissioners delayed a rezoning vote
+on a separate QTS data center project, with
+[WJBF](https://www.wjbf.com/) and
+[Capital B News](https://capitalbnews.org/) reporting the decision was
+pushed to next month — Capital B reported that leaves it to commissioners
+elected this fall. Separately, [WRDW](https://www.wrdw.com/) reported
+neighbors raised air-quality concerns at a hearing on the QTS project's
+proposed state air permit.
+
+**Why it matters:** Google's White Oak campus and Augusta's QTS project are
+two different companies' projects in the same metro area, going through two
+different approval processes, on two different timelines. A company's own
+investment announcement is also not the same thing as a zoning or permit
+approval — Google's post is the company's account of its own plans, not a
+record of what either county government has approved.
+
+**What to learn — a corporate investment announcement and a local zoning
+decision are different documents, made by different parties, and a week
+that has both is not a contradiction:** It's easy to read "Google announces
+$17 billion" and "county tightens data center zoning" as opposing signals
+about one deal. They're not — one is a company describing its own plans,
+the other is a local government regulating a different company's project,
+and a third is that same local government regulating its own rules for
+future projects. Track the company, the project and the government action
+as three separate threads before concluding any of them changed because of
+the others. See the
+[Georgia state page](/states/georgia.html), our earlier piece on
+[Georgia's data center lawsuits](/blog/georgia-data-center-lawsuits-statesboro-effingham-2026),
+and the community pages for
+[Columbia County](/communities/columbia-county-ga.html) and
+[Augusta](/communities/augusta-ga.html).
+
+*Sources: [Google](https://blog.google/);
+[Augusta Chronicle, Dec 1](https://www.augustachronicle.com/);
+[Georgia Public Broadcasting, Dec 3](https://www.gpb.org/);
+[Quartz](https://qz.com/);
+[WRDW, Dec 3](https://www.wrdw.com/);
+[WJBF, Dec 1](https://www.wjbf.com/);
+[Capital B News, Dec 2](https://capitalbnews.org/)*
+
+---
+
+### 4. Bow, New Hampshire postpones its data center moratorium vote after a divided public hearing
+
+**What happened:** Bow's Planning Board, which voted unanimously in
+September to move toward a one-year moratorium on data center construction
+after a hyperscale proposal surfaced at the former Merrimack Station coal
+plant site, held a public hearing this week and postponed its final vote,
+according to [New Hampshire Public Radio](https://www.nhpr.org/),
+[WMUR](https://www.wmur.com/) and the
+[Concord Monitor](https://www.concordmonitor.com/). NHPR and the
+[New Hampshire Union Leader](https://www.unionleader.com/) both reported
+residents were divided at the hearing, and
+[InDepthNH.org](https://indepthnh.org/) reported the board will hold a
+second hearing before deciding.
+
+**Why it matters:** Bow has no hyperscale data center operating today — the
+moratorium question is entirely about a proposal, at a single former power
+plant site, that hasn't broken ground. That makes the board's caution
+notable: it's taking two hearings to decide on a pause for a project that
+doesn't yet exist, rather than treating a moratorium as a formality.
+
+**What to learn — a split public hearing is itself useful information, not
+just a delay:** When a board postpones a vote after hearing from a divided
+room, that's the board doing what a hearing is for — finding out it doesn't
+yet have consensus before making a decision that's hard to reverse. As we
+covered when [four other New Hampshire towns restricted data centers despite
+having none](/blog/new-hampshire-town-votes-2026), a state with no
+hyperscale footprint yet can still have real fights over whether to get one.
+See the [New Hampshire state page](/states/new-hampshire.html) and the
+[community page for Bow](/communities/bow-nh.html).
+
+*Sources: [New Hampshire Public Radio](https://www.nhpr.org/);
+[WMUR, Dec 4](https://www.wmur.com/);
+[Concord Monitor, Dec 4](https://www.concordmonitor.com/);
+[New Hampshire Union Leader, Dec 4](https://www.unionleader.com/);
+[InDepthNH.org, Dec 5](https://indepthnh.org/)*
+
+---
+
+### 5. Fairfield, Alabama: a new lawsuit over the former Walmart data center, days after the city extended its own moratorium
+
+**What happened:** Residents sued to block a proposed data center at a
+vacant Fairfield Walmart Supercenter, according to
+[AL.com](https://www.al.com/), [WBRC 6 News](https://www.wbrc.com/) and
+[WBHM](https://www.wbhm.org/); AL.com reported the project's cost at $150
+million. Days earlier, Fairfield's City Council extended the city's
+existing data center moratorium, which our tracker has carried as enacted
+since last July over the same proposal, though
+[Local News Matters](https://localnewsmatters.org/) described the extension
+as modest and reported the council signaled openness to future development.
+
+**Why it matters:** A moratorium and a lawsuit are not redundant here either
+— Fairfield already has a pause in place, and residents are suing anyway,
+which suggests the moratorium's terms don't resolve every objection to this
+specific site.
+
+**What to learn — read what a moratorium extension actually says before
+treating it as a continued "no":** A council that extends a pause "modestly"
+while signaling openness to future development, as reported here, is not
+necessarily holding the line — it may be buying time to negotiate terms
+rather than planning to block the project outright. If residents are suing
+over the same proposal a moratorium supposedly covers, that's a sign the
+pause and the opposition aren't aimed at the same outcome. See the
+[Alabama state page](/states/alabama.html), the
+[community page for Fairfield](/communities/fairfield-al.html) and the
+[moratorium tracker](/moratoriums.html).
+
+*Sources: [AL.com, Dec 2](https://www.al.com/);
+[WBRC 6 News, Dec 3](https://www.wbrc.com/);
+[WBHM, Dec 3](https://www.wbhm.org/);
+[Local News Matters, Dec 3](https://localnewsmatters.org/)*
+
+---
+
+### 6. Manitowoc County, Wisconsin residents pack a hearing over a draft data center ordinance
+
+**What happened:** Manitowoc County residents filled a hearing room this
+week to oppose a draft data center ordinance and push for stronger
+regulations, according to the
+[Herald Times Reporter](https://www.htrnews.com/),
+[NBC26](https://nbc26.com/) and [WLUK](https://fox11online.com/). The county
+is still working on the ordinance's terms, with coverage describing specific
+community pushback on the draft language rather than a final vote.
+
+**Why it matters:** This is a county still writing its rules before a
+specific project has been approved — the fight here is over what the
+ordinance will allow once it's adopted, not over a single pending
+application.
+
+**What to learn — a packed hearing over a draft ordinance is the moment to
+get specific language changed, before it's a moratorium to repeal or a
+permit to challenge:** Once a county adopts a data center ordinance, the
+definitions, setbacks and noise limits it contains become the baseline every
+future project is measured against. A hearing on the draft, while it's still
+a draft, is the cheapest point in the whole process to fix a weak provision.
+See the [Wisconsin state page](/states/wisconsin.html) and the
+[community page for Manitowoc County](/communities/manitowoc-county-wi.html).
+
+*Sources: [Herald Times Reporter, Dec 1](https://www.htrnews.com/);
+[NBC26, Dec 1](https://nbc26.com/);
+[WLUK, Dec 1](https://fox11online.com/)*
+
+---
+
+### 7. Orange County, Florida passes a 12-month moratorium — and the commissioner who proposed it votes against the final version
+
+**What happened:** Orange County commissioners voted this week to approve a
+12-month moratorium on new data center applications, according to
+[WESH](https://www.wesh.com/), [WFTV](https://www.wftv.com/) and
+[Orlando Weekly](https://www.orlandoweekly.com/). Our tracker has carried
+this proposal since September, when Vice Mayor Kelly Martinez Semrad first
+asked the commission to consider a pause of at least a year because the
+county's land development code has no definition for a data center at all.
+[Central Florida Public Media](https://www.cfpublic.org/) reported that the
+commissioner who originally proposed the moratorium ended up voting against
+the version commissioners ultimately passed — the report doesn't say why.
+
+**Why it matters:** The headline outcome — a moratorium passed — is simple.
+What happened inside the vote is not: a sponsor voting against her own
+proposal usually means the final ordinance changed enough between proposal
+and passage that it no longer did what she wanted, but neither outlet we
+read explains what changed.
+
+**What to learn — "the moratorium passed" doesn't tell you whether it passed
+in the form its original sponsor wanted:** A proposal and the ordinance that
+eventually clears a vote can diverge significantly through amendments,
+negotiation and compromise. When a sponsor votes no on their own idea's
+final form, that's worth asking the commission about directly — the vote
+count alone won't tell you what moved. See the
+[Florida state page](/states/florida.html) and the
+[community page for Orange County](/communities/orange-county-fl.html).
+
+*Sources: [WESH, Dec 2](https://www.wesh.com/);
+[WFTV, Dec 1](https://www.wftv.com/);
+[Orlando Weekly, Dec 2](https://www.orlandoweekly.com/);
+[Central Florida Public Media, Dec 2](https://www.cfpublic.org/)*
+
+---
+
+### What to watch next week
+
+- **Denton, TX** — what, if anything, the city puts in place before the
+  90-day moratorium expires in early March
+- **Vineland, NJ** — whether Microsoft, Nebius or DataOne respond publicly
+  to the generator-noise suit, and whether City Council takes up a
+  moratorium or zoning ordinance of its own
+- **Columbia County, GA** — whether the zoning ordinance tightening data
+  center rules reaches a final commission vote
+- **Augusta, GA** — the rescheduled rezoning vote on the QTS project, and
+  whether newly elected commissioners handle it differently
+- **Bow, NH** — the outcome of the Planning Board's second hearing on the
+  one-year moratorium
+- **Fairfield, AL** — how the lawsuit over the former Walmart site proceeds
+  alongside the city's "modest" moratorium extension
+- **Manitowoc County, WI** — whether the draft ordinance changes in
+  response to this week's hearing before it comes up for a vote
+
+---
+
+*Every Sunday we cover the week's most important data center stories,
+explain the underlying concepts, and point you to the tools you need. Know
+a story we should cover? Reach out at hello@aigridwatch.com or sign up for
+the newsletter below.*
+""",
+    },
 ]
