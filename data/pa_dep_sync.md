@@ -1,4 +1,4 @@
-# PA DEP data-center tracker sync — 2026-12-05
+# PA DEP data-center tracker sync — 2026-12-06
 
 Source: https://gis.dep.pa.gov/DataCenterPermitTracker/
 
