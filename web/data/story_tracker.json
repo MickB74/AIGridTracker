@@ -6,7 +6,7 @@
   "attribution": "AI GridWatch (https://aigridwatch.com)",
   "source_page": "https://aigridwatch.com/story-tracker",
   "caveat": "Automated Google News aggregation, not human-verified — locality tags are regex-guessed from the headline and can be wrong. Treat as a lead to check, not a fact to cite.",
-  "count": 18137,
+  "count": 18156,
   "stories": [
     {
       "title": "Bell County passed a data center moratorium. Residents worry that work continues.",
@@ -55083,7 +55083,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2025-12-08",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-07"
     },
     {
       "title": "Construction on Meta Lebanon data center a ‘nightmare’ for neighbors",
@@ -64488,7 +64488,7 @@
       "locality": "Putnam County",
       "state": "IN",
       "first_seen": "2026-07-01",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-07"
     },
     {
       "title": "Bethlehem residents voice concerns over proposed Route 22 data center",
@@ -192396,7 +192396,7 @@
       "locality": "Fairfax County",
       "state": "VA",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "title": "Columbia seeks FERC approval for Virginia data-center gas expansion",
@@ -192704,7 +192704,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "title": "Google announces $17 billion data center campus for Columbia County",
@@ -193298,7 +193298,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "title": "Alphabet's Data-Center Push Meets Local Pushback as Baird Lifts Target",
@@ -195212,7 +195212,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-07"
     },
     {
       "title": "AI Goes To TX",
@@ -196730,7 +196730,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "title": "Developer says $18 billion data center project is moving ahead in Angelina County",
@@ -199513,6 +199513,215 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-05-26",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Families Sue Microsoft as ‘Massive’ AI Data Center Allegedly Emits High-Pitch and Continuous ‘Jet Engine’ Noise",
+      "outlet": "People.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcWVQUVJGd3VkMmtxMWlTX3FRa09Va3lwS0hzWmJmbklxdklRbXZhR0dTdVZ2TTRhSGxqN05mdFRKSGtsa0pTQmRhQ3lTMi10bHE3OWw0S19aVUFfY1R1emZ6ckR5M20tSjNCM2xmTFNIam1Pc01wZTgxcEhjWjNMTjFCREpIdVZzVDVHNUtXZ01pVi1LR0hEQVNva1BPTHFpeGNQdHR0TjAyeDZkQ2p1bmpB?oc=5",
+      "published": "Mon, 07 Dec 2026 20:50:40 GMT",
+      "published_iso": "2026-12-07T20:50:40+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Elk Grove weighs 18-month data center moratorium as developers eye giant AI projects",
+      "outlet": "Sacramento Bee",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1abzlmRWxhd1BJMm1nUExiVWp5NktFamF1TWtuUmMteVUyM2daZnhjUDhfbGdNUldYNTh4MTEzQVhEb0hoZWs2UE96OURBQWZJa3kxRmVKSm53bnZjNUh2Z3RmdXNheEEwUXfSAWpBVV95cUxQLTlsZmhuc1NLM3BrSE5CdnBiRzU3Qkp1Q0t5YUlaVy1PWDJPRUYzNE51ZDRwbHktMjd5NzBHVTNMQXZpUmlPbmVjTmtLZE9LbHZ5eWdOdkVrVko3X3AyRWJPa1NEQllfOVhR?oc=5",
+      "published": "Mon, 07 Dec 2026 23:28:00 GMT",
+      "published_iso": "2026-12-07T23:28:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "South Korean firms see opportunity in data center backlash",
+      "outlet": "upi",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOenlicnN1WFpQTHdxMXo3QkJ5cXNyWDlxeHViSmp5WFBxdzJGVXJaaVVwY0I2dlRvSmZGcUFHUHRZdFlDRXhyUDhKWVRremR6S3FIWmd5ZzZ2MExkcVhxVTJHNW0xZUlJS0pjVFg5VVRjRjdudFFqaDRNaXdqSVlPRzk4QXRtRDYzVktBZjVOWEfSAZYBQVVfeXFMTVpxYllHSUpQTlFrbFhZSHI2bXloaTc2ck9qM2x6VW5WN1gtZ0ZCNHRPdmxQUEFKeXFDaW9ZWmY1TzRVRGNkQzE2WUJoWXpPaUZ6cndieEZmbVRsY1RqZnNXZGdodk1LaThPMjE4SnZSZ1RiOWR6MUs1ZU1qVHJmOFJKRXB4SUh4NEZrWE9hSnBlLWgwZ3l3?oc=5",
+      "published": "Mon, 07 Dec 2026 22:46:50 GMT",
+      "published_iso": "2026-12-07T22:46:50+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Residents weigh in on proposed data center in Chazy",
+      "outlet": "WCAX",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWRpM1RmbzNWWV8xcTlmbmd1Z25DNC04ejBSWHJYSzREOG51SVYtcWtlTXYxZkRXcENoSkRGWWZHS1RMMVVxb0RDanBEREh5a2J5dHFGZlIzNzFwNC1sWEhSUUFlR1kxUXppckloVzdvbmhSZVE0QThONTg0dmhyUNIBlAFBVV95cUxNU2VDRWlBMnVjS1g0SldDQnNZaTJFTVNpYUZ0SU5YQm1MNTVtZklMX3ZTR29FLWMyRGQ4NWRiQVk5cm9iblZKUzRBd3kwWVZTbDVZS3JoMHVHMzFKUV9VVVRSV1EwcWtzMmtQVVBkQldMNlVtb3ZpbW9zaVo5YXNqMGp0ZHJLQTZyTlhMUXVqRmFuM0ZI?oc=5",
+      "published": "Mon, 07 Dec 2026 23:29:00 GMT",
+      "published_iso": "2026-12-07T23:29:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Google exploring potential data center build in Delaware County as residents raise concerns",
+      "outlet": "WTHR",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYjZKTUE4ZW81RXU5RGpsMGZzYW0zcDdQUjlscFo5cDBWUDRLaERtT0FWZnZnc3hxdkI3TF9BZ21Ob29kSnR0WC1JcnhqTnJUNnlMSnFVLTdoNGNpcEExQ2psakVZUzdaQ3BTeXJ0cG1wN014b2d0TnNJV2IyQ2pvTUFWYl90SEdTaXAwOEtQQUJYNTkwalF2Ul9MUm9fMDR3OFpKUktYLXVWX1RacnVMdnhUYk5td0lYXzdJQ0lKZjQwODBaYkp1RVhJOEdQcl9JVFJzVHQ5Yy1kQUdROVNwV0xUTXpEX1AycW5MV2dRcVlKWmNaalg1dFZDcWhJNWZKQkNJNGUtNkFVcFE?oc=5",
+      "published": "Mon, 07 Dec 2026 15:36:00 GMT",
+      "published_iso": "2026-12-07T15:36:00+00:00",
+      "locality": null,
+      "state": "DE",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Brammer: Don’t let San Jose's mayor sell out the city to his corporate donors with data center standards",
+      "outlet": "San José Spotlight",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdUhOOGFqZ1dpc3cxa3ktWTRpcURGZDNxWmdfNTJISUJpZmJoNHd3d0FtUHB4ZUtLdTF1ck53LUpTeXRWMVI1R0d0dEM4LWJoRVRLVTdCaTY4Wl9KSXdIc1lEbENmRnlkV0xHZVVQQkwzMktBLWJYcXdOcHFsaHhqODZJTGpTbk1BM0pCRnZnc3BKQW9XaWIwQlYyOHp1dFlrR3VDVDJDMGlkd3E3eXpJV1N2dmZJTnFLX1lBc00zeHExcGhJeld6YXdfMA?oc=5",
+      "published": "Mon, 07 Dec 2026 23:11:19 GMT",
+      "published_iso": "2026-12-07T23:11:19+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "South Bay residents call for moratorium on data center expansions",
+      "outlet": "KTVU",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51NVRock5xNV9rTU1ISEFhS3otVC1ZaVVRYlRTLVFLaDRXd1Z6WlNPNm9hWmUwajJTdm1CbVh1cUxsdEFkRWpIMDduOHJFSHp5QzJuTG4wMElVLXVsX1phR9IBYEFVX3lxTE51NVRock5xNV9rTU1ISEFhS3otVC1ZaVVRYlRTLVFLaDRXd1Z6WlNPNm9hWmUwajJTdm1CbVh1cUxsdEFkRWpIMDduOHJFSHp5QzJuTG4wMElVLXVsX1phRw?oc=5",
+      "published": "Sun, 06 Dec 2026 02:58:23 GMT",
+      "published_iso": "2026-12-06T02:58:23+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Springfield city councilors weigh data center moratorium",
+      "outlet": "WWLP",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTGZzSm5uMVVhRG1QQ3JkSW1USFU5ckF1MFFaRm5ueUhqR3N4b2NvN3VwT2pRODFXYUdoMk1lNzQyTEt6anpQUFlRQ1RDcmZzaGZuMWdSSFRQZ3lWX3VIcHFqM1pOQzZBbzRHV1lBUWNvM3F4ZlVTakFVQUozZm9pOVhvbEIzT0JlWHJWZUxCMk0xUEV0YWpDV1c0MERRcFJLcTI3UmI1cW1tZGRTVnfSAbMBQVVfeXFMTzN5NnJCQ1NrSDZCXy1jUzgzazk5QUpMOFl4TG53Y0xRS2R3WWxHMFlpLW02cHNDdzJJXzV4R3oxVm5VbUYyZE42ZzI4SkRjeVpaQno3aWw5Mkd0OXFWR2lES21od2xrV0N2WnRRLUJGUUJ2RmxGNkE1eU1nN2FraHpqZ1VDcEotbE0tZDVXblB4UkxBMGhKYzFuOWdyamVKUVpUX0JlRkx5emVXcUtjMzJWeDg?oc=5",
+      "published": "Mon, 07 Dec 2026 23:12:08 GMT",
+      "published_iso": "2026-12-07T23:12:08+00:00",
+      "locality": "Springfield",
+      "state": "MO",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "San Jose official wants new data center moratorium",
+      "outlet": "KRON4",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX3BPNnlBcjN6aVA2eEhMc1dJOXNIZExaOWJvM0o1TVVkN09PdFhRN0U5WjA1WEx0NndsT3dweU8tLUNEd1JvRXhHOHBWLUprMjdMSWlOeFlja3ZfZFdTREYtU29HWHItN1J5WmpnclFlNnRJLTZaU3VnRmJVS0twOUQ3c2Z5QUxnd0h2aU9sTXZKYXZNbnpJ0gGcAUFVX3lxTE9PMWpHRDFkU2xoajhpMmRZb3huRVQwQnd0WnhwcGRnalp4R2tmdWswbl9BTUhRSmo1VTNoanpzREpSOVNfMXNPSTJYWi1PUUlMcVNBd2NwMGtpbFZGVzdhWkdfcDVVTDduZS1RaXZwWnBkS1NaSlE0WXRMX19CSUM2QmpCWUZMM05kdjRNU05BaEp4MHYwSXVkQzBuLQ?oc=5",
+      "published": "Mon, 07 Dec 2026 22:55:45 GMT",
+      "published_iso": "2026-12-07T22:55:45+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Ohio township passes data center ban, blocking $5B Amazon project",
+      "outlet": "Cincinnati Enquirer",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0twV3luUlBROGl5MkFiRldBdlNaS1dma1psR0puQVZzX0gyOHNwRWk1YW9YRmFOanR4NXlOdmpHaGU1Yjd5VXNkVG52cEktU3BZa2owTFhUTXV3Y0VPS2hwRUNoZlY0bTNhOHFONTE3NzJYeTdSOUdhc1EtX3VtLUZveExXbjNIajBacHhWOVdEdlVqUEJSRlA4aGhHLW1iOUFYcTBNOFk2T2J6bGJkWWY0bGV1NzBSYnNRd1l0d3M?oc=5",
+      "published": "Mon, 07 Dec 2026 23:28:00 GMT",
+      "published_iso": "2026-12-07T23:28:00+00:00",
+      "locality": null,
+      "state": "OH",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Maryland senator proposes 3-year statewide moratorium on large data center development",
+      "outlet": "WMAR 2 News Baltimore",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVG12cHBHb3RXZmRGNUxmem1LajIxSFNZVEd2X1dtUVF3X3c2MkxXR1ZJMnd4Tm1uYW1wNmljTl9QX1FxTGtpSm1zVDF0bk94N1l2XzZnVXZIYl8yRk5MQ01QMEdNa3hvRi04TnFxZWJ4OTRaQlF6cG42M3pEZDJadWs4NnlFd2NtaExHdjlNUmxQOW9QT09OQzZKQ3lXcF9pSEFnbmdORkRVN1VXNzZWZ3d4T21ITUpGdVE?oc=5",
+      "published": "Mon, 07 Dec 2026 13:23:00 GMT",
+      "published_iso": "2026-12-07T13:23:00+00:00",
+      "locality": null,
+      "state": "MD",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Talbot County adds data centers to zoning ordinance. What did residents want?",
+      "outlet": "Columbus Ledger-Enquirer",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DU2lHdjdIS3UzV3RQWkg1OXh1ekxrSmI0SXprUWVrbUJpdURKcFk5OTFFSnA4SWU3ZTQ4TXpEMExjT201RVdVX2RUV3RYMzNSTGluSVdpM0lQZXY0NklnOERQMTktUFc5ckEwaUVfYmFFUWdjY29uR2130gF6QVVfeXFMTkJ6VmE0ZE5DT0Q1M0wyaE1LQTFod0VRTy1LR0lONzdQTEdLRXJlVnJHc3FjSE1pN0xaYndHQTFBOG1BOFc4UVFlYTNuYjc1SjBxVXRoYW1WcDdjdzFiUjRQUHExRk1TcWxwWFM2ZkJzcnktNWxDbkZpaXc?oc=5",
+      "published": "Mon, 07 Dec 2026 22:02:56 GMT",
+      "published_iso": "2026-12-07T22:02:56+00:00",
+      "locality": "Talbot County",
+      "state": "MD",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Thermal Drones Expose 62 Unpermitted Natural-Gas Generators Running at New Jersey AI Data Center – Prompting Record $1.07 Million Fine",
+      "outlet": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHNwM0ZDcklxV19ReXBFYmhXR3FaM2trUXlYZXNIdGRpRndta2U5Zy1PQnJDYlZkS1lFdGwzN3pfYjB0LVljaVA3enVEUU44RVJiT0JlbnlVV0VicU5vTUdVWERsYTBXYTYxVmFrME1pOXN6dVQ1T1pPTjk3Tnh5T1IyaHNlZzJlVHdlRkl4dHJjbUt6?oc=5",
+      "published": "Mon, 07 Dec 2026 17:57:39 GMT",
+      "published_iso": "2026-12-07T17:57:39+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "New Jersey Joins Six States Pushing to Delay PJM's December Power Auction",
+      "outlet": "Hoodline",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdjF4ZnduUno0YjFmNmdLY3MyOVBhNnJGNHpIOFJkaFg2dHVEdEF3dWY2b1pjQnhFVjREQWNtcHBja0d5Y2tqV2lzTGRkZmJzZUZVM1NJTkJ1OG42RTRoWktyOGN2UXVHazM0WGJwV2gwSFRpMHVKRERXelY5N0lMRnlLdHJSUXVRU3haYnNpREtQUWJKQVNiQVFFRFNyUG1NWU1RRm5n?oc=5",
+      "published": "Mon, 07 Dec 2026 17:10:11 GMT",
+      "published_iso": "2026-12-07T17:10:11+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "BAAJA may Not Reach Existing Data Centers",
+      "outlet": "RTO Insider",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemthY05MeTNmMWN3NG91YUhGQnU2MEhNYmVzbnYtRWc0Y1pySkR5dTg0Wm0tcGRFRFJiRzEyT3ZWaXA5bFp5UEk5QWRFNk9QclhaaHhoZDhHaGQ2TXc3SHpWS0tJZUpSakJxbUtZeWF1MW9yN2pIYU5Fazl6OUVEdl9n?oc=5",
+      "published": "Mon, 07 Dec 2026 23:39:39 GMT",
+      "published_iso": "2026-12-07T23:39:39+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Google receiving $9.6B in incentives for Georgia data center",
+      "outlet": "AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPblJfTlRkTFhsTkdUdWZWNnZEblJYbnRmRTNTY3FEXzBURkZuY3JwbEFvTzlPUHZOeVBqaVBMQmJ0UjItd2l1OWszY3k0SlYwMzZyYW9pRUlZWDE3N19ndE9nOEhFZ1V0VktOU3l4UmY3WXBYZ3FYald1ZWNPVlQ1V3pR?oc=5",
+      "published": "Mon, 07 Dec 2026 20:30:55 GMT",
+      "published_iso": "2026-12-07T20:30:55+00:00",
+      "locality": null,
+      "state": "GA",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Data Centers and AI in Texas",
+      "outlet": "Public Citizen",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9POS1seE9xWGN6V1JuUURuMzFnSC1Pb3JIU2hOcnR6LWNmYWtudVl3M3ZJSUk1MmF1WENqbDVGc0MwOEZ2V1N1R05VVjFZZ2JPb0ZLOGw4MmlEaEpkci1US3lDUHNHRm1OeFVwU253?oc=5",
+      "published": "Mon, 07 Dec 2026 21:59:01 GMT",
+      "published_iso": "2026-12-07T21:59:01+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Miami company lands $7.2 billion deal to build AI data center",
+      "outlet": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzhYZWZZRFhTRmtCUExDSXJrMUpuN0pzUkdoRktyRzdVcjFrY1JpZVVCcVcyZEtLVk94UldsQW5pdXIwdHZjQ19XdFdKYlZaRWFEYkZkZnpUN29fbGhfNVVMTFR2bFJzczB3eDNOX1lhN2tVczN3Yzl1dXVfSVg1YlFRcFhwUFVvNVM1U3hBU0pXRlNrQnFlcWhiZnNwRkU0djR0TXRaeTA3QQ?oc=5",
+      "published": "Tue, 01 Dec 2026 17:58:00 GMT",
+      "published_iso": "2026-12-01T17:58:00+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "title": "Texas seeks to regulate data centers’ power and water use, Sid Miller says",
+      "outlet": "KVII",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNkZVYjZYZ1d3WXI0ZmRDMVBjSFdTa01pNzJ4R2tsejJKVnU0SUExamxRUWI5YkFJbnRJYlg3SDN0dmZmWWo5VHltWXFqa0lveURWSDdzMmtGZEg0elpwekMzenJ1RXktcjhiT1FERmR0NHEtQnI0SVlOREtvRG5sMzFxWTRTYzliLWZMUXVGOFZjU0ViWkE5cF9GTGJORHVPM1kzSE4xc0laQjJ5N2otRTQ2NU5raHRNU3lkTk91QWJFRm04OXZwcHFqYnZsSEtQbFVrTGRqOFdRZ2V6RTVjUVlscnozTm5sbjJES21ZdjRyaGZqMXYzcUV6R1Y4OEtHUGJLR2x3eFpUalBHaFdoWUNyYw?oc=5",
+      "published": "Sat, 05 Dec 2026 06:32:25 GMT",
+      "published_iso": "2026-12-05T06:32:25+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-05",
       "last_seen": "2026-12-07"
     }
   ]
