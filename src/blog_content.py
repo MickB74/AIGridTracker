@@ -4627,21 +4627,21 @@ list with sources and dates, and the community pages for
                    "disclosure. Last year he vetoed a milder version of the water bill. The question "
                    "now is whether the political landscape has shifted enough to change his answer.",
         "body": """\
-California has 23 data center moratoriums on our [national tracker](moratoriums) — from the Imperial Valley floor to the San Francisco Bay. The wave is not as large numerically as New Jersey's 72 or Michigan's 64, but what California lacks in count it makes up in range: a permanent ban enacted by popular vote, a state legislative package with no equivalent anywhere in the country, and a governor who sided with the industry a year ago and now has to decide whether to do it again.
+California has 23 data center moratoriums on our [national tracker](../moratoriums) — from the Imperial Valley floor to the San Francisco Bay. The wave is not as large numerically as New Jersey's 72 or Michigan's 64, but what California lacks in count it makes up in range: a permanent ban enacted by popular vote, a state legislative package with no equivalent anywhere in the country, and a governor who sided with the industry a year ago and now has to decide whether to do it again.
 
 ## The map
 
-Our [California moratorium tracker](states/california) lists 23 rows across four distinct geographic clusters:
+Our [California moratorium tracker](../states/california) lists 23 rows across four distinct geographic clusters:
 
-**The Imperial Valley.** Four cities in one of the country's poorest, hottest, most water-stressed regions have acted within weeks of each other. [Imperial County](communities/imperial-county-ca) enacted a countywide moratorium in June 2026. [Calipatria](communities/calipatria-ca) went further — the city council voted 3-2 in July to permanently ban data centers, making it the first Imperial Valley city to do so. The [City of Imperial](communities/imperial-ca) extended its moratorium through May 2027. And [Indio](communities/indio-ca), in the Coachella Valley, has its own pause running through October.
+**The Imperial Valley.** Four cities in one of the country's poorest, hottest, most water-stressed regions have acted within weeks of each other. [Imperial County](../communities/imperial-county-ca) enacted a countywide moratorium in June 2026. [Calipatria](../communities/calipatria-ca) went further — the city council voted 3-2 in July to permanently ban data centers, making it the first Imperial Valley city to do so. The [City of Imperial](../communities/imperial-ca) extended its moratorium through May 2027. And [Indio](../communities/indio-ca), in the Coachella Valley, has its own pause running through October.
 
 Rep. Raul Ruiz (CA-25), who represents much of the valley, [submitted a letter](https://www.thedesertreview.com/news/ruiz-formally-opposes-proposed-imperial-data-center-project/article_66fd01cf-c1db-4002-b64e-895dc9b5d09e.html) to the Imperial County Board of Supervisors opposing the proposed data center campus: "I unequivocally oppose data centers in Imperial Valley." He announced plans to send letters to the EPA and DOE seeking federal environmental review.
 
-**The San Gabriel Valley.** [Monterey Park](communities/monterey-park-ca) set the national template by becoming the first U.S. city to permanently ban data centers via ballot measure — [86% yes](https://www.latimes.com/california/story/2026-06-03/monterey-park-data-center-ban-election-results) on June 3, 2026. Four neighboring cities followed. [El Monte](communities/el-monte-ca) extended its moratorium through February 2027. [Baldwin Park](communities/baldwin-park-ca) enacted a [one-year urgency moratorium](https://citizenportal.ai/articles/7830978/california/los-angeles-county/baldwin-park-city/baldwin-park-adopts-one-year-urgency-moratorium-on-new-data-centers-citing-water-concerns) on April 16, citing the San Gabriel Valley Groundwater Basin. [Alhambra](communities/alhambra-ca) went further — the council [banned data centers](https://laist.com/news/alhambra-ballot-measure-data-center-ban-2026) in office and industrial zones by ordinance (effective August 1), then placed Measure DB on the November 3 ballot to extend the ban to all zones and lock it into the city charter. [Montebello](communities/montebello-ca) passed a 45-day pause that expired without extension. Five cities in a row, all triggered by a single proposed facility in Monterey Park.
+**The San Gabriel Valley.** [Monterey Park](../communities/monterey-park-ca) set the national template by becoming the first U.S. city to permanently ban data centers via ballot measure — [86% yes](https://www.latimes.com/california/story/2026-06-03/monterey-park-data-center-ban-election-results) on June 3, 2026. Four neighboring cities followed. [El Monte](../communities/el-monte-ca) extended its moratorium through February 2027. [Baldwin Park](../communities/baldwin-park-ca) enacted a [one-year urgency moratorium](https://citizenportal.ai/articles/7830978/california/los-angeles-county/baldwin-park-city/baldwin-park-adopts-one-year-urgency-moratorium-on-new-data-centers-citing-water-concerns) on April 16, citing the San Gabriel Valley Groundwater Basin. [Alhambra](../communities/alhambra-ca) went further — the council [banned data centers](https://laist.com/news/alhambra-ballot-measure-data-center-ban-2026) in office and industrial zones by ordinance (effective August 1), then placed Measure DB on the November 3 ballot to extend the ban to all zones and lock it into the city charter. [Montebello](../communities/montebello-ca) passed a 45-day pause that expired without extension. Five cities in a row, all triggered by a single proposed facility in Monterey Park.
 
-**The Central Valley.** [Patterson](communities/patterson-ca) in Stanislaus County extended its moratorium through July 2027 (Ordinance Nos. [889 and 890](https://www.cbsnews.com/sacramento/news/patterson-extends-data-center-moratorium/)), citing water — the city faces state requirements to reduce groundwater pumping. [Tulare County](communities/tulare-county-ca) enacted a 45-day pause in August. Fresno's city council voted 7-0 to begin drafting a [10-year prohibition](https://fresyes.com/fresno/fresno-started-a-data-center-ban-process-what-does-it-mean-for-property-values/), though no emergency moratorium is in place yet.
+**The Central Valley.** [Patterson](../communities/patterson-ca) in Stanislaus County extended its moratorium through July 2027 (Ordinance Nos. [889 and 890](https://www.cbsnews.com/sacramento/news/patterson-extends-data-center-moratorium/)), citing water — the city faces state requirements to reduce groundwater pumping. [Tulare County](../communities/tulare-county-ca) enacted a 45-day pause in August. Fresno's city council voted 7-0 to begin drafting a [10-year prohibition](https://fresyes.com/fresno/fresno-started-a-data-center-ban-process-what-does-it-mean-for-property-values/), though no emergency moratorium is in place yet.
 
-**The Bay Area and beyond.** [Oakley](communities/oakley-ca) in Contra Costa County has a moratorium running through April 2027. [Morgan Hill](communities/morgan-hill-ca) in Santa Clara County unanimously approved a 45-day pause on August 26 covering both data centers and grid-scale battery storage. [Lake Elsinore](communities/lake-elsinore-ca) in Riverside County approved its own 45-day moratorium the day before. On the North Coast, [Eureka](communities/eureka-ca), [Mendocino County](communities/mendocino-county-ca), and [Humboldt County](communities/humboldt-county-ca) have all acted.
+**The Bay Area and beyond.** [Oakley](../communities/oakley-ca) in Contra Costa County has a moratorium running through April 2027. [Morgan Hill](../communities/morgan-hill-ca) in Santa Clara County unanimously approved a 45-day pause on August 26 covering both data centers and grid-scale battery storage. [Lake Elsinore](../communities/lake-elsinore-ca) in Riverside County approved its own 45-day moratorium the day before. On the North Coast, [Eureka](../communities/eureka-ca), [Mendocino County](../communities/mendocino-county-ca), and [Humboldt County](../communities/humboldt-county-ca) have all acted.
 
 ## The state package
 
@@ -4683,15 +4683,15 @@ Two California members have taken significant action at the federal level.
 
 Newsom's deadline is the end of September. If he signs SB 887, California becomes the first state to require environmental review for every data center project statewide — a stronger position than any of the 23 local moratoriums on their own. If he vetoes it, the local moratoriums become the only line of defense, and several of them expire within weeks.
 
-Five California moratoriums expire before the end of October: [Tulare County](communities/tulare-county-ca) on October 2, [Calaveras County](communities/calaveras-county-ca) on October 9, [Lake Elsinore](communities/lake-elsinore-ca) on October 9, [Morgan Hill](communities/morgan-hill-ca) on October 10, and [Escondido](communities/escondido-ca) on October 12. Whether those communities extend, let lapse, or convert to permanent zoning will depend in part on what Sacramento does first.
+Five California moratoriums expire before the end of October: [Tulare County](../communities/tulare-county-ca) on October 2, [Calaveras County](../communities/calaveras-county-ca) on October 9, [Lake Elsinore](../communities/lake-elsinore-ca) on October 9, [Morgan Hill](../communities/morgan-hill-ca) on October 10, and [Escondido](../communities/escondido-ca) on October 12. Whether those communities extend, let lapse, or convert to permanent zoning will depend in part on what Sacramento does first.
 
 San Francisco Supervisor Shamann Walton is [expected to introduce](https://missionlocal.org/2026/09/data-center-moratorium-sf-board-of-supervisors/) a 45-day data center moratorium on September 15. And Fresno is drafting a 10-year prohibition. The wave is still building.
 
-For communities in an active moratorium: our [Start here wizard](start-here) walks through what to negotiate before the clock runs out.
+For communities in an active moratorium: our [Start here wizard](../start-here) walks through what to negotiate before the clock runs out.
 
 ---
 
-*See also: [California state briefing](states/california) · [National moratorium tracker](moratoriums) · [House race tracker](house-races) · [Senate tracker](senators)*
+*See also: [California state briefing](../states/california) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-races) · [Senate tracker](../senators)*
 """,
     },
     {
@@ -4878,13 +4878,13 @@ these ordinances would have been void under SB 439 as amended.
                    "mayor has refused to adopt one the city council passed. A township that rejected its "
                    "moratorium is now recalling the board members who voted no. And the state's House "
                    "delegation voted to preempt all local data center regulation — then pivoted.",
-        "body": """Michigan has 64 data center moratoriums on our [national tracker](moratoriums) — second only to New Jersey's 72 and just ahead of Ohio's 62. The wave spans from the Upper Peninsula to the Indiana border, and the political fights it is generating are unlike anything in other states.
+        "body": """Michigan has 64 data center moratoriums on our [national tracker](../moratoriums) — second only to New Jersey's 72 and just ahead of Ohio's 62. The wave spans from the Upper Peninsula to the Indiana border, and the political fights it is generating are unlike anything in other states.
 
 ## The numbers
 
-Our [Michigan moratorium tracker](states/michigan) lists 64 rows: 45 currently enacted, 15 expired, 3 proposed, and 1 rejected. Nearly all are township-level actions — Michigan's township governance structure means data center zoning decisions happen at a granular level, and developers who get turned away in one township often surface in the next one over.
+Our [Michigan moratorium tracker](../states/michigan) lists 64 rows: 45 currently enacted, 15 expired, 3 proposed, and 1 rejected. Nearly all are township-level actions — Michigan's township governance structure means data center zoning decisions happen at a granular level, and developers who get turned away in one township often surface in the next one over.
 
-The state has no county-level moratoriums except in [Huron County](communities/huron-county-mi), which enacted a three-year pause — the second-longest active term in the state. The longest belongs to [Grafton](communities/grafton-oh) in Ohio, but Michigan's township moratoriums are collectively covering more ground than any single long-duration ban.
+The state has no county-level moratoriums except in [Huron County](../communities/huron-county-mi), which enacted a three-year pause — the second-longest active term in the state. The longest belongs to [Grafton](../communities/grafton-oh) in Ohio, but Michigan's township moratoriums are collectively covering more ground than any single long-duration ban.
 
 ## Detroit: the moratorium the mayor won't sign
 
@@ -4914,7 +4914,7 @@ The already-approved project is not affected by the moratorium. The 180-day cloc
 
 Michigan's House delegation split cleanly on the OBBBA's AI preemption provision (SEC. 43201) — a 10-year ban on state and local enforcement of any law regulating AI systems, broad enough to cover data center zoning. All seven Republicans voted yes; all Democrats voted no. [The Senate stripped it 99-1.](https://clerk.house.gov/Votes/2025145)
 
-What happened next is the interesting part. Our [House race tracker](house-races) now carries records for five Michigan members:
+What happened next is the interesting part. Our [House race tracker](../house-races) now carries records for five Michigan members:
 
 **Rep. Rashida Tlaib (MI-12)** introduced [H.R. 9939](https://tlaib.house.gov/posts/rep-tlaib-introduces-a-bill-to-ban-ai-data-centers-on-federal-lands), permanently banning AI data centers over 20 MW on federal lands, and cosponsored [H.R. 8488](https://www.congress.gov/bill/119th-congress/house-bill/8488/text), a site-selection transparency act. She also [issued a statement](https://tlaib.house.gov/posts/tlaib-statement-on-ai-data-center-vote-in-southfield) opposing a Southfield data center, citing residents' concerns about a 267% electricity cost increase.
 
@@ -4934,11 +4934,11 @@ Fifteen Michigan moratoriums have already expired, and several more are approach
 
 The gubernatorial race adds another dimension. With John James running on local control after voting four times to preempt it, and with 64 communities having already asserted that control, data center policy is a live campaign issue in Michigan in a way it is nowhere else.
 
-For communities in an active moratorium: our [Start here wizard](start-here) walks through what to negotiate before the clock runs out.
+For communities in an active moratorium: our [Start here wizard](../start-here) walks through what to negotiate before the clock runs out.
 
 ---
 
-*See also: [Michigan state briefing](states/michigan) · [National moratorium tracker](moratoriums) · [House race tracker](house-races)*
+*See also: [Michigan state briefing](../states/michigan) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-races)*
 """,
     },
     {
@@ -4954,13 +4954,13 @@ For communities in an active moratorium: our [Start here wizard](start-here) wal
                    "actions plus a state-level tax exemption freeze — behind only New Jersey. The wave "
                    "started in late 2025 and shows no sign of slowing, with Cleveland, Cincinnati, and "
                    "dozens of smaller communities pausing permits while the state legislature studies the issue.",
-        "body": """Ohio had no data center moratoriums a year ago. Today it has 60 — second only to New Jersey's 72 in our [national tracker](moratoriums). The wave started in September 2025 with a single township resolution and has since reached Cleveland, Cincinnati, Springfield, and dozens of communities across the state.
+        "body": """Ohio had no data center moratoriums a year ago. Today it has 60 — second only to New Jersey's 72 in our [national tracker](../moratoriums). The wave started in September 2025 with a single township resolution and has since reached Cleveland, Cincinnati, Springfield, and dozens of communities across the state.
 
 This is not a story about one city saying no. It is a story about an entire state figuring out, in real time, what it wants from the industry it spent years courting with tax breaks.
 
 ## The numbers
 
-Our [Ohio moratorium tracker](states/ohio) now lists 62 rows: 60 local moratoriums plus two state-level actions. Of the 60 local pauses, [56 are currently in effect](moratoriums). Four have expired, one was rejected, and one remains proposed.
+Our [Ohio moratorium tracker](../states/ohio) now lists 62 rows: 60 local moratoriums plus two state-level actions. Of the 60 local pauses, [56 are currently in effect](../moratoriums). Four have expired, one was rejected, and one remains proposed.
 
 Ohio hosts [217 data centers](https://sykes.house.gov/media/press-releases/ranking-member-sykes-presses-for-consumer-protections-as-data-centers-expand-across-ohio), the fifth-most of any state, and its central corridor around Columbus has become one of the country's fastest-growing data center markets. Google, Amazon, Meta, QTS, and Vantage all operate or are building campuses there, with signed power agreements reaching [5,000 MW by 2030](https://energycommerce.house.gov/posts/energy-and-commerce-committee-holds-hearing-on-ai-and-american-global-competitiveness) in a single congressional district.
 
@@ -4992,7 +4992,7 @@ Meanwhile, several communities are pushing ballot questions of their own. The Oh
 
 ## Ohio's congressional delegation is split
 
-Six of Ohio's 15 U.S. House members have taken documented positions on data center policy, and they divide neatly into three camps. Our [House race tracker](house-races) carries each record with its source.
+Six of Ohio's 15 U.S. House members have taken documented positions on data center policy, and they divide neatly into three camps. Our [House race tracker](../house-races) carries each record with its source.
 
 **Guardrails**: Rep. Greg Landsman (OH-1) has introduced [three separate bills](https://landsman.house.gov/posts/landsman-introduced-third-ai-data-center-bill-in-congress) — a FERC cost-shifting study, the [No Harm Data Centers Act](https://landsman.house.gov/posts/landsman-leads-new-bill-requiring-big-tech-to-pay-for-data-centers-and-no-ndas) (which would ban NDAs between developers and elected officials), and an EPA environmental study. Rep. Emilia Sykes (OH-13) has pushed for consumer protections at [House Science Committee hearings](https://sykes.house.gov/media/press-releases/ranking-member-sykes-presses-for-consumer-protections-as-data-centers-expand-across-ohio) and added data center water-study provisions to the [Water Resources Development Act](https://sykes.house.gov/media/press-releases/rep-sykes-advances-bipartisan-water-infrastructure-bill-with-key-wins-for-northeast-ohio). Rep. Marcy Kaptur (OH-9) [warned on the House floor](https://kaptur.house.gov/media-center/press-releases/ranking-member-kaptur-floor-remarks-2026-energy-and-water-development) that unchecked data center growth could raise average U.S. electricity costs by 8% by 2030.
 
@@ -5006,11 +5006,11 @@ Ohio's moratorium wave is not slowing down. Four moratoriums are set to expire w
 
 The state's Joint Data Center Committee hearings are the other pressure point. The tax exemption freeze has no end date; it lasts as long as the legislature says it does. Whether the committee recommends new siting standards, rate protections, or simply lifts the freeze will determine how much leverage local moratoriums have in the long run.
 
-For communities currently in a moratorium window: the clock is yours to use. Our [Start here wizard](start-here) walks through what to negotiate before the pause expires.
+For communities currently in a moratorium window: the clock is yours to use. Our [Start here wizard](../start-here) walks through what to negotiate before the pause expires.
 
 ---
 
-*See also: [Ohio state briefing](states/ohio) · [National moratorium tracker](moratoriums) · [House race tracker](house-races)*
+*See also: [Ohio state briefing](../states/ohio) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-races)*
 """,
     },
     {
@@ -6702,7 +6702,7 @@ the consent-order model holds up in court.
 - **Read the [full executive order](https://www.pa.gov/content/dam/copapwp-pagov/en/governor/documents/eo2026_05_protecting%20pennsylvania%20consumers%20from%20data%20center%20impacts_final_executed.pdf)**
   — print the GRID requirements list for your next planning meeting
 - **If you're in Pennsylvania**, your municipality now has veto power. Use our
-  [Start Here wizard](/app) to build a meeting brief with the GRID framework
+  [Start Here wizard](../start-here) to build a meeting brief with the GRID framework
   as leverage
 - **If you're anywhere else**, bring the "growth pays for growth" principle
   and the NDA ban to your council. Pennsylvania just proved a governor can do
@@ -11043,7 +11043,7 @@ the community writes during the pause.
 
 > Track active moratoriums on the
 > [Moratorium Tracker](/moratoriums.html) and see what other communities
-> have won on the [Start here](/app) tab.
+> have won on the [Start here](../start-here) tab.
 
 ---
 
@@ -11282,7 +11282,7 @@ realistic.
 *All 17 operator profiles — including negotiation patterns, documented
 concessions, and strategy reads — are available on our
 [case studies page](/case-studies.html). The meeting prep generator in the
-[negotiation toolkit](/app) pulls from these profiles automatically when
+[negotiation toolkit](../start-here) pulls from these profiles automatically when
 you select an operator.*
 """,
     },
@@ -11399,7 +11399,7 @@ facts your planning board can't ignore.
 
 **Demand binding conditions, not promises.** The industry is offering
 community funds and workforce programs. Good — get them in writing. Use our
-[negotiation toolkit](/app) to see what similar communities have won and
+[negotiation toolkit](../start-here) to see what similar communities have won and
 generate a meeting brief with specific asks.
 
 **Connect with the national movement.** Your town's fight is no longer

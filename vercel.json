@@ -709,6 +709,286 @@
       "permanent": true
     },
     {
+      "source": "/blog/communities/alhambra-ca",
+      "destination": "/communities/alhambra-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/alhambra-ca.html",
+      "destination": "/communities/alhambra-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/baldwin-park-ca",
+      "destination": "/communities/baldwin-park-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/baldwin-park-ca.html",
+      "destination": "/communities/baldwin-park-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/calaveras-county-ca",
+      "destination": "/communities/calaveras-county-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/calaveras-county-ca.html",
+      "destination": "/communities/calaveras-county-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/calipatria-ca",
+      "destination": "/communities/calipatria-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/calipatria-ca.html",
+      "destination": "/communities/calipatria-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/el-monte-ca",
+      "destination": "/communities/el-monte-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/el-monte-ca.html",
+      "destination": "/communities/el-monte-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/escondido-ca",
+      "destination": "/communities/escondido-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/escondido-ca.html",
+      "destination": "/communities/escondido-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/eureka-ca",
+      "destination": "/communities/eureka-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/eureka-ca.html",
+      "destination": "/communities/eureka-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/grafton-oh",
+      "destination": "/communities/grafton-oh",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/grafton-oh.html",
+      "destination": "/communities/grafton-oh",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/humboldt-county-ca",
+      "destination": "/communities/humboldt-county-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/humboldt-county-ca.html",
+      "destination": "/communities/humboldt-county-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/huron-county-mi",
+      "destination": "/communities/huron-county-mi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/huron-county-mi.html",
+      "destination": "/communities/huron-county-mi",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/imperial-ca",
+      "destination": "/communities/imperial-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/imperial-ca.html",
+      "destination": "/communities/imperial-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/imperial-county-ca",
+      "destination": "/communities/imperial-county-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/imperial-county-ca.html",
+      "destination": "/communities/imperial-county-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/indio-ca",
+      "destination": "/communities/indio-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/indio-ca.html",
+      "destination": "/communities/indio-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/lake-elsinore-ca",
+      "destination": "/communities/lake-elsinore-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/lake-elsinore-ca.html",
+      "destination": "/communities/lake-elsinore-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/mendocino-county-ca",
+      "destination": "/communities/mendocino-county-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/mendocino-county-ca.html",
+      "destination": "/communities/mendocino-county-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/montebello-ca",
+      "destination": "/communities/montebello-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/montebello-ca.html",
+      "destination": "/communities/montebello-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/monterey-park-ca",
+      "destination": "/communities/monterey-park-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/monterey-park-ca.html",
+      "destination": "/communities/monterey-park-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/morgan-hill-ca",
+      "destination": "/communities/morgan-hill-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/morgan-hill-ca.html",
+      "destination": "/communities/morgan-hill-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/oakley-ca",
+      "destination": "/communities/oakley-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/oakley-ca.html",
+      "destination": "/communities/oakley-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/patterson-ca",
+      "destination": "/communities/patterson-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/patterson-ca.html",
+      "destination": "/communities/patterson-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/tulare-county-ca",
+      "destination": "/communities/tulare-county-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/communities/tulare-county-ca.html",
+      "destination": "/communities/tulare-county-ca",
+      "permanent": true
+    },
+    {
+      "source": "/blog/house-races",
+      "destination": "/house-races",
+      "permanent": true
+    },
+    {
+      "source": "/blog/house-races.html",
+      "destination": "/house-races",
+      "permanent": true
+    },
+    {
+      "source": "/blog/moratoriums",
+      "destination": "/moratoriums",
+      "permanent": true
+    },
+    {
+      "source": "/blog/moratoriums.html",
+      "destination": "/moratoriums",
+      "permanent": true
+    },
+    {
+      "source": "/blog/senators",
+      "destination": "/senators",
+      "permanent": true
+    },
+    {
+      "source": "/blog/senators.html",
+      "destination": "/senators",
+      "permanent": true
+    },
+    {
+      "source": "/blog/start-here",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/blog/start-here.html",
+      "destination": "/start-here",
+      "permanent": true
+    },
+    {
+      "source": "/blog/states/california",
+      "destination": "/states/california",
+      "permanent": true
+    },
+    {
+      "source": "/blog/states/california.html",
+      "destination": "/states/california",
+      "permanent": true
+    },
+    {
+      "source": "/blog/states/michigan",
+      "destination": "/states/michigan",
+      "permanent": true
+    },
+    {
+      "source": "/blog/states/michigan.html",
+      "destination": "/states/michigan",
+      "permanent": true
+    },
+    {
+      "source": "/blog/states/ohio",
+      "destination": "/states/ohio",
+      "permanent": true
+    },
+    {
+      "source": "/blog/states/ohio.html",
+      "destination": "/states/ohio",
+      "permanent": true
+    },
+    {
       "source": "/blog/week-in-review-2026-10-04",
       "destination": "/blog",
       "permanent": true

@@ -12557,7 +12557,7 @@ made fossil-powered operation artificially cheap.</p>
 
 <section>
 <p class="muted">See also: <a href="cba-clauses">Model CBA clauses</a> |
-<a href="legislation">AI &amp; Data Center Legislation</a> |
+<a href="bills">AI &amp; Data Center Legislation</a> |
 <a href="moratoriums">Moratorium tracker</a></p>
 </section>
 """
@@ -17739,6 +17739,28 @@ def main():
             f"Finder duplication, not build output.")
 
     n = len(list(WEB.rglob("*.html")))
+    # Blog posts are markdown, auto-published with no review gate, and their
+    # links are relative to /blog/. A post that wrote [x](moratoriums) or
+    # [x](communities/huron-county-mi) instead of ../moratoriums shipped 31
+    # links to pages that do not exist, and Search Console failed a 404
+    # validation on two of them (2026-12-04). Fail the build instead.
+    _dead = []
+    for _f in sorted((WEB / "blog").glob("*.html")):
+        for _h in re.findall(r'href="([^"]+)"', _f.read_text(encoding="utf-8")):
+            if re.match(r"(?:[a-z]+:|#|//|/)", _h):
+                continue
+            _t = _h.split("#")[0].split("?")[0]
+            if not _t:
+                continue
+            _p = (_f.parent / _t).resolve()
+            if not (_p.is_file() or _p.with_name(_p.name + ".html").is_file()
+                    or (_p / "index.html").is_file()):
+                _dead.append(f"{_f.name}: {_h}")
+    if _dead:
+        raise SystemExit(
+            "blog posts link to pages that do not exist (site pages need a "
+            "../ prefix from /blog/):\n  " + "\n  ".join(_dead[:40]))
+
     print(f"built web/ — {n} pages, sitemap, robots.txt, vercel.json")
     print(f"SITE_URL={SITE_URL}")
 
