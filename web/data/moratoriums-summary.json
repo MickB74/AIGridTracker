@@ -1,11 +1,11 @@
 {
   "name": "AI GridWatch moratorium tracker \u2014 summary",
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
   "count": 899,
   "states": 49,
-  "enacted": 706,
+  "enacted": 703,
   "proposed": 88,
   "official_sourced": 71,
   "by_state": {
@@ -36,7 +36,7 @@
     },
     "UT": {
       "total": 8,
-      "enacted": 7,
+      "enacted": 6,
       "proposed": 0
     },
     "WI": {
@@ -91,7 +91,7 @@
     },
     "FL": {
       "total": 41,
-      "enacted": 27,
+      "enacted": 26,
       "proposed": 11
     },
     "OH": {
@@ -181,7 +181,7 @@
     },
     "PA": {
       "total": 19,
-      "enacted": 9,
+      "enacted": 8,
       "proposed": 2
     },
     "AZ": {
@@ -263,6 +263,7 @@
       "paulding-county-ga",
       "cumberland-county-nc",
       "snohomish-county-wa",
+      "colleton-county-sc",
       "pittsburg-ca",
       "oklahoma-city-ok",
       "starke-county-in",
@@ -274,7 +275,6 @@
       "saginaw-mi",
       "wendell-nc",
       "sedgwick-county-ks",
-      "lake-county-fl",
       "fluvanna-county-va",
       "luther-ok",
       "howland-township-oh",
@@ -282,7 +282,6 @@
       "waterville-township-oh",
       "ashville-oh",
       "cache-county-ut",
-      "box-elder-county-ut",
       "logan-ut",
       "grand-county-ut",
       "tulsa-ok",
@@ -295,7 +294,6 @@
       "mitchell-county-ia",
       "independence-mo",
       "brookville-pa",
-      "center-township-pa",
       "archuleta-county-co",
       "lycoming-county-pa",
       "orion-township-mi",
@@ -345,7 +343,6 @@
       "cle-elum-wa",
       "wendell-nc",
       "sedgwick-county-ks",
-      "lake-county-fl",
       "fluvanna-county-va",
       "lyon-county-ks",
       "luther-ok",
@@ -357,7 +354,6 @@
       "ashville-oh",
       "monument-co",
       "cache-county-ut",
-      "box-elder-county-ut",
       "logan-ut",
       "grand-county-ut",
       "wayne-county-ut",
@@ -372,7 +368,6 @@
       "mitchell-county-ia",
       "independence-mo",
       "brookville-pa",
-      "center-township-pa",
       "muncy-township-pa",
       "chester-county-sc",
       "archuleta-county-co",
@@ -464,7 +459,6 @@
       "jackson-ms",
       "eastport-me",
       "larimer-county-co",
-      "lake-county-fl",
       "anderson-county-sc",
       "woodford-county-il",
       "fluvanna-county-va",
@@ -486,7 +480,6 @@
       "calvert-county-md",
       "monument-co",
       "cache-county-ut",
-      "box-elder-county-ut",
       "logan-ut",
       "grand-county-ut",
       "wayne-county-ut",
@@ -502,7 +495,6 @@
       "mitchell-county-ia",
       "independence-mo",
       "brookville-pa",
-      "center-township-pa",
       "muncy-township-pa",
       "chester-county-sc",
       "archuleta-county-co",
@@ -540,6 +532,7 @@
       "bourbonnais-il",
       "harpersville-al",
       "westover-al",
+      "foley-al",
       "pawhuska-ok",
       "clearfield-ut",
       "milford-ut",
