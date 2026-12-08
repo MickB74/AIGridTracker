@@ -308,7 +308,7 @@
     "expires": null
   },
   "box-elder-county-ut": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-07"
   },
   "boyd-county-ky": {
@@ -516,7 +516,7 @@
     "expires": "2028-06-01"
   },
   "center-township-pa": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-07"
   },
   "champaign-county-il": {
@@ -741,7 +741,7 @@
   },
   "crossville-tn": {
     "effective_status": "Enacted",
-    "expires": "2028-08-12"
+    "expires": "2028-08-11"
   },
   "cullman-al": {
     "effective_status": "Enacted",
@@ -757,6 +757,10 @@
   },
   "custer-county-ne": {
     "effective_status": "Enacted",
+    "expires": null
+  },
+  "dalton-ga": {
+    "effective_status": "Rejected",
     "expires": null
   },
   "dane-county-wi": {
@@ -1239,6 +1243,10 @@
     "effective_status": "Enacted",
     "expires": "2027-06-18"
   },
+  "granville-oh": {
+    "effective_status": "Enacted",
+    "expires": null
+  },
   "green-charter-township-mi": {
     "effective_status": "Enacted",
     "expires": "2026-12-09"
@@ -1696,7 +1704,7 @@
     "expires": null
   },
   "lake-county-fl": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-07"
   },
   "lake-county-il": {
@@ -2531,6 +2539,10 @@
     "effective_status": "Enacted",
     "expires": "2027-01-20"
   },
+  "pataskala-oh": {
+    "effective_status": "Enacted",
+    "expires": null
+  },
   "patterson-ca": {
     "effective_status": "Enacted",
     "expires": "2027-07-15"
@@ -2606,6 +2618,10 @@
   "pinson-al": {
     "effective_status": "Enacted",
     "expires": "2027-08-07"
+  },
+  "piqua-oh": {
+    "effective_status": "Enacted",
+    "expires": null
   },
   "pittsburg-ca": {
     "effective_status": "Enacted",
@@ -3067,13 +3083,17 @@
     "effective_status": "Rejected",
     "expires": null
   },
+  "st-cloud-mn": {
+    "effective_status": "Proposed",
+    "expires": null
+  },
   "st-croix-county-wi": {
     "effective_status": "Enacted",
     "expires": "2027-09-01"
   },
   "st-johns-county-fl": {
-    "effective_status": "Proposed",
-    "expires": null
+    "effective_status": "Enacted",
+    "expires": "2027-10-31"
   },
   "st-joseph-mn": {
     "effective_status": "Enacted",

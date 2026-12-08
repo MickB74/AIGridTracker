@@ -2889,5 +2889,75 @@
     "locality": "Little Britain Township, PA",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "lake-county-fl",
+    "locality": "Lake County, FL",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "box-elder-county-ut",
+    "locality": "Box Elder County, UT",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "center-township-pa",
+    "locality": "Center Township, PA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "pataskala-oh",
+    "locality": "Pataskala, OH",
+    "kind": "added",
+    "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "granville-oh",
+    "locality": "Granville, OH",
+    "kind": "added",
+    "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "piqua-oh",
+    "locality": "Piqua, OH",
+    "kind": "added",
+    "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "st-cloud-mn",
+    "locality": "St. Cloud, MN",
+    "kind": "added",
+    "detail": "Added as Proposed"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "dalton-ga",
+    "locality": "Dalton, GA",
+    "kind": "added",
+    "detail": "Added as Rejected"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "crossville-tn",
+    "locality": "Crossville, TN",
+    "kind": "shortened",
+    "detail": "Now runs to 2028-08-11"
+  },
+  {
+    "date": "2026-12-08",
+    "id": "st-johns-county-fl",
+    "locality": "St. Johns County, FL",
+    "kind": "status_changed",
+    "detail": "Proposed \u2192 Enacted"
   }
 ]
