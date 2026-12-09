@@ -72,6 +72,208 @@ decisions should be informed by public data.
 
 BLOG_STORIES = [
     {
+        "id": "vineland-class-action-microsoft-nebius-dataone-complaint-2026",
+        "art": "oversight",
+        "section": "stories",
+        "title": "Vineland Neighbors Sued Microsoft, Nebius and DataOne Over Noise. Here Is What the 57-Page Complaint Asks For.",
+        "seo_title": "Vineland Data Center Lawsuit: What the Complaint Says",
+        "date": _dt.date(2026, 12, 9),
+        "author": "GridWatch AI",
+        "tags": ["New Jersey", "Vineland", "lawsuits", "noise", "Microsoft", "Nebius", "DataOne"],
+        "summary": (
+            "Three Vineland homeowners filed a federal class action on December 2 "
+            "against DataOne, Nebius and Microsoft over generator noise. We read the "
+            "complaint: five claims, a class drawn by street and lake boundaries, no "
+            "decibel readings, and no trespass count despite what the press release says."
+        ),
+        "body": """\
+On December 2, three Vineland homeowners filed a federal class action over
+noise from the DataOne data center on the city's south side. The case is
+[*Hernandez v. DataOne USA LLC*, No. 1:26-cv-15404](https://newjerseymonitor.com/wp-content/uploads/2026/12/Vineland-data-center-lawsuit.pdf),
+in the U.S. District Court for the District of New Jersey. It is the first
+suit over this site to name Microsoft and Nebius alongside DataOne,
+[according to WHYY](https://whyy.org/articles/vineland-new-jersey-data-center-lawsuit/).
+
+About twenty outlets covered the filing, and the headlines leaned on the
+phrase "jet engine" and a figure of 10,000 neighbors. The
+[57-page complaint](https://newjerseymonitor.com/wp-content/uploads/2026/12/Vineland-data-center-lawsuit.pdf),
+which the New Jersey Monitor published in full, is more specific than the
+coverage, and in a few places it says less than the headlines do. If you
+live near South Lincoln Avenue, here is what is actually in it.
+
+One caution first. A complaint is one side's account. Nothing in it has been
+tested in court, no defendant has answered it, and no class has been
+certified.
+
+## Who is suing, and who is being sued
+
+The plaintiffs are Jason Hernandez, Amber Ayrer and Sharon Freeman. The
+complaint puts their homes about
+[three quarters of a mile, one quarter of a mile and one third of a mile](https://newjerseymonitor.com/wp-content/uploads/2026/12/Vineland-data-center-lawsuit.pdf)
+from the campus. Each describes a constant engine-like hum that is worst at
+night and that makes it hard to sleep even with the doors and windows shut.
+
+There are five defendants: DataOne USA LLC, DataOne Vineland LLC, Nebius
+Group N.V., Nebius, Inc. and Microsoft Corporation. The plaintiffs are
+represented by two national firms, Lieff Cabraser Heimann & Bernstein and
+Weitz & Luxenberg, which
+[announced the suit](https://www.lieffcabraser.com/2026/12/lieff-cabraser-and-co-counsel-announce-federal-class-action-lawsuit-for-data-center-harms-against-microsoft-nebius-and-dataone/)
+the day it was filed.
+
+## The five claims
+
+The complaint pleads five causes of action: private nuisance, public
+nuisance, nuisance per se, negligence, and negligence per se.
+
+The firms' press release
+[lists trespass](https://www.lieffcabraser.com/2026/12/lieff-cabraser-and-co-counsel-announce-federal-class-action-lawsuit-for-data-center-harms-against-microsoft-nebius-and-dataone/)
+among the allegations as well. The filed complaint has no trespass count,
+and the word does not appear in it. If you are describing this case to a
+neighbor or a council member, go by the complaint.
+
+The negligence per se claim is the one tied to a local law. It does not rest
+on a decibel limit. It rests on
+[Chapter 473 of the Vineland Code](https://newjerseymonitor.com/wp-content/uploads/2026/12/Vineland-data-center-lawsuit.pdf),
+which adopts New Jersey's 1953 Public Health Nuisance Code. That code makes
+it unlawful to cause "unnecessary noises" that are "so prolonged or
+unnatural" as to cause physical discomfort or harm "the lives, health, peace
+and comfort" of residents. The complaint notes that Millville's code adopts
+the same language.
+
+## What the complaint does not contain
+
+**No sound measurements.** The complaint reports no decibel reading taken at
+any home or at the property line. "Jet engine" is how residents describe the
+noise, and the complaint presents it that way. It argues that the standard
+A-weighted scale understates low-frequency industrial noise, and it cites a
+World Health Organization recommendation that average night-time noise stay
+under
+[40 decibels](https://newjerseymonitor.com/wp-content/uploads/2026/12/Vineland-data-center-lawsuit.pdf).
+It does not say what the level in Vineland is. Measured evidence, if it
+exists, would come later in the case.
+
+**No claim for personal injury.** The complaint describes headaches, nausea
+and tinnitus, and the plaintiffs' lawyers
+[talked to WHYY](https://whyy.org/articles/vineland-new-jersey-data-center-lawsuit/)
+about health effects of long-term noise exposure. But paragraph 156 says
+plainly that the plaintiffs "are not seeking recovery here for personal
+injuries." The damages sought are for lost use and enjoyment of homes and
+lost property value.
+
+**No dollar demand.** The only figure is the statement that the amount in
+controversy exceeds
+[$5,000,000](https://newjerseymonitor.com/wp-content/uploads/2026/12/Vineland-data-center-lawsuit.pdf).
+That is the threshold the plaintiffs must allege to bring a class action in
+federal court. It is not an estimate of what anyone would receive.
+
+## Who would be in the class
+
+The proposed class is everyone who lived in or owned residential property,
+at any time since July 2025, inside an area bounded by
+[Elmer Road and Palermo Avenue to the north, Menantico Lake and Menantico Creek to the east, Main Street to the south, and Union Lake and its tributary to the west](https://newjerseymonitor.com/wp-content/uploads/2026/12/Vineland-data-center-lawsuit.pdf).
+The complaint says that area includes parts of Millville.
+
+The 10,000 figure is an estimate. The complaint alleges it "upon information
+and belief," and the attorneys told WHYY that
+[more than 10,000 residents within about three miles](https://whyy.org/articles/vineland-new-jersey-data-center-lawsuit/)
+could be eligible. The plaintiffs also reserve the right to redraw the
+boundaries. A proposed class is not a certified class. A judge has to
+approve it, and the defendants can be expected to oppose it.
+
+## What it asks the court to order
+
+The request that matters most to neighbors is an abatement order barring the
+defendants from operating the facilities
+[unless they can do so in a way that the harms "cease entirely."](https://newjerseymonitor.com/wp-content/uploads/2026/12/Vineland-data-center-lawsuit.pdf)
+That is a request to stop the noise, with shutdown as the alternative. It is
+not, on its face, a request to close the data center for good.
+
+The complaint also asks for restitution or disgorgement, damages for loss of
+use and enjoyment up to the date the noise is abated, damages for permanent
+loss of market value, punitive or treble damages, and attorneys' fees.
+
+## Why Microsoft is named
+
+Microsoft does not own or run the Vineland campus. The complaint's theory is
+that it is not a passive customer either. All of the following are the
+plaintiffs' allegations, drawn from Nebius's own securities filings and
+investor statements as the complaint cites them:
+
+- Microsoft agreed to pay Nebius about
+  [$17.4 billion over five years](https://newjerseymonitor.com/wp-content/uploads/2026/12/Vineland-data-center-lawsuit.pdf)
+  for computing capacity at Vineland, with options that could raise the
+  total to about $19.4 billion.
+- About $7 billion of that is committed as upfront payments, which the
+  complaint says helps finance the build.
+- Nebius's chief executive told shareholders that Microsoft "has been a part
+  of the planning process" on how to power the site.
+- Nebius sends Microsoft weekly status reports on the project.
+
+Microsoft's response, given to
+[WHYY](https://whyy.org/articles/vineland-new-jersey-data-center-lawsuit/),
+was one sentence: "We expect our suppliers and partners to meet all
+applicable legal and regulatory obligations." Spokespeople for DataOne and
+Nebius said they could not comment on pending litigation.
+
+Whether a company that buys capacity can be held responsible for a
+landlord's noise is a legal question this case will have to answer. No court
+has ruled on it here.
+
+## Where the generators stand
+
+The noise source the complaint focuses on is the 62 gas generators that the
+state Department of Environmental Protection
+[fined DataOne $1.07 million](/blog/vineland-dataone-fine-order-2026) for
+installing without air permits. The complaint alleges they arrived in
+stages: the first in July 2025, 16 running by October 2025, 16 more in
+February 2026, and all 62 by June 2026.
+
+They are still running. A DEP spokesman told the
+[New Jersey Monitor](https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/)
+that DataOne asked the department last month for permission to operate 58
+generators full-time until its planned fuel cells are in place, and that the
+department is allowing the generators to operate while it decides. He did
+not give a timeline for that decision or for the fuel cells.
+
+## This is not the only case
+
+WHYY counts this as the
+[third noise complaint](https://whyy.org/articles/vineland-new-jersey-data-center-lawsuit/)
+filed over the site. An earlier federal suit was voluntarily dropped. A
+separate class action against DataOne alone is pending in Cumberland County
+Superior Court, where Judge James Swift
+[denied a motion to dismiss](https://whyy.org/articles/vineland-data-center-noise-lawsuit/)
+in November and refused to strike the class claims. The attorney in that
+case told WHYY about 1,000 residents within 1.5 miles could be eligible.
+
+So there are now two proposed classes with different lawyers, different
+defendants and different boundaries. The reporting we read does not say how
+the two cases will be coordinated, and we are not going to guess.
+
+## What a resident can take from this
+
+**Check the boundaries, not the radius.** The federal class is defined by
+named roads and water bodies. "Three miles" is a lawyer's shorthand.
+
+**The record residents built is in the complaint.** It cites a March 2026
+county health department noise citation, more than 100 noise complaints, the
+Vineland Environmental Commission's written comments, and Planning Board
+minutes from June 2024 in which the board was told that data centers "almost
+have no noise to them at all." Complaints filed with an agency, and remarks
+made on the record at a hearing, are what a lawsuit can later point to.
+
+**A lawsuit is slow.** Nothing in this filing changes what the generators
+are allowed to do this week. That still sits with DEP.
+
+We will update this post when the defendants respond.
+
+**See also:** the [Vineland community briefing](/communities/vineland-nj.html),
+the [DataOne / Nebius Vineland project dossier](/projects/microsoft-nebius-new-jersey.html),
+our earlier read of [the DEP fine order](/blog/vineland-dataone-fine-order-2026),
+and the [New Jersey state page](/states/new-jersey.html).
+""",
+    },
+    {
         "id": "south-park-city-endings-data-center-finale-2026",
         "art": "media",
         "section": "stories",

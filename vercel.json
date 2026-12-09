@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/vineland-class-action-microsoft-nebius-dataone-complaint-2026",
+      "destination": "/blog/vineland-class-action-microsoft-nebius-dataone-complaint-2026",
+      "permanent": true
+    },
+    {
       "source": "/week-in-review-2026-12-06",
       "destination": "/blog/week-in-review-2026-12-06",
       "permanent": true
@@ -1796,16 +1801,6 @@
     {
       "source": "/communities/tonawanda-ny.html",
       "destination": "/communities/tonawanda-erie-co-ny",
-      "permanent": true
-    },
-    {
-      "source": "/communities/tonganoxie-ks",
-      "destination": "/states/kansas",
-      "permanent": true
-    },
-    {
-      "source": "/communities/tonganoxie-ks.html",
-      "destination": "/states/kansas",
       "permanent": true
     },
     {
