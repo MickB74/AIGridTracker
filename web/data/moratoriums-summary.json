@@ -1,11 +1,11 @@
 {
   "name": "AI GridWatch moratorium tracker \u2014 summary",
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
   "count": 904,
   "states": 49,
-  "enacted": 707,
+  "enacted": 706,
   "proposed": 88,
   "official_sourced": 71,
   "by_state": {
@@ -51,7 +51,7 @@
     },
     "MI": {
       "total": 66,
-      "enacted": 51,
+      "enacted": 50,
       "proposed": 3
     },
     "TX": {
@@ -270,7 +270,6 @@
       "coweta-county-ga",
       "jackson-county-mo",
       "fort-payne-al",
-      "green-charter-township-mi",
       "northville-mi",
       "saginaw-mi",
       "wendell-nc",
@@ -304,6 +303,7 @@
       "peosta-ia",
       "phillips-county-co",
       "versailles-ky",
+      "boyd-county-ky",
       "georgetown-ky",
       "shelby-county-ky",
       "webster-county-mo",
@@ -334,7 +334,6 @@
       "st-charles-county-mo",
       "saline-mi",
       "grand-blanc-township-mi",
-      "green-charter-township-mi",
       "northville-mi",
       "saginaw-mi",
       "sterling-heights-mi",
@@ -345,6 +344,7 @@
       "cle-elum-wa",
       "wendell-nc",
       "sedgwick-county-ks",
+      "eastport-me",
       "fluvanna-county-va",
       "lyon-county-ks",
       "luther-ok",
@@ -402,6 +402,7 @@
       "pawhuska-ok",
       "milford-ut",
       "cherry-county-ne",
+      "buffalo-township-pa",
       "new-orleans-la"
     ],
     "90": [
@@ -438,7 +439,6 @@
       "eagan-mn",
       "saline-mi",
       "grand-blanc-township-mi",
-      "green-charter-township-mi",
       "northville-mi",
       "saginaw-mi",
       "sterling-heights-mi",
@@ -531,6 +531,7 @@
       "nodaway-county-mo",
       "spokane-county-wa",
       "la-conner-wa",
+      "lincoln-county-wa",
       "bourbonnais-il",
       "harpersville-al",
       "westover-al",
