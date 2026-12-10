@@ -6,7 +6,7 @@
   "attribution": "AI GridWatch (https://aigridwatch.com)",
   "source_page": "https://aigridwatch.com/story-tracker",
   "caveat": "Automated Google News aggregation, not human-verified — locality tags are regex-guessed from the headline and can be wrong. Treat as a lead to check, not a fact to cite.",
-  "count": 18461,
+  "count": 18482,
   "stories": [
     {
       "title": "Bell County passed a data center moratorium. Residents worry that work continues.",
@@ -55094,7 +55094,7 @@
       "locality": "Boone County",
       "state": "IN",
       "first_seen": "2026-07-08",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "title": "Lebanon data center plan passes next hurdle",
@@ -55116,7 +55116,7 @@
       "locality": "Boone County",
       "state": "IN",
       "first_seen": "2025-08-15",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "title": "Looking back: Sudoku game known worldwide developed by Connersville's Howard Garns",
@@ -56205,7 +56205,7 @@
       "locality": "Boone County",
       "state": "IN",
       "first_seen": "2026-02-15",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "title": "Feeling Pinched by Princeton Property Taxes? You Might Qualify for Some Relief",
@@ -142357,7 +142357,7 @@
       "locality": "Boone County",
       "state": "IN",
       "first_seen": "2026-10-04",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "title": "Glendale approves 160-acre data center annexation amid neighbor concerns",
@@ -197368,7 +197368,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "title": "Texas Doesn’t Publish What Data Centers Cost or Contribute",
@@ -197687,7 +197687,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "title": "City of Rincon, Google respond to proposed data center",
@@ -199623,7 +199623,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "title": "Maryland senator proposes 3-year statewide moratorium on large data center development",
@@ -200547,7 +200547,7 @@
       "locality": null,
       "state": "TN",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-10"
     },
     {
       "title": "Data Center Moratorium Proposed",
@@ -203077,6 +203077,237 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-12-07",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "City works on data center moratorium ordinance",
+      "outlet": "Alton Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX2o4UGg3bjl4VGtoOWZ5OThwRjh0aUlaWjJlOXBFOVEwb0ctQXVoRWZwNzU0aEoxOVFKd2dCM3ZyYnd3VnRNTnRlNXNVZVdHYWxUdVpDQnJDZ1l6ajc1aXJMMTFsNHhlemFCalZHamhMeXMyYUhTMEFiWloxYW5GNHVnaFJJNkFMaTlhMFpVclhOZ2pB?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "published_iso": "2026-12-03T08:00:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "For decades, this Alabama county has reeled from a sewage crisis. Now, it’s battling a data center.",
+      "outlet": "NBC News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0lwc3hYWi1icEp4b0puQWhQQmFpb2hwQWN6YXJmaVZzcHlOUmtJU2NFUjJ2RGpvUDJkMGZ3cllsQ3NneTFKVUY5MHhtbk5WQ0JmQ2dYNVRlN1lPUVFiWFNWbk9tQkFPOTFNXzZhRnBkajZJdkVRaVk0WVRlTS0zb2dLOGpwMTQwZUl4b0NtQ3dCTHdzUWo1OA?oc=5",
+      "published": "Mon, 07 Dec 2026 10:02:40 GMT",
+      "published_iso": "2026-12-07T10:02:40+00:00",
+      "locality": null,
+      "state": "AL",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Residents raise data center concerns ahead of Opelika City Council meeting",
+      "outlet": "The Auburn Plainsman",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0pTdHR0SUxnMXlxSG1Vdjh0b1ROREc1djFaRHlBT0JfRFFuWjFGU1J3Yno5aHRQcU0ycnJHT0plN1U3NmNUVWhfaG1sLVNmU2RtbEJwMThfQWRfd1FCMUVpc1RzY0pKLTRiRGhnUmZGaGlaVHduR2ZLLW53MkFNdXZrZldBOV94ZC1qaURvTFhQRVNKV1JIS0Q1THZrb2ltQ2pFNktpX2lGX3U2dmI2TVZMa0hGbTVMZmhfaA?oc=5",
+      "published": "Thu, 10 Dec 2026 01:23:41 GMT",
+      "published_iso": "2026-12-10T01:23:41+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Elizabethton to consider data center moratorium",
+      "outlet": "Johnson City Press",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVUxlX2x3MTJsRXhQYjNtQW0tNGNBUWNfVkdFUlJud0Z6QWRZRV93NjA3cWhHQ2NrcTdxNHJSOHJlbjBUOEtxZlp6VkVUT1NRa3B1b0Nibm96eGMzNjNUMm9iRjdrZDl2aDhTWUFiU1NqZVVtRXdFVUk0Sk5yVk9oWDdMdW5NdnJxWVRCZXZtN1AzWTg?oc=5",
+      "published": "Wed, 09 Dec 2026 22:38:27 GMT",
+      "published_iso": "2026-12-09T22:38:27+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "San Mateo County Board of Supervisors extends temporary data center ban",
+      "outlet": "The Mercury News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3ZaVWd2SGJMeDV0c3lvT2hZWF9fOUtwNkU4V0kzYWxJSHhGNXd6SjlzU3lGOHZLYVNkNk1mXzZZamtrZUdnYnZXZVBEMU82cC03UEtLdl85Qm5zeG4zdDc4MWx4MDYybHB3dnhsRGljM2lrem42SzRtTTl1d2NHN2xoYzhxbW9GTGlsaW5pSURwdUQxUHJYbzNNRUVxUXRzRm44aGtTMU4weDJkNXl0WA?oc=5",
+      "published": "Wed, 09 Dec 2026 20:41:05 GMT",
+      "published_iso": "2026-12-09T20:41:05+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Huron City Commission Agrees To 62-day Moratorium For Data Center Permits",
+      "outlet": "Aberdeen Insider",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc1UyTDA5alFxdjNKb2tDYUxlRGlMLURkSlJGMDJidWRBYXVsZVBHM2plaTdLaHhLMFNLTXMyMkhfRWdocEpCR1V0LVROTFlFc2VnZlZFN2RnNVdFSnNjUDA4dUNDaXlxdDRzNTYzRi1zTWlJdVRNejV3NDVqb1lsWlVwenBYMWNmY2cxa25QdGtjYlFSSlRHVjFkQ2c5eE9Eb3NFaQ?oc=5",
+      "published": "Tue, 08 Dec 2026 22:33:49 GMT",
+      "published_iso": "2026-12-08T22:33:49+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "GOP Senator Hawley Presses for Moratorium on AI Data Centers",
+      "outlet": "Bloomberg Government News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNamNzSkk0V2pETDJVa3NoVm1WcUN2S1B6SlEwYUdhOEJCbG5VaDJmMUJZZ3FsZnhTNFptRnd6aFJJYU1xQ1VMamNPNkUySW9HeFpXQk1iSjMwbUt6WmlPYUhCd2RWRWNKc3ZiMzVjc0lLWWdmZGtNUVd2NUNrYjducFlqOWtvamhQbDl0TU9NWHJjZDB5RFI4YzJjbHRDTlNUbUNESEdoS25BcUN5?oc=5",
+      "published": "Wed, 09 Dec 2026 18:30:00 GMT",
+      "published_iso": "2026-12-09T18:30:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Missouri Senator Proposes A One-Year Moratorium On AI Data Center Construction",
+      "outlet": "Engadget",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUJNd1FuM2hEOXlJeGx1Y1dFSEJxckdnWlBDN0RHMjc5bi1YbGI2UndUUFlyZHdCOHdISW5ybWZkV2QycHltekl2bVhJX0hNNXYxUFVneUVDQ3RnODFlRGdKdjNaTUwtdmRCTm5qdnhFMkVQNXJZeDNpMUlUNkUxOFlGLWJmdFgxZGRZU1U4MlJQSnEtQmZzdEJ6WVJ2TkRXbFpZNnFpNGJoMHR6RXh5WGdR?oc=5",
+      "published": "Wed, 09 Dec 2026 23:21:50 GMT",
+      "published_iso": "2026-12-09T23:21:50+00:00",
+      "locality": null,
+      "state": "MO",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Thermal Drones Expose 62 Unpermitted Natural-Gas Generators Running at New Jersey AI Data Center – Prompting Record $1.07 Million Fine",
+      "outlet": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQd1NOV3N6ajcyS00tVWdHNkVpQzVwRVNCQVI1SkFYTl95S0RUX0FpdkV3SjRqQWJEN3dsY0phdU9HeDJVTWxSc0QtS2xmLWpwa0JfUWhjYnJpaklHX1cwUXM2blRjbFAxcFg4R3BNZG9oVjV6RU5wN0hWS2gwWVZJS3ZnTHFMR2dWcU1pQ3NZeXVGSHlad3ByNXk4cWhBdzNZT2cxTkZjT3NvWEdnMkdCcnJKellCOVI5azVwTnhqcEdVTjY1TXV6S1FmbGRZVGNzYUE5LXhNSTVBN2tXdGxNc2gwUkVaTmhNRW9xN0hIc0FrOEM3ZGNvTWYzOHhnVWRoZWdqVHZyRQ?oc=5",
+      "published": "Tue, 08 Dec 2026 02:17:17 GMT",
+      "published_iso": "2026-12-08T02:17:17+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Work temporarily pausing in stages at data center site",
+      "outlet": "WSAZ",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWlDcmVSLW5MTHVGZ1hyODBzWmxFalZvdnNpeldvNmM1RHJLUy13UW1xeWF5ZmZhd01HZWlwN1ZQb2VtV1pZZUgtUy1qMWxTRkpBUUMyU3lnN1dkd1djbE5xUnN4OVBNT1laQzZPTTd5RTdSbVpraUpkVXJ3b29ERzd1bWNNUC0x0gGcAUFVX3lxTFBFZU5MZzVqY1gtd3BiTTZsb044WmhTUm9mS3VCaXV6Y0dldURxT1h4WVo3ZjBkN1JZam5SZUFFempCZ2d1RGJBU3NYYUtQdWFyanJzaHVRNm9oakxOaXNnTW44WURId0JPb2hSbUZwT1RLc3ZuX2FVREdBUkxJb05IOTZ4MDQ2NVE2Q1ZsaVJNMS1xMjVuM0QzMDJVaQ?oc=5",
+      "published": "Wed, 09 Dec 2026 22:45:00 GMT",
+      "published_iso": "2026-12-09T22:45:00+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Nscale to temporarily pause work at West Virginia AI campus over financing delays",
+      "outlet": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+      "published": "Thu, 10 Dec 2026 01:38:45 GMT",
+      "published_iso": "2026-12-10T01:38:45+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Nscale Pauses Construction of West Virginia Data Center for Anthropic",
+      "outlet": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzdSeXFHSXphZmppMmVhb2JkMDRqQlg1Qmxsd0NEVVQ2VUtheGE5TVhheW10YkRSbDRLT2JFTk5QdndnY2dscWdsRTVvemRENzlneFlKVUtQYnlpb19GWTNWREp2UHdicFFlcGNaalhtYTlFY1pFdmRvOVZCNzdZaWFrNERmOUN4bXJfS2REdk8tVDZYV3J3SEVPREgwbno1OFc1UGpxZ2JhU2NDVG9adUhqalhacjBRbUNyV1VPWQ?oc=5",
+      "published": "Thu, 10 Dec 2026 01:04:21 GMT",
+      "published_iso": "2026-12-10T01:04:21+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Nscale to temporarily pause work at West Virginia AI campus over financing delays",
+      "outlet": "KELO-AM",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVmtkbkdiOUM4emt5VS1ILVFNM0tJaUZmbDlscGpKaDdkVEYxNXZxb1FvZW5FNVFGNThXWE4zaFJac0RMcVcwYzlKbHg3ZFZZcG80MnktQlpzazBfNE5zQ2tka1cxZHEzbWNDUnVoV2dVNTlXc1phOEp0d1otUlVoZFE0eVRlNWs0QkxoRzRIQmpmUDdDTFJPd0JnbXZfZE9hUGRJWHpMS0NwblZDYkVr?oc=5",
+      "published": "Thu, 10 Dec 2026 01:50:52 GMT",
+      "published_iso": "2026-12-10T01:50:52+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Nscale says it expects to pause work on data center for Anthropic over financing",
+      "outlet": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBLUFBZaEJHZ2tQTjVqR09aWjJRcFdvU1NtOUlUZkdBM3l1R1NGYk1hTHVSMTdGcmIzal9kNFMwWUI0R0Vq?oc=5",
+      "published": "Thu, 10 Dec 2026 01:54:55 GMT",
+      "published_iso": "2026-12-10T01:54:55+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Nscale Pauses West Virginia Data Center Work on $45 Billion Anthropic Contract",
+      "outlet": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdmVJQlAzMnp5ZFdOTDQ0VElBZFFRY0d1bVVmY0Fnd3NENm1DT0h1NENzbFB3TFpSNWZmMFBCY0ZwaTdIM3RNcF9nbm5mbWdPU0JkV1dFcHNBekxybHJUZll4QXRRUGlKcFJnLWJ1ZDk0dHJySjJWRmE5M3RPWVM5ZU53SDRYaEdXNVVheA?oc=5",
+      "published": "Thu, 10 Dec 2026 02:43:00 GMT",
+      "published_iso": "2026-12-10T02:43:00+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Google Announces $17 Billion Georgia Data Center Investment",
+      "outlet": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU19YeFBwV3B2bVZEVFBMa3hpSGJNN0pJLVVUdDJIOVdfRDEyWTA2X0pzZXBEMVdsSmpUMEd1SnhKckdhWXNtZFZET0lnQnAteXhHMzZfSmFMVFRkOUVFc2FyVnUtYWZWSTJsUEI3dFk4VVQ2dkV4SktmZ2NQQ19DazQ5dmZ0MFpyM1dxUERhWVpOVi1ZMWhmZlNRdWF2Q1R2OFNBVzZxdFRnRnRRM2lIcFMtUzRBV1Q0?oc=5",
+      "published": "Tue, 08 Dec 2026 18:40:43 GMT",
+      "published_iso": "2026-12-08T18:40:43+00:00",
+      "locality": null,
+      "state": "GA",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "See how data centers are building their own power plants to fuel AI energy needs",
+      "outlet": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLW9VaEllN1lmR2VPckE2ak9lSENsU2xIZGUyQzJKQUhEaUpFb3UxRk4xTG5VSjJ1SzJwQkhJRk5vMkFFdEJHTi1fd1RhVlBVaHA1NVBUcVBFQlBNVVY2TVNQdk05VVVhUms2V3AwaXVoemZ0c1JZYXJoNFBfWUFMOTVCNFRJMnFT?oc=5",
+      "published": "Wed, 09 Dec 2026 10:20:37 GMT",
+      "published_iso": "2026-12-09T10:20:37+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "ERock to power West Texas AI data center campus",
+      "outlet": "Power Progress",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRXl5YWlCMktWMUctOUNjNFpjRkN6Tmlkekt3SXdVcU1nX0VCU2dGUndYLXFob0M2REwxTnl3eUZoWXktM1I4Ul8zZVN3X2x3UFBWcDA5VjVMWjV3ZVFjeVBuTzJJSWxXdUFGMF95YlpuRWNSSk1DTVh6UXJSbF9aWHlLLTRqX1kwejBaWDd6VXlnaS03MWJRNDE0MDdwSjA?oc=5",
+      "published": "Thu, 10 Dec 2026 00:02:05 GMT",
+      "published_iso": "2026-12-10T00:02:05+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "News | Developer Giga Energy raises $465 million for data center expansion",
+      "outlet": "CoStar",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRG5KdFZLVUVhOS1UWnRBRU9wZFFsQzQtbDlRbmRVV016RWR2YVE5c3EyUVZBTVRsS3VzRmlCNEdUVEhfbndWRnhJOUtrMXZud25iM2FhVlpXbVBScTlLYmM1UXBMRm5keXBtV2lMRWRUZmRaSUtlQUNtbWprWFUwWDdacXoxcGhmOTdsR1dSa1ZjNVhyMG5hUzYtTVlSRFI1NWVWTmpaQXBQclk?oc=5",
+      "published": "Wed, 09 Dec 2026 20:17:20 GMT",
+      "published_iso": "2026-12-09T20:17:20+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "SpaceX Just Named This Industrial Stock in Plans for a $24 Billion AI Data Center",
+      "outlet": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcHI1Q0ZnWmpNQnY1ZHBHMGpscVBhcVVVdEQ1Z05qZzdjYm1QUzR3YkdaR0JQZjBtYVRYWmF6SmpUMERlT1JMZm05b284OVRvTmxCOWVlZDNUaXRpaWlHNVpSY2tnQU00LXJoTnFISHhNQVV2ZjV3QkRGTXBnazdXbWw3MkNueWVDRVB2V1JOVjlRS2VVMGcyRWFQMnNVajNNX2N3TkgyUGJZTmo0V0djTHNzTk13SllvTWFRREYwVTBSbHBlaVgzX2cwRDl4Q3dBTzhrdFR6V2NzTmdqamx6b3dQMmU2ZXJwS2huWkg3RTVvSERSREtmeVNn?oc=5",
+      "published": "Wed, 09 Dec 2026 15:36:03 GMT",
+      "published_iso": "2026-12-09T15:36:03+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "H-E-B supplier in San Antonio turned data center? What to know",
+      "outlet": "MySA",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTFJNQzgydDlELVJmT0ZSTDE5UXR1RG9YMWw5cWcxM2Y0d1E0bjJ0OXlIWWlfbmNVWFRfaHpMSUstQnliZWxCaHhxX1VmbUkxbnRPR1BiSWltaGNBRnh0SVhrMkpSX0MtRWJJVnVDUWxjRDZFbDBUREl5d2JCVGdGVUxFMFRvcDlpTmY1UHdJWmV2bjhYUUE?oc=5",
+      "published": "Thu, 03 Dec 2026 12:39:22 GMT",
+      "published_iso": "2026-12-03T12:39:22+00:00",
+      "locality": "San Antonio",
+      "state": "TX",
+      "first_seen": "2026-12-03",
       "last_seen": "2026-12-10"
     }
   ]
