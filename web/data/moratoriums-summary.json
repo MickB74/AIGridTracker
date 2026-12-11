@@ -1,11 +1,11 @@
 {
   "name": "AI GridWatch moratorium tracker \u2014 summary",
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
   "count": 904,
   "states": 49,
-  "enacted": 706,
+  "enacted": 704,
   "proposed": 88,
   "official_sourced": 71,
   "by_state": {
@@ -96,7 +96,7 @@
     },
     "OH": {
       "total": 66,
-      "enacted": 57,
+      "enacted": 56,
       "proposed": 1
     },
     "TN": {
@@ -106,7 +106,7 @@
     },
     "CA": {
       "total": 33,
-      "enacted": 25,
+      "enacted": 24,
       "proposed": 1
     },
     "WA": {
@@ -264,7 +264,6 @@
       "cumberland-county-nc",
       "snohomish-county-wa",
       "colleton-county-sc",
-      "pittsburg-ca",
       "oklahoma-city-ok",
       "starke-county-in",
       "coweta-county-ga",
@@ -276,7 +275,6 @@
       "sedgwick-county-ks",
       "fluvanna-county-va",
       "luther-ok",
-      "howland-township-oh",
       "butler-county-oh",
       "waterville-township-oh",
       "ashville-oh",
@@ -325,7 +323,6 @@
       "colleton-county-sc",
       "warrick-county-in",
       "russellville-ar",
-      "pittsburg-ca",
       "oklahoma-city-ok",
       "starke-county-in",
       "coweta-county-ga",
@@ -348,7 +345,6 @@
       "fluvanna-county-va",
       "lyon-county-ks",
       "luther-ok",
-      "howland-township-oh",
       "butler-county-oh",
       "maumee-oh",
       "springfield-oh",
@@ -428,7 +424,6 @@
       "cobb-county-ga",
       "russellville-ar",
       "louisville-ky",
-      "pittsburg-ca",
       "oklahoma-city-ok",
       "starke-county-in",
       "coweta-county-ga",
@@ -466,7 +461,6 @@
       "fluvanna-county-va",
       "lyon-county-ks",
       "luther-ok",
-      "howland-township-oh",
       "butler-county-oh",
       "cincinnati-oh",
       "lake-township-wood-co-oh",

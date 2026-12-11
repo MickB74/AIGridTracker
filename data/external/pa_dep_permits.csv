@@ -41,8 +41,8 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000002,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),Minor Amendment,,PAC400193 A-5,10/2/25,Issued
 10000002,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Minor Amendment,,PAD400049 A-2,9/23/25,Issued
 10000002,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),,,PAC400333,,Issued
-10000002,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),,,PAC400336 ,,Issued
-10000002,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),Minor Amendment,,PAC400336 ,10/17/25,Issued
+10000002,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),,,PAC400336,,Issued
+10000002,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),Minor Amendment,,PAC400336,10/17/25,Issued
 10000002,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),,,PAC400193 A-4,,Issued
 10000002,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),,,PAC400333 A-1,2/18/25,Issued
 10000002,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),Major Amendment,,PAC400333 A-2,3/31/26,Issued
@@ -56,7 +56,7 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000003,Air Quality,Air Quality Permitting,,,,,Not Yet Submitted
 10000003,Storage Tanks,Site Specific Installation Permit,New,,,,Not Yet Submitted
 10000003,Storage Tanks,Storage Tank Registration/Permitting,,,,,Not Yet Submitted
-10000004,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit ,Transfer,1555830,PAD540025,1/20/26,Issued
+10000004,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Transfer,1555830,PAD540025,1/20/26,Issued
 10000004,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Minor Amendment,,PAD540025 A-1,3/19/26,Pending
 10000004,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Major Amendment,,PAD540025 A-2,5/5/26,Pending
 10000004,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Renewal,1586913,PAD540025,10/8/26,Pending
@@ -138,7 +138,7 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000012,Air Quality,Minor Facility Plan Approval New Source Performance Std,New,1575120,36-05169B,6/22/26,Pending
 10000012,Storage Tanks,Storage Tank Registration/Permitting,,,,,Not Yet Submitted
 10000014,Air Quality,Minor Facility Plan Approval MACT Air Toxics Minor,New,1566012,04-00953A,4/13/26,Pending
-10000014,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),,,PAC04198  ,10/31/25,Issued
+10000014,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),,,PAC04198,10/31/25,Issued
 10000014,MING Explosives Safety,Blasting Activity Permit,New,1580774,4264103,8/19/26,Withdrawn
 10000014,WPC Act 537 Municipal Sewage Planning,New Land Development Plan App Component 3-Commercial,New,1590597,04950-26-018,11/11/26,Issued
 10000014,Storage Tanks,Site Specific Installation Permit,New,,,,Not Yet Submitted
@@ -178,10 +178,10 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000022,Air Quality,Major Facility Plan Approval New Source Review Non-Attainment,New,1567307,63-01104A,4/10/26,Pending
 10000022,WPC Erosion & Sediment Control,Construction Stormwater NPDES Permitting (Chapter 102),,,,,Not Yet Submitted
 10000022,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Permitting (Chapter 105),,,,,Not Yet Submitted
-10000058,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),New,,PAC461072,7/10/26,Issued
+10000058,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),New,,PAC461072,2/18/26,Issued
 10000058,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,New,1559464,E4601226-004,2/18/26,Pending
 10000066,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,New,1580803,E4002226-013,8/18/26,Pending
-10000066,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Major Amendment,1582862,PAD400049 A-3 ,8/31/26,Pending
+10000066,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Major Amendment,1582862,PAD400049 A-3,8/31/26,Pending
 10000066,WPC Act 537 Municipal Sewage Planning,Act 537 Sewage Planning,,,,,Not Yet Submitted
 10000066,Air Quality,Minor Facility Plan Approval New Source Performance Std,,,,,Not Yet Submitted
 10000066,Storage Tanks,Site Specific Installation Permit,,,,,Not Yet Submitted
@@ -273,7 +273,6 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000035,Air Quality,Air Quality Permitting,,,,,Not Yet Submitted
 10000035,Storage Tanks,Storage Tank Registration/Permitting,,,,,Not Yet Submitted
 10000036,WPC Erosion & Sediment Control,Construction Stormwater NPDES Permitting (Chapter 102),,,,,Not Yet Submitted
-10000036,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Permitting (Chapter 105),,,,,Not Yet Submitted
 10000036,Clean Water,Clean Water Permitting,,,,,Not Yet Submitted
 10000036,Air Quality,Air Quality Permitting,,,,,Not Yet Submitted
 10000036,Storage Tanks,Storage Tank Registration/Permitting,,,,,Not Yet Submitted
@@ -347,7 +346,7 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000051,Air Quality,Air Quality Permitting,,,,,Not Yet Submitted
 10000051,Storage Tanks,Storage Tank Registration/Permitting,,,,,Not Yet Submitted
 10000052,,To Be Determined,,,,,Not Yet Submitted
-10000054,WPC Erosion & Sediment Control,Construction Stormwater NPDES Permitting (Chapter 102),,,,,Not Yet Submitted
+10000054,WPC Erosion & Sediment Control,Construction Stormwater NPDES Permitting (Chapter 102),New,,PAD220027,12/2/26,Pending
 10000054,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Permitting (Chapter 105),,,,,Not Yet Submitted
 10000054,Air Quality,Plan Approval,,,,,Not Yet Submitted
 10000054,Air Quality,Operating Permit,,,,,Not Yet Submitted
@@ -419,3 +418,13 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000078,Air Quality,Minor Facility Plan Approval New Source Performance Std,,,,,Not Yet Submitted
 10000078,WPC Erosion & Sediment Control,Construction Stormwater NPDES Permitting (Chapter 102),,,,,Not Yet Submitted
 10000078,Storage Tanks,Site Specific Installation Permit,,,,,Not Yet Submitted
+10000081,WPC Erosion & Sediment Control,Construction Stormwater NPDES Permitting (Chapter 102),,,,,Not Yet Submitted
+10000081,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Permitting (Chapter 105),,,,,Not Yet Submitted
+10000081,WPC NPDES,Clean Water Permitting,,,,,Not Yet Submitted
+10000081,Air Quality,Plan Approval,,,,,Not Yet Submitted
+10000081,Storage Tanks,Storage Tank Registration/Permitting,,,,,Not Yet Submitted
+10000082,WPC Erosion & Sediment Control,Construction Stormwater NPDES Permitting (Chapter 102),,,,,Not Yet Submitted
+10000082,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Permitting (Chapter 105),,,,,Not Yet Submitted
+10000082,WPC NPDES,Clean Water Permitting,,,,,Not Yet Submitted
+10000082,Air Quality,Plan Approval,,,,,Not Yet Submitted
+10000082,Storage Tanks,Storage Tank Registration/Permitting,,,,,Not Yet Submitted

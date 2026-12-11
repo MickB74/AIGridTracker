@@ -1,11 +1,11 @@
-# PA DEP data-center tracker sync — 2026-12-10
+# PA DEP data-center tracker sync — 2026-12-11
 
 Source: https://gis.dep.pa.gov/DataCenterPermitTracker/
 
-- DEP projects on file: **79**
-- DEP permit records: **420**
-- Added to projects.json: **0**
-- Refreshed: **0**
+- DEP projects on file: **81**
+- DEP permit records: **429**
+- Added to projects.json: **2**
+- Refreshed: **4**
 - Skipped (already tracked by hand): **16**
 
 ## Skipped — hand-written row already covers this
@@ -28,4 +28,16 @@ Left alone on purpose. If the DEP row carries detail ours lacks (a permit trail,
 - DEP 10000066 *Salem Township Data Center Development (Amazon Web Services) - Phase 2* (Salem Township (Luzerne County)) → `aws-salem-township-pa`
 - DEP 10000067 *Falls Township Data Center Development (Amazon Web Services) - Phase 2* (Falls Township (Bucks County)) → `aws-falls-township-pa`
 - DEP 10000068 *Aligned Data Center - Phase 2* (Shippingport Borough (Beaver County)) → `aligned-shippingport-pa`
+
+## Added
+
+- `pnk-valley-view-industrial-park-data-center-archbald-borough-pa` — PNK Valley View Industrial Park Data Center, Archbald Borough (Lackawanna County)
+- `2184-industrial-drive-lvip-i-city-of-bethlehem-pa` — 2184 Industrial Drive - LVIP I (Paxos), City of Bethlehem (Lehigh County)
+
+## Refreshed
+
+- `highridge-data-center-butler-township-pa` — Environmental permits under review at PA DEP (1 pending, 2 issued).
+- `emaus-ave-warehouse-city-of-allentown-pa` — On PA DEP's tracker as proposed — no permit applications received yet.
+- `fezzik-energy-unnamed-data-center-midland-borough-pa` — Environmental permits under review at PA DEP (1 pending).
+- `zediker-station-data-center-south-strabane-township-pa` — Environmental permits under review at PA DEP (1 pending, 1 issued).
 
