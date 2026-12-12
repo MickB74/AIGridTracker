@@ -9919,6 +9919,250 @@ def _project_siblings(p, limit=5):
     return [(r, _dist(r)) for r in same[:limit]]
 
 
+# ── Site View: the god's-eye view on each project dossier ────────────────────
+# Satellite imagery now vs. a dated Esri Wayback release, the exact site points
+# with 0.5 / 1 / 2 mile rings, public schools inside the rings (from the
+# committed data/site_context.json — the build makes no network call), and
+# viewer links (NASA Worldview TEMPO NO2, Esri Wayback) a resident can open
+# themselves. Tile servers are the only external requests. A project with
+# only a locality lat/lon gets an "approximate location" map and no rings or
+# schools: proximity drawn from a town centroid would be a made-up claim.
+
+# One Esri World Imagery Wayback release per year (the last of each year),
+# read from the Wayback MapServer selection list on 2026-12-12. A release
+# date is when Esri published the mosaic, not when every tile was captured:
+# a tile request redirects to the latest release in which that tile changed.
+WAYBACK_RELEASES = [
+    ("Nov 2026", "3692"), ("Dec 2025", "13192"), ("Dec 2024", "16453"),
+    ("Dec 2023", "56102"), ("Dec 2022", "45134"), ("Dec 2021", "26120"),
+    ("Dec 2020", "29260"), ("Dec 2019", "4756"), ("Dec 2018", "23448"),
+    ("Nov 2017", "25521"), ("Dec 2016", "18966"), ("Dec 2015", "28163"),
+    ("Dec 2014", "5844"),
+]
+SITE_RING_MILES = (0.5, 1, 2)
+
+_SITE_CONTEXT = None
+
+
+def _site_context(pid):
+    """data/site_context.json entry for a project (schools near its sites)."""
+    global _SITE_CONTEXT
+    if _SITE_CONTEXT is None:
+        try:
+            _SITE_CONTEXT = json.loads(
+                (ROOT / "data" / "site_context.json").read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            _SITE_CONTEXT = {}
+    return (_SITE_CONTEXT.get("projects") or {}).get(pid), _SITE_CONTEXT
+
+
+def _site_view_before(events):
+    """Default comparison release: the year before the earliest dated event."""
+    years = [int(str(e.get("date"))[:4]) for e in events or []
+             if str(e.get("date", ""))[:4].isdigit()]
+    target = (min(years) - 1) if years else 2018
+    for label, m in WAYBACK_RELEASES:
+        if int(label[-4:]) <= target:
+            return m
+    return WAYBACK_RELEASES[-1][1]
+
+
+_SITE_VIEW_JS = r"""
+(function(){
+  var box=document.getElementById('sv-map'), raw=document.getElementById('sv-data');
+  if(!box||!raw) return;
+  var D=JSON.parse(raw.textContent), started=false;
+  function start(){
+    if(started||!window.L) return; started=true;
+    var map=L.map(box,{scrollWheelZoom:false}).setView(D.center, D.precise?14:12);
+    var esri='https://server.arcgisonline.com/ArcGIS/rest/services/';
+    L.tileLayer(esri+'World_Imagery/MapServer/tile/{z}/{y}/{x}',
+      {maxZoom:19, attribution:'Imagery &copy; Esri, Maxar, Earthstar Geographics'}).addTo(map);
+    map.createPane('labels'); map.getPane('labels').style.zIndex=450;
+    map.getPane('labels').style.pointerEvents='none';
+    L.tileLayer(esri+'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
+      {maxZoom:19, pane:'labels'}).addTo(map);
+    var wb='https://wayback.maptiles.arcgis.com/arcgis/rest/services/world_imagery/wmts/1.0.0/default028mm/mapserver/tile/';
+    var sel=document.getElementById('sv-then'), fade=document.getElementById('sv-fade'), then=null;
+    function op(){ return 1 - (+fade.value)/100; }
+    function setThen(){
+      if(then) map.removeLayer(then);
+      then=L.tileLayer(wb+sel.value+'/{z}/{y}/{x}',
+        {maxZoom:19, opacity:op(), attribution:'Esri World Imagery Wayback'}).addTo(map);
+    }
+    sel.addEventListener('change', setThen);
+    fade.addEventListener('input', function(){ if(then) then.setOpacity(op()); });
+    setThen();
+    var col={data_center:'#38bdf8', power:'#f97316', other:'#a78bfa'};
+    D.sites.forEach(function(s){
+      var ll=[s.lat,s.lon], c=col[s.kind]||col.other;
+      if(D.precise){
+        D.rings.forEach(function(mi){
+          L.circle(ll,{radius:mi*1609.34, color:c, weight:1.5, fill:false,
+            dashArray:'6 6', interactive:false}).addTo(map);
+        });
+      }
+      L.circleMarker(ll,{radius:9, color:'#0f172a', weight:2, fillColor:c, fillOpacity:1})
+        .bindPopup('<strong>'+s.label+'</strong>'+(s.address?'<br>'+s.address:'')).addTo(map);
+    });
+    D.schools.forEach(function(s){
+      L.circleMarker([s.lat,s.lon],{radius:6, color:'#0f172a', weight:1.5,
+        fillColor:'#facc15', fillOpacity:1})
+        .bindTooltip(s.name+' &mdash; '+s.miles+' mi').addTo(map);
+    });
+    if(D.precise && D.sites.length>1){
+      map.fitBounds(L.latLngBounds(D.sites.map(function(s){return [s.lat,s.lon];})).pad(0.9));
+    }
+  }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es,o){
+      if(es.some(function(e){return e.isIntersecting;})){ o.disconnect(); start(); }
+    },{rootMargin:'200px'}).observe(box);
+  } else { start(); }
+  window.addEventListener('load', function(){ if(!('IntersectionObserver' in window)) start(); });
+})();
+"""
+
+
+def _site_view_html(p, events):
+    """The dossier's Site View section, or '' when there is nothing to place."""
+    pid = str(p.get("id"))
+    sites = [s for s in (p.get("sites") or [])
+             if isinstance(s, dict) and isinstance(s.get("lat"), (int, float))
+             and isinstance(s.get("lon"), (int, float))]
+    precise = bool(sites)
+    if not precise:
+        lat, lon = p.get("lat"), p.get("lon")
+        if not (has_value(lat) and has_value(lon)):
+            return ""
+        sites = [{"label": f"{p.get('locality', '')} (approximate)",
+                  "kind": "other", "lat": float(lat), "lon": float(lon)}]
+    ctx, ctx_all = _site_context(pid) if precise else (None, {})
+    schools = (ctx or {}).get("schools", [])
+    radius = ctx_all.get("radius_mi", 2)
+    center = [round(sum(s["lat"] for s in sites) / len(sites), 5),
+              round(sum(s["lon"] for s in sites) / len(sites), 5)]
+    before = _site_view_before(events)
+    data = {
+        "center": center, "precise": precise, "rings": list(SITE_RING_MILES),
+        "sites": [{"label": s.get("label", ""), "kind": s.get("kind", "other"),
+                   "address": s.get("address", ""), "lat": s["lat"], "lon": s["lon"]}
+                  for s in sites],
+        "schools": [{"name": r["name"], "lat": r["lat"], "lon": r["lon"],
+                     "miles": r["miles"]} for r in schools],
+    }
+    blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    opts = "".join(
+        f'<option value="{m}"{" selected" if m == before else ""}>{esc(lbl)}</option>'
+        for lbl, m in WAYBACK_RELEASES)
+
+    warn = "" if precise else (
+        '<div class="note warn"><p><strong>Approximate location.</strong> '
+        'We have not yet recorded this project\'s exact site, so the map is '
+        'centred on the town or county, not the parcel. Distances, rings and '
+        'nearby schools appear once a sourced site point is added.</p></div>')
+
+    legend = ""
+    if precise:
+        kinds = {s.get("kind") for s in sites}
+        bits = []
+        if "data_center" in kinds:
+            bits.append('<span style="color:#38bdf8">&#9679;</span> data center')
+        if "power" in kinds:
+            bits.append('<span style="color:#f97316">&#9679;</span> power plant')
+        if schools:
+            bits.append('<span style="color:#facc15">&#9679;</span> public school')
+        bits.append("dashed rings at ½, 1 and 2 miles")
+        legend = f'<p class="muted">{" · ".join(bits)}</p>'
+
+    pts = ""
+    if precise:
+        items = []
+        for s in sites:
+            src = (f' · <a href="{esc(s["source"])}" rel="nofollow">source</a>'
+                   if has_value(s.get("source")) else "")
+            how = f' <span class="muted">({esc(s["coords"])})</span>' if has_value(s.get("coords")) else ""
+            items.append(f'<li><strong>{esc(s.get("label", ""))}</strong>'
+                         f'{" — " + esc(s["address"]) if has_value(s.get("address")) else ""}'
+                         f'{src}{how}</li>')
+        pts = f'<h3>Site points</h3><ul>{"".join(items)}</ul>'
+
+    school_html = ""
+    if precise and ctx is not None:
+        src = ctx_all.get("schools_source") or {}
+        if schools:
+            rows = "".join(
+                f'<tr><td>{esc(r["name"])}</td><td>{esc(r["street"])}, '
+                f'{esc(r["city"])}, {esc(r["state"])}</td>'
+                f'<td style="text-align:right">{r["miles"]:.2f}</td>'
+                f'<td>{esc(r.get("nearest_site", ""))}</td></tr>'
+                for r in schools)
+            school_html = (
+                f'<h3>Public schools within {radius:g} miles ({len(schools)})</h3>'
+                f'<div class="table-scroll"><table><thead><tr><th>School</th>'
+                f'<th>Address</th><th>Miles</th><th>Nearest site point</th></tr>'
+                f'</thead><tbody>{rows}</tbody></table></div>')
+        else:
+            school_html = (f'<h3>Public schools within {radius:g} miles</h3>'
+                           f'<p>None found.</p>')
+        school_html += (
+            f'<p class="muted">Straight-line distance from the nearest site '
+            f'point. Source: <a href="{esc(src.get("url", ""))}" rel="nofollow">'
+            f'{esc(src.get("label", "NCES"))}</a>, read {esc(ctx.get("as_of", ""))}. '
+            f'Public schools only — private schools, day cares and hospitals '
+            f'are not included.</p>')
+
+    lat0, lon0 = center
+    d = 0.35
+    worldview = ("https://worldview.earthdata.nasa.gov/?v="
+                 f"{lon0 - d:.3f},{lat0 - d:.3f},{lon0 + d:.3f},{lat0 + d:.3f}"
+                 "&l=Reference_Labels_15m,Coastlines_15m,"
+                 "TEMPO_L3_NO2_Vertical_Column_Troposphere,"
+                 "VIIRS_NOAA20_CorrectedReflectance_TrueColor")
+    wayback = f"https://livingatlas.arcgis.com/wayback/#mapCenter={lon0:.5f}%2C{lat0:.5f}%2C16"
+    osm = f"https://www.openstreetmap.org/#map=16/{lat0:.5f}/{lon0:.5f}"
+    has_power = any(s.get("kind") == "power" for s in sites)
+    tempo_note = (
+        " This project burns gas on site, so its plume may be visible: a "
+        "peer-reviewed MIT study measured one exactly this way "
+        "(<a href=\"../blog/colossus-2-southaven-nox-satellite-study-2026.html\">"
+        "how it worked</a>)." if has_power else "")
+
+    return f"""
+<section id="site-view">
+  <h2>Site view</h2>
+  {warn}
+  <div class="sv-controls" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 8px">
+    <label>Compare with imagery from <select id="sv-then">{opts}</select></label>
+    <label>Then <input type="range" id="sv-fade" min="0" max="100" value="100" aria-label="Fade between then and now"> Now</label>
+  </div>
+  <div id="sv-map" style="height:460px;border-radius:8px;background:#0f172a" role="img" aria-label="Satellite map of the site"></div>
+  <noscript><p class="muted">The map needs JavaScript; the site points and school list below do not.</p></noscript>
+  {legend}
+  <p class="muted"><strong>How to read this:</strong> drag the slider toward
+  <em>Then</em> to see the same ground in an older Esri imagery release — cleared
+  land, new roofs and turbine pads show up as the difference. Release dates are
+  when Esri published the mosaic; the photo itself may be older.</p>
+  {pts}
+  {school_html}
+  <h3>Watch it yourself</h3>
+  <ul>
+    <li><a href="{esc(worldview)}" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
+    <span class="muted">(a viewer, not a measurement: hourly satellite readings
+    you can step through by date; clouds and wind matter).{tempo_note}</span></li>
+    <li><a href="{esc(wayback)}" rel="nofollow">Esri World Imagery Wayback</a>
+    <span class="muted">— every archived imagery release, side by side.</span></li>
+    <li><a href="{esc(osm)}" rel="nofollow">OpenStreetMap</a>
+    <span class="muted">— street map, building footprints, addresses.</span></li>
+  </ul>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="application/json" id="sv-data">{blob}</script>
+  <script>{_SITE_VIEW_JS}</script>
+</section>
+"""
+
+
 def build_project_page(p, news_group=None):
     """One crawlable page per tracked project — web/projects/<id>.html.
 
@@ -9983,6 +10227,7 @@ def build_project_page(p, news_group=None):
         f'for this project &rarr;</a></p>')
 
     events = PROJECT_EVENTS.get(pid, [])
+    site_html = _site_view_html(p, events)
     log_html = ""
     if events:
         n = len(events)
@@ -10033,6 +10278,7 @@ def build_project_page(p, news_group=None):
   <dl class="facts" style="display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 12px">{facts_html}</dl>
   <p>{_project_source_cell(p)}</p>
 </section>
+{site_html}
 <section>
   <h2>What to do next</h2>
   {next_html}

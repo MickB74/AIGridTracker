@@ -71,6 +71,93 @@
   <dl class="facts" style="display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 12px"><dt>Operator</dt><dd>Pine Line Inc</dd><dt>Filing LLC</dt><dd>Pine Line Inc</dd><dt>Location</dt><dd>Archbald Borough (Lackawanna County), <a href="../states/pennsylvania">Pennsylvania</a></dd><dt>Stage today</dt><dd><span class="badge badge-rumored">Rumored</span></dd></dl>
   <p><a href="https://gis.dep.pa.gov/DataCenterPermitTracker/" rel="nofollow noopener" target="_blank">Source</a><br><span class="verified-on">read 2026-12-11</span></p>
 </section>
+
+<section id="site-view">
+  <h2>Site view</h2>
+  <div class="note warn"><p><strong>Approximate location.</strong> We have not yet recorded this project's exact site, so the map is centred on the town or county, not the parcel. Distances, rings and nearby schools appear once a sourced site point is added.</p></div>
+  <div class="sv-controls" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 8px">
+    <label>Compare with imagery from <select id="sv-then"><option value="3692">Nov 2026</option><option value="13192">Dec 2025</option><option value="16453">Dec 2024</option><option value="56102">Dec 2023</option><option value="45134">Dec 2022</option><option value="26120">Dec 2021</option><option value="29260">Dec 2020</option><option value="4756">Dec 2019</option><option value="23448" selected>Dec 2018</option><option value="25521">Nov 2017</option><option value="18966">Dec 2016</option><option value="28163">Dec 2015</option><option value="5844">Dec 2014</option></select></label>
+    <label>Then <input type="range" id="sv-fade" min="0" max="100" value="100" aria-label="Fade between then and now"> Now</label>
+  </div>
+  <div id="sv-map" style="height:460px;border-radius:8px;background:#0f172a" role="img" aria-label="Satellite map of the site"></div>
+  <noscript><p class="muted">The map needs JavaScript; the site points and school list below do not.</p></noscript>
+  
+  <p class="muted"><strong>How to read this:</strong> drag the slider toward
+  <em>Then</em> to see the same ground in an older Esri imagery release — cleared
+  land, new roofs and turbine pads show up as the difference. Release dates are
+  when Esri published the mosaic; the photo itself may be older.</p>
+  
+  
+  <h3>Watch it yourself</h3>
+  <ul>
+    <li><a href="https://worldview.earthdata.nasa.gov/?v=-75.937,41.150,-75.237,41.850&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
+    <span class="muted">(a viewer, not a measurement: hourly satellite readings
+    you can step through by date; clouds and wind matter).</span></li>
+    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-75.58725%2C41.50039%2C16" rel="nofollow">Esri World Imagery Wayback</a>
+    <span class="muted">— every archived imagery release, side by side.</span></li>
+    <li><a href="https://www.openstreetmap.org/#map=16/41.50039/-75.58725" rel="nofollow">OpenStreetMap</a>
+    <span class="muted">— street map, building footprints, addresses.</span></li>
+  </ul>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="application/json" id="sv-data">{"center": [41.50039, -75.58725], "precise": false, "rings": [0.5, 1, 2], "sites": [{"label": "Archbald Borough (Lackawanna County) (approximate)", "kind": "other", "address": "", "lat": 41.500385, "lon": -75.587248}], "schools": []}</script>
+  <script>
+(function(){
+  var box=document.getElementById('sv-map'), raw=document.getElementById('sv-data');
+  if(!box||!raw) return;
+  var D=JSON.parse(raw.textContent), started=false;
+  function start(){
+    if(started||!window.L) return; started=true;
+    var map=L.map(box,{scrollWheelZoom:false}).setView(D.center, D.precise?14:12);
+    var esri='https://server.arcgisonline.com/ArcGIS/rest/services/';
+    L.tileLayer(esri+'World_Imagery/MapServer/tile/{z}/{y}/{x}',
+      {maxZoom:19, attribution:'Imagery &copy; Esri, Maxar, Earthstar Geographics'}).addTo(map);
+    map.createPane('labels'); map.getPane('labels').style.zIndex=450;
+    map.getPane('labels').style.pointerEvents='none';
+    L.tileLayer(esri+'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
+      {maxZoom:19, pane:'labels'}).addTo(map);
+    var wb='https://wayback.maptiles.arcgis.com/arcgis/rest/services/world_imagery/wmts/1.0.0/default028mm/mapserver/tile/';
+    var sel=document.getElementById('sv-then'), fade=document.getElementById('sv-fade'), then=null;
+    function op(){ return 1 - (+fade.value)/100; }
+    function setThen(){
+      if(then) map.removeLayer(then);
+      then=L.tileLayer(wb+sel.value+'/{z}/{y}/{x}',
+        {maxZoom:19, opacity:op(), attribution:'Esri World Imagery Wayback'}).addTo(map);
+    }
+    sel.addEventListener('change', setThen);
+    fade.addEventListener('input', function(){ if(then) then.setOpacity(op()); });
+    setThen();
+    var col={data_center:'#38bdf8', power:'#f97316', other:'#a78bfa'};
+    D.sites.forEach(function(s){
+      var ll=[s.lat,s.lon], c=col[s.kind]||col.other;
+      if(D.precise){
+        D.rings.forEach(function(mi){
+          L.circle(ll,{radius:mi*1609.34, color:c, weight:1.5, fill:false,
+            dashArray:'6 6', interactive:false}).addTo(map);
+        });
+      }
+      L.circleMarker(ll,{radius:9, color:'#0f172a', weight:2, fillColor:c, fillOpacity:1})
+        .bindPopup('<strong>'+s.label+'</strong>'+(s.address?'<br>'+s.address:'')).addTo(map);
+    });
+    D.schools.forEach(function(s){
+      L.circleMarker([s.lat,s.lon],{radius:6, color:'#0f172a', weight:1.5,
+        fillColor:'#facc15', fillOpacity:1})
+        .bindTooltip(s.name+' &mdash; '+s.miles+' mi').addTo(map);
+    });
+    if(D.precise && D.sites.length>1){
+      map.fitBounds(L.latLngBounds(D.sites.map(function(s){return [s.lat,s.lon];})).pad(0.9));
+    }
+  }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es,o){
+      if(es.some(function(e){return e.isIntersecting;})){ o.disconnect(); start(); }
+    },{rootMargin:'200px'}).observe(box);
+  } else { start(); }
+  window.addEventListener('load', function(){ if(!('IntersectionObserver' in window)) start(); });
+})();
+</script>
+</section>
+
 <section>
   <h2>What to do next</h2>
   <div class="note info"><p><strong>Next step:</strong> Rumored only. Confirm with the planning office and file a records request to pin down what is real.</p></div><p><a class="btn" href="../start-here">Build an action pack for this project &rarr;</a></p>

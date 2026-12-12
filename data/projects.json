@@ -22,7 +22,8 @@
     "source": "primary URL backing the current status",
     "as_of": "ISO date the source was read, or null",
     "events": "list of {date, kind, summary, source} \u2014 the dated, sourced intelligence log",
-    "origin": "\"pa-dep\" when the row was synced from a state register rather than researched by hand; absent otherwise"
+    "origin": "\"pa-dep\" when the row was synced from a state register rather than researched by hand; absent otherwise",
+    "sites": "optional list of exact site points, each {label, kind (data_center | power | other), address, lat, lon, source (document naming the address/site), coords (how the lat/lon was derived), as_of}. Drives the dossier's Site View; without it the map shows the approximate locality point only."
   },
   "generated": "2026-12-11",
   "projects": [
@@ -5627,6 +5628,28 @@
           "kind": "coverage",
           "summary": "PBS NewsHour (William Brangham) aired 'This is torture', reporting Southaven residents' noise and health complaints near the power plant and buyout offers from an xAI subsidiary (one resident offered $150,000 for a home she values at $276,000). xAI denies the lawsuits' claims and says its mobile turbines have state-of-the-art emission controls; the mayor declined an interview.",
           "source": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Colossus 2 data center (\"Macrohard\" building)",
+          "kind": "data_center",
+          "address": "5420 Tulane Rd, Memphis, TN 38109",
+          "lat": 34.99798,
+          "lon": -90.03487,
+          "source": "https://www.openstreetmap.org/way/1386926534",
+          "coords": "Centroid of the building footprint mapped in OpenStreetMap (way 1386926534)",
+          "as_of": "2026-12-12"
+        },
+        {
+          "label": "Southaven gas turbine plant (MZX Tech)",
+          "kind": "power",
+          "address": "2875 Stanton Rd S, Southaven, MS 38671",
+          "lat": 34.98435,
+          "lon": -90.04329,
+          "source": "https://cdn.mississippitoday.org/wp-content/uploads/2025/11/20104011/2025.07.29-MDEQ-Determination-Letter-on-Portable-Gas-Combustion-Turbines-signed.pdf",
+          "coords": "Address from MDEQ's July 29, 2025 turbine letter, geocoded with OpenStreetMap Nominatim (accurate to roughly a block)",
+          "as_of": "2026-12-12"
         }
       ]
     },

@@ -71,6 +71,93 @@
   <dl class="facts" style="display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 12px"><dt>Operator</dt><dd>SpaceXAI</dd><dt>Owner</dt><dd>SpaceXAI</dd><dt>Tenant</dt><dd>Anthropic, Cursor, SpaceXAI</dd><dt>Size</dt><dd>1,246 MW</dd><dt>Location</dt><dd>Memphis, <a href="../states/tennessee">Tennessee</a></dd><dt>Stage today</dt><dd><span class="badge badge-operating">Operating</span></dd></dl>
   <p><a href="https://www.courtlistener.com/docket/73188848/national-association-for-the-advancement-of-colored-people-v-xai-corp/" rel="nofollow noopener" target="_blank">Source</a><br><span class="verified-on">read 2026-12-12</span></p>
 </section>
+
+<section id="site-view">
+  <h2>Site view</h2>
+  
+  <div class="sv-controls" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 8px">
+    <label>Compare with imagery from <select id="sv-then"><option value="3692">Nov 2026</option><option value="13192">Dec 2025</option><option value="16453" selected>Dec 2024</option><option value="56102">Dec 2023</option><option value="45134">Dec 2022</option><option value="26120">Dec 2021</option><option value="29260">Dec 2020</option><option value="4756">Dec 2019</option><option value="23448">Dec 2018</option><option value="25521">Nov 2017</option><option value="18966">Dec 2016</option><option value="28163">Dec 2015</option><option value="5844">Dec 2014</option></select></label>
+    <label>Then <input type="range" id="sv-fade" min="0" max="100" value="100" aria-label="Fade between then and now"> Now</label>
+  </div>
+  <div id="sv-map" style="height:460px;border-radius:8px;background:#0f172a" role="img" aria-label="Satellite map of the site"></div>
+  <noscript><p class="muted">The map needs JavaScript; the site points and school list below do not.</p></noscript>
+  <p class="muted"><span style="color:#38bdf8">&#9679;</span> data center · <span style="color:#f97316">&#9679;</span> power plant · <span style="color:#facc15">&#9679;</span> public school · dashed rings at ½, 1 and 2 miles</p>
+  <p class="muted"><strong>How to read this:</strong> drag the slider toward
+  <em>Then</em> to see the same ground in an older Esri imagery release — cleared
+  land, new roofs and turbine pads show up as the difference. Release dates are
+  when Esri published the mosaic; the photo itself may be older.</p>
+  <h3>Site points</h3><ul><li><strong>Colossus 2 data center (&quot;Macrohard&quot; building)</strong> — 5420 Tulane Rd, Memphis, TN 38109 · <a href="https://www.openstreetmap.org/way/1386926534" rel="nofollow">source</a> <span class="muted">(Centroid of the building footprint mapped in OpenStreetMap (way 1386926534))</span></li><li><strong>Southaven gas turbine plant (MZX Tech)</strong> — 2875 Stanton Rd S, Southaven, MS 38671 · <a href="https://cdn.mississippitoday.org/wp-content/uploads/2025/11/20104011/2025.07.29-MDEQ-Determination-Letter-on-Portable-Gas-Combustion-Turbines-signed.pdf" rel="nofollow">source</a> <span class="muted">(Address from MDEQ&#x27;s July 29, 2025 turbine letter, geocoded with OpenStreetMap Nominatim (accurate to roughly a block))</span></li></ul>
+  <h3>Public schools within 2 miles (14)</h3><div class="table-scroll"><table><thead><tr><th>School</th><th>Address</th><th>Miles</th><th>Nearest site point</th></tr></thead><tbody><tr><td>J. P. Freeman Elementary/Middle</td><td>5250 Tulane Rd, Memphis, TN</td><td style="text-align:right">0.58</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>Holmes Road Elementary</td><td>1083 E Holmes Rd, Memphis, TN</td><td style="text-align:right">0.59</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>Hope Sullivan Elementary School</td><td>7985 Southaven Circle W, Southaven, MS</td><td style="text-align:right">1.27</td><td>Southaven gas turbine plant (MZX Tech)</td></tr><tr><td>Fairley High School</td><td>4950  Fairley  RD, Memphis, TN</td><td style="text-align:right">1.34</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>Whitehaven High</td><td>4851 Elvis Presley Blvd, Memphis, TN</td><td style="text-align:right">1.34</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>Havenview Middle</td><td>1481 Hester Rd, Memphis, TN</td><td style="text-align:right">1.39</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>Whitehaven Elementary</td><td>4783 Elvis Presley Blvd, Memphis, TN</td><td style="text-align:right">1.49</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>Oakshire Elementary</td><td>1765 E Holmes Rd, Memphis, TN</td><td style="text-align:right">1.78</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>City University School Of Liberal Arts</td><td>1475 E. Shelby DR, Memphis, TN</td><td style="text-align:right">1.81</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>City University School Girls Preparatory</td><td>1475 East Shelby DR, Memphis, TN</td><td style="text-align:right">1.81</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>City University School of Independence</td><td>1475 East Shelby DR, Memphis, TN</td><td style="text-align:right">1.81</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>Southaven Elementary School</td><td>8274 Claiborne Drive, Southaven, MS</td><td style="text-align:right">1.82</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr><tr><td>DESOTO COUNTY ALTERNATIVE CENTER</td><td>2690 MAGNOLIA STREET, HERNANDO, MS</td><td style="text-align:right">1.89</td><td>Southaven gas turbine plant (MZX Tech)</td></tr><tr><td>Westhaven Elementary</td><td>4585 Hodge Rd., Memphis, TN</td><td style="text-align:right">1.97</td><td>Colossus 2 data center (&quot;Macrohard&quot; building)</td></tr></tbody></table></div><p class="muted">Straight-line distance from the nearest site point. Source: <a href="https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0" rel="nofollow">NCES EDGE public school locations, 2024-25</a>, read 2026-12-12. Public schools only — private schools, day cares and hospitals are not included.</p>
+  <h3>Watch it yourself</h3>
+  <ul>
+    <li><a href="https://worldview.earthdata.nasa.gov/?v=-90.389,34.641,-89.689,35.341&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
+    <span class="muted">(a viewer, not a measurement: hourly satellite readings
+    you can step through by date; clouds and wind matter). This project burns gas on site, so its plume may be visible: a peer-reviewed MIT study measured one exactly this way (<a href="../blog/colossus-2-southaven-nox-satellite-study-2026">how it worked</a>).</span></li>
+    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-90.03908%2C34.99116%2C16" rel="nofollow">Esri World Imagery Wayback</a>
+    <span class="muted">— every archived imagery release, side by side.</span></li>
+    <li><a href="https://www.openstreetmap.org/#map=16/34.99116/-90.03908" rel="nofollow">OpenStreetMap</a>
+    <span class="muted">— street map, building footprints, addresses.</span></li>
+  </ul>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="application/json" id="sv-data">{"center": [34.99116, -90.03908], "precise": true, "rings": [0.5, 1, 2], "sites": [{"label": "Colossus 2 data center (\"Macrohard\" building)", "kind": "data_center", "address": "5420 Tulane Rd, Memphis, TN 38109", "lat": 34.99798, "lon": -90.03487}, {"label": "Southaven gas turbine plant (MZX Tech)", "kind": "power", "address": "2875 Stanton Rd S, Southaven, MS 38671", "lat": 34.98435, "lon": -90.04329}], "schools": [{"name": "J. P. Freeman Elementary/Middle", "lat": 35.0042, "lon": -90.0418, "miles": 0.58}, {"name": "Holmes Road Elementary", "lat": 35.0055, "lon": -90.0301, "miles": 0.59}, {"name": "Hope Sullivan Elementary School", "lat": 34.97657, "lon": -90.02294, "miles": 1.27}, {"name": "Fairley High School", "lat": 35.01209, "lon": -90.05105, "miles": 1.34}, {"name": "Whitehaven High", "lat": 35.016, "lon": -90.026, "miles": 1.34}, {"name": "Havenview Middle", "lat": 35.0091, "lon": -90.0144, "miles": 1.39}, {"name": "Whitehaven Elementary", "lat": 35.0182, "lon": -90.0257, "miles": 1.49}, {"name": "Oakshire Elementary", "lat": 35.0054, "lon": -90.0048, "miles": 1.78}, {"name": "City University School Of Liberal Arts", "lat": 35.01882, "lon": -90.0154, "miles": 1.81}, {"name": "City University School Girls Preparatory", "lat": 35.01882, "lon": -90.0154, "miles": 1.81}, {"name": "City University School of Independence", "lat": 35.01882, "lon": -90.0154, "miles": 1.81}, {"name": "Southaven Elementary School", "lat": 34.98134, "lon": -90.00999, "miles": 1.82}, {"name": "DESOTO COUNTY ALTERNATIVE CENTER", "lat": 34.96075, "lon": -90.02636, "miles": 1.89}, {"name": "Westhaven Elementary", "lat": 35.02369, "lon": -90.04989, "miles": 1.97}]}</script>
+  <script>
+(function(){
+  var box=document.getElementById('sv-map'), raw=document.getElementById('sv-data');
+  if(!box||!raw) return;
+  var D=JSON.parse(raw.textContent), started=false;
+  function start(){
+    if(started||!window.L) return; started=true;
+    var map=L.map(box,{scrollWheelZoom:false}).setView(D.center, D.precise?14:12);
+    var esri='https://server.arcgisonline.com/ArcGIS/rest/services/';
+    L.tileLayer(esri+'World_Imagery/MapServer/tile/{z}/{y}/{x}',
+      {maxZoom:19, attribution:'Imagery &copy; Esri, Maxar, Earthstar Geographics'}).addTo(map);
+    map.createPane('labels'); map.getPane('labels').style.zIndex=450;
+    map.getPane('labels').style.pointerEvents='none';
+    L.tileLayer(esri+'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
+      {maxZoom:19, pane:'labels'}).addTo(map);
+    var wb='https://wayback.maptiles.arcgis.com/arcgis/rest/services/world_imagery/wmts/1.0.0/default028mm/mapserver/tile/';
+    var sel=document.getElementById('sv-then'), fade=document.getElementById('sv-fade'), then=null;
+    function op(){ return 1 - (+fade.value)/100; }
+    function setThen(){
+      if(then) map.removeLayer(then);
+      then=L.tileLayer(wb+sel.value+'/{z}/{y}/{x}',
+        {maxZoom:19, opacity:op(), attribution:'Esri World Imagery Wayback'}).addTo(map);
+    }
+    sel.addEventListener('change', setThen);
+    fade.addEventListener('input', function(){ if(then) then.setOpacity(op()); });
+    setThen();
+    var col={data_center:'#38bdf8', power:'#f97316', other:'#a78bfa'};
+    D.sites.forEach(function(s){
+      var ll=[s.lat,s.lon], c=col[s.kind]||col.other;
+      if(D.precise){
+        D.rings.forEach(function(mi){
+          L.circle(ll,{radius:mi*1609.34, color:c, weight:1.5, fill:false,
+            dashArray:'6 6', interactive:false}).addTo(map);
+        });
+      }
+      L.circleMarker(ll,{radius:9, color:'#0f172a', weight:2, fillColor:c, fillOpacity:1})
+        .bindPopup('<strong>'+s.label+'</strong>'+(s.address?'<br>'+s.address:'')).addTo(map);
+    });
+    D.schools.forEach(function(s){
+      L.circleMarker([s.lat,s.lon],{radius:6, color:'#0f172a', weight:1.5,
+        fillColor:'#facc15', fillOpacity:1})
+        .bindTooltip(s.name+' &mdash; '+s.miles+' mi').addTo(map);
+    });
+    if(D.precise && D.sites.length>1){
+      map.fitBounds(L.latLngBounds(D.sites.map(function(s){return [s.lat,s.lon];})).pad(0.9));
+    }
+  }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es,o){
+      if(es.some(function(e){return e.isIntersecting;})){ o.disconnect(); start(); }
+    },{rootMargin:'200px'}).observe(box);
+  } else { start(); }
+  window.addEventListener('load', function(){ if(!('IntersectionObserver' in window)) start(); });
+})();
+</script>
+</section>
+
 <section>
   <h2>What to do next</h2>
   <div class="note info"><p><strong>Next step:</strong> Already operating — the leverage now is enforcement: noise and water conditions, tax revenue tracking, and any expansion filing, which reopens the record.</p></div><p><a class="btn" href="../start-here">Build an action pack for this project &rarr;</a></p>

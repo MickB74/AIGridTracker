@@ -287,6 +287,22 @@ its own constants.
     publishing a ranking the current rules would reject.
   - Grid coefficients, model parameters, ERCOT large-load data
 
+- **Site View (`_site_view_html()` in `build_site.py`)** — the god's-eye
+  view on every geolocated project dossier: Esri World Imagery now vs. a
+  dated Esri Wayback release (`WAYBACK_RELEASES`, one per year) with a
+  Then/Now fade slider, the project's exact `sites` points with ½/1/2-mile
+  rings, public schools from `data/site_context.json`, and viewer links
+  (NASA Worldview TEMPO NO2, Esri Wayback, OSM). **Exact points live in the
+  optional per-project `sites` list** — `{label, kind, address, lat, lon,
+  source, coords, as_of}`, where `source` is the document naming the
+  address and `coords` says how the lat/lon was derived. Without `sites` the
+  map renders as *Approximate location* with no rings or schools. The
+  Worldview link is a **viewer, not a measurement** — never compute or
+  display pollution figures from it. A Wayback release date is when Esri
+  published the mosaic, not the capture date; tiles redirect to the latest
+  release in which they changed. Tile servers and unpkg Leaflet are the only
+  external requests, and the map initialises only when scrolled into view.
+
 - **src/permit_lookup.py** — `sections(project)`: where to read one
   project's public record, grouped into state environmental permits, county
   and town filings, utility/grid records (RTO queue, PUC docket, FERC), and
@@ -390,6 +406,7 @@ Stdlib-only on purpose — they run in CI off `requirements-build.txt`, which ex
 | `verify_candidate_records.py` | Audits what the trackers already publish: link-checks every cited URL and flags records whose `as_of` is older than `STALE_AFTER_DAYS`. Classification matches `verify_sources.py` — 401/403/405/429 *blocked* (congress.gov and most house.gov sites refuse scripted clients), 5xx and **timeouts** *flaky*, only 404/410/DNS *dead*. Getting that wrong made `--strict` cry wolf on a live washingtonpost.com link the first time it ran. Read-only. `--offline`, `--strict`, `--out`. Runs daily, non-blocking. |
 | `check_site_fresh.py` | Rebuilds with `NEWS_FREEZE=1` and reports whether committed `web/` still matches committed data — the guard against a registry edit shipping without `python3 build_site.py`. **The one maintenance script that is a hard gate rather than a report**, because it compares generated output against its own inputs: there is no 403-vs-404 judgement to defer to a human. `--strict` exits 1, `--fix` keeps the rebuild, and by default it restores `web/` (plus any build-written `data/` file *this run* dirtied) so it is safe on a clean tree. Refuses to run when `web/` is already dirty rather than burying your edits. Runs non-blocking in `build-site.yml` before the real build, so the daily job summary names drift instead of silently absorbing it. Install as a pre-push hook — that is the only moment it can stop a wrong number reaching Vercel, since CI does not run on push. |
 | `verify_permit_portals.py` | Link-checks every URL in `STATE_PERMIT_PORTALS`, `RTO_QUEUES`, `NATIONAL_PERMIT_TOOLS` and `FERC_ELIBRARY` — the links a resident clicks to pull a permit file, where a 404 sends them back to the search engine the registry exists to replace. Same classification as `verify_sources.py`: 401/403/405/429 are *blocked* (bot refusal), 5xx *flaky*, 404/DNS *dead*. `--out` writes a worklist, `--strict` exits non-zero on dead links. State agencies reorganise often — expect this to find something. |
+| `fetch_site_context.py` | For every project in `data/projects.json` with a sourced `sites` list (exact site points), asks NCES's public school location layer (EDGE geocodes, ArcGIS) for public schools within 2 miles and writes `data/site_context.json`, which the dossier's Site View reads — the build makes no network call. **Skips projects that only carry a locality lat/lon on purpose**: a school "near" a town centroid is a fabricated proximity claim. Dedupes campuses NCES lists twice under different agency IDs. A failed fetch keeps the previous entry. `--dry-run`. Not wired into CI; rerun after adding `sites` to a project. |
 | `fetch_pa_dep_projects.py` | Syncs PA DEP's [Data Center Permit Tracker](https://gis.dep.pa.gov/DataCenterPermitTracker/) — two public CSVs behind the ArcGIS front end — into `data/projects.json`. **The only scanner that writes a registry.** Rows land tagged `origin: "pa-dep"`; hand-researched rows are never rewritten (collisions are reported and skipped, since merging two research trails is a human call). Each environmental permit becomes a dated `permit` event carrying its permit number and eFACTS auth ID. Deliberately conservative about what DEP does *not* say: `outcome` stays null ("DEP Review Complete" is a permit milestone, not a township approval), `announced` stays null, and `rezoning_filed` is the earliest permit application date. `--dry-run` reports without writing, `--offline` reuses the cached snapshot in `data/external/`. Runs daily in `build-site.yml` before the build. |
 
 `.github/workflows/verify-moratoriums.yml` runs the moratorium/project scanners weekly and commits the queue. It deliberately does **not** fail the build — a stale row is a chore, not a broken deploy, and a weekly red X gets trained away. The signal is the committed diff in `data/` plus the job summary. `scan_locality_candidates.py` runs daily instead, inside `build-site.yml`, for the same non-blocking reason.
