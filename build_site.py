@@ -16265,8 +16265,32 @@ Full text version with current counts, definitions and latest analysis:
 - [State briefings]({SITE_URL}/states/): profiles for all 50 states + D.C. —
   rates, grid carbon, water stress, PUC contacts, active fights.
 
+## Places and people
+
+- [Communities]({SITE_URL}/communities/): local data center fights, town by
+  town and county by county: status, sources, and next steps. Each has its own
+  page at {SITE_URL}/communities/<town>-<state>, e.g.
+  {SITE_URL}/communities/augusta-ga.
+- [Story tracker]({SITE_URL}/story-tracker): community-impact headlines
+  archived and grouped by town or county.
+- [U.S. senators]({SITE_URL}/senators): all 100 sitting senators and their
+  documented record on AI data centers (bills, investigations, positions),
+  sourced claim by claim.
+- [2026 House races]({SITE_URL}/house-races): every House candidate's
+  documented position on AI data centers.
+- [Clean energy laws and bills]({SITE_URL}/clean-energy-laws): enacted
+  mandates, incentive programs, proposed bills, and failed attempts requiring
+  data centers to buy clean energy.
+- [Officials directory]({SITE_URL}/officials): Senate, House, governor,
+  legislature, and county contacts for all 50 states + D.C.
+- [Utility commission directory]({SITE_URL}/puc): every state Public Utility
+  Commission with complaint and intervention links.
+
 ## Reference
 
+- [Moratorium methodology]({SITE_URL}/moratoriums-methodology): what counts as
+  a tracked moratorium, how status is derived, and why public trackers report
+  different numbers.
 - [Learn]({SITE_URL}/learn): how data centers work, glossary, siting basics.
 - [Company scorecards]({SITE_URL}/companies/): hyperscaler and operator
   profiles with environmental disclosures.
@@ -17576,14 +17600,31 @@ def main():
     (WEB / "robots.txt").write_text(
         "# All crawlers welcome\n"
         "User-agent: *\nAllow: /\n\n"
+        # AI search and citation crawlers, named so a host-level or
+        # template default that blocks "AI bots" can't silently drop them.
+        # Tokens checked against each operator's docs on 2026-12-12:
+        # OpenAI (developers.openai.com/api/docs/bots), Anthropic
+        # (support.claude.com article 8896518), Perplexity
+        # (docs.perplexity.ai perplexity-crawlers). The *-User agents fetch
+        # on a person's request and may not consult robots.txt at all; they
+        # are listed so the intent is explicit.
         "# AI engine crawlers — explicitly welcomed\n"
-        "User-agent: GPTBot\nAllow: /\n\n"
+        "# OpenAI: ChatGPT search index, user-requested fetches, training\n"
+        "User-agent: OAI-SearchBot\nAllow: /\n\n"
         "User-agent: ChatGPT-User\nAllow: /\n\n"
-        "User-agent: Google-Extended\nAllow: /\n\n"
-        "User-agent: GoogleOther\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "# Perplexity: search index, user-requested fetches\n"
         "User-agent: PerplexityBot\nAllow: /\n\n"
+        "User-agent: Perplexity-User\nAllow: /\n\n"
+        "# Anthropic: Claude search index, user-requested fetches, training\n"
+        "User-agent: Claude-SearchBot\nAllow: /\n\n"
+        "User-agent: Claude-User\nAllow: /\n\n"
         "User-agent: ClaudeBot\nAllow: /\n\n"
         "User-agent: anthropic-ai\nAllow: /\n\n"
+        "# Google: Gemini and AI grounding\n"
+        "User-agent: Google-Extended\nAllow: /\n\n"
+        "User-agent: GoogleOther\nAllow: /\n\n"
+        "# Other AI and answer engines\n"
         "User-agent: Applebot-Extended\nAllow: /\n\n"
         "User-agent: Bytespider\nAllow: /\n\n"
         "User-agent: CCBot\nAllow: /\n\n"

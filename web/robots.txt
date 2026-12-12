@@ -3,19 +3,28 @@ User-agent: *
 Allow: /
 
 # AI engine crawlers — explicitly welcomed
-User-agent: GPTBot
+# OpenAI: ChatGPT search index, user-requested fetches, training
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: Google-Extended
+User-agent: GPTBot
 Allow: /
 
-User-agent: GoogleOther
-Allow: /
-
+# Perplexity: search index, user-requested fetches
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic: Claude search index, user-requested fetches, training
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: ClaudeBot
@@ -24,6 +33,14 @@ Allow: /
 User-agent: anthropic-ai
 Allow: /
 
+# Google: Gemini and AI grounding
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# Other AI and answer engines
 User-agent: Applebot-Extended
 Allow: /
 
