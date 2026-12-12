@@ -5365,22 +5365,52 @@
       "state": "TN",
       "lat": 35.07,
       "lon": -90.03,
-      "size_mw": 946,
+      "size_mw": 1246,
       "acres": null,
       "announced": null,
       "rezoning_filed": null,
       "hearing_date": null,
       "decided_date": null,
       "outcome": null,
-      "note": "Chip types: B200,B300. Epoch AI estimates ~946 MW.",
-      "source": "https://www.wsj.com/tech/elon-musk-xai-memphis-tennessee-power-dec4c70d",
-      "as_of": "2026-08-14",
+      "note": "Operating since January 2026 (company claim) on power from up to 69 temporary trailer-mounted gas turbines across the state line in Southaven, MS, now being retired under a July 2026 MDEQ order as a 41-turbine permanent plant (permit upheld Nov 2026) and a TVA grid connection (Nov 29, 2026) come online. The NAACP's Clean Air Act suit survived motions to dismiss in Oct 2026; two noise class actions are pending. Epoch AI estimates ~1,246 MW of IT power (Oct 2026).",
+      "source": "https://www.courtlistener.com/docket/73188848/national-association-for-the-advancement-of-colored-people-v-xai-corp/",
+      "as_of": "2026-12-12",
       "events": [
         {
           "date": "2025-07-22",
           "kind": "construction",
           "summary": "xAI announced it had begun installing computing infrastructure at its expanded Southwest Memphis data center on Tulane Road, called Colossus 2, saying 110,000 Nvidia GB200 GPUs were being installed.",
           "source": "https://www.actionnews5.com/2025/07/22/xai-begins-installing-computing-infrastructure-colossus-2/"
+        },
+        {
+          "date": "2025-07-29",
+          "kind": "permit",
+          "summary": "MDEQ Air Division chief Jaricus Whitlock told xAI's Brent Mayo that portable gas turbines at 2875 Stanton Road South would be exempt from permitting so long as each stayed on a trailer ('mobile') and remained on site under 12 months ('temporary'), and urged emission controls for NOx and PM2.5.",
+          "source": "https://cdn.mississippitoday.org/wp-content/uploads/2025/11/20104011/2025.07.29-MDEQ-Determination-Letter-on-Portable-Gas-Combustion-Turbines-signed.pdf"
+        },
+        {
+          "date": "2025-08-01",
+          "kind": "construction",
+          "summary": "xAI began installing and then operating temporary combustion turbines at 2875 Stanton Road S., Southaven, without air permits, according to the SELC/Earthjustice 60-day notice of intent to sue; the notice says at least 27 turbines (495 MW) were installed by Feb 13, 2026.",
+          "source": "https://earthjustice.org/document/60-day-notice-of-intent-to-sue-xai-southaven-mississippi"
+        },
+        {
+          "date": "2025-11-30",
+          "kind": "construction",
+          "summary": "xAI finished a roughly $7 million noise barrier at the Southaven plant in late November 2025, per Mayor Musselwhite; residents including Jason Haley disputed that it reduced noise. The mayor later cited a pledged $12.8 million berm.",
+          "source": "https://www.mississippifreepress.org/as-musks-xai-data-centers-encroach-on-southaven-north-mississippi-residents-push-back/"
+        },
+        {
+          "date": "2025-12-17",
+          "kind": "announcement",
+          "summary": "MZX Tech purchased the 2400 Stateline Road, Southaven site (per DeSoto County property records cited in the Carter complaint), after which xAI announced a third data center, MACROHARDRR, there (~810,000 sq ft per complaint).",
+          "source": "https://wreg.com/wp-content/uploads/sites/18/2026/09/CARTER-VS-MZX-TECH-LLC-1.pdf"
+        },
+        {
+          "date": "2026-01-17",
+          "kind": "operational",
+          "summary": "Musk posted that the Colossus 2 supercomputer was operational, calling it the first gigawatt training cluster and saying it would be upgraded to 1.5 GW in April.",
+          "source": "https://www.teslarati.com/elon-musk-xai-brings-1gw-colossus-2-ai-training-cluster-online/"
         },
         {
           "date": "2026-02-13",
@@ -5401,6 +5431,12 @@
           "source": "https://www.mississippifreepress.org/mississippi-permit-board-grants-xais-request-for-41-southaven-gas-turbines-to-power-memphis-data-center/"
         },
         {
+          "date": "2026-04-09",
+          "kind": "announcement",
+          "summary": "xAI said it was 'prioritizing other more immediate projects' and pausing work on its Memphis water recycling (greywater) plant, while saying plans had not changed; Musk said the company would finish Colossus 2 first and then build the plant.",
+          "source": "https://www.wsmv.com/2026/04/09/alarming-xai-is-prioritizing-other-projects-water-plant-is-still-planned/"
+        },
+        {
           "date": "2026-04-14",
           "kind": "lawsuit",
           "summary": "The Mississippi State Conference of the NAACP and the national NAACP, represented by SELC and Earthjustice, filed suit against xAI and its subsidiary MZX Tech in the U.S. District Court for the Northern District of Mississippi, alleging illegal operation of unpermitted gas turbines under the Clean Air Act.",
@@ -5413,10 +5449,28 @@
           "source": "https://earthjustice.org/press/2026/naacp-asks-court-for-emergency-action-to-stop-illegal-air-pollution-from-xais-data-center-power-plant"
         },
         {
+          "date": "2026-06-01",
+          "kind": "financing",
+          "summary": "Epoch AI lists Anthropic as using Colossus 2 from June 2026 (GB200 capacity), following its May 6, 2026 deal for all of Colossus 1; Epoch also lists Cursor and Reflection as Colossus 2 users.",
+          "source": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
+        },
+        {
+          "date": "2026-06-08",
+          "kind": "lawsuit",
+          "summary": "Southaven residents Jason Haley, Preston Herrington and Taylor Logsdon filed a proposed class action (Haley et al. v. X.AI Corp. et al., 3:26-cv-00148, N.D. Miss.) against xAI, SpaceX and MZX Tech alleging nuisance from Southaven power-plant noise, including alleged levels above 70 dBA at property lines; they seek damages and a jury trial.",
+          "source": "https://www.memphisflyer.com/lawsuit-targets-continuous-squealing-roaring-from-xais-southaven-center/"
+        },
+        {
           "date": "2026-06-15",
           "kind": "ruling",
           "summary": "The U.S. Department of Justice moved to intervene in the NAACP lawsuit and asked the court to dismiss it, arguing that shutting off power to the Colossus 2 data center would harm national security because xAI's Grok supports Department of Defense military operations.",
           "source": "https://electrek.co/2026/06/17/trump-doj-xai-gas-turbines-memphis-national-security/"
+        },
+        {
+          "date": "2026-06-24",
+          "kind": "announcement",
+          "summary": "Memphis Mayor Paul Young said SpaceX President Michael Nicolls committed to resuming construction of the water recycling plant no later than Q1 2027; Musk said work could start as early as Q4 2026.",
+          "source": "https://www.eenews.net/articles/xai-says-it-will-resume-work-on-its-water-reuse-facility-in-2027/"
         },
         {
           "date": "2026-07-14",
@@ -5429,6 +5483,150 @@
           "kind": "ruling",
           "summary": "The Mississippi Department of Environmental Quality issued an agreed order setting a retirement schedule for xAI's 69 temporary trailer-mounted turbines at the Southaven site, requiring decommissioning to begin August 18, 2026, with most units retired by April 2027 and the most recently added by July 14, 2027, after supply-chain delays to the 41 permanent turbines.",
           "source": "https://desotocountynews.com/mississippi-news/state-sets-dates-to-retire-temporary-xai-turbines-but-allows-some-to-go-past-original-deadline/"
+        },
+        {
+          "date": "2026-08-10",
+          "kind": "permit",
+          "summary": "MDEQ sent MZX Tech two notices of violation alleging it began construction at Southaven sites, including the 2400 Stateline Road (MACROHARDRR) site and a former training facility near Horn Lake Creek, without required stormwater permits; MDEQ said the violations will be subject to the maximum statutory penalty of up to $25,000 per day.",
+          "source": "https://www.route-fifty.com/infrastructure/2026/11/spacexai-started-southaven-data-center-construction-without-water-permits-state-alleges-fines-could-exceed-6m/417093/"
+        },
+        {
+          "date": "2026-08-20",
+          "kind": "vote",
+          "summary": "The TVA board reportedly approved a service agreement for more than 100 MW of firm power for SpaceXAI affiliate MZX Tech, covering Colossus 2 Buildings 1 and 3, with SpaceXAI to build its own transmission lines and transformers.",
+          "source": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
+        },
+        {
+          "date": "2026-08-21",
+          "kind": "filing",
+          "summary": "In NAACP v. X.AI Corp. (3:26-cv-00074, N.D. Miss.), the court continued 'until further notice' the evidentiary hearing on the NAACP's preliminary-injunction motion that had been set for Aug 24, 2026; a telephonic status conference was held Aug 24 instead.",
+          "source": "https://www.courtlistener.com/docket/73188848/national-association-for-the-advancement-of-colored-people-v-xai-corp/"
+        },
+        {
+          "date": "2026-08-31",
+          "kind": "environmental",
+          "summary": "SpaceXAI announced it had powered down 11 of the 69 temporary mobile turbines at its Southaven, MS power site, saying it would keep removing them over the next year as its 1.2 GW permanent plant comes online. Under the July MDEQ agreed order all temporary turbines are to be removed by July 2027.",
+          "source": "https://www.supertalk.fm/?p=317954"
+        },
+        {
+          "date": "2026-09-11",
+          "kind": "permit",
+          "summary": "MDEQ issued an Amended Agreed Order 7739-26 to MZX Tech, per an exhibit list filed by the NAACP; MZX was also filing bi-weekly turbine removal reports to MDEQ from Aug 12, 2026.",
+          "source": "https://www.courtlistener.com/docket/73188848/national-association-for-the-advancement-of-colored-people-v-xai-corp/"
+        },
+        {
+          "date": "2026-09-18",
+          "kind": "filing",
+          "summary": "The United States filed a notice of appeal to the Fifth Circuit (No. 26-60806) and on Sept 21 moved to stay all district-court proceedings pending appeal.",
+          "source": "https://www.courtlistener.com/docket/73188848/national-association-for-the-advancement-of-colored-people-v-xai-corp/"
+        },
+        {
+          "date": "2026-09-23",
+          "kind": "lawsuit",
+          "summary": "Memphis residents Robert Carter and Sabrina Anderson filed a proposed class action (Carter v. X.AI Corp. and MZX Tech LLC, 2:26-cv-03257, W.D. Tenn.) alleging nuisance, negligence, negligence per se and trespass from noise and vibration of the Southaven plant and Colossus facilities. They seek an abatement order enjoining operation unless the harms cease, damages including property-value loss, and punitive or treble damages; jury demanded.",
+          "source": "https://wreg.com/wp-content/uploads/sites/18/2026/09/CARTER-VS-MZX-TECH-LLC-1.pdf"
+        },
+        {
+          "date": "2026-10-15",
+          "kind": "filing",
+          "summary": "EPA's Office of Air and Radiation sent a proposed 'Nonroad Combustion Turbines Rule' (RIN 2060-AX08) to OMB for E.O. 12866 review; it remained 'Pending Review' as of Dec 12, 2026. Advocates (EDF) say it would treat portable turbines as nonroad (mobile-source) engines under CAA Title II, the classification xAI argued and Judge Brown rejected on Oct 30.",
+          "source": "https://www.reginfo.gov/public/do/eo/neweomeeting?rin=2060-AX08"
+        },
+        {
+          "date": "2026-10-19",
+          "kind": "ruling",
+          "summary": "In NAACP v. xAI/MZX Tech (N.D. Miss.), the court allowed the U.S. DOJ to intervene but denied its motion to dismiss the Clean Air Act citizen suit. Earthjustice also reports the Fifth Circuit had denied DOJ's motion to stay district court proceedings.",
+          "source": "https://earthjustice.org/press/2026/judge-throws-out-u-s-doj-attempt-to-deny-communities-day-in-court-against-musks-company-xai"
+        },
+        {
+          "date": "2026-10-20",
+          "kind": "vote",
+          "summary": "Memphis City Council rejected a 12-month data-center moratorium (Ordinance 19, 6-6) and passed on third reading Ordinance 18 (No. 5986), setting regulations for siting, construction, expansion and operation of data centers.",
+          "source": "https://www.wsmv.com/2026/10/21/memphis-city-council-declines-pass-data-center-moratorium/"
+        },
+        {
+          "date": "2026-10-23",
+          "kind": "filing",
+          "summary": "After being allowed to intervene, the United States filed an intervenor complaint for declaratory relief against the NAACP and its Mississippi State Conference; the NAACP answered Oct 30.",
+          "source": "https://www.courtlistener.com/docket/73188848/national-association-for-the-advancement-of-colored-people-v-xai-corp/"
+        },
+        {
+          "date": "2026-10-28",
+          "kind": "construction",
+          "summary": "Satellite imagery reviewed by Epoch AI shows the Stanton Road (Southaven) plant with nine Solar Titan 350 and 17 ProEnergy permanent turbines installed and four temporary units apparently removed; Epoch estimated Colossus 2 at 1,246 MW of IT power.",
+          "source": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
+        },
+        {
+          "date": "2026-10-30",
+          "kind": "ruling",
+          "summary": "Judge Debra M. Brown (N.D. Miss.) denied xAI/MZX Tech's motion to dismiss the NAACP Clean Air Act suit, holding the Southaven turbines are not 'mobile sources' exempt from permitting and rejecting xAI's argument that citizen suits are unconstitutional. The preliminary-injunction motion remained undecided.",
+          "source": "https://earthjustice.org/press/2026/court-denies-xais-motion-to-dismiss-air-pollution-lawsuit-against-elon-musks-company"
+        },
+        {
+          "date": "2026-11-03",
+          "kind": "ruling",
+          "summary": "The Fifth Circuit entered judgment dismissing the United States' appeal (No. 26-60806) pursuant to the parties' stipulation.",
+          "source": "https://www.courtlistener.com/docket/73188848/national-association-for-the-advancement-of-colored-people-v-xai-corp/"
+        },
+        {
+          "date": "2026-11-05",
+          "kind": "announcement",
+          "summary": "Musk said SpaceXAI is building two more data centers on Tulane Road next to Colossus 2 - 'Gun Range' (former city training facility) and 'Spam' (old Hormel building) - expected online in November and December. Mayor Musselwhite said the development nets about $63M a year to Southaven, DeSoto County and its schools, and the company is offering to buy 400+ nearby homes and businesses.",
+          "source": "https://www.wsmv.com/2026/11/06/spacexai-build-2-more-ai-data-centers-southaven/"
+        },
+        {
+          "date": "2026-11-06",
+          "kind": "filing",
+          "summary": "xAI and MZX Tech moved to certify the Oct 30 denial of their motion to dismiss for interlocutory appeal and to stay proceedings pending appeal; they filed their answer to the complaint on Nov 13. The United States filed its own motion for certificate of appealability and an opposition to the amended PI motion on Nov 25.",
+          "source": "https://www.courtlistener.com/docket/73188848/national-association-for-the-advancement-of-colored-people-v-xai-corp/"
+        },
+        {
+          "date": "2026-11-10",
+          "kind": "vote",
+          "summary": "After a Nov 9-10 evidentiary hearing in Jackson, the Mississippi Environmental Quality Permit Board voted 6-1 to uphold without changes MZX Tech's March 2026 permit for 41 stationary gas turbines at the Southaven plant, rejecting an appeal by the Safe and Sound Coalition, Young, Gifted and Green and the Mississippi NAACP (represented by SELC). Chairman Andy Gipson dissented.",
+          "source": "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/"
+        },
+        {
+          "date": "2026-11-14",
+          "kind": "environmental",
+          "summary": "About 5,000 gallons (company figure; MDEQ estimated 5,000-6,000) of propylene glycol heat-transfer fluid (DOWFROST HD) spilled from a contractor's mobile tank at a laydown yard at 8235 Tulane Road, Southaven, into a drainage ditch. MDEQ said it was contained, did not reach Horn Lake Creek, and posed no immediate public-health threat.",
+          "source": "https://www.wlox.com/2026/11/15/chemical-spill-xai-facility-southaven-reaches-drainage-ditch/"
+        },
+        {
+          "date": "2026-11-29",
+          "kind": "operational",
+          "summary": "Elon Musk announced Colossus 2 was connected to the TVA grid, claiming it adds almost a gigawatt of power; TVA posted 'Welcome aboard, SpaceX' and said the project includes large-scale on-site battery storage.",
+          "source": "https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/"
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "announcement",
+          "summary": "At the Southaven Board of Mayor and Aldermen meeting, Mayor Darren Musselwhite said the company (now SpaceXSI) would cut temporary turbines from 45 in use on Nov 30 to 21 by the end of that week and 12 by end of December, citing a finalized TVA deal for up to 1 GW of grid power. He also announced a planned 64-foot noise wall at the Colossus II power site, expected working by end of January 2027.",
+          "source": "https://desotocountynews.com/desoto-county-news/southaven-xai-wall-64-foot"
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "filing",
+          "summary": "In Haley v. X.AI Corp. (N.D. Miss.), xAI gave notice of intent to subpoena SouthWings, the Southern Environmental Law Center and the Safe and Sound Coalition; proofs of service show SELC served Dec 7 and Safe and Sound Coalition Dec 10. The case is in discovery with magistrate status conferences Dec 8 and Dec 14.",
+          "source": "https://www.courtlistener.com/docket/73458129/haley-v-xai-corp/"
+        },
+        {
+          "date": "2026-12-06",
+          "kind": "announcement",
+          "summary": "Musk posted on X that Colossus 2 would be roughly double its current size within about 30 days, replying to a post citing Epoch AI's estimate of 1,246 MW of IT power.",
+          "source": "https://teslanorth.com/2026/12/06/spacex-colossus-2-double-it-power-musk/"
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "report",
+          "summary": "A peer-reviewed PNAS study by MIT and Carbon Mapper, using NASA's TEMPO satellite, estimated the Southaven turbines emitted about 870 kg of NOx per hour on average from early 2026, peaking near 1,250 kg/h in August 2026 \u2014 roughly 19 times the hourly limit in the 41-turbine permit (per the New York Times) or what standard emissions controls would allow (per MIT). Only 14 of the 69 temporary turbines had selective catalytic reduction as of July 2026.",
+          "source": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "coverage",
+          "summary": "PBS NewsHour (William Brangham) aired 'This is torture', reporting Southaven residents' noise and health complaints near the power plant and buyout offers from an xAI subsidiary (one resident offered $150,000 for a home she values at $276,000). xAI denies the lawsuits' claims and says its mobile turbines have state-of-the-art emission controls; the mayor declined an interview.",
+          "source": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center"
         }
       ]
     },
@@ -6387,7 +6585,7 @@
         {
           "date": "2026-06-05",
           "kind": "financing",
-          "summary": "Google agreed to rent approximately 110,000 GPUs from SpaceX at Colossus 2 for $920 million monthly through June 2029, as reported by The New York Times.",
+          "summary": "Google agreed to rent approximately 110,000 GPUs from SpaceX for $920 million a month from October 2026 through June 2029, as reported by The New York Times; the SEC filing does not name which data center hosts them.",
           "source": "https://www.nytimes.com/2026/06/05/technology/spacex-google-deal.html"
         },
         {
