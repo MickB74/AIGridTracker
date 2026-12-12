@@ -46,8 +46,32 @@ https://aigridwatch.com/llms-full.txt
 - [State briefings](https://aigridwatch.com/states/): profiles for all 50 states + D.C. —
   rates, grid carbon, water stress, PUC contacts, active fights.
 
+## Places and people
+
+- [Communities](https://aigridwatch.com/communities/): local data center fights, town by
+  town and county by county: status, sources, and next steps. Each has its own
+  page at https://aigridwatch.com/communities/<town>-<state>, e.g.
+  https://aigridwatch.com/communities/augusta-ga.
+- [Story tracker](https://aigridwatch.com/story-tracker): community-impact headlines
+  archived and grouped by town or county.
+- [U.S. senators](https://aigridwatch.com/senators): all 100 sitting senators and their
+  documented record on AI data centers (bills, investigations, positions),
+  sourced claim by claim.
+- [2026 House races](https://aigridwatch.com/house-races): every House candidate's
+  documented position on AI data centers.
+- [Clean energy laws and bills](https://aigridwatch.com/clean-energy-laws): enacted
+  mandates, incentive programs, proposed bills, and failed attempts requiring
+  data centers to buy clean energy.
+- [Officials directory](https://aigridwatch.com/officials): Senate, House, governor,
+  legislature, and county contacts for all 50 states + D.C.
+- [Utility commission directory](https://aigridwatch.com/puc): every state Public Utility
+  Commission with complaint and intervention links.
+
 ## Reference
 
+- [Moratorium methodology](https://aigridwatch.com/moratoriums-methodology): what counts as
+  a tracked moratorium, how status is derived, and why public trackers report
+  different numbers.
 - [Learn](https://aigridwatch.com/learn): how data centers work, glossary, siting basics.
 - [Company scorecards](https://aigridwatch.com/companies/): hyperscaler and operator
   profiles with environmental disclosures.
