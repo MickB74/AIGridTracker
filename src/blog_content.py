@@ -75,18 +75,19 @@ BLOG_STORIES = [
         "id": "colossus-2-southaven-nox-satellite-study-2026",
         "art": "oversight",
         "section": "stories",
-        "title": "A NASA Satellite Watched xAI's Southaven Turbines Switch On. MIT Says They Emit 19 Times What Controlled Turbines Would.",
+        "title": "A NASA Satellite Watched xAI's Southaven Turbines Switch On. The Plume Drifted Toward Memphis Homes and Schools.",
         "seo_title": "xAI Southaven Turbines: Satellite NOx Study, Explained",
         "date": _dt.date(2026, 12, 12),
         "author": "GridWatch AI",
         "tags": ["air quality", "gas turbines", "xAI", "Memphis", "Southaven", "Clean Air Act", "NAACP"],
         "summary": (
             "A peer-reviewed MIT and Carbon Mapper study, reported by The New York Times on "
-            "Dec. 8, used NASA's TEMPO satellite to measure nitrogen oxides from the gas "
-            "turbines powering SpaceX's Colossus 2 data center. It found no plume before the "
-            "turbines ran, an average of about 870 kg of NOx an hour after, and a rate 19 "
-            "times what the site would emit on turbines with standard controls. Here is what "
-            "the study says, what it doesn't, and how a resident can use it."
+            "Dec. 8, used NASA's TEMPO satellite to measure nitrogen oxides from the 69 "
+            "portable gas turbines powering SpaceX's Colossus 2 data center. It found almost "
+            "nothing before the turbines ran and about 870 kg of NOx an hour after, enough "
+            "that even the low end of the estimate would rank the site among the 14 largest "
+            "power-plant NOx emitters in the country. Mississippi says no rule was broken. "
+            "Here is what the study shows, what it doesn't, and how a resident can use it."
         ),
         "body": """\
 For most of the last eighteen months, the argument over the gas turbines
@@ -97,142 +98,186 @@ the argument got a number measured from orbit.
 
 On Dec. 8, The New York Times
 [reported](https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html)
-that satellite data showed pollution surging around the turbine site in
-Southaven, Mississippi, that supplies SpaceX's Colossus 2 data center across
-the state line in Memphis. The data comes from a peer-reviewed study in the
-[Proceedings of the National Academy of Sciences](https://www.pnas.org/doi/10.1073/pnas.2629795123)
-by researchers at MIT and the nonprofit Carbon Mapper. MIT's
-[own summary of the paper](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
-is the source for the figures below, unless noted.
+that satellite data showed a nitrogen dioxide plume growing over the turbine
+site in Southaven, Mississippi, that supplies SpaceX's Colossus 2 data center
+across the state line in Memphis — and spreading over residential streets,
+toward Memphis neighborhoods and schools. The data comes from a peer-reviewed
+study in the
+[Proceedings of the National Academy of Sciences](https://www.pnas.org/doi/10.1073/pnas.2629795123),
+"Quantifying AI Data Center Nitrogen Oxide (NOx) Emissions From Space," by
+Kevin Gauld and Daniel Varon of MIT and Nicholas Balasus and Daniel Cusworth
+of the nonprofit Carbon Mapper. MIT published its
+[own summary](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208).
+Unless noted, the figures below come from the Times article and MIT's
+summary, which agree.
 
 ## What the study measured
 
 The researchers used NASA's TEMPO satellite, launched in April 2023, which
-takes hourly readings of nitrogen oxides (NOx) at a resolution of roughly
-4 square kilometers, according to
-[MIT](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208).
-They watched the area from **August 2025 through August 2026**, averaging the
-readings over two-week windows and adjusting for wind direction, and checked
-the method against in-stack measurements from seven U.S. power plants.
+takes hourly readings at a resolution of roughly 4 square kilometers. They
+compared two-week averages against a pre-turbine baseline, threw out
+low-wind hours, rotated each image to line up with the wind, and checked the
+method against smokestack measurements from seven U.S. power plants.
 
-What they found, per MIT's release:
+What they found:
 
-- **Before:** while Colossus 2 was still under construction, the satellite saw
-  no NOx plume from the site. The first plume appeared in late 2025, from a
-  generating station about one mile south of the data center.
-- **After:** the data center began operating in January 2026, "mainly powered
-  by temporary trailer-mounted gas turbines." Over the study period it emitted
-  an average of about **870 kilograms of NOx per hour**, peaking at about
-  **1,250 kg per hour in August 2026**. [Time](https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study/)
-  converts that peak to roughly 2,755 pounds an hour.
-- **The comparison:** that rate is **19 times** what the data center would be
-  expected to emit if it ran on turbines with standard emissions-control
-  technology, according to
-  [MIT](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208).
+- **Before:** around the Southaven site, nitrogen dioxide was low before the
+  turbines ran. SpaceX acquired the first trailer-mounted turbines in August
+  2025.
+- **The ramp:** by December 2025, NOx emissions had jumped to about
+  **530 kg per hour**, then climbed sharply as more turbines arrived.
+- **After:** from February 2026 on, emissions averaged roughly **870 kg per
+  hour**, reaching about **1,250 kg per hour** in August 2026, the end of the
+  study window.
+- **For scale:** the nearby Tennessee Valley Authority power plant, a
+  permanent facility with modern pollution controls, averaged about **21 kg
+  per hour** over the same period, measured by its own smokestack monitors.
+  Even at the low end of the study's uncertainty range, the Times reports,
+  the turbine site would rank among the **14 largest power-plant NOx emitters
+  in the United States**.
+- **At one home:** around the house of a Southaven mother of three who lives
+  less than half a mile from the plant, average nitrogen dioxide from April
+  through August 2026 was more than double the level in the same months of
+  2025, per the Times. She told the paper two of her children have developed
+  respiratory problems since the turbines started.
 
-That last figure is easy to misquote, so it is worth being precise. The 19x is
-**not** a comparison against a permit limit, and it is not a claim that the
-site broke a specific rule nineteen times over. It is a comparison against a
-counterfactual: the same power, generated by turbines fitted with selective
-catalytic reduction (SCR), a control that MIT says removes more than 90
-percent of nitrogen oxides. As of July 2026, **14 of the site's 69 turbines**
-had SCR installed, per the release. Some outlets have described the 19x as a
-comparison to what the site's permits allow; MIT's wording is the one to cite.
+The plant ran **69 portable turbines, 55 of them without emissions-control
+equipment**. SpaceX classified them as "mobile sources," which kept them out
+of Clean Air Act permitting. Had all of them carried standard controls, the
+authors told the Times, the pollution would have been too low for the
+satellite to see.
 
-NOx matters because it is not one pollutant but a family that includes
-nitrogen dioxide, which irritates airways and is a precursor to ground-level
-ozone. Our [health risks page](/health-risks.html) covers what the research
-says about combustion pollution near homes, with sources.
+### The "19 times" figure — two framings
+
+You will see "19 times" in almost every headline about this study, and it is
+worth getting right before you repeat it:
+
+- The **Times** reports that the 870 kg/hour average is roughly 19 times the
+  maximum hourly rate allowed under the Mississippi permit for the **41
+  permanent turbines** the state approved in March 2026 — the plant that is
+  supposed to replace the temporary fleet. That permit limit is a three-hour
+  average.
+- **MIT** describes the same ratio as 19 times what the data center would be
+  expected to emit on turbines with standard emissions-control technology.
+
+These are consistent — the permanent plant's limit assumes modern controls —
+but neither says the temporary turbines broke their own permit. They had
+none. The defensible way to say it at a hearing: *the temporary turbines
+emitted about 19 times the hourly rate Mississippi allows for the permanent
+plant built to replace them.*
+
+NOx matters because it is a family of gases that includes nitrogen dioxide,
+which the Clean Air Act regulates and which is linked to respiratory illness,
+heart disease and premature death. Our [health risks page](/health-risks.html)
+covers the research on combustion pollution near homes, with sources.
 
 ## What the study does not say
 
-The authors are candid about the limits, and anyone citing this at a hearing
-should be too.
+The authors and outside experts are candid about the limits, and anyone citing
+this should be too.
 
-- **The estimates are coarse.** MIT's release quotes the lead author, MIT
-  graduate student Kevin Gauld, describing "noisy and coarse single-pass
-  estimates" — the reason the team averaged over two weeks. The researchers
-  also had no ground-based monitors to validate against.
-- **It measures a rate, not health effects.** The study quantifies how much
-  NOx left the site. It does not measure what any particular neighbor
-  breathed, and it does not attribute any illness to the plant.
-- **It is one site.** The authors frame it as a method — MIT assistant
-  professor Daniel Varon, a co-author, told
-  [Time](https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study/)
-  the work shows satellites can monitor this kind of pollution — but the
-  findings are specific to Colossus 2's turbine fleet.
-- **We could not read the Times piece itself.** The New York Times article,
-  by Harry Stevens and Hiroko Tabuchi per the
-  [Society of Environmental Journalists' digest](https://www.sej.org/headlines/pollution-surged-elon-musk-s-giant-data-center-satellite-data-shows),
-  is behind a paywall our tools could not get through. Everything in this post
-  is drawn from the MIT release, Time, and the court and permit records below,
-  not from the Times' own reporting.
+- **Satellites don't measure smokestacks directly.** TEMPO sees sunlight
+  reflected through a column of air reaching about six miles up. Researchers
+  combine that with modeled winds and chemistry to work back to an emission
+  rate. Ground-level concentrations depend heavily on weather. MIT's summary
+  quotes Gauld describing "noisy and coarse single-pass estimates," which is
+  why the team averaged over two weeks.
+- **The uncertainty cuts both ways.** Da Pan, a Georgia Tech atmospheric
+  chemist not involved in the study, told the Times the conclusions were
+  fundamentally sound and that actual emissions could be higher. He also
+  noted a small share of the NOx could come from trucks and construction
+  equipment on site — not enough, in his view, to change the conclusion.
+- **It measures emissions, not illness.** The study quantifies what left the
+  site. It does not attribute any individual's health problem to the plant.
+- **Know who is who.** Varon has been retained as an expert witness by the
+  plaintiffs in the NAACP lawsuit against the company; Gauld has not, per a
+  correction the Times appended. The Times itself is suing SpaceX's AI
+  subsidiary over alleged copyright violations, a conflict the paper
+  disclosed. Expect both points to be raised by the other side.
 
-None of the coverage we read included a response from SpaceX or xAI.
+**SpaceX's side.** The company did not answer the Times' questions before
+publication. Afterward, it repeated points the article already made, such as
+that satellites cannot directly detect a plant's emissions. In court filings
+in the NAACP case, it has cited a consultant's analysis finding no
+significant pollution spikes on regulators' public ground monitors. The MIT
+authors told the Times that monitors miles from the plant could miss a plume
+carried aloft by the wind.
 
-## How the turbines got there
+## How the turbines got there, and where it stands
 
 The satellite data lands in the middle of a fight we have tracked on the
-[Colossus 2 project dossier](/projects/colossus-2.html) since it began:
+[Colossus 2 project dossier](/projects/colossus-2.html):
 
+- **August 2025:** the first temporary turbines arrive, classified as mobile
+  sources.
 - **March 10, 2026:** the Mississippi Environmental Quality Permit Board
-  unanimously granted xAI affiliate MZX Tech a permit for **41 permanent**
-  gas turbines at the Southaven site, over residents' objections, according to
-  [Mississippi Free Press](https://www.mississippifreepress.org/mississippi-permit-board-grants-xais-request-for-41-southaven-gas-turbines-to-power-memphis-data-center/).
-  The trailer-mounted turbines running in the meantime were treated as
-  temporary units outside that permit.
+  unanimously grants xAI affiliate MZX Tech a permit for **41 permanent**
+  turbines, over residents' objections
+  ([Mississippi Free Press](https://www.mississippifreepress.org/mississippi-permit-board-grants-xais-request-for-41-southaven-gas-turbines-to-power-memphis-data-center/)).
 - **April 14, 2026:** the NAACP and its Mississippi State Conference,
-  represented by Earthjustice and the Southern Environmental Law Center, sued
+  represented by Earthjustice and the Southern Environmental Law Center, sue
   xAI and MZX Tech under the Clean Air Act in the
-  [U.S. District Court for the Northern District of Mississippi](https://earthjustice.org/case/xai-illegal-gas-power-plant-data-center-colossus),
-  over turbines operating without permits. The complaint says the plant has
-  the potential to emit more than 1,700 tons of NOx a year.
+  [U.S. District Court for the Northern District of Mississippi](https://earthjustice.org/case/xai-illegal-gas-power-plant-data-center-colossus).
 - **May 6, 2026:** the plaintiffs
-  [asked for a preliminary injunction](https://earthjustice.org/press/2026/naacp-asks-court-for-emergency-action-to-stop-illegal-air-pollution-from-xais-data-center-power-plant)
-  to halt the unpermitted turbines while the case proceeds.
-- **June 2026:** the U.S. Department of Justice moved to intervene on xAI's
-  side and asked the court to dismiss the case, as
-  [TechCrunch reported](https://techcrunch.com/2026/06/16/doj-claims-xais-unpermitted-gas-turbines-are-a-matter-of-national-economic-and-energy-security/).
-- **July 30, 2026:** the Mississippi Department of Environmental Quality
-  issued an agreed order setting a retirement schedule for the 69 temporary
-  turbines, per
+  [ask for a preliminary injunction](https://earthjustice.org/press/2026/naacp-asks-court-for-emergency-action-to-stop-illegal-air-pollution-from-xais-data-center-power-plant)
+  to halt the unpermitted turbines.
+- **June 2026:** the Justice Department intervenes on the company's side and
+  asks the court to dismiss, arguing communities have no right to bring the
+  challenge ([TechCrunch](https://techcrunch.com/2026/06/16/doj-claims-xais-unpermitted-gas-turbines-are-a-matter-of-national-economic-and-energy-security/)).
+- **July 2026:** under an agreement with Mississippi regulators, the company
+  may keep running the portable turbines if it retires them by **July 2027**,
+  with the first 11 scheduled to shut down in August 2026, per the Times and
   [DeSoto County News](https://desotocountynews.com/mississippi-news/state-sets-dates-to-retire-temporary-xai-turbines-but-allows-some-to-go-past-original-deadline/).
+  The state set **no emissions caps** on the temporary turbines, and the
+  Mississippi Department of Environmental Quality told the Times it does not
+  consider the company in violation, because its rules apply only to the
+  permanent turbines.
 - **October 30, 2026:** the court
-  [denied xAI's motion to dismiss](https://earthjustice.org/case/xai-illegal-gas-power-plant-data-center-colossus).
-  The case continues.
+  [denies xAI's motion to dismiss](https://earthjustice.org/case/xai-illegal-gas-power-plant-data-center-colossus).
+  The case is pending.
+- **November 2026:** the company says it has connected the site to the TVA
+  grid and begun moving to permanent turbines with modern controls. The Times
+  notes it is unclear how much power still comes from the temporary units.
+  Southaven Mayor Darren Musselwhite said at a public meeting this month that
+  all but 21 of the 69 were winding down, with about a dozen to remain active
+  by the end of December.
 
-Note the turbine counts differ by source and by date — 27 in the original
-complaint, 59 in records reported in July, 69 in the state's order and the
-MIT study. They describe a fleet that grew while the paperwork caught up, not
-contradictory claims about one moment.
+Meanwhile, the Times reports the EPA is expected to propose a rule that would
+classify portable turbines as mobile sources exempt from Clean Air Act
+permitting — writing the Southaven approach into federal policy.
 
 ## Why this matters beyond Memphis
 
-The practical problem in every turbine fight so far has been proof. Residents
-can hear a turbine and smell exhaust, but a permit hearing wants numbers, and
-the only numbers usually come from the operator's own application. A
-peer-reviewed measurement from a public NASA instrument changes that: it is
-independent of the company, it covers the period before and after the plant
-switched on, and the method is published.
+Southaven is not an outlier in kind, only in how well it has been measured.
+The Times counts an estimated **74 gas-burning plants** planned to power U.S.
+data centers, more than 140 gigawatts of capacity, and notes there is no
+reliable public count of portable generators already running.
 
-It also sharpens a question every community facing on-site generation should
-put in writing. If a developer proposes "temporary" or "bridge" gas power
-while it waits for a grid connection, ask:
+The practical problem in every turbine fight has been proof. Residents can
+hear a turbine and smell exhaust, but a permit hearing wants numbers, and the
+only numbers usually come from the operator's own application. A
+peer-reviewed measurement from a public NASA instrument is independent of the
+company, covers the period before and after the plant switched on, and
+publishes its method. And it showed that the regulators' own ground monitors
+were not positioned to see what happened.
 
-1. **How many turbines, and for how long?** Get a number and an end date in
-   the approval, not in a press release.
-2. **Do they all have SCR from day one?** The 19x gap in this study is, by
-   the authors' framing, the gap between turbines with and without that
-   control.
-3. **Who measures, and who sees it?** Ask for continuous emissions monitoring
-   with public reporting — the Southaven researchers had to go to space
-   because no ground data existed.
-4. **What happens if the end date slips?** Mississippi's order reportedly
-   lets some turbines run past the original deadline. Write the consequence
-   into the agreement.
+If a developer near you proposes "temporary," "bridge" or "portable" gas power
+while it waits for a grid connection, put these in writing before the vote:
 
-Our [model CBA clause library](/cba-clauses.html) has language for monitoring
-and enforcement you can adapt.
+1. **How many units, how big, and until when?** Get a count, a megawatt
+   total and a hard end date in the approval itself, not in a press release.
+2. **Do they all have emissions controls from day one?** In Southaven, 55 of
+   69 did not, and that is the whole gap between a plume visible from space
+   and one that isn't.
+3. **Are there emissions caps on the temporary units?** Mississippi set none.
+4. **Who measures, where, and who sees it?** Ask for continuous emissions
+   monitoring on the units and a fence-line monitor downwind, with public
+   data. Regional monitors miles away can miss a plume.
+5. **What happens if the end date slips?** Write the consequence into the
+   agreement.
+
+Our [model CBA clause library](/cba-clauses.html) has monitoring and
+enforcement language you can adapt.
 
 ## See also
 
