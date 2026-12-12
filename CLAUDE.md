@@ -332,7 +332,7 @@ its own constants.
 
 ### Static site (web/ — Vercel front door)
 
-- **Pages built** — landing page, Start here wizard (`start-here.html`), 51 state one-pagers (`states/<slug>.html`), moratorium tracker (`moratoriums.html`), 2026 Senate winners (`senate-winners.html`), project tracker (`projects.html`, with one dossier page per project at `projects/<id>.html`), 379 community briefings (`communities/<loc>-<st>.html`), story tracker (`story-tracker.html`), client-side impact calculator (`impact.html`), bills / outlook / learn / puc / executives / data-centers / environment / studies / cba-clauses, company scorecards, blog posts, the health infographic PDF, per-state RSS feeds, JSON+CSV open-data downloads, and sitemap/robots/vercel.json. Blog posts are markdown converted via the `markdown` library.
+- **Pages built** — landing page, Start here wizard (`start-here.html`), 51 state one-pagers (`states/<slug>.html`), moratorium tracker (`moratoriums.html`, plus `moratoriums-list.html`: every row on one crawlable page, sortable by state and status, because the tracker ships only 25 rows in HTML), 2026 Senate winners (`senate-winners.html`), project tracker (`projects.html`, with one dossier page per project at `projects/<id>.html`), 379 community briefings (`communities/<loc>-<st>.html`), story tracker (`story-tracker.html`), client-side impact calculator (`impact.html`), bills / outlook / learn / puc / executives / data-centers / environment / studies / cba-clauses, company scorecards, blog posts, the health infographic PDF, per-state RSS feeds, JSON+CSV open-data downloads, and sitemap/robots/vercel.json. Blog posts are markdown converted via the `markdown` library.
 
 - **Deployment** — Vercel serves `web/` as-is (Root Directory = `web`, framework "Other", no build step). `web/` is committed output: rebuild it in the same commit as any data change. The **root** `vercel.json` is the load-bearing one.
 
@@ -515,6 +515,15 @@ published pages are static files.
   index under some static servers.
 - **The root `vercel.json` is load-bearing.** It carries `outputDirectory` and
   every redirect. Deleting it took the domain down for two days.
+- **A moratorium row's page is its community page.** `communities/<slug>`
+  is what ranks for "[county] data center moratorium" in Search Console, so
+  there is no second per-moratorium page to compete with it. Its lede opens
+  with `_mora_answer()`: one quotable sentence built only from registry
+  columns (effective status, parsed `date` at its real precision, `expires`,
+  `term_kind`, and the `threshold`/`covers` parses), then the source domain
+  and `as_of`. The same facts feed the visible "Quick answers" section and
+  its FAQPage + Legislation schema; a question is only asked when the row can
+  answer it. Don't add a clause the registry doesn't hold.
 - **Renaming a locality changes its community-page URL.** Add an entry to
   `_COMMUNITY_SLUG_ALIASES` in `build_site.py` so the old URL still resolves.
 

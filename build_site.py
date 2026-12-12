@@ -67,7 +67,7 @@ from src.constants import (
     CYRUSONE_2023_HEADLINE, VANTAGE_2023_HEADLINE,
     COREWEAVE_PROFILE, QTS_PROFILE, SWITCH_PROFILE, COMPASS_PROFILE,
     DC_CLEAN_ENERGY_LAWS_DF,
-    SOURCES, registry_provenance, has_value,
+    SOURCES, registry_provenance, has_value, COVERS_LABELS,
     QUERY_COEFFS, TOKEN_COEFFS, GRID_INTENSITY, ONSITE_WUE, OFFSITE_WATER,
     WATER_STRESS_CLIMATE_MULTIPLIER,
     IEA_OUTLOOK, DC_FORECASTS, DC_FORECASTS_US,
@@ -8344,6 +8344,167 @@ def build_moratorium_methodology():
                             ("How we count", f"{SITE_URL}/moratoriums-methodology")))
 
 
+def build_moratorium_list():
+    """Every tracked moratorium on one crawlable page, sortable by state and
+    status. The tracker (moratoriums.html) ships only its first 25 rows in
+    HTML and loads the rest as JSON, so this page is the one place a crawler
+    or an answer engine sees the whole registry with a link to each
+    locality's own page. Same discipline as the tracker: effective_status
+    only, dates from the parsed `date` at its real precision, and the row's
+    own `as_of` as the checked date."""
+    df = MORATORIUMS_DF
+    total = len(df)
+    n_states = df["state"].nunique()
+    counts = df["effective_status"].value_counts().to_dict()
+    names = _abbr_to_state()
+    order = ["Enacted", "Proposed", "Under Review", "Expired", "Rescinded",
+             "Rejected", "Defeated", "Vetoed", "Withdrawn"]
+    count_bits = [f"{counts[s]:,} {s.lower()}" for s in order if counts.get(s)]
+
+    rows = []
+    for m in sorted(df.itertuples(),
+                    key=lambda r: (names.get(str(r.state), str(r.state)),
+                                   str(r.locality).lower())):
+        st_name = names.get(str(m.state), str(m.state))
+        status = str(m.effective_status)
+        prec = m.date_precision if has_value(m.date_precision) else "day"
+        acted = _mora_human_date(m.date, prec) or "—"
+        acted_key = str(m.date)[:10] if has_value(m.date) else ""
+        if has_value(m.expires):
+            ends, ends_key = _mora_human_date(m.expires), str(m.expires)[:10]
+        else:
+            ends = {"standing": "No end date",
+                    "until_event": "On a condition",
+                    "fixed_undated": "Not recorded"}.get(m.term_kind, "—")
+            ends_key = ""
+        checked = _mora_human_date(m.as_of) or "—"
+        rows.append(
+            f'<tr data-state="{esc(str(m.state))}" data-status="{esc(status)}">'
+            f'<td><a href="communities/{_loc_slug(m.locality, m.state)}.html">'
+            f'{esc(str(m.locality))}</a></td>'
+            f'<td>{esc(st_name)}</td>'
+            f'<td>{esc(str(m.level))}</td>'
+            f'<td>{_status_badge(status)}</td>'
+            f'<td data-k="{esc(acted_key)}">{esc(acted)}</td>'
+            f'<td data-k="{esc(ends_key)}">{esc(ends)}</td>'
+            f'<td data-k="{esc(str(m.as_of or ""))}">{esc(checked)}</td></tr>')
+
+    state_opts = '<option value="">All states</option>' + "".join(
+        f'<option value="{esc(a)}">{esc(names.get(a, a))}</option>'
+        for a in sorted(df["state"].dropna().unique(),
+                        key=lambda a: names.get(a, a)))
+    status_opts = '<option value="">All statuses</option>' + "".join(
+        f'<option value="{esc(s)}">{esc(s)} ({counts[s]:,})</option>'
+        for s in order if counts.get(s))
+
+    answer = (f"As of {BUILD_DATE_LONG}, AI GridWatch tracks {total:,} data "
+              f"center moratoriums and related local and state actions across "
+              f"{n_states} states: {', '.join(count_bits)}.")
+    body = f"""
+<header>
+  <div class="kicker">Moratorium tracker</div>
+  <h1>Every U.S. data center moratorium, by state and status</h1>
+  <p class="lede">{esc(answer)}</p>
+  <p class="muted mora-updated"><strong>Last updated:</strong> status
+  recalculated {esc(BUILD_DATE_LONG)}. Each row's own "checked" date is when
+  its source was last read.</p>
+  <p class="sub">Each name opens that place's page, with the source, the term,
+  nearby actions and any tracked project. Click a column heading to sort.
+  For the map, timeline and deadlines, see the
+  <a href="moratoriums.html">moratorium tracker</a>; for how rows are counted,
+  the <a href="moratoriums-methodology.html">methodology</a>.</p>
+</header>
+<section>
+  <div class="mora-controls">
+    <label>State <select id="mlState">{state_opts}</select></label>
+    <label>Status <select id="mlStatus">{status_opts}</select></label>
+    <span id="mlCount" class="muted"></span>
+  </div>
+  <div style="overflow-x:auto">
+  <table id="mlTable" class="sortable">
+  <thead><tr><th data-col="0">Place</th><th data-col="1">State</th>
+  <th data-col="2">Level</th><th data-col="3">Status</th>
+  <th data-col="4">Action date</th><th data-col="5">Ends</th>
+  <th data-col="6">Checked</th></tr></thead>
+  <tbody>
+{chr(10).join(rows)}
+  </tbody></table>
+  </div>
+  <p class="muted">"Ends" is the documented end date. An expiry date is the
+  earliest a pause could have ended, and extensions are common, so confirm
+  with the clerk before citing it. Download the whole list as
+  <a href="data/moratoriums.csv">CSV</a> or
+  <a href="data/moratoriums.json">JSON</a> (CC BY 4.0).</p>
+  <style>
+  .mora-controls {{ display:flex; gap:14px; flex-wrap:wrap; align-items:center;
+    margin:14px 0 12px; background:var(--card); border:1px solid var(--rule);
+    border-radius:12px; padding:14px 16px; }}
+  .mora-controls label {{ font-size:13.5px; color:var(--muted); display:flex;
+    gap:6px; align-items:center; }}
+  #mlTable th {{ cursor:pointer; white-space:nowrap; }}
+  #mlTable th[aria-sort="ascending"]::after {{ content:" \\25B2"; font-size:10px; }}
+  #mlTable th[aria-sort="descending"]::after {{ content:" \\25BC"; font-size:10px; }}
+  </style>
+  <script>
+  (function(){{
+    var t=document.getElementById('mlTable'); if(!t) return;
+    var tb=t.tBodies[0], rows=Array.prototype.slice.call(tb.rows);
+    var st=document.getElementById('mlState'), ss=document.getElementById('mlStatus');
+    var cnt=document.getElementById('mlCount');
+    function key(r,c){{var td=r.cells[c];return td.getAttribute('data-k')||td.textContent.trim().toLowerCase();}}
+    function filter(){{
+      var a=st.value, b=ss.value, n=0;
+      rows.forEach(function(r){{
+        var ok=(!a||r.getAttribute('data-state')===a)&&(!b||r.getAttribute('data-status')===b);
+        r.style.display=ok?'':'none'; if(ok) n++;
+      }});
+      cnt.textContent=n.toLocaleString()+' of '+rows.length.toLocaleString()+' shown';
+      var q=new URLSearchParams(location.search);
+      a?q.set('state',a):q.delete('state'); b?q.set('status',b):q.delete('status');
+      var s=q.toString(); history.replaceState(null,'',location.pathname+(s?'?'+s:''));
+    }}
+    Array.prototype.forEach.call(t.tHead.rows[0].cells,function(th){{
+      th.addEventListener('click',function(){{
+        var c=+th.getAttribute('data-col'), asc=th.getAttribute('aria-sort')!=='ascending';
+        Array.prototype.forEach.call(t.tHead.rows[0].cells,function(h){{h.removeAttribute('aria-sort');}});
+        th.setAttribute('aria-sort',asc?'ascending':'descending');
+        rows.sort(function(x,y){{var p=key(x,c),q=key(y,c);
+          if(p===q) return 0; if(!p) return 1; if(!q) return -1;
+          return (p<q?-1:1)*(asc?1:-1);}});
+        rows.forEach(function(r){{tb.appendChild(r);}});
+      }});
+    }});
+    var q=new URLSearchParams(location.search);
+    if(q.get('state')) st.value=q.get('state');
+    if(q.get('status')) ss.value=q.get('status');
+    st.addEventListener('change',filter); ss.addEventListener('change',filter);
+    filter();
+  }})();
+  </script>
+</section>
+"""
+    return page(
+        "Every U.S. data center moratorium, by state and status",
+        answer + " Sourced, dated, one page per place.",
+        body, f"{SITE_URL}/moratoriums-list",
+        og_image=_og_image("moratoriums"), modified=BUILD_DATE,
+        jsonld=[
+            _breadcrumb(("Home", SITE_URL),
+                        ("Moratoriums", f"{SITE_URL}/moratoriums"),
+                        ("Full list", f"{SITE_URL}/moratoriums-list")),
+            _dataset_schema(
+                "U.S. data center moratoriums by state and status",
+                f"{total} data center moratoriums, bans, and related local "
+                f"and state actions across {n_states} states, each with a "
+                f"source, verification date, and derived status.",
+                f"{SITE_URL}/moratoriums-list",
+                [("application/json", f"{SITE_URL}/data/moratoriums.json"),
+                 ("text/csv", f"{SITE_URL}/data/moratoriums.csv")],
+                keywords=["data center moratorium", "data center ban",
+                          "county moratorium", "zoning"]),
+        ])
+
+
 def build_moratoriums():
     total = len(MORATORIUMS_DF)
     n_states = MORATORIUMS_DF["state"].nunique()
@@ -8584,9 +8745,11 @@ def build_moratoriums():
   {rows}</table>
   </div>
   <noscript><p class="muted">Showing the first {MORA_PAGE} of {total}. The
-  full list is on the <a href="communities/index.html">community pages
-  index</a> and in the <a href="data/moratoriums.csv">CSV download</a>.</p>
+  full list is on the <a href="moratoriums-list.html">full moratorium
+  list</a> and in the <a href="data/moratoriums.csv">CSV download</a>.</p>
   </noscript>
+  <p class="muted">All {total} on one page, sortable by state and status:
+  <a href="moratoriums-list.html">full moratorium list &rarr;</a></p>
   <p id="moraMore" style="margin:12px 0 0;display:none">
     <button id="moraMoreBtn" class="btn ghost" type="button"></button>
     <button id="moraAllBtn" class="btn ghost" type="button">Show all</button>
@@ -9082,28 +9245,227 @@ def _mora_title_outcome(m):
     return short, short
 
 
-def _community_lead_sentence(m, display_loc, state_name, is_state_level):
+# ---------------------------------------------------------------------------
+# Answer-first moratorium facts.
+#
+# Google's AI Overviews and the other answer engines lift one plain sentence
+# off a page. On a community page that sentence has to carry the whole
+# answer (place, status, the action date, how the term is bounded), so it is
+# assembled here from registry columns only: effective_status, the parsed
+# `date`, `expires`, the declared `term`, and the mechanical `threshold` /
+# `covers` parses of the note. Nothing is inferred from free text, and a
+# field the row does not hold is left out rather than guessed.
+# ---------------------------------------------------------------------------
+
+_MORA_STATUS_PHRASE = {
+    "Enacted": "has a data center moratorium in force",
+    "Proposed": "has a data center moratorium proposed",
+    "Under Review": "has a data center moratorium under review",
+    "Expired": "had a data center moratorium",
+    "Rejected": "rejected a proposed data center moratorium",
+    "Defeated": "saw a proposed data center moratorium defeated",
+    "Vetoed": "saw a data center moratorium vetoed",
+    "Withdrawn": "saw a proposed data center moratorium withdrawn",
+    "Rescinded": "rescinded its data center moratorium",
+}
+# Verb for the row's action date when `when` is a bare date. Expired rows
+# were enacted; the lapse is carried by the term clause, not the verb.
+_MORA_ACTION_VERB = {
+    "Enacted": "enacted", "Expired": "enacted", "Proposed": "proposed",
+    "Under Review": "introduced", "Rejected": "rejected",
+    "Defeated": "defeated", "Vetoed": "vetoed", "Withdrawn": "withdrawn",
+    "Rescinded": "rescinded",
+}
+# A `when` that opens with one of these words names its own action
+# ("Extended Jun 1, 2026"), which beats the status-derived verb.
+_MORA_WHEN_VERBS = {"extended", "rescinded", "passed", "effective",
+                    "introduced", "lifted"}
+_MONTH_ABBRS = {"Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug",
+                "Sep", "Oct", "Nov", "Dec"}
+
+
+def _mora_human_date(iso, precision="day"):
+    """'2026-05-26' -> 'May 26, 2026'. Month/year precision is kept, never
+    padded into a fabricated day (see parse_when_date)."""
+    import datetime as _dt
+    if not has_value(iso):
+        return None
+    try:
+        d = _dt.date.fromisoformat(str(iso)[:10])
+    except ValueError:
+        return None
+    if precision == "year":
+        return d.strftime("%Y")
+    if precision == "month":
+        return d.strftime("%B %Y")
+    return d.strftime("%B %-d, %Y")
+
+
+def _mora_action_clause(m):
+    """'enacted May 26, 2026' / 'extended June 1, 2026' / 'action recorded
+    May 2026', or None when the row has no parseable date."""
+    prec = getattr(m, "date_precision", None)
+    when_txt = _mora_human_date(getattr(m, "date", None),
+                                prec if has_value(prec) else "day")
+    if not when_txt:
+        return None
+    first = (str(m.when).split() or [""])[0].lower() if has_value(m.when) else ""
+    # "enacted May 26, 2026" but "enacted in May 2026" / "enacted in 2025".
+    on = when_txt if prec in (None, "day") or not has_value(prec) else f"in {when_txt}"
     status = str(m.effective_status)
-    where = display_loc if is_state_level else f"{display_loc}, {state_name}"
-    verb = {
-        "Enacted": "has a data center moratorium in force",
-        "Proposed": "has a data center moratorium under consideration",
-        "Expired": "had a data center moratorium whose documented term has run out",
-        "Rejected": "rejected a data center moratorium",
-        "Vetoed": "saw a data center moratorium vetoed",
-        "Rescinded": "rescinded its data center moratorium",
-    }.get(status, "has a tracked data center action")
+    if first in _MORA_WHEN_VERBS:
+        verb = first
+    elif first and not first[0].isdigit() and first[:3].title() not in _MONTH_ABBRS:
+        # "Listed ...", "Reported ...", "By ...": the date is when the action
+        # was recorded, not necessarily when it was taken.
+        return f"action recorded {on}"
+    else:
+        verb = _MORA_ACTION_VERB.get(status, "recorded")
+    # The status phrase already carries the verb ("rescinded its data center
+    # moratorium"), so don't say it twice.
+    if verb in _MORA_STATUS_PHRASE.get(status, ""):
+        return on if on.startswith("in ") else f"on {on}"
+    return f"{verb} {on}"
+
+
+def _mora_term_clause(m):
+    """How the term is bounded, from `expires` / `term_kind` only."""
+    status = str(m.effective_status)
+    end = _mora_human_date(m.expires)
+    if status == "Expired" and end:
+        return f"whose documented term ended {end}"
+    if end and status == "Enacted":
+        return f"running to {end}"
+    if end and status in ("Proposed", "Under Review"):
+        return f"with a proposed end date of {end}"
+    if status != "Enacted":
+        return None
+    return {
+        "standing": "with no end date by design",
+        "until_event": "running until a stated condition is met",
+        "fixed_undated": "for a stated length whose end date is not recorded here",
+    }.get(getattr(m, "term_kind", None))
+
+
+def _mora_scope_sentence(m):
+    """'It covers rezoning requests and names a 10 MW size threshold.' Only
+    from the mechanical threshold/covers parses; None when neither fired."""
     bits = []
-    if has_value(m.when):
-        bits.append(f"action taken {m.when}")
-    if has_value(m.expires) and status == "Enacted":
-        bits.append(f"documented end date {m.expires}")
-    elif has_value(m.expires) and status == "Expired":
-        bits.append(f"it ended {m.expires}")
-    tail = f" ({'; '.join(bits)})" if bits else ""
-    src = ("" if has_value(m.source)
-           else " This row has not yet been verified against a primary source.")
-    return f"As of {BUILD_DATE_LONG}, {where} {verb}{tail}.{src}"
+    covers = getattr(m, "covers", None)
+    label = COVERS_LABELS.get(str(covers)) if has_value(covers) else None
+    if label:
+        bits.append(f"covers {label[0].lower() + label[1:]}")
+    thr = getattr(m, "threshold", None)
+    if has_value(thr):
+        bits.append(f"names a {thr} size threshold")
+    if not bits:
+        return None
+    return "It " + " and ".join(bits) + "."
+
+
+def _mora_source_name(url):
+    """'https://www.kcrg.com/2026/...' -> 'kcrg.com'."""
+    host = re.sub(r"^https?://", "", str(url)).split("/")[0].lower()
+    return re.sub(r"^www\.", "", host)
+
+
+def _mora_where(m, display_loc, state_name, is_state_level):
+    return display_loc if is_state_level else f"{display_loc}, {state_name}"
+
+
+def _mora_answer(m, display_loc, state_name, is_state_level):
+    """(answer, detail): the one quotable sentence, then the scope and
+    provenance sentences that follow it in the lede.
+
+    answer: "Dubuque County, Iowa has a data center moratorium in force,
+    enacted May 26, 2026 and running to May 26, 2027."
+    """
+    where = _mora_where(m, display_loc, state_name, is_state_level)
+    phrase = _MORA_STATUS_PHRASE.get(str(m.effective_status),
+                                     "has a tracked data center action")
+    action, term = _mora_action_clause(m), _mora_term_clause(m)
+    answer = f"{where} {phrase}"
+    if action and action.startswith(("on ", "in ")):
+        answer += f" {action}"
+        action = None
+    if action:
+        answer += f", {action}"
+    if term:
+        # "enacted May 26, 2026 and running to ..." reads as one fact;
+        # "with no end date by design" / "whose term ended" take a comma.
+        answer += (f" and {term}" if action and term.startswith("running")
+                   else f", {term}")
+    answer += "."
+    detail = []
+    scope = _mora_scope_sentence(m)
+    if scope:
+        detail.append(scope)
+    if has_value(m.source):
+        read = _mora_human_date(m.as_of)
+        detail.append(f"Source: {_mora_source_name(m.source)}"
+                      + (f", checked {read}." if read else "."))
+    else:
+        detail.append("This row has not yet been verified against a primary "
+                      "source.")
+    return answer, " ".join(detail)
+
+
+def _mora_faq_pairs(m, display_loc, state_name, is_state_level, answer):
+    """Question/answer pairs shown on the page and mirrored in FAQPage
+    schema. A question is only asked when the row can answer it."""
+    where = _mora_where(m, display_loc, state_name, is_state_level)
+    pairs = [(f"Is there a data center moratorium in {where}?", answer)]
+    status = str(m.effective_status)
+    end = _mora_human_date(m.expires)
+    kind = getattr(m, "term_kind", None)
+    q_end = f"When does the {display_loc} data center moratorium end?"
+    if status == "Enacted" and end:
+        pairs.append((q_end, f"Its documented end date is {end}. Extensions "
+                             "are common, so confirm with the clerk before "
+                             "citing it."))
+    elif status == "Expired" and end:
+        pairs.append((f"When did the {display_loc} data center moratorium end?",
+                      f"Its documented term ended {end}, unless it was "
+                             "extended after this record was last checked."))
+    elif status == "Enacted" and kind == "standing":
+        pairs.append((q_end, "It has no end date by design: it is recorded "
+                             "as a permanent ban or standing rule."))
+    elif status == "Enacted" and kind == "until_event":
+        pairs.append((q_end, "It runs until a stated condition is met, not "
+                             "to a fixed date."))
+    scope = _mora_scope_sentence(m)
+    if scope:
+        pairs.append((f"What does the {display_loc} moratorium cover?", scope))
+    return pairs
+
+
+def _mora_legislation_schema(m, where, canonical):
+    """schema.org Legislation for one registry row. Legal force is only
+    asserted where effective_status settles it."""
+    status = str(m.effective_status)
+    d = {
+        "@context": "https://schema.org",
+        "@type": "Legislation",
+        "name": f"{where} data center moratorium",
+        "legislationType": "Moratorium",
+        "legislationJurisdiction": {"@type": "AdministrativeArea",
+                                    "name": where},
+        "url": _canon(canonical),
+    }
+    if status == "Enacted":
+        d["legislationLegalForce"] = "https://schema.org/InForce"
+    elif status in ("Expired", "Rescinded", "Rejected", "Defeated",
+                    "Vetoed", "Withdrawn"):
+        d["legislationLegalForce"] = "https://schema.org/NotInForce"
+    if getattr(m, "date_precision", None) == "day" and has_value(m.date):
+        d["legislationDate"] = str(m.date)[:10]
+    if has_value(m.expires):
+        d["expires"] = str(m.expires)[:10]
+    if has_value(m.source):
+        d["isBasedOn"] = str(m.source)
+    if has_value(m.as_of):
+        d["dateModified"] = str(m.as_of)[:10]
+    return d
 
 
 def build_community(m, news_group=None):
@@ -9186,11 +9548,28 @@ def build_community(m, news_group=None):
 </section>"""
 
     note_html = (f"<p>{esc(str(m.note))}</p>" if has_value(m.note) else "")
+    # Answer first: one quotable sentence of registry facts, then scope and
+    # provenance. See _mora_answer().
+    answer, answer_detail = _mora_answer(m, display_loc, state_name,
+                                         is_state_level)
+    faq_pairs = _mora_faq_pairs(m, display_loc, state_name, is_state_level,
+                                answer)
+    faq_html = "\n".join(
+        f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faq_pairs)
+    checked = _mora_human_date(m.as_of)
+    updated_html = (
+        f'<p class="muted mora-updated"><strong>Last updated:</strong> '
+        + (f'record checked against its source {esc(checked)}; '
+           if checked else 'no verification date recorded; ')
+        + f'status recalculated {esc(BUILD_DATE_LONG)}.</p>')
+    h1 = (f"{esc(what)} in {esc(display_loc)}" if is_state_level
+          else f"{esc(display_loc)}, {esc(state_name)} data center moratorium")
     body = f"""
 <header>
   <div class="kicker">Community briefing</div>
-  <h1>{esc(what)} in {esc(display_loc)}{'' if is_state_level else f', {esc(state_name)}'}</h1>
-  <p class="lede">{esc(_community_lead_sentence(m, display_loc, state_name, is_state_level))}</p>
+  <h1>{h1}</h1>
+  <p class="lede">{esc(answer)} {esc(answer_detail)}</p>
+  {updated_html}
   <p class="sub">Status is derived, not stored — a pause with a documented end
   date flips to Expired on its own — and the source is right next to the
   claim.</p>
@@ -9228,9 +9607,15 @@ def build_community(m, news_group=None):
 </section>
 {sibs_html}
 <section>
+  <h2>Quick answers</h2>
+  {faq_html}
+</section>
+<section>
   {provenance_html("MORATORIUMS_DF")}
   <p class="muted">Part of the <a href="../moratoriums.html?state={esc(str(m.state))}">U.S. data center
-  moratorium tracker</a> — open data, CC BY 4.0.</p>
+  moratorium tracker</a> — open data, CC BY 4.0. Every tracked action is on
+  the <a href="../moratoriums-list.html">full moratorium list</a>, sortable
+  by state and status.</p>
 </section>
 """
     slug = _loc_slug(loc, m.state)
@@ -9247,17 +9632,23 @@ def build_community(m, news_group=None):
         if len(title_full) <= 60:
             break
         title_full = alt
+    canonical = f"{SITE_URL}/communities/{slug}"
     return page(
         title_full,
-        _community_lead_sentence(m, display_loc, state_name, is_state_level)
-        + " Sourced, dated, with next steps for residents.",
-        body, f"{SITE_URL}/communities/{slug}", depth=1,
+        answer + " Sourced, dated, with next steps for residents.",
+        body, canonical, depth=1,
         modified=BUILD_DATE,
         og_image=_og_image(f"state-{state_slug}"),
-        jsonld=_breadcrumb(
-            ("Home", SITE_URL),
-            ("Communities", f"{SITE_URL}/communities/"),
-            (title_loc, f"{SITE_URL}/communities/{slug}")))
+        jsonld=[
+            _breadcrumb(
+                ("Home", SITE_URL),
+                ("Communities", f"{SITE_URL}/communities/"),
+                (title_loc, canonical)),
+            _faq_schema(faq_pairs),
+            _mora_legislation_schema(
+                m, _mora_where(m, display_loc, state_name, is_state_level),
+                canonical),
+        ])
 
 
 def build_locality_news_page(locality, state, group):
@@ -17608,6 +17999,8 @@ def main():
     print(f"  [data] {_n_changes} logged moratorium changes -> changes.xml")
     (WEB / "moratoriums-methodology.html").write_text(
         build_moratorium_methodology(), encoding="utf-8")
+    (WEB / "moratoriums-list.html").write_text(
+        build_moratorium_list(), encoding="utf-8")
     (WEB / "embed").mkdir(parents=True, exist_ok=True)
     (WEB / "embed" / "moratoriums.html").write_text(
         build_moratorium_embed(), encoding="utf-8")
@@ -17735,7 +18128,7 @@ def main():
             build_limited_scorecard(ld), encoding="utf-8")
 
     paths = ["", "start-here", "health-risks", "moratoriums",
-             "moratoriums-methodology", "story-tracker",
+             "moratoriums-methodology", "moratoriums-list", "story-tracker",
              "projects", "impact", "bills", "outlook",
              "learn", "puc", "executives", "about", "search", "dividend",
              "data-centers", "environment", "studies", "complaints",
