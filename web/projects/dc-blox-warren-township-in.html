@@ -74,33 +74,33 @@
 
 <section id="site-view">
   <h2>Site view</h2>
-  <div class="note warn"><p><strong>Approximate location.</strong> We have not yet recorded this project's exact site, so the map is centred on the town or county, not the parcel. Distances, rings and nearby schools appear once a sourced site point is added.</p></div>
+  
   <div class="sv-controls" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 8px">
     <label>Compare with imagery from <select id="sv-then"><option value="3692">Nov 2026</option><option value="13192" selected>Dec 2025</option><option value="16453">Dec 2024</option><option value="56102">Dec 2023</option><option value="45134">Dec 2022</option><option value="26120">Dec 2021</option><option value="29260">Dec 2020</option><option value="4756">Dec 2019</option><option value="23448">Dec 2018</option><option value="25521">Nov 2017</option><option value="18966">Dec 2016</option><option value="28163">Dec 2015</option><option value="5844">Dec 2014</option></select></label>
     <label>Then <input type="range" id="sv-fade" min="0" max="100" value="100" aria-label="Fade between then and now"> Now</label>
   </div>
   <div id="sv-map" style="height:460px;border-radius:8px;background:#0f172a" role="img" aria-label="Satellite map of the site"></div>
   <noscript><p class="muted">The map needs JavaScript; the site points and school list below do not.</p></noscript>
-  
+  <p class="muted"><span style="color:#38bdf8">&#9679;</span> data center · <span style="color:#facc15">&#9679;</span> public school · dashed rings at ½, 1 and 2 miles</p>
   <p class="muted"><strong>How to read this:</strong> drag the slider toward
   <em>Then</em> to see the same ground in an older Esri imagery release — cleared
   land, new roofs and turbine pads show up as the difference. Release dates are
   when Esri published the mosaic; the photo itself may be older.</p>
-  
-  
+  <h3>Site points</h3><ul><li><strong>DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)</strong> — 305 Fintail Drive, Indianapolis, IN (Warren Township); state parcel 49-10-11-115-004.002-770, 32.406 ac, owner DCB Indianapolis LLC · <a href="https://mccmeetingspublic.blob.core.usgovcloudapi.net/indymarion-meet-90ba8c29caa745458c0c5b17793f19bc/ITEM-Attachment-001-415afffef6e04073b7cd2611ddef07ec.pdf" rel="nofollow">source</a> <span class="muted">(Centre of parcel 49-10-11-115-004.002-770 (32.4 acres) in Indianapolis&#x27;s MapIndy parcel map)</span></li></ul>
+  <h3>Public schools within 2 miles (8)</h3><div class="table-scroll"><table><thead><tr><th>School</th><th>Address</th><th>Miles</th><th>Nearest site point</th></tr></thead><tbody><tr><td>Irvington Community Elementary School</td><td>6705 E. Julian Ave, Indianapolis, IN</td><td style="text-align:right">0.14</td><td>DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)</td></tr><tr><td>Irvington Community Middle School</td><td>6040 E. Pleasant Run Parkway, Indianapolis, IN</td><td style="text-align:right">0.80</td><td>DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)</td></tr><tr><td>Irvington Preparatory Academy</td><td>5751 E University Ave, Indianapolis, IN</td><td style="text-align:right">0.88</td><td>DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)</td></tr><tr><td>George W. Julian School 57 Center for Inquiry</td><td>5435 E Washington St, Indianapolis, IN</td><td style="text-align:right">1.21</td><td>DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)</td></tr><tr><td>Anna Brochhausen School 88 - a STEM School</td><td>5801 E 16th St, Indianapolis, IN</td><td style="text-align:right">1.67</td><td>DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)</td></tr><tr><td>Hawthorne Elementary School</td><td>8301 Rawles Ave, Indianapolis, IN</td><td style="text-align:right">1.69</td><td>DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)</td></tr><tr><td>Thomas Carr Howe Middle School - an IB World School</td><td>4900 Julian Ave., Indianapolis, IN</td><td style="text-align:right">1.77</td><td>DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)</td></tr><tr><td>Lowell Elementary School</td><td>2150 Hunter Rd, Indianapolis, IN</td><td style="text-align:right">1.85</td><td>DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)</td></tr></tbody></table></div><p class="muted">Straight-line distance from the nearest site point. Source: <a href="https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0" rel="nofollow">NCES EDGE public school locations, 2024-25</a>, read 2026-12-12. Public schools only — private schools, day cares and hospitals are not included.</p>
   <h3>Watch it yourself</h3>
   <ul>
-    <li><a href="https://worldview.earthdata.nasa.gov/?v=-86.340,39.416,-85.640,40.116&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
+    <li><a href="https://worldview.earthdata.nasa.gov/?v=-86.402,39.417,-85.702,40.117&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
     <span class="muted">(a viewer, not a measurement: hourly satellite readings
     you can step through by date; clouds and wind matter).</span></li>
-    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-85.99000%2C39.76600%2C16" rel="nofollow">Esri World Imagery Wayback</a>
+    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-86.05208%2C39.76721%2C16" rel="nofollow">Esri World Imagery Wayback</a>
     <span class="muted">— every archived imagery release, side by side.</span></li>
-    <li><a href="https://www.openstreetmap.org/#map=16/39.76600/-85.99000" rel="nofollow">OpenStreetMap</a>
+    <li><a href="https://www.openstreetmap.org/#map=16/39.76721/-86.05208" rel="nofollow">OpenStreetMap</a>
     <span class="muted">— street map, building footprints, addresses.</span></li>
   </ul>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script type="application/json" id="sv-data">{"center": [39.766, -85.99], "precise": false, "rings": [0.5, 1, 2], "sites": [{"label": "Warren Township (Indianapolis) / Irvington (approximate)", "kind": "other", "address": "", "lat": 39.766, "lon": -85.99}], "schools": []}</script>
+  <script type="application/json" id="sv-data">{"center": [39.76721, -86.05208], "precise": true, "rings": [0.5, 1, 2], "sites": [{"label": "DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)", "kind": "data_center", "address": "305 Fintail Drive, Indianapolis, IN (Warren Township); state parcel 49-10-11-115-004.002-770, 32.406 ac, owner DCB Indianapolis LLC", "lat": 39.76721, "lon": -86.05208}], "schools": [{"name": "Irvington Community Elementary School", "lat": 39.7693, "lon": -86.052, "miles": 0.14}, {"name": "Irvington Community Middle School", "lat": 39.77513, "lon": -86.06315, "miles": 0.8}, {"name": "Irvington Preparatory Academy", "lat": 39.76579, "lon": -86.06864, "miles": 0.88}, {"name": "George W. Julian School 57 Center for Inquiry", "lat": 39.76991, "lon": -86.07452, "miles": 1.21}, {"name": "Anna Brochhausen School 88 - a STEM School", "lat": 39.78787, "lon": -86.06847, "miles": 1.67}, {"name": "Hawthorne Elementary School", "lat": 39.7612, "lon": -86.0213, "miles": 1.69}, {"name": "Thomas Carr Howe Middle School - an IB World School", "lat": 39.76846, "lon": -86.0854, "miles": 1.77}, {"name": "Lowell Elementary School", "lat": 39.7404, "lon": -86.0506, "miles": 1.85}]}</script>
   <script>
 (function(){
   var box=document.getElementById('sv-map'), raw=document.getElementById('sv-data');

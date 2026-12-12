@@ -164,6 +164,527 @@
           "nearest_site": "Colossus 2 data center (\"Macrohard\" building)"
         }
       ]
+    },
+    "posey-county-boberg-hoenert-in": {
+      "as_of": "2026-12-12",
+      "schools": []
+    },
+    "aws-new-carlisle-in": {
+      "as_of": "2026-12-12",
+      "schools": []
+    },
+    "anthropic-amazon-new-carlisle": {
+      "as_of": "2026-12-12",
+      "schools": []
+    },
+    "colossus-1": {
+      "as_of": "2026-12-12",
+      "schools": []
+    },
+    "meta-jeffersonville": {
+      "as_of": "2026-12-12",
+      "schools": []
+    },
+    "microsoft-nebius-new-jersey": {
+      "as_of": "2026-12-12",
+      "schools": [
+        {
+          "name": "Vineland Public Charter School",
+          "street": "1480 Pennsylvania Ave.",
+          "city": "VINELAND",
+          "state": "NJ",
+          "ncessch": "340072903027",
+          "lat": 39.43478,
+          "lon": -75.00291,
+          "miles": 0.9,
+          "nearest_site": "DataOne Vineland AI data center (Nebius / Microsoft), main building"
+        },
+        {
+          "name": "Child Family Center",
+          "street": "1100 COOMBS RD.",
+          "city": "MILLVILLE",
+          "state": "NJ",
+          "ncessch": "341032001874",
+          "lat": 39.41449,
+          "lon": -75.02164,
+          "miles": 0.94,
+          "nearest_site": "DataOne Vineland AI data center (Nebius / Microsoft), main building"
+        },
+        {
+          "name": "Sgt. Dominick Pilla Middle School",
+          "street": "3133 S Lincoln Ave",
+          "city": "Vineland",
+          "state": "NJ",
+          "ncessch": "341680003445",
+          "lat": 39.43712,
+          "lon": -75.00048,
+          "miles": 1.1,
+          "nearest_site": "DataOne Vineland AI data center (Nebius / Microsoft), main building"
+        },
+        {
+          "name": "Lakeside Middle School",
+          "street": "2 N  SHARP ST",
+          "city": "MILLVILLE",
+          "state": "NJ",
+          "ncessch": "341032000271",
+          "lat": 39.41766,
+          "lon": -75.04217,
+          "miles": 1.51,
+          "nearest_site": "DataOne Vineland AI data center (Nebius / Microsoft), main building"
+        },
+        {
+          "name": "Millville Public Charter School",
+          "street": "1101 Wheaton Avenue",
+          "city": "Millville",
+          "state": "NJ",
+          "ncessch": "340074903184",
+          "lat": 39.40778,
+          "lon": -75.032,
+          "miles": 1.59,
+          "nearest_site": "DataOne Vineland AI data center (Nebius / Microsoft), main building"
+        },
+        {
+          "name": "Dr. William Mennies Elementary School",
+          "street": "361 EAST GRANT AVENUE",
+          "city": "VINELAND",
+          "state": "NJ",
+          "ncessch": "341680005921",
+          "lat": 39.4504,
+          "lon": -75.0221,
+          "miles": 1.61,
+          "nearest_site": "DataOne Vineland AI data center (Nebius / Microsoft), main building"
+        },
+        {
+          "name": "Memorial High School",
+          "street": "504 EAST BROAD STREET",
+          "city": "MILLVILLE",
+          "state": "NJ",
+          "ncessch": "341032001870",
+          "lat": 39.40276,
+          "lon": -75.03229,
+          "miles": 1.9,
+          "nearest_site": "DataOne Vineland AI data center (Nebius / Microsoft), main building"
+        },
+        {
+          "name": "Millville High School",
+          "street": "200 WADE BLVD",
+          "city": "MILLVILLE",
+          "state": "NJ",
+          "ncessch": "341032001868",
+          "lat": 39.3986,
+          "lon": -75.01939,
+          "miles": 2.0,
+          "nearest_site": "DataOne Vineland AI data center (Nebius / Microsoft), main building"
+        }
+      ]
+    },
+    "google-fort-wayne": {
+      "as_of": "2026-12-12",
+      "schools": [
+        {
+          "name": "Prince Chapman Academy",
+          "street": "4808 E paulding Rd",
+          "city": "Fort Wayne",
+          "state": "IN",
+          "ncessch": "180285002519",
+          "lat": 41.03052,
+          "lon": -85.07541,
+          "miles": 1.7,
+          "nearest_site": "Google data center (Hatchworks LLC), Project Zodiac"
+        },
+        {
+          "name": "Paul Harding Jr High School",
+          "street": "6501 Wayne Trace",
+          "city": "Ft Wayne",
+          "state": "IN",
+          "ncessch": "180285002509",
+          "lat": 41.02675,
+          "lon": -85.07566,
+          "miles": 1.73,
+          "nearest_site": "Google data center (Hatchworks LLC), Project Zodiac"
+        },
+        {
+          "name": "East Allen University",
+          "street": "6501 Wayne Trace",
+          "city": "Fort Wayne",
+          "state": "IN",
+          "ncessch": "180285002532",
+          "lat": 41.02675,
+          "lon": -85.07566,
+          "miles": 1.73,
+          "nearest_site": "Google data center (Hatchworks LLC), Project Zodiac"
+        },
+        {
+          "name": "Southwick Elementary School",
+          "street": "6500 Wayne Trace",
+          "city": "Fort Wayne",
+          "state": "IN",
+          "ncessch": "180285000356",
+          "lat": 41.02655,
+          "lon": -85.07884,
+          "miles": 1.9,
+          "nearest_site": "Google data center (Hatchworks LLC), Project Zodiac"
+        }
+      ]
+    },
+    "sabey-decatur-township-in": {
+      "as_of": "2026-12-12",
+      "schools": [
+        {
+          "name": "West Newton Elementary School",
+          "street": "7529 Mooresville Rd",
+          "city": "West Newton",
+          "state": "IN",
+          "ncessch": "180264000317",
+          "lat": 39.6532,
+          "lon": -86.2785,
+          "miles": 1.49,
+          "nearest_site": "Sabey Data Centers campus, Decatur Township (centroid of 19 parcels)"
+        },
+        {
+          "name": "Damar Charter Academy",
+          "street": "5125 Decatur Blvd Ste D",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180010802503",
+          "lat": 39.68811,
+          "lon": -86.28672,
+          "miles": 1.77,
+          "nearest_site": "Sabey Data Centers campus, Decatur Township (centroid of 19 parcels)"
+        }
+      ]
+    },
+    "microsoft-la-porte-in": {
+      "as_of": "2026-12-12",
+      "schools": [
+        {
+          "name": "Kesling Intermediate School",
+          "street": "306 E 18th St",
+          "city": "LaPorte",
+          "state": "IN",
+          "ncessch": "180558001012",
+          "lat": 41.58957,
+          "lon": -86.71694,
+          "miles": 1.29,
+          "nearest_site": "Microsoft LPO Campus (Radius Industrial Park)"
+        },
+        {
+          "name": "LaPorte Middle School",
+          "street": "306 E 18th Street",
+          "city": "LaPorte",
+          "state": "IN",
+          "ncessch": "180558002680",
+          "lat": 41.58957,
+          "lon": -86.71694,
+          "miles": 1.29,
+          "nearest_site": "Microsoft LPO Campus (Radius Industrial Park)"
+        },
+        {
+          "name": "Handley Elementary School",
+          "street": "408 10th St",
+          "city": "LaPorte",
+          "state": "IN",
+          "ncessch": "180558001011",
+          "lat": 41.59739,
+          "lon": -86.72373,
+          "miles": 1.85,
+          "nearest_site": "Microsoft LPO Campus (Radius Industrial Park)"
+        },
+        {
+          "name": "Hailmann Elementary School",
+          "street": "1001 E Ohio St",
+          "city": "LaPorte",
+          "state": "IN",
+          "ncessch": "180558001010",
+          "lat": 41.6106,
+          "lon": -86.7016,
+          "miles": 1.95,
+          "nearest_site": "Microsoft LPO Campus (Radius Industrial Park)"
+        }
+      ]
+    },
+    "dc-blox-warren-township-in": {
+      "as_of": "2026-12-12",
+      "schools": [
+        {
+          "name": "Irvington Community Elementary School",
+          "street": "6705 E. Julian Ave",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "181324602779",
+          "lat": 39.7693,
+          "lon": -86.052,
+          "miles": 0.14,
+          "nearest_site": "DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)"
+        },
+        {
+          "name": "Irvington Community Middle School",
+          "street": "6040 E. Pleasant Run Parkway",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "181324702780",
+          "lat": 39.77513,
+          "lon": -86.06315,
+          "miles": 0.8,
+          "nearest_site": "DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)"
+        },
+        {
+          "name": "Irvington Preparatory Academy",
+          "street": "5751 E University Ave",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180001401756",
+          "lat": 39.76579,
+          "lon": -86.06864,
+          "miles": 0.88,
+          "nearest_site": "DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)"
+        },
+        {
+          "name": "George W. Julian School 57 Center for Inquiry",
+          "street": "5435 E Washington St",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180477000841",
+          "lat": 39.76991,
+          "lon": -86.07452,
+          "miles": 1.21,
+          "nearest_site": "DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)"
+        },
+        {
+          "name": "Anna Brochhausen School 88 - a STEM School",
+          "street": "5801 E 16th St",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180477000797",
+          "lat": 39.78787,
+          "lon": -86.06847,
+          "miles": 1.67,
+          "nearest_site": "DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)"
+        },
+        {
+          "name": "Hawthorne Elementary School",
+          "street": "8301 Rawles Ave",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "181236001964",
+          "lat": 39.7612,
+          "lon": -86.0213,
+          "miles": 1.69,
+          "nearest_site": "DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)"
+        },
+        {
+          "name": "Thomas Carr Howe Middle School - an IB World School",
+          "street": "4900 Julian Ave.",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180477002795",
+          "lat": 39.76846,
+          "lon": -86.0854,
+          "miles": 1.77,
+          "nearest_site": "DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)"
+        },
+        {
+          "name": "Lowell Elementary School",
+          "street": "2150 Hunter Rd",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "181236001967",
+          "lat": 39.7404,
+          "lon": -86.0506,
+          "miles": 1.85,
+          "nearest_site": "DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)"
+        }
+      ]
+    },
+    "metrobloks-martindale-brightwood-in": {
+      "as_of": "2026-12-12",
+      "schools": [
+        {
+          "name": "James Russell Lowell School 51 - a Montessori School",
+          "street": "3426 Roosevelt Ave",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180477002404",
+          "lat": 39.80116,
+          "lon": -86.1066,
+          "miles": 0.4,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "Paramount Brookside",
+          "street": "3020 Nowland Ave",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180008602478",
+          "lat": 39.787,
+          "lon": -86.1128,
+          "miles": 1.35,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "Sankofa School of Success at Arlington Woods School 99",
+          "street": "5801 E 30th St",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180477001427",
+          "lat": 39.81006,
+          "lon": -86.07117,
+          "miles": 1.59,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "KIPP Indy College Prep Middle",
+          "street": "1740 E 30th St",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180002802136",
+          "lat": 39.81148,
+          "lon": -86.12914,
+          "miles": 1.63,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "KIPP Indy Unite Elementary",
+          "street": "1740 E 30th St",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180014702571",
+          "lat": 39.81148,
+          "lon": -86.12914,
+          "miles": 1.63,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "Brookside School 54 - an Exploratory School",
+          "street": "3150 E 10th St",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180477000805",
+          "lat": 39.78227,
+          "lon": -86.11212,
+          "miles": 1.63,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "KIPP Indy Legacy High",
+          "street": "2255 N Ralston Ave",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180020602669",
+          "lat": 39.7982,
+          "lon": -86.13026,
+          "miles": 1.65,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "Rooted School Indianapolis",
+          "street": "5750 E 30th St",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180022402709",
+          "lat": 39.81243,
+          "lon": -86.06992,
+          "miles": 1.7,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "Excel Center - Meadows",
+          "street": "3919 Meadows Dr.",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "181324502806",
+          "lat": 39.82745,
+          "lon": -86.11374,
+          "miles": 1.78,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "GEO Next Generation Academy",
+          "street": "4010 N Sherman Drive",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180021902704",
+          "lat": 39.83067,
+          "lon": -86.1059,
+          "miles": 1.88,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "The Genius School",
+          "street": "4010 N Sherman Drive",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "181323102754",
+          "lat": 39.83067,
+          "lon": -86.1059,
+          "miles": 1.88,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "Indy Steam Academy",
+          "street": "4020 N Sherman Drive",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180022802733",
+          "lat": 39.83114,
+          "lon": -86.10369,
+          "miles": 1.89,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "Avondale Meadows Academy",
+          "street": "3980 Meadows Dr",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180005702314",
+          "lat": 39.82978,
+          "lon": -86.11243,
+          "miles": 1.9,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "Avondale Meadows Middle School",
+          "street": "3980 Meadows Dr",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180018402620",
+          "lat": 39.82978,
+          "lon": -86.11243,
+          "miles": 1.9,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        },
+        {
+          "name": "Charles A Tindley Accelerated Sch",
+          "street": "3960 Meadows Dr",
+          "city": "Indianapolis",
+          "state": "IN",
+          "ncessch": "180004502137",
+          "lat": 39.8298,
+          "lon": -86.11448,
+          "miles": 1.95,
+          "nearest_site": "Metrobloks IND-A (former Sherman Drive-In)"
+        }
+      ]
+    },
+    "meta-leap-lebanon-in": {
+      "as_of": "2026-12-12",
+      "schools": []
+    },
+    "blue-ladder-wolcott-data-center-in": {
+      "as_of": "2026-12-12",
+      "schools": [
+        {
+          "name": "Tri-County Intermediate School",
+          "street": "200 W North",
+          "city": "Wolcott",
+          "state": "IN",
+          "ncessch": "181143001845",
+          "lat": 40.7606,
+          "lon": -87.0436,
+          "miles": 1.92,
+          "nearest_site": "Wolcott Data Center site, Mid-America Commerce Park (US 24 & CR 1100 W intersection)"
+        }
+      ]
     }
   }
 }

@@ -74,33 +74,33 @@
 
 <section id="site-view">
   <h2>Site view</h2>
-  <div class="note warn"><p><strong>Approximate location.</strong> We have not yet recorded this project's exact site, so the map is centred on the town or county, not the parcel. Distances, rings and nearby schools appear once a sourced site point is added.</p></div>
+  
   <div class="sv-controls" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 8px">
     <label>Compare with imagery from <select id="sv-then"><option value="3692">Nov 2026</option><option value="13192">Dec 2025</option><option value="16453">Dec 2024</option><option value="56102">Dec 2023</option><option value="45134" selected>Dec 2022</option><option value="26120">Dec 2021</option><option value="29260">Dec 2020</option><option value="4756">Dec 2019</option><option value="23448">Dec 2018</option><option value="25521">Nov 2017</option><option value="18966">Dec 2016</option><option value="28163">Dec 2015</option><option value="5844">Dec 2014</option></select></label>
     <label>Then <input type="range" id="sv-fade" min="0" max="100" value="100" aria-label="Fade between then and now"> Now</label>
   </div>
   <div id="sv-map" style="height:460px;border-radius:8px;background:#0f172a" role="img" aria-label="Satellite map of the site"></div>
   <noscript><p class="muted">The map needs JavaScript; the site points and school list below do not.</p></noscript>
-  
+  <p class="muted"><span style="color:#38bdf8">&#9679;</span> data center · dashed rings at ½, 1 and 2 miles</p>
   <p class="muted"><strong>How to read this:</strong> drag the slider toward
   <em>Then</em> to see the same ground in an older Esri imagery release — cleared
   land, new roofs and turbine pads show up as the difference. Release dates are
   when Esri published the mosaic; the photo itself may be older.</p>
-  
-  
+  <h3>Site points</h3><ul><li><strong>Amazon Data Services, New Carlisle campus (Indiana Enterprise Center)</strong> — 31100 State Road 2, New Carlisle, IN 46552 (St. Joseph County) · <a href="https://www.in.gov/idem/files/notice_20261118_air_50362-50375pn-js.pdf" rel="nofollow">source</a> <span class="muted">(Esri World Geocoder address point for the permitted address; the campus itself covers roughly 840 acres north and south of SR 2)</span></li></ul>
+  <h3>Public schools within 2 miles</h3><p>None found.</p><p class="muted">Straight-line distance from the nearest site point. Source: <a href="https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0" rel="nofollow">NCES EDGE public school locations, 2024-25</a>, read 2026-12-12. Public schools only — private schools, day cares and hospitals are not included.</p>
   <h3>Watch it yourself</h3>
   <ul>
-    <li><a href="https://worldview.earthdata.nasa.gov/?v=-86.860,41.350,-86.160,42.050&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
+    <li><a href="https://worldview.earthdata.nasa.gov/?v=-86.822,41.321,-86.122,42.021&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
     <span class="muted">(a viewer, not a measurement: hourly satellite readings
     you can step through by date; clouds and wind matter).</span></li>
-    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-86.51000%2C41.70000%2C16" rel="nofollow">Esri World Imagery Wayback</a>
+    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-86.47205%2C41.67115%2C16" rel="nofollow">Esri World Imagery Wayback</a>
     <span class="muted">— every archived imagery release, side by side.</span></li>
-    <li><a href="https://www.openstreetmap.org/#map=16/41.70000/-86.51000" rel="nofollow">OpenStreetMap</a>
+    <li><a href="https://www.openstreetmap.org/#map=16/41.67115/-86.47205" rel="nofollow">OpenStreetMap</a>
     <span class="muted">— street map, building footprints, addresses.</span></li>
   </ul>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script type="application/json" id="sv-data">{"center": [41.7, -86.51], "precise": false, "rings": [0.5, 1, 2], "sites": [{"label": "New Carlisle (St. Joseph County) (approximate)", "kind": "other", "address": "", "lat": 41.7, "lon": -86.51}], "schools": []}</script>
+  <script type="application/json" id="sv-data">{"center": [41.67115, -86.47205], "precise": true, "rings": [0.5, 1, 2], "sites": [{"label": "Amazon Data Services, New Carlisle campus (Indiana Enterprise Center)", "kind": "data_center", "address": "31100 State Road 2, New Carlisle, IN 46552 (St. Joseph County)", "lat": 41.67115, "lon": -86.47205}], "schools": []}</script>
   <script>
 (function(){
   var box=document.getElementById('sv-map'), raw=document.getElementById('sv-data');

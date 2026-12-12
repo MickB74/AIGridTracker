@@ -1963,6 +1963,18 @@
           "summary": "Posey County government posted notice of an Area Plan Commission special meeting scheduled for August 18, 2026 at 5:30 PM at the Posey County 4-H Community Center to continue discussion of data center ordinance amendments.",
           "source": "https://www.poseycountyin.gov/notice-of-area-plan-commission-special-meeting-august-18-2026-at-530pm-at-posey-county-4h-community-center/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Potential data center area, Boberg Rd & Hoenert Rd (intersection)",
+          "kind": "data_center",
+          "address": "Boberg Road & Hoenert Road, Posey County, IN (Parkers Settlement area, between Evansville and Mount Vernon)",
+          "lat": 38.0337,
+          "lon": -87.73498,
+          "source": "https://www.14news.com/2026/08/04/posey-co-commissioners-vote-no-proposed-data-center-near-boberg-hoenert-rd/",
+          "coords": "The Boberg Rd / Hoenert Rd intersection named in coverage (OpenStreetMap node 181390444) \u2014 not a parcel",
+          "as_of": "2026-12-12"
+        }
       ]
     },
     {
@@ -2166,6 +2178,18 @@
           "kind": "construction",
           "summary": "WNDU reported that AWS investment in the St. Joseph County campus had surpassed $13.8 billion, with approximately 18 of 30 planned buildings operational and over 1,000 people hired; a planned diverging diamond interchange at SR 2 and Larrison Boulevard had not yet begun construction.",
           "source": "https://www.wndu.com/2026/07/23/amazon-web-services-investment-st-joseph-county-data-center-campus-surpasses-138-billion/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Amazon Data Services, New Carlisle campus (Indiana Enterprise Center)",
+          "kind": "data_center",
+          "address": "31100 State Road 2, New Carlisle, IN 46552 (St. Joseph County)",
+          "lat": 41.67115,
+          "lon": -86.47205,
+          "source": "https://www.in.gov/idem/files/notice_20261118_air_50362-50375pn-js.pdf",
+          "coords": "Esri World Geocoder address point for the permitted address; the campus itself covers roughly 840 acres north and south of SR 2",
+          "as_of": "2026-12-12"
         }
       ]
     },
@@ -5891,6 +5915,18 @@
           "summary": "AWS announced its New Carlisle campus investment had reached $13.8 billion with 18 of approximately 30 planned buildings operational, over 1,000 employees hired (approximately 450 from St. Joseph County), and up to 4,000 construction workers on site during peak phases.",
           "source": "https://www.wndu.com/2026/07/23/amazon-web-services-investment-st-joseph-county-data-center-campus-surpasses-138-billion/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Amazon Project Rainier / AWS New Carlisle campus (same campus as aws-new-carlisle-in)",
+          "kind": "data_center",
+          "address": "31100 State Road 2, New Carlisle, IN 46552 (St. Joseph County)",
+          "lat": 41.67115,
+          "lon": -86.47205,
+          "source": "https://www.in.gov/idem/files/notice_20261118_air_50362-50375pn-js.pdf",
+          "coords": "Esri World Geocoder address point for the permitted address; the campus itself covers roughly 840 acres north and south of SR 2",
+          "as_of": "2026-12-12"
+        }
       ]
     },
     {
@@ -6623,6 +6659,28 @@
           "summary": "SpaceX agreed with the Mississippi Department of Environmental Quality to remove all 69 temporary mobile gas turbines at the Southaven power site by July 2027, with removal beginning as early as August 2026.",
           "source": "https://gizmodo.com/spacex-agrees-to-remove-temporary-gas-turbines-at-colossus-data-center-by-2027-2000793559"
         }
+      ],
+      "sites": [
+        {
+          "label": "xAI Colossus 1 data center (former Electrolux plant)",
+          "kind": "data_center",
+          "address": "3231 Paul R. Lowry Road, Memphis, TN 38109",
+          "lat": 35.059905,
+          "lon": -90.156323,
+          "source": "https://www.mitchellwilliamslaw.com/webfiles/2025_06_17%20SELC%20Notice%20of%20Intent%20to%20Sue%20for%20Violations%20of%20the%20Clean%20Air%20Act_with%20Enclosures.pdf",
+          "coords": "Centre of the building mapped as 'xAI Colossus' in OpenStreetMap (way 1381264361)",
+          "as_of": "2026-12-12"
+        },
+        {
+          "label": "Colossus 1 gas turbines (on-site power area)",
+          "kind": "power",
+          "address": "3231 Paul R. Lowry Road, Memphis, TN 38109 (same parcel as the data center)",
+          "lat": 35.060153,
+          "lon": -90.158075,
+          "source": "https://www.mitchellwilliamslaw.com/webfiles/2025_06_17%20SELC%20Notice%20of%20Intent%20to%20Sue%20for%20Violations%20of%20the%20Clean%20Air%20Act_with%20Enclosures.pdf",
+          "coords": "Centre of the xAI power-plant area mapped in OpenStreetMap (way 1576913689); SELC's notice places the turbines at the same address",
+          "as_of": "2026-12-12"
+        }
       ]
     },
     {
@@ -7282,6 +7340,18 @@
           "kind": "coverage",
           "summary": "Louisville Public Media explained how the Meta data center was approved outside normal city zoning: Jeffersonville's 2022 development agreement with 'Blocke LLC' (a Meta shell entity) let the project proceed because the River Ridge Development Authority, not the city, controls land use at the former Indiana Army Ammunition Plant site; Jeffersonville approves development plans there but has no zoning say.",
           "source": "https://www.lpm.org/news/2026-08-26/jeffersonville-data-center-zoning-explained-how-meta-got-approved"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Meta Jeffersonville data center (River Ridge Commerce Center)",
+          "kind": "data_center",
+          "address": "300 International Drive, Jeffersonville, IN 47130 (IDEM source name: Blocke LLC)",
+          "lat": 38.36834,
+          "lon": -85.6682,
+          "source": "https://drive.google.com/file/d/1RpOCS_z32qaWskhhAJL8_QjU9VSz5Eqh/view?usp=sharing",
+          "coords": "Esri World Geocoder address point. The IDEM permit names Blocke LLC, not Meta; Epoch AI links this permit to Meta's buildout",
+          "as_of": "2026-12-12"
         }
       ]
     },
@@ -9965,6 +10035,18 @@
           "summary": "NJDEP issued an Administrative Order and Notice of Civil Administrative Penalty Assessment (EA ID PEA260001-75894) fining DataOne $1,072,000 for installing and operating 62 Caterpillar G3516H 1,982 kW natural-gas engines without a preconstruction permit or operating certificate, found at a July 29, 2026 inspection. DataOne must submit permit applications within 45 days of receipt or cease operating the engines; it may request a hearing within 20 days, which does not stay the order. DataOne said it disagrees with the 'temporary generator determination' but will apply for the permits.",
           "source": "https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf"
         }
+      ],
+      "sites": [
+        {
+          "label": "DataOne Vineland AI data center (Nebius / Microsoft), main building",
+          "kind": "data_center",
+          "address": "SE corner of S. Lincoln Ave & Sheridan Ave, Vineland, NJ 08361; Block 7503, Lots 35.01 & 33.01 (Tax Map Sheet 75); historic street address 3963 S. Lincoln Avenue",
+          "lat": 39.427513,
+          "lon": -75.016862,
+          "source": "https://www.vinelandcity.org/wp-content/uploads/2026/03/DataOne-Notice-of-Public-Hearing-To-Post-3.16.pdf",
+          "coords": "Centre of the building mapped as 'DataOne Vineland' in OpenStreetMap (way 1553894888); the city's notice gives the parcel as the SE corner of Lincoln and Sheridan avenues",
+          "as_of": "2026-12-12"
+        }
       ]
     },
     {
@@ -10780,6 +10862,18 @@
           "kind": "environmental",
           "summary": "Hatchworks LLC requested IDEM approval to fill 2.13 acres of forested wetlands for Phase 3, proposing a 2-to-1 mitigation ratio; a virtual public hearing is scheduled for August 25, 2026, with construction targeted to begin mid-September if approved.",
           "source": "https://www.21alivenews.com/2026/08/06/public-hearing-planned-google-data-center-developers-request-fill-more-wetlands/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Google data center (Hatchworks LLC), Project Zodiac",
+          "kind": "data_center",
+          "address": "7510 Zodiac Way, Fort Wayne, IN 46816 (Adams Township, Allen County)",
+          "lat": 41.03098,
+          "lon": -85.04285,
+          "source": "https://www.in.gov/idem/files/47378PN-JS.pdf",
+          "coords": "Esri World Geocoder address point for the address in the IDEM notice",
+          "as_of": "2026-12-12"
         }
       ]
     },
@@ -11791,6 +11885,18 @@
           "kind": "moratorium",
           "summary": "The Metropolitan Development Commission voted 6-0 to give final approval to the citywide data-center moratorium (through Dec. 31, 2027); Sabey's Decatur Township campus was one of three already-approved projects explicitly exempted under state law.",
           "source": "https://www.wfyi.org/wfyi-news/2026-08-19/new-data-centers-temporarily-banned-in-marion-county"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Sabey Data Centers campus, Decatur Township (centroid of 19 parcels)",
+          "kind": "data_center",
+          "address": "6400-6833 Kentucky Ave and 6700-8210 Camby Rd (approx.), Indianapolis, IN 46113/46221; 19 parcels owned by SDC Indianapolis I LLC, 130.3 ac total",
+          "lat": 39.66525,
+          "lon": -86.30183,
+          "source": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/indymarion-meet-24f2dbcd001a45bda2d0753e0611b563/ITEM-Attachment-001-d34ac11589bd456f810f0d095941e31e.pdf",
+          "coords": "Acreage-weighted centre of the 19 parcels (130.3 acres) named in the petition, from Indianapolis's MapIndy parcel map",
+          "as_of": "2026-12-12"
         }
       ]
     },
@@ -17503,6 +17609,18 @@
           "summary": "NIPSCO confirmed it is working directly with Microsoft to supply power for the expanded La Porte campus, including a new substation as part of the first construction phase.",
           "source": "https://www.datacenterdynamics.com/en/news/microsoft-expands-plans-for-la-porte-indiana-data-center-campus/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Microsoft LPO Campus (Radius Industrial Park)",
+          "kind": "data_center",
+          "address": "360 E. Boyd Blvd, La Porte, IN 46350",
+          "lat": 41.58298,
+          "lon": -86.69354,
+          "source": "https://www.in.gov/idem/files/notice_20261128_air_50526pn-cm.pdf",
+          "coords": "Esri World Geocoder address point for the address in the IDEM notice",
+          "as_of": "2026-12-12"
+        }
       ]
     },
     {
@@ -19851,6 +19969,18 @@
           "summary": "DC Blox was one of three already-approved Indianapolis projects explicitly exempted from the citywide data-center moratorium the MDC adopted 6-0.",
           "source": "https://www.wfyi.org/wfyi-news/2026-08-19/new-data-centers-temporarily-banned-in-marion-county"
         }
+      ],
+      "sites": [
+        {
+          "label": "DC Blox Thunderbird campus (305 Fintail Dr, Block A Thunderbird Commerce Center)",
+          "kind": "data_center",
+          "address": "305 Fintail Drive, Indianapolis, IN (Warren Township); state parcel 49-10-11-115-004.002-770, 32.406 ac, owner DCB Indianapolis LLC",
+          "lat": 39.76721,
+          "lon": -86.05208,
+          "source": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/indymarion-meet-90ba8c29caa745458c0c5b17793f19bc/ITEM-Attachment-001-415afffef6e04073b7cd2611ddef07ec.pdf",
+          "coords": "Centre of parcel 49-10-11-115-004.002-770 (32.4 acres) in Indianapolis's MapIndy parcel map",
+          "as_of": "2026-12-12"
+        }
       ]
     },
     {
@@ -19917,6 +20047,18 @@
           "summary": "Metrobloks was one of three already-approved Indianapolis projects explicitly exempted from the citywide data-center moratorium the MDC adopted 6-0.",
           "source": "https://www.wfyi.org/wfyi-news/2026-08-19/new-data-centers-temporarily-banned-in-marion-county"
         }
+      ],
+      "sites": [
+        {
+          "label": "Metrobloks IND-A (former Sherman Drive-In)",
+          "kind": "data_center",
+          "address": "2505 North Sherman Drive, Indianapolis, IN 46218 (Center Township); state parcel 49-07-28-131-005.000-101",
+          "lat": 39.80391,
+          "lon": -86.10001,
+          "source": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/indymarion-meet-4d49621c2e714fd299d039fd48de3e3c/ITEM-Attachment-001-0f58b22216c94e4d8657517d26174382.pdf",
+          "coords": "Centre of parcel 49-07-28-131-005.000-101 in Indianapolis's MapIndy parcel map",
+          "as_of": "2026-12-12"
+        }
       ]
     },
     {
@@ -19964,6 +20106,18 @@
           "kind": "community-impact",
           "summary": "IndyStar reports ongoing construction disruption for neighbors (light pollution, noise) during Meta campus build-out.",
           "source": "https://www.wthr.com/article/news/local/lebanon-residents-disrupted-by-light-noise-from-meta-data-center-project/531-d9fa2c42-dbb0-4324-bb18-62a444bad31e"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Meta LEAP campus (Orla LLC, Project Domino) - IDEM permitted source address",
+          "kind": "data_center",
+          "address": "3062 West SR 32, Lebanon, IN 46052 (Boone County, LEAP District)",
+          "lat": 40.05332,
+          "lon": -86.52813,
+          "source": "https://www.in.gov/idem/files/notice_20260810_air_50034pn-js.pdf",
+          "coords": "Esri World Geocoder point interpolated along SR 32 (approximate); the ~1,500-acre campus spans both sides of SR 32 between CR 250 W and CR 450 W",
+          "as_of": "2026-12-12"
         }
       ]
     },
@@ -20150,6 +20304,18 @@
           "kind": "community-meeting",
           "summary": "Blue Ladder Development and White County commissioners co-host a public open house on the proposed data center at the Monticello Best Western.",
           "source": "https://www.inkfreenews.com/2026/06/26/white-county-data-center-plans-move-forward-with-community-open-house/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Wolcott Data Center site, Mid-America Commerce Park (US 24 & CR 1100 W intersection)",
+          "kind": "data_center",
+          "address": "near US 24 & County Road 1100 West, west of Wolcott, White County, IN",
+          "lat": 40.7653,
+          "lon": -87.07971,
+          "source": "https://www.inkfreenews.com/2026/06/26/white-county-data-center-plans-move-forward-with-community-open-house/",
+          "coords": "The US 24 / CR 1100 W intersection named in coverage (OpenStreetMap node 182115314) \u2014 not the parcel; the 184-acre site is nearby",
+          "as_of": "2026-12-12"
         }
       ]
     },
