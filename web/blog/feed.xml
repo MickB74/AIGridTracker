@@ -6,6 +6,13 @@
   <description>Analysis and explainers on data center development, grid impact, and community advocacy.</description>
   <atom:link href="https://aigridwatch.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A NASA Satellite Watched xAI&#x27;s Southaven Turbines Switch On. MIT Says They Emit 19 Times What Controlled Turbines Would.</title>
+      <link>https://aigridwatch.com/blog/colossus-2-southaven-nox-satellite-study-2026</link>
+      <guid>https://aigridwatch.com/blog/colossus-2-southaven-nox-satellite-study-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A peer-reviewed MIT and Carbon Mapper study, reported by The New York Times on Dec. 8, used NASA&#x27;s TEMPO satellite to measure nitrogen oxides from the gas turbines powering SpaceX&#x27;s Colossus 2 data center. It found no plume before the turbines ran, an average of about 870 kg of NOx an hour after, and a rate 19 times what the site would emit on turbines with standard controls. Here is what the study says, what it doesn&#x27;t, and how a resident can use it.</description>
+    </item>
+    <item>
       <title>Vineland Neighbors Sued Microsoft, Nebius and DataOne Over Noise. Here Is What the 57-Page Complaint Asks For.</title>
       <link>https://aigridwatch.com/blog/vineland-class-action-microsoft-nebius-dataone-complaint-2026</link>
       <guid>https://aigridwatch.com/blog/vineland-class-action-microsoft-nebius-dataone-complaint-2026</guid>
@@ -137,13 +144,6 @@
       <guid>https://aigridwatch.com/blog/week-in-review-2026-10-11</guid>
       <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
       <description>This week San Francisco and Oakland each passed 45-day data center moratoriums in the city where OpenAI, Anthropic, and most of the AI industry is headquartered, and Texas&#x27;s own Public Utility Commission sued Attorney General Ken Paxton&#x27;s office to keep data center location records secret. Memphis&#x27;s council postponed its moratorium vote twice amid a meeting that ended in a physical altercation, Raleigh passed a six-month pause after activists asked for 32 months, Georgia and Virginia regulators cited data centers for environmental and permit violations, and a federal judge upheld Nashville&#x27;s authority to pause a project near the city zoo. Plus: Denver7 counted nearly 500 U.S. communities that have now paused or banned data centers.</description>
-    </item>
-    <item>
-      <title>Developers Are Suing Towns That Ban Data Centers. Here Is What the Cases Say.</title>
-      <link>https://aigridwatch.com/blog/data-center-developer-lawsuits-moratorium-bans-2026</link>
-      <guid>https://aigridwatch.com/blog/data-center-developer-lawsuits-moratorium-bans-2026</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
-      <description>At least eight data center developers have filed lawsuits against local moratoriums and bans in 2026. One Texas county rescinded its moratorium within two weeks of being sued for $100 million. Others are fighting back. The cases are drawing a practical line between bans that hold and bans that fold.</description>
     </item>
 </channel>
 </rss>

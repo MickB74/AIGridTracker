@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "videos": [
+    {
+      "title": "Texas data center electricity demand could triple by 2032, ERCOT reports",
+      "source": "YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yRzdMbm1VeUFUUm84N2VhcHVmbFpReWdJaGlvR0NWdVFINVRLeW9qX3VKajltTDVTSG9jUGY1bHNsS1VTY0djMDVoVjNtcjRjNTFIdXhB?oc=5",
+      "video_id": "",
+      "published_iso": "2026-12-11T22:26:00+00:00",
+      "states": [
+        "Texas"
+      ],
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-12"
+    },
     {
       "title": "UPDATE: Huron passes 62-day data center moratorium",
       "source": "YouTube",
@@ -136,7 +150,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "MASS Arrests at Jeffries' Office Over Data Center Bill",
@@ -292,6 +306,18 @@
       "state": "NC",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-21"
+    },
+    {
+      "title": "Industry Voice: EU Data Center Water Grades Miss Up to 86% of the Footprint",
+      "source": "YouTube",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KUXdmR3NVNjJYa05NcTJidnJXWlNLcVo1Mkp2VUpyZEtsVS1fLW9nNDA3SE9vaDlYMWN2cFFmNFJZVl9Ha1VPa29TQ081M2s1aWkwaVYtaUd5NFdhOG9ybDFqOWQ4YXp5UkpuR2R3?oc=5",
+      "video_id": "",
+      "published_iso": "2026-11-20T13:13:36+00:00",
+      "states": [],
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Republican Sen. Josh Hawley calls for federal data center moratorium",
@@ -607,7 +633,7 @@
       "locality": "Little Rock",
       "state": "AR",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Memphians react to failed data center moratorium",
@@ -912,7 +938,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "9.24.24 Reps. Barger & Verobish Townhall Meeting – Data Centers – 6:30PM",
@@ -1011,7 +1037,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-09-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Data Centers Are Breaking The Power Grid",
@@ -1320,7 +1346,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-08-31",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Foley considers 6-month moratorium on data centers - NBC 15",
@@ -1561,7 +1587,7 @@
       "locality": "Calvert County",
       "state": "MD",
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Calvert County commissioners pass 6-month data center moratorium",
@@ -1589,7 +1615,7 @@
       "locality": "Greensboro",
       "state": "NC",
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Resident calls out data center proposal for having four completely redacted pages",
@@ -2310,7 +2336,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-07-29",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Loudoun Co. data centers linked to power flickering across half the U.S. | NBC4 Washington",
@@ -2338,7 +2364,7 @@
       "locality": "Loudoun County",
       "state": "VA",
       "first_seen": "2026-07-24",
-      "last_seen": "2026-09-25"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Neighbors say noise from Michigan data center is 24/7 and upending their lives",
@@ -2352,7 +2378,7 @@
       "locality": null,
       "state": "MI",
       "first_seen": "2026-07-23",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Data Center noise: How would you like to live next to this sound all day, all night?",
@@ -2426,7 +2452,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Erin Brockovich Warns AI Data Centers Are Draining America’s Water",
@@ -2504,7 +2530,7 @@
       "locality": "Mount Pleasant",
       "state": "WI",
       "first_seen": "2026-07-13",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Researcher explains data centers' water and power demands",
@@ -2516,7 +2542,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-07-13",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Chester County advances 6-month moratorium on new data centers",
@@ -2631,7 +2657,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Massive data center projects spark backlash and protest from Pittsburg and Gilroy communities",
@@ -2800,7 +2826,7 @@
       "locality": "Vineland",
       "state": "NJ",
       "first_seen": "2026-05-27",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "The Texas Power Grid, AI, and the Race for Data Centers | Rep. John McQueeney",
@@ -2814,7 +2840,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-05-26",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "How we're going to power the AI data center buildout | Energy Sec. Chris Wright & Scott Nolan",
@@ -2826,7 +2852,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-05-23",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Data centers being blamed for water issues",
@@ -2838,7 +2864,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-05-22",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Data centers use millions of gallons residential water. Experts say there's a better way.",
@@ -2976,7 +3002,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-04-30",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "The Truth About AI Data Centers and Our Water",
@@ -2988,7 +3014,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-04-28",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "What’s Inside an AI Data Center? Compute, Network, Storage, Power & Cooling",
@@ -3090,7 +3116,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-04-17",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Just the Facts: Data Centers & Water Use Webinar | April 16, 2026",
@@ -3114,7 +3140,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-04-13",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "AI Data Center Boom Tests Buildout Limits, Power Supply",
@@ -3166,7 +3192,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-04-06",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Rep. Britt Raybould on Data Centers' Water Use | April 1, 2026 | Idaho Reports Podcast",
@@ -3204,7 +3230,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-03-25",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Data Centers: Community Benefit Agreements Webinar",
@@ -3264,7 +3290,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-03-25",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Why AI Data Centers Are Destroying Power Equipment",
@@ -3290,7 +3316,7 @@
       "locality": null,
       "state": "WA",
       "first_seen": "2026-03-24",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Washington County Commission approves data center moratorium",
@@ -3603,7 +3629,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-02-27",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Community Meeting on Large-Scale Data Centers Zoning Feb. 23",
@@ -3679,7 +3705,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-02-20",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "'This isn't right': impact of AI data centers on residents and their utility bills",
@@ -3825,7 +3851,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-01-13",
-      "last_seen": "2026-10-25"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Protecting Electricity Customers from the Impacts of Data Centers",
@@ -3901,7 +3927,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2025-11-18",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Data centers, water & secrets: Companies using NDAs to hide water usage in Georgia",
@@ -3967,7 +3993,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2025-10-15",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Understanding water use at Microsoft datacenters",
@@ -4065,7 +4091,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2025-08-25",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "The impact of data centers on rising electricity costs",
@@ -4089,7 +4115,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2025-08-11",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Why do data centers need water?",
@@ -4137,7 +4163,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2025-06-13",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Data center boom impacting Georgia's water resources",
@@ -4187,7 +4213,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2025-02-26",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "How much water do AI data centers use?",
@@ -4211,7 +4237,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2024-12-06",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "The Big Data Center Water Problem",
@@ -4271,7 +4297,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2023-04-07",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     },
     {
       "title": "Data centers seek sustainable solutions to rising water consumption",
@@ -4319,7 +4345,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2018-02-01",
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-12"
     }
   ]
 }
