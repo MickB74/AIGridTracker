@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "candidates": [
     {
       "name": "Evansville City",
@@ -23,7 +23,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -98,7 +98,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -123,7 +123,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -148,7 +148,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -173,7 +173,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -198,7 +198,32 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "status": "new"
+    },
+    {
+      "name": "San Diego City",
+      "count": 9,
+      "examples": [
+        {
+          "title": "San Diego City Council to vote on data center moratorium this week",
+          "outlet": "NBC 7 San Diego",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3I5VVRVQWZWYkFPckEzLTdfVnllMWZTc3Ffajd4c0N0WnNrV2had3J0eThDUlo4V3c0QU1iOGp3TGx1dC1ld1RXeTRENk9uaXU2OTd5cVJPWXFKRGxmYlEwNUI3RXpzTU9qaVhrNEhIZ2NwQnBRdFdoVENUcnVZVWszTVhaMWlQU1FWb0hJVXhkaXFtMk9uUFZ0Z0hfVjZEYnhLekxwRzV3SFFBOFMtc0pmeFDSAbwBQVVfeXFMUGhJVWNrakVWNlZwRDJEWEtVM09mQVdzZkNkMV9WTU9KckJwU2V4ZVRLVmtIcWtMQllYNHlfMnNoNG1aemJjcVZhYWVWQktpUVpiUWF1eGhfSWJzN2EzNGhhTC1Td1BFakJUVm9HMkU3UmMwQUsyb1RlVmNDTEU2MXpBS0dqR1FTNjY5X0FzOXlFLUhRUFd1RlZ6QkpvSjFmdFR5TWNpdllmMUNfa1lNZTlrQVZpS1U3UDgxSU8?oc=5"
+        },
+        {
+          "title": "San Diego City Council to vote on moratorium for data centers",
+          "outlet": "NBC 7 San Diego",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWU9NMzZGN01vclBocVJRakFYX01MMHRHNXlXcV82emtJSFFSZmdTMlBXVmdpWVZOX2J2dHJJWVJROGNCdHB2MFJXaVdmU28ydzBneGZURjV4XzNiTkRubUtIQ25DRW5xNXIxUlBhb2dFSDhyQTlSVUw3WlZUbldweGtzb0xmM01ZcVZxSThiaUdsWmktU2R2dVVoempKZktUZTVv0gGrAUFVX3lxTE5aYmQ1azRvdUNkOTNGRU1jWEhVSEVrREJIQ0dmRVJDTG9NMnpreWpMUTdSdzdOQVJZQTFYYkFsOVpUZVpMLXo2eFRKZndLYW9YZTVidkhBX2NOM0RxRjZzWHVQTjRuTjNWTDhGUjcxRHhGN0lWYVZiT250aVQ5MnBSYzJYQ1Z1MEtiZlpfQzVWVXhjNVBaRkYtNk1USG4zQ05Pbk5LaWh6VnVNSQ?oc=5"
+        },
+        {
+          "title": "Data center moratorium unanimously passes at San Diego City Council",
+          "outlet": "NBC 7 San Diego",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFlvVWotYkhQaFYtQTdtVUVzTFlkOHloTk9DMlg3Z0lwVWd6WjF4MkV1cm1nQXNuX3lCUkZrNm50YjJ2bk12MnljVDNzX0daeU9xYWk2dzVzYm5OOU1zY1FvakV3MkFVcThkaFFZUzFQNlJwd1BrTktIWjF6UmRvQUlKeGM2c2RQa2NBcERhdmxqekNzQkEwY2JMNjA3VlpsdkxSX0IwNmxLYWtSb2MtaWdNeHFhQdIBvgFBVV95cUxNME1fb01kOHpmVGpJUFVoVmVlaDlLbXJQMzBENWhuRlZoNG53aGZTV3pPQXkzZDI0bC14YllxbFB2a3JBVDI2d1BkZThWM1V1NWU2QVY4cTNzOTJLMHctT1lsOEVvYUtJdm9qaFdBcmpObk4zSlNHUW04YmJDb1NUR3Y2UmxnZjRWMkdmYXJrdWQ3TGViMFUxNUsyX1ZGVlozdXBQUDBTWDRWX2R3VVRMcFk1dHZDZjhYc0V2a2Rn?oc=5"
+        }
+      ],
+      "guess_state": null,
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -248,7 +273,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -273,7 +298,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -298,7 +323,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -323,7 +348,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -348,32 +373,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-11",
-      "status": "new"
-    },
-    {
-      "name": "San Diego City",
-      "count": 7,
-      "examples": [
-        {
-          "title": "San Diego City Council to vote on data center moratorium this week",
-          "outlet": "NBC 7 San Diego",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3I5VVRVQWZWYkFPckEzLTdfVnllMWZTc3Ffajd4c0N0WnNrV2had3J0eThDUlo4V3c0QU1iOGp3TGx1dC1ld1RXeTRENk9uaXU2OTd5cVJPWXFKRGxmYlEwNUI3RXpzTU9qaVhrNEhIZ2NwQnBRdFdoVENUcnVZVWszTVhaMWlQU1FWb0hJVXhkaXFtMk9uUFZ0Z0hfVjZEYnhLekxwRzV3SFFBOFMtc0pmeFDSAbwBQVVfeXFMUGhJVWNrakVWNlZwRDJEWEtVM09mQVdzZkNkMV9WTU9KckJwU2V4ZVRLVmtIcWtMQllYNHlfMnNoNG1aemJjcVZhYWVWQktpUVpiUWF1eGhfSWJzN2EzNGhhTC1Td1BFakJUVm9HMkU3UmMwQUsyb1RlVmNDTEU2MXpBS0dqR1FTNjY5X0FzOXlFLUhRUFd1RlZ6QkpvSjFmdFR5TWNpdllmMUNfa1lNZTlrQVZpS1U3UDgxSU8?oc=5"
-        },
-        {
-          "title": "San Diego City Council to vote on moratorium for data centers",
-          "outlet": "NBC 7 San Diego",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWU9NMzZGN01vclBocVJRakFYX01MMHRHNXlXcV82emtJSFFSZmdTMlBXVmdpWVZOX2J2dHJJWVJROGNCdHB2MFJXaVdmU28ydzBneGZURjV4XzNiTkRubUtIQ25DRW5xNXIxUlBhb2dFSDhyQTlSVUw3WlZUbldweGtzb0xmM01ZcVZxSThiaUdsWmktU2R2dVVoempKZktUZTVv0gGrAUFVX3lxTE5aYmQ1azRvdUNkOTNGRU1jWEhVSEVrREJIQ0dmRVJDTG9NMnpreWpMUTdSdzdOQVJZQTFYYkFsOVpUZVpMLXo2eFRKZndLYW9YZTVidkhBX2NOM0RxRjZzWHVQTjRuTjNWTDhGUjcxRHhGN0lWYVZiT250aVQ5MnBSYzJYQ1Z1MEtiZlpfQzVWVXhjNVBaRkYtNk1USG4zQ05Pbk5LaWh6VnVNSQ?oc=5"
-        },
-        {
-          "title": "Data center moratorium unanimously passes at San Diego City Council",
-          "outlet": "NBC 7 San Diego",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFlvVWotYkhQaFYtQTdtVUVzTFlkOHloTk9DMlg3Z0lwVWd6WjF4MkV1cm1nQXNuX3lCUkZrNm50YjJ2bk12MnljVDNzX0daeU9xYWk2dzVzYm5OOU1zY1FvakV3MkFVcThkaFFZUzFQNlJwd1BrTktIWjF6UmRvQUlKeGM2c2RQa2NBcERhdmxqekNzQkEwY2JMNjA3VlpsdkxSX0IwNmxLYWtSb2MtaWdNeHFhQdIBvgFBVV95cUxNME1fb01kOHpmVGpJUFVoVmVlaDlLbXJQMzBENWhuRlZoNG53aGZTV3pPQXkzZDI0bC14YllxbFB2a3JBVDI2d1BkZThWM1V1NWU2QVY4cTNzOTJLMHctT1lsOEVvYUtJdm9qaFdBcmpObk4zSlNHUW04YmJDb1NUR3Y2UmxnZjRWMkdmYXJrdWQ3TGViMFUxNUsyX1ZGVlozdXBQUDBTWDRWX2R3VVRMcFk1dHZDZjhYc0V2a2Rn?oc=5"
-        }
-      ],
-      "guess_state": null,
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -423,7 +423,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -448,7 +448,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -473,7 +473,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -498,7 +498,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -523,7 +523,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -548,7 +548,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -573,7 +573,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -598,7 +598,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -623,7 +623,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -648,7 +648,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -673,7 +673,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -698,7 +698,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -723,7 +723,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -748,7 +748,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -773,7 +773,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -798,7 +798,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -823,7 +823,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -898,7 +898,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -923,7 +923,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -948,7 +948,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -973,7 +973,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -998,7 +998,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1023,7 +1023,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1048,7 +1048,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1073,7 +1073,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1098,7 +1098,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1123,7 +1123,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1148,7 +1148,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1173,7 +1173,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1198,7 +1198,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1223,7 +1223,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1248,7 +1248,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1273,7 +1273,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1298,7 +1298,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1373,7 +1373,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1398,7 +1398,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1423,7 +1423,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1448,7 +1448,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1473,7 +1473,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1498,7 +1498,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1548,7 +1548,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1573,7 +1573,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1598,7 +1598,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1623,7 +1623,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1648,7 +1648,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1673,7 +1673,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1698,7 +1698,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1723,7 +1723,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1748,7 +1748,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1773,7 +1773,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1798,7 +1798,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1823,7 +1823,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1848,7 +1848,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1873,7 +1873,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1923,7 +1923,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1948,7 +1948,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1973,7 +1973,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -1998,7 +1998,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2023,7 +2023,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2048,7 +2048,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2073,7 +2073,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2098,7 +2098,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2123,7 +2123,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2148,7 +2148,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2173,7 +2173,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2198,7 +2198,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2223,7 +2223,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2248,7 +2248,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2273,7 +2273,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2298,7 +2298,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2323,7 +2323,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2348,7 +2348,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2373,7 +2373,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2398,7 +2398,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2423,7 +2423,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2448,7 +2448,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2473,7 +2473,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2498,7 +2498,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2523,7 +2523,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2548,7 +2548,32 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "status": "new"
+    },
+    {
+      "name": "Candler",
+      "count": 3,
+      "examples": [
+        {
+          "title": "Candler County to renew discussion on data center moratorium",
+          "outlet": "WSAV-TV",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazBtbDNVSjdETDhMXzNYWkxReW9FQ3VWQklxanBJdUJDVlp6RkE2ajBxZkxlUXZzZkNfYTNaeG1Jam9BcHY5bXF1cHFqR0xXX3JDRGZXM0dpRkEwS3U4TEt6TUVQMTY2VWU5MFp3UEtld3duWVdKeU9LeXhjeGp5ZkVrZlZWaEdlWFFlQS1EODcwOWpPYXFZU0ozbzJzYUpV0gGmAUFVX3lxTE5waXViTUpXaUdvVi1yUGt2U1dpZXJtQTRwR3ZmMEV4VlpzNHZqX3c4SXU3cHItSWx0QlZaTTQ5UzlvbHVwamtPQTg4X1lwcGNoYm9ld3d5NE1BcTgzNjJZV0FGbjN0MnZ1VFFOeV9fWG52aW5zUnlPRS0zQU10SE82RXc0VHM2YUNDQWNJd0s4c3ozWDU4aW1EOU9hbW1KSmtEQTBwVFE?oc=5"
+        },
+        {
+          "title": "Candler County tables data center rezoning request",
+          "outlet": "WSAV-TV",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWxxa0dTY1lyZjVGVFRFbEg1N2VuMGczZTludmFzUjAyTC1PTVgzQ2xLYUxVUV9LRXBZU0RKd21DVDJwVDF3ak5RSXJlT0xFelJKdWRUd0drbER6U1pMdFJhdW1BUU5uTEw5dGVqb2ZVOGtId1JRcWFLeG1DcXozYS1DRi1uMlh0VGR1U0JCdV9ZV0k?oc=5"
+        },
+        {
+          "title": "Candler County tables data center rezoning request",
+          "outlet": "WSAV-TV",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWxxa0dTY1lyZjVGVFRFbEg1N2VuMGczZTludmFzUjAyTC1PTVgzQ2xLYUxVUV9LRXBZU0RKd21DVDJwVDF3ak5RSXJlT0xFelJKdWRUd0drbER6U1pMdFJhdW1BUU5uTEw5dGVqb2ZVOGtId1JRcWFLeG1DcXozYS1DRi1uMlh0VGR1U0JCdV9ZV0nSAZgBQVVfeXFMTUdkb2d1VmxZYWtRUEIzdWRud3U1STkxOElPYkFHeFZ5ZWxtLUZsc1hvREtHd1J0QjdhVGlHTHFPQ2xjZzRIeTA0SXlJY1p5U284aTNOOUdPYWZ0RmRzVm5ROE0xWWdFdVZxMmlQREpDUUNjR2dEOVdhMDZWYjk1bHFoRWlQdV85VFRLVUU1SGhYY25oZHdPcHE?oc=5"
+        }
+      ],
+      "guess_state": null,
+      "first_seen": "2026-10-05",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2608,7 +2633,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2628,7 +2653,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2728,7 +2753,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2748,7 +2773,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2768,7 +2793,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2788,7 +2813,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2908,7 +2933,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2928,7 +2953,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -2988,7 +3013,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3008,7 +3033,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3028,7 +3053,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3048,7 +3073,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3068,7 +3093,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3088,7 +3113,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3108,7 +3133,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3128,7 +3153,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3148,7 +3173,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3168,7 +3193,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3188,7 +3213,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3208,7 +3233,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3228,7 +3253,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3248,7 +3273,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3268,7 +3293,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3288,7 +3313,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3308,7 +3333,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3328,7 +3353,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3348,7 +3373,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3368,7 +3393,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3388,7 +3413,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3408,7 +3433,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3428,7 +3453,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3448,7 +3473,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3468,7 +3493,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3488,7 +3513,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3508,7 +3533,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3528,7 +3553,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3548,7 +3573,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3568,7 +3593,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3588,7 +3613,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3608,7 +3633,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3628,7 +3653,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3668,7 +3693,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3688,7 +3713,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3708,7 +3733,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3728,7 +3753,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3748,7 +3773,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3768,7 +3793,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3788,7 +3813,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3808,7 +3833,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3828,7 +3853,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3848,7 +3873,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3868,7 +3893,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3888,7 +3913,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3908,7 +3933,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3928,7 +3953,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3948,7 +3973,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3968,7 +3993,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -3988,7 +4013,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4008,7 +4033,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4028,7 +4053,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4048,7 +4073,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4068,7 +4093,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4088,7 +4113,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4108,7 +4133,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4128,7 +4153,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4148,7 +4173,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4168,7 +4193,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4188,7 +4213,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4208,7 +4233,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4228,7 +4253,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4248,7 +4273,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4268,7 +4293,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4288,7 +4313,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4308,7 +4333,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4328,7 +4353,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4348,7 +4373,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4368,7 +4393,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4388,7 +4413,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4408,7 +4433,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4428,7 +4453,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4448,7 +4473,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4468,7 +4493,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4488,7 +4513,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4508,7 +4533,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4528,7 +4553,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4548,7 +4573,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4568,7 +4593,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4588,7 +4613,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4608,7 +4633,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4628,27 +4653,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
-      "status": "new"
-    },
-    {
-      "name": "Candler",
-      "count": 2,
-      "examples": [
-        {
-          "title": "Candler County to renew discussion on data center moratorium",
-          "outlet": "WSAV-TV",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazBtbDNVSjdETDhMXzNYWkxReW9FQ3VWQklxanBJdUJDVlp6RkE2ajBxZkxlUXZzZkNfYTNaeG1Jam9BcHY5bXF1cHFqR0xXX3JDRGZXM0dpRkEwS3U4TEt6TUVQMTY2VWU5MFp3UEtld3duWVdKeU9LeXhjeGp5ZkVrZlZWaEdlWFFlQS1EODcwOWpPYXFZU0ozbzJzYUpV0gGmAUFVX3lxTE5waXViTUpXaUdvVi1yUGt2U1dpZXJtQTRwR3ZmMEV4VlpzNHZqX3c4SXU3cHItSWx0QlZaTTQ5UzlvbHVwamtPQTg4X1lwcGNoYm9ld3d5NE1BcTgzNjJZV0FGbjN0MnZ1VFFOeV9fWG52aW5zUnlPRS0zQU10SE82RXc0VHM2YUNDQWNJd0s4c3ozWDU4aW1EOU9hbW1KSmtEQTBwVFE?oc=5"
-        },
-        {
-          "title": "Candler County tables data center rezoning request",
-          "outlet": "WSAV-TV",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWxxa0dTY1lyZjVGVFRFbEg1N2VuMGczZTludmFzUjAyTC1PTVgzQ2xLYUxVUV9LRXBZU0RKd21DVDJwVDF3ak5RSXJlT0xFelJKdWRUd0drbER6U1pMdFJhdW1BUU5uTEw5dGVqb2ZVOGtId1JRcWFLeG1DcXozYS1DRi1uMlh0VGR1U0JCdV9ZV0k?oc=5"
-        }
-      ],
-      "guess_state": null,
-      "first_seen": "2026-10-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4668,7 +4673,67 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "status": "new"
+    },
+    {
+      "name": "Randolph County",
+      "count": 2,
+      "examples": [
+        {
+          "title": "Randolph County residents raise concerns about potential data centers",
+          "outlet": "KOMU 8",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNd2RCem9ROXZRdmhOSzhZOEdyWDhPNHo1eE5uYUhMTXgyblRxZ2FWckJNQ3I0Q3FHV0JSN3REM3RhYTBDbEJwMWdJbjdjUi1weklEaHpkMjV2aWhBNGdlNnMxaXg4OWttMmtsNDU5eTNGUjJEZmRIaW9pbncyY2VDUFNFalNRLU5Jc0RwMWJncXJ1SzJEb3F6R3dpNXI5cEhEd2NNTUVMMkdQT1JLbTlGR25xUldjMWNqZGYyM0NValh4V0dKd3ZpVzNYdzdpUGc4dWM5YnNvTkpuR2dwU1hfUnZiX2hHQ0NKLUE?oc=5"
+        },
+        {
+          "title": "Randolph County residents call for a moratorium on data centers",
+          "outlet": "ABC17NEWS",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbDBVWnhTRnBaQno4cWNTY21acG51NTM3LU9TX3MwVjh4c2gtSVU2akoyMWMzQ25yVVZ1eWlRcVlkRnJaR0hBbU1IT1VlUi13eWJuYU5vcjYyMk5VTjRlcGFaZWV5cnk0ZkFVQWZZT2NNWjAwaFdTYVJMZkVCTGRvcDFHVXU5S3B3SDRCUjRWWWQ1bGlGR2d1VnpwSzRCdGdSZWdJa0dZM0NBT0QtU0QxLQ?oc=5"
+        }
+      ],
+      "guess_state": null,
+      "first_seen": "2026-09-05",
+      "last_seen": "2026-12-12",
+      "status": "new"
+    },
+    {
+      "name": "Okaloosa",
+      "count": 2,
+      "examples": [
+        {
+          "title": "Okaloosa County commissioners opt to regulate data centers, not ban them",
+          "outlet": "WEAR-TV",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWURySDJmR0FSS3J0cHhhd25vVzJqQVhzV2EzWEZjVm41RUY4Wld5bGJBSVhxUmswbFB3WWZjU0RIaDFYdm45NGhDT3hGVE9QOWVQbkhHQjBUU245Q3Z5WEhZU3hJTWVLUXFkMmNCMm1iNkdqZURLeTJpQlhmNER6b0c1UWw2Yjd5cHpkWDFNb0lqZkhHMW42T2hKNTlCbjJ4M09n?oc=5"
+        },
+        {
+          "title": "Okaloosa Commissioners approve 12-month moratorium on large data centers",
+          "outlet": "Get The Coast",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY29ReUZuNURxNFBfWTRLcjVHT0JtMDNxQnNvTTRiOHliamdpdzNneFBrNXprZGhoZGtodThmMmttMHFkaXR4S2NGMklPYThSTWVjRU9HaHZfbURjem01UGdCenFwaENaUk9qb0J6R05DM1dOMW5UX2pmVE9XYlkxb3ZuTm93TFFSTFJHa0ptRmxReXVxRTk5MnpXRGM3dw?oc=5"
+        }
+      ],
+      "guess_state": null,
+      "first_seen": "2026-09-05",
+      "last_seen": "2026-12-12",
+      "status": "new"
+    },
+    {
+      "name": "Randolph",
+      "count": 2,
+      "examples": [
+        {
+          "title": "Randolph County Commission votes against data center moratorium after residents call for one",
+          "outlet": "ABC17NEWS",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGhKQmVsekpncG01d21JaEQwRXRnUzR1WDF6UmppaV84T1F6d0ZvMXZteWQ2UTZWRWVQYUdIaWF4bXFmSi1tQTlHRzkyVmg2SFZ0ZGZrVEFxTkh1MDNpSTJUZnpmbjVCNmJTRUQtVFpZakJoY1ozS1JhRENRSGVxaS1KaTU1M29fWkp1Y1NkWlRVd2d6ckh4WjU3bTJfcEFyRlc3bHQ1YlBwaGJFNTA0ZUJ4RTh2Umh4NThTV3pEa0h2MlE3cjhHN3Qwb3pWTHRVazVJNWNYNA?oc=5"
+        },
+        {
+          "title": "Randolph County Commission rejects proposed 12-month data center moratorium",
+          "outlet": "KOMU 8",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQb1gtMFNTU2NCXzdmQURDZ3BJVlpBSi1tTXVEWm45MjM4R1NaOGI5X0NyTmM5NTRCbVJkaXdqcVhzU1R6VlZJMnlpSGlKN1ZoUjlJOU1lVDR3N2NIaFl5TUVEMVJGUzBkdUs0RklrNHFGMG00UjlVWjJyMlZ1M2ZfTXVoQzYzdExRWUxPS1RBaGFYOTFhQmR6eGRyQUlCM3VRRTlXSkNTX1FCT1JLWW1LUEgwUUNRdkhFQlJiQldFTXdXSWNhb0JzU0dtbGRtU2d1aDVnV2d2UmtHMDFielN1Mk4wZ2hQT2QyYkIyWGR3bDc3UQ?oc=5"
+        }
+      ],
+      "guess_state": null,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4683,7 +4748,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4728,7 +4793,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-13",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4788,7 +4853,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4833,7 +4898,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4863,7 +4928,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4893,7 +4958,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4923,7 +4988,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4938,7 +5003,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4983,7 +5048,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -4998,7 +5063,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5013,7 +5078,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5058,7 +5123,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5088,7 +5153,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5133,7 +5198,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5148,7 +5213,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5163,7 +5228,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5208,7 +5273,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5223,7 +5288,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5268,7 +5333,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5283,7 +5348,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5298,7 +5363,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5343,7 +5408,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5373,7 +5438,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5388,7 +5453,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5448,7 +5513,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5463,7 +5528,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5508,7 +5573,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5523,7 +5588,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5538,7 +5603,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5583,7 +5648,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5658,7 +5723,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5673,7 +5738,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5688,7 +5753,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5733,7 +5798,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5748,7 +5813,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5763,7 +5828,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5808,7 +5873,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5823,7 +5888,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5838,7 +5903,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5853,7 +5918,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5868,7 +5933,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5883,7 +5948,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5898,7 +5963,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5913,7 +5978,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5928,7 +5993,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5958,7 +6023,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -5973,7 +6038,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6033,7 +6098,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6048,7 +6113,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6063,7 +6128,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6078,7 +6143,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6093,7 +6158,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6108,7 +6173,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6138,7 +6203,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6153,7 +6218,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6168,7 +6233,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6183,7 +6248,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6198,7 +6263,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6213,7 +6278,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6228,7 +6293,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6243,7 +6308,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6258,7 +6323,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6273,7 +6338,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6288,7 +6353,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6303,7 +6368,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6318,22 +6383,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
-      "status": "new"
-    },
-    {
-      "name": "Randolph County",
-      "count": 1,
-      "examples": [
-        {
-          "title": "Randolph County residents raise concerns about potential data centers",
-          "outlet": "KOMU 8",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNd2RCem9ROXZRdmhOSzhZOEdyWDhPNHo1eE5uYUhMTXgyblRxZ2FWckJNQ3I0Q3FHV0JSN3REM3RhYTBDbEJwMWdJbjdjUi1weklEaHpkMjV2aWhBNGdlNnMxaXg4OWttMmtsNDU5eTNGUjJEZmRIaW9pbncyY2VDUFNFalNRLU5Jc0RwMWJncXJ1SzJEb3F6R3dpNXI5cEhEd2NNTUVMMkdQT1JLbTlGR25xUldjMWNqZGYyM0NValh4V0dKd3ZpVzNYdzdpUGc4dWM5YnNvTkpuR2dwU1hfUnZiX2hHQ0NKLUE?oc=5"
-        }
-      ],
-      "guess_state": null,
-      "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6348,7 +6398,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6363,7 +6413,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6393,7 +6443,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6408,7 +6458,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6423,7 +6473,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6438,7 +6488,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6453,7 +6503,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6483,7 +6533,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6498,7 +6548,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6513,7 +6563,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6528,7 +6578,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6543,7 +6593,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6558,7 +6608,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6573,7 +6623,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6588,7 +6638,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6603,7 +6653,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6622,21 +6672,6 @@
       "status": "new"
     },
     {
-      "name": "Okaloosa",
-      "count": 1,
-      "examples": [
-        {
-          "title": "Okaloosa County commissioners opt to regulate data centers, not ban them",
-          "outlet": "WEAR-TV",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWURySDJmR0FSS3J0cHhhd25vVzJqQVhzV2EzWEZjVm41RUY4Wld5bGJBSVhxUmswbFB3WWZjU0RIaDFYdm45NGhDT3hGVE9QOWVQbkhHQjBUU245Q3Z5WEhZU3hJTWVLUXFkMmNCMm1iNkdqZURLeTJpQlhmNER6b0c1UWw2Yjd5cHpkWDFNb0lqZkhHMW42T2hKNTlCbjJ4M09n?oc=5"
-        }
-      ],
-      "guess_state": null,
-      "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
-      "status": "new"
-    },
-    {
       "name": "Bayfield",
       "count": 1,
       "examples": [
@@ -6648,7 +6683,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6663,7 +6698,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6678,7 +6713,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6693,7 +6728,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6708,7 +6743,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6723,7 +6758,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6738,7 +6773,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6753,7 +6788,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6768,7 +6803,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6783,7 +6818,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6798,7 +6833,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6813,7 +6848,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6828,7 +6863,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6843,7 +6878,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6858,7 +6893,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6873,7 +6908,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6888,7 +6923,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6903,7 +6938,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6918,7 +6953,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6933,7 +6968,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6948,7 +6983,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6963,7 +6998,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -6993,7 +7028,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7008,7 +7043,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7038,7 +7073,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7053,7 +7088,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7098,7 +7133,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7113,7 +7148,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7128,7 +7163,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7143,7 +7178,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7158,7 +7193,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7173,7 +7208,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7188,7 +7223,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7203,7 +7238,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7218,7 +7253,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7233,7 +7268,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7248,7 +7283,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7263,7 +7298,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7278,7 +7313,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7293,7 +7328,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7308,7 +7343,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7323,7 +7358,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7338,7 +7373,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7353,7 +7388,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7368,7 +7403,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7383,7 +7418,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7398,7 +7433,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7413,7 +7448,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7428,7 +7463,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7443,7 +7478,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7458,7 +7493,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7473,7 +7508,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7488,7 +7523,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7503,7 +7538,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7518,7 +7553,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7533,7 +7568,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7548,7 +7583,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7563,7 +7598,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7578,7 +7613,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7593,7 +7628,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7608,7 +7643,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7623,7 +7658,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7638,7 +7673,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7653,7 +7688,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7668,7 +7703,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7683,7 +7718,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7698,7 +7733,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7713,7 +7748,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7728,7 +7763,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7743,7 +7778,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7758,7 +7793,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7773,7 +7808,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7788,7 +7823,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7818,7 +7853,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7833,7 +7868,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7848,7 +7883,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7863,7 +7898,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7878,7 +7913,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7893,7 +7928,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7908,7 +7943,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7923,7 +7958,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7938,7 +7973,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7968,7 +8003,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7983,7 +8018,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -7998,7 +8033,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8013,7 +8048,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8028,7 +8063,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8043,7 +8078,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8058,7 +8093,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8073,7 +8108,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8088,7 +8123,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8103,7 +8138,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8118,7 +8153,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8133,7 +8168,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8148,7 +8183,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8163,7 +8198,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8178,7 +8213,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8193,7 +8228,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8208,7 +8243,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8223,7 +8258,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8238,7 +8273,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8253,7 +8288,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8268,7 +8303,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8298,7 +8333,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8313,7 +8348,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8328,7 +8363,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8343,7 +8378,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8358,7 +8393,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8373,7 +8408,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8388,7 +8423,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8403,7 +8438,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8418,7 +8453,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8433,7 +8468,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8448,7 +8483,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8463,7 +8498,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8478,7 +8513,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8493,7 +8528,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8508,7 +8543,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8523,7 +8558,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8538,7 +8573,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8553,7 +8588,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8568,7 +8603,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8583,7 +8618,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8598,7 +8633,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8613,7 +8648,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8628,7 +8663,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8643,7 +8678,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8658,7 +8693,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8673,7 +8708,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8688,7 +8723,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8703,7 +8738,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8718,7 +8753,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8733,7 +8768,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8748,7 +8783,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8763,7 +8798,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8778,7 +8813,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8793,7 +8828,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8808,7 +8843,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8823,7 +8858,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-01",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8838,7 +8873,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8853,7 +8888,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8868,7 +8903,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8883,7 +8918,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8898,7 +8933,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8913,7 +8948,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8928,7 +8963,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8943,7 +8978,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8958,7 +8993,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8973,7 +9008,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -8988,7 +9023,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9003,7 +9038,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9018,7 +9053,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9033,7 +9068,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9048,7 +9083,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9063,7 +9098,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9093,7 +9128,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9108,7 +9143,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9123,7 +9158,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9138,7 +9173,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9153,7 +9188,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9168,7 +9203,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9183,7 +9218,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9198,7 +9233,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9213,7 +9248,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9228,7 +9263,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9243,7 +9278,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9258,7 +9293,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9273,7 +9308,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9288,7 +9323,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9303,7 +9338,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9318,7 +9353,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9333,7 +9368,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9348,7 +9383,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9363,7 +9398,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9378,7 +9413,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9393,7 +9428,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9408,7 +9443,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9423,7 +9458,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9438,7 +9473,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9453,7 +9488,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9468,7 +9503,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9483,7 +9518,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9498,7 +9533,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9513,7 +9548,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9528,7 +9563,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9543,7 +9578,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9558,7 +9593,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9573,7 +9608,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9588,7 +9623,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9603,7 +9638,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9618,7 +9653,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9633,7 +9668,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9648,7 +9683,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9663,7 +9698,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9678,7 +9713,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9693,7 +9728,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9708,7 +9743,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9723,7 +9758,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9753,7 +9788,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9768,7 +9803,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9783,7 +9818,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9798,7 +9833,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9813,7 +9848,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9828,7 +9863,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9843,7 +9878,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9858,7 +9893,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9873,7 +9908,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9888,7 +9923,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9903,7 +9938,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9918,7 +9953,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9933,7 +9968,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9948,7 +9983,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9963,7 +9998,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9978,7 +10013,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -9993,7 +10028,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10008,7 +10043,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10023,7 +10058,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10038,7 +10073,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10053,7 +10088,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10068,7 +10103,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10083,7 +10118,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10098,7 +10133,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10113,7 +10148,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10128,7 +10163,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10143,7 +10178,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10158,7 +10193,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10173,7 +10208,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10188,7 +10223,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10203,7 +10238,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10218,7 +10253,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10233,7 +10268,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10248,7 +10283,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10263,7 +10298,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10278,7 +10313,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10293,7 +10328,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10308,7 +10343,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10323,7 +10358,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10338,22 +10373,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
-      "status": "new"
-    },
-    {
-      "name": "Randolph",
-      "count": 1,
-      "examples": [
-        {
-          "title": "Randolph County Commission votes against data center moratorium after residents call for one",
-          "outlet": "ABC17NEWS",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGhKQmVsekpncG01d21JaEQwRXRnUzR1WDF6UmppaV84T1F6d0ZvMXZteWQ2UTZWRWVQYUdIaWF4bXFmSi1tQTlHRzkyVmg2SFZ0ZGZrVEFxTkh1MDNpSTJUZnpmbjVCNmJTRUQtVFpZakJoY1ozS1JhRENRSGVxaS1KaTU1M29fWkp1Y1NkWlRVd2d6ckh4WjU3bTJfcEFyRlc3bHQ1YlBwaGJFNTA0ZUJ4RTh2Umh4NThTV3pEa0h2MlE3cjhHN3Qwb3pWTHRVazVJNWNYNA?oc=5"
-        }
-      ],
-      "guess_state": null,
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10368,7 +10388,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10383,7 +10403,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10398,7 +10418,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10413,7 +10433,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10428,7 +10448,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10443,7 +10463,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10458,7 +10478,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10473,7 +10493,37 @@
       ],
       "guess_state": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "status": "new"
+    },
+    {
+      "name": "Elizabethton City",
+      "count": 1,
+      "examples": [
+        {
+          "title": "Elizabethton City Council votes to approve 1-year moratorium on data center development",
+          "outlet": "WCYB",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWFxcnc2eG1COV9mMEE5VjlibUZJdzNOd0VNQlZCQzViTHkzeTZEOTNqdm95aXkyekNnT3dveG10RXlNS3RSQ1oxUEpPWWlucmxRd1ExVDBtZFFvSkZqckhGYWZraUdSYW1RcWloQmZaOHUyZ0xfSEVHTElkN3RhTmtiR0hzN0JSbHQ2VFRSbDFfbXIzTWd4UnBNOGw2bEp0UTBGcmlJeUY5Zl9Wdlk5eFRQYmt3QQ?oc=5"
+        }
+      ],
+      "guess_state": null,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "new"
+    },
+    {
+      "name": "Community",
+      "count": 1,
+      "examples": [
+        {
+          "title": "Community leaders join lawmakers in Olympia to call for a moratorium on large data centers",
+          "outlet": "KOMO",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOMURJZXZGZ0I1Rll2VVFBWFdxY0RSQWFOR3prQy01UmtDcHhUTkFUWkhmWWRhSnVjczk0cTZ5YW5kWmdkaVA0SGFaTW9mNmhOZUJuR0F6Z24ySWJudldyUDBOWWt4eGowYzBwZWkyQUZjTDNJYjZIX1Mwd1Y2NVotYk9zc19OUVpqV3NXTFpIMm1tZUdzSi02MEJoZWFGN1MtZDJzdzM5R0VXUnBUcVM1NFg3eGlhaWx6bUJSWDR6WGstTFdmNVZLY0J6NFN3dWtzNkVQUnl5Y0tpa2lVLXpuT1N3ZG1RemFGcmliQml6N0tzYkgxRnFiY1BGV19IVmczaXJWV0oydWI2RTl6LTVZbEQwTl9yNzFTMnJaVEJ5YWYzM0FoRUc0?oc=5"
+        }
+      ],
+      "guess_state": null,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
       "status": "new"
     },
     {
@@ -10498,7 +10548,7 @@
       ],
       "guess_state": null,
       "first_seen": "2026-08-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "status": "dismissed",
       "dismiss_reason": "Pitt County NC — the town referenced is Farmville NC, already tracked in MORATORIUMS_DF"
     },
