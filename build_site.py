@@ -4270,7 +4270,9 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     body = f"""
 <header>
   <div class="kicker">Community tracker</div>
-  <h1>Story tracker — every headline, by community</h1>
+  <h1>Data center news by town and county</h1>
+  <p class="sub">Search your town or county below for local news on data
+  center zoning fights, moratoriums, power bills, water use and noise.</p>
   <p class="sub">The <a href="news/">news feed</a> shows the last 7 days.
   This page keeps every community-impact headline GridWatch has archived,
   grouped by the town or county it's about, so a pattern spread across many
@@ -4556,9 +4558,13 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 </script>
 """
     return page(
-        "Data center story tracker: headlines by community",
-        f"{len(stories)} data center community-impact headlines archived and "
-        f"grouped by town or county, with recurring-pattern summaries.",
+        f"Data center news by town and county: "
+        f"{len(stories) // 1000 * 1000:,}+ local stories"
+        if len(stories) >= 1000 else
+        "Data center news by town and county: every local story",
+        f"Search {len(stories):,} local news stories about data centers by "
+        f"town or county: zoning fights, moratoriums, power bills, water and "
+        f"noise. Updated daily.",
         body, f"{SITE_URL}/story-tracker", depth=0,
         jsonld=[
             _breadcrumb(("Home", SITE_URL),
@@ -9845,6 +9851,31 @@ def _project_plain_size(p):
     return ""
 
 
+# Hand-written search snippets for project pages whose generated title and
+# description earn impressions but no clicks. Keyed by project id. Every
+# claim here must match a sourced event on that project's page; refresh the
+# copy when the underlying record changes. Keys: title (<=60 chars),
+# description (<=155), h1, lede (plain text, replaces the `note` lede).
+PROJECT_SEO = {
+    "meta-prometheus": {
+        "title": "Meta Prometheus Data Center in New Albany, Ohio: Power Use",
+        "description": (
+            "Meta's Prometheus AI supercluster in New Albany, Ohio: how much "
+            "power it uses, its on-site gas plants, nuclear deals and a "
+            "sourced timeline of every step."),
+        "h1": "Meta Prometheus data center, New Albany, Ohio",
+        "lede": (
+            "Prometheus is Meta's first AI supercluster, which Meta describes "
+            "as a 1-gigawatt cluster at its New Albany campus; Epoch AI "
+            "estimates about 562 MW. Two 200 MW on-site natural gas plants "
+            "(Socrates North and South) were proposed to serve it, and Ohio "
+            "approved Socrates South in June 2025. New Albany's mayor has said "
+            "the site will not draw power off the grid, while residents have "
+            "raised concerns about local reliability."),
+    },
+}
+
+
 def _project_title(p, stage):
     """SERP title, 60-char ladder: most specific form that fits."""
     name = str(p.get("name", "")).strip()
@@ -9962,7 +9993,10 @@ def build_project_page(p, news_group=None):
     facts_html = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts)
 
     # -- header lede: the researched note, else a generated line
-    if has_value(p.get("note")):
+    seo = PROJECT_SEO.get(pid, {})
+    if seo.get("lede"):
+        lede = esc(seo["lede"])
+    elif has_value(p.get("note")):
         lede = esc(str(p["note"]))
     else:
         lede = esc(_project_description(p, status).split(" Sourced timeline")[0])
@@ -10024,7 +10058,7 @@ def build_project_page(p, news_group=None):
     body = f"""
 <header>
   <div class="kicker">Project dossier · {esc(loc)}{', ' if loc else ''}{esc(state_name)}</div>
-  <h1>{esc(name)} {_status_badge(status['stage'])}</h1>
+  <h1>{esc(seo.get("h1") or name)} {_status_badge(status['stage'])}</h1>
   <p class="lede">{lede}</p>
 </header>
 {unverified_html}
@@ -10053,8 +10087,8 @@ def build_project_page(p, news_group=None):
 </section>
 """
     return page(
-        _project_title(p, status["stage"]),
-        _project_description(p, status),
+        seo.get("title") or _project_title(p, status["stage"]),
+        seo.get("description") or _project_description(p, status),
         body, f"{SITE_URL}/projects/{pid}", depth=1,
         modified=BUILD_DATE,
         og_image=_og_image(f"state-{slugify(state_name)}"),
