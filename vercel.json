@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/week-in-review-2026-12-13",
+      "destination": "/blog/week-in-review-2026-12-13",
+      "permanent": true
+    },
+    {
       "source": "/colossus-2-southaven-nox-satellite-study-2026",
       "destination": "/blog/colossus-2-southaven-nox-satellite-study-2026",
       "permanent": true

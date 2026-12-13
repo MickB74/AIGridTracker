@@ -72,6 +72,362 @@ decisions should be informed by public data.
 
 BLOG_STORIES = [
     {
+        "id": "week-in-review-2026-12-13",
+        "art": "review",
+        "section": "stories",
+        "title": (
+            "Week in Review: Fayetteville Passes the Moratorium It Rejected "
+            "in August, Google Tells a Virginia Judge Its Stop-Work Order "
+            "Doesn't Cover Its Own Construction, and Amazon Buys Land Just "
+            "Outside Aurora's Moratorium Line"
+        ),
+        "seo_title": "Fayetteville's moratorium, Google's VA fight: review",
+        "date": _dt.date(2026, 12, 13),
+        "author": "GridWatch AI",
+        "tags": ["week in review", "moratorium", "North Carolina", "Virginia",
+                 "West Virginia", "Colorado", "South Carolina", "Georgia",
+                 "California", "lawsuit", "FOIA", "community"],
+        "summary": (
+            "Fayetteville, North Carolina's council voted 7-3 to pass the "
+            "180-day data center moratorium it had let fail back in August. "
+            "In Botetourt County, Virginia, Google's data center developer "
+            "told the judge who voided the county's deal with it over an "
+            "open-meetings violation that its stop-work order doesn't cover "
+            "the construction work actually happening at the site. Amazon "
+            "bought 150 acres in Aurora, Colorado in the one part of the "
+            "city its data center moratorium doesn't reach. Plus: one West "
+            "Virginia data center's construction pauses over financing while "
+            "a new economist's study challenges another's jobs claims, "
+            "Spartanburg County, South Carolina advances three more projects "
+            "each built to fit under its moratorium's size cap, and Savannah "
+            "and Pittsburg both buy themselves more time with moratorium "
+            "extensions that don't touch what's already approved."
+        ),
+        "body": """
+Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
+most important data center stories from the past seven days, what they mean
+for communities, and what you can learn from each one. This week two stories
+are about a pause finally catching up to a project, two are about the lines
+a moratorium draws — on a map and in megawatts — and the rest are reminders
+that buying more time is not the same as deciding anything.
+
+---
+
+### 1. Fayetteville, North Carolina passes the 180-day data center moratorium its council let fail in August
+
+**What happened:** Fayetteville's City Council voted 7-3 on Dec. 7 to approve
+a 180-day moratorium pausing new data center development applications,
+according to [CBS17](https://www.cbs17.com/news/local-news/cumberland-county-news/fayetteville-city-council-approves-180-day-moratorium-on-data-centers/),
+[CityView NC](https://www.cityviewnc.com/stories/fayetteville-reverses-course-enacts-180-day-data-center-moratorium/),
+the [Greater Fayetteville Business Journal](https://bizfayetteville.com/government/2026/12/8/fayetteville-city-council-votes-yes-to-data-center-moratorium/6153)
+and [Cardinal Pine](https://cardinalpine.com/local/fayetteville-city-center-data-centers/).
+CityView NC reported 14 speakers addressed the council at the same day's
+public hearing, all in favor of the pause; Mayor Mitch Colvin and Mayor Pro
+Tem Derrick Thompson voted against it. CBS17 reported the ordinance also
+creates a task force required to hold at least three public meetings and
+report recommendations within 120 days.
+
+**Why it matters:** This is the same council that spent most of 2026 moving
+in the other direction — postponing a moratorium vote in the spring, then
+letting a motion to pause fail later in the year and passing a separate
+data-center zoning ordinance in October instead. CityView NC and Cardinal
+Pine both describe December's vote as the council reversing course rather
+than following through on a plan already in motion.
+
+**What to learn — a council that rejects a moratorium once hasn't closed the
+question for good:** A failed motion is a vote on that specific ordinance,
+at that specific meeting, with that specific council majority — not a
+permanent ruling that the idea can never come back. Residents who keep
+showing up to hearings after an earlier loss, the way Fayetteville's did at
+the one CityView NC covered, can still get the outcome they wanted months
+later, especially once a separate process (here, the October zoning
+ordinance) has already done some of the groundwork. See the
+[North Carolina state page](/states/north-carolina.html), the
+[community page for Fayetteville](/communities/fayetteville-nc.html), our
+[moratorium tracker](/moratoriums.html), and our earlier look at
+[North Carolina's August moratorium wave](/blog/nc-august-moratorium-wave-2026).
+
+*Sources: [CBS17, Dec 8](https://www.cbs17.com/news/local-news/cumberland-county-news/fayetteville-city-council-approves-180-day-moratorium-on-data-centers/);
+[CityView NC, Dec 9](https://www.cityviewnc.com/stories/fayetteville-reverses-course-enacts-180-day-data-center-moratorium/);
+[Greater Fayetteville Business Journal, Dec 8](https://bizfayetteville.com/government/2026/12/8/fayetteville-city-council-votes-yes-to-data-center-moratorium/6153);
+[Cardinal Pine](https://cardinalpine.com/local/fayetteville-city-center-data-centers/)*
+
+---
+
+### 2. Botetourt County, Virginia: Google's developer tells the judge who halted its data center that the stop-work order doesn't cover its own construction
+
+**What happened:** A Virginia circuit judge, Michael Doucette, ruled Nov. 23
+that Botetourt County's Board of Supervisors violated the state's
+open-meetings law when it approved a 2025 "performance agreement" with
+developer Helio Capital LLC — representing Google — for a data center
+campus at the Botetourt Center at Greenfield, voiding that vote and ordering
+a stop to work performed under the agreement until the county holds a
+properly noticed public hearing and votes again, as
+[Cardinal News](https://cardinalnews.org/2026/11/23/judge-halts-google-data-center-construction-in-botetourt-county-orders-public-hearing/)
+and [WDBJ7](https://www.wdbj7.com/2026/11/23/judge-orders-construction-stop-google-data-center-botetourt-county/)
+reported at the time, and as we
+[covered ourselves](/blog/botetourt-google-foia-ruling-walk-on-vote-2026).
+This week, Cardinal News
+[reported](https://cardinalnews.org/2026/12/07/google-tells-judge-it-should-continue-work-at-botetourt-data-center-site-despite-his-ruling-against-it/)
+that Helio's lawyer told the judge in a letter that the stop-work order
+doesn't bind the company, because "no construction or related activities
+are being performed pursuant to the June 24, 2025, performance agreement" —
+arguing the site work happening now, which the county has described as
+grading and stabilization, falls outside what the voided agreement covered.
+Robert Dallas, the resident who brought the original suit, disputes that
+through his own lawyer, who argues any work beyond basic ground
+stabilization is covered and should stop. No outlet has reported a ruling
+on that specific dispute yet.
+
+**Why it matters:** The November ruling didn't say the data center can never
+be built — it said the county broke the law in how it approved the deal,
+and ordered a do-over hearing and vote. This week's fight is narrower, and
+arguably more urgent for the resident who sued: whether Google can keep
+moving dirt at the site while that do-over is still pending, which turns
+entirely on how "activities performed pursuant to the agreement" gets read.
+
+**What to learn — a stop-work order's scope is its own legal fight, separate
+from the ruling that created it:** Winning an order that voids a government
+approval and halts "work" under it doesn't settle what counts as that work.
+A developer can argue in good faith that site preparation pre-dates or sits
+outside the voided agreement; a resident can argue the opposite. Watching a
+case like this means tracking two separate questions — was the approval
+valid, and what does the resulting order actually stop — not just the
+headline verdict. See the [Virginia state page](/states/virginia.html), the
+[community page for Botetourt County](/communities/botetourt-county-va.html),
+the [project dossier](/projects/google-botetourt-greenfield-va.html), and
+our [permit paper-trail tools](/projects.html#records) for tracking a
+project's own public record.
+
+*Sources: [Cardinal News, Dec 7](https://cardinalnews.org/2026/12/07/google-tells-judge-it-should-continue-work-at-botetourt-data-center-site-despite-his-ruling-against-it/);
+[Cardinal News, Nov 23](https://cardinalnews.org/2026/11/23/judge-halts-google-data-center-construction-in-botetourt-county-orders-public-hearing/);
+[WDBJ7, Nov 23](https://www.wdbj7.com/2026/11/23/judge-orders-construction-stop-google-data-center-botetourt-county/);
+[WSET, Nov 23](https://wset.com/news/local/judge-rules-botetourt-county-google-data-center-deal-violated-law-halts-construction-november-2026)*
+
+---
+
+### 3. West Virginia: one data center's construction pauses over financing while a new study challenges another's jobs claims
+
+**What happened:** In Mason County, Nscale — developer of the "Monarch
+Compute Campus" — began winding down construction around Dec. 9-10, citing
+a delay in financing, according to
+[Construction Dive](https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/),
+[TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
+and [Bisnow](https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project).
+TechCrunch reported the holdup traces to a delayed Nvidia credit guarantee
+the project needs to close bridge financing; Nscale told outlets it still
+intends to build the campus and expects financing to close in the first
+quarter of 2027. The site underlies a multi-year compute deal in which
+Anthropic agreed to lease capacity from Nscale — the kind of AI
+compute contract increasingly financing data center construction
+nationwide. Separately, in Tucker County, an economic-impact study released
+around Dec. 8 and commissioned by the opposition group Tucker United —
+written by Ball State economist Dr. Michael Hicks — concluded that
+Fundamental Data's proposed "Ridgeline" project, a roughly 1,656-megawatt
+gas power plant and data center proposed on 500 acres between the towns of
+Thomas and Davis, would produce no net job growth for the county, lower
+area home values, and only a limited benefit to the local government
+budget, according to
+[Route Fifty / West Virginia Watch](https://www.route-fifty.com/infrastructure/2026/12/tucker-county-data-center-could-result-no-jobs-plummeting-home-values-according-study/417654/).
+The outlet reported the study drew on outcomes at other data center sites,
+including in rural Texas, and explicitly excluded any effect on the county's
+tourism economy. Fundamental Data did not comment on the study to the
+outlet. Tucker United separately has a pending legal challenge to the air
+permit West Virginia's environmental regulator already issued for the
+project.
+
+**Why it matters:** A financing pause and a published economic study put
+pressure on a project in different ways. Nscale's holdup is a market
+signal — bridge financing tied to a single supplier's guarantee fell
+through, and the company says it can still close that gap next quarter.
+The Tucker County study doesn't touch financing at all; it's a public
+counter-argument to the jobs and tax-revenue case a developer makes to win
+local support, and it stays available to residents whether or not the
+project ever breaks ground.
+
+**What to learn — read whose numbers you're being handed, on both sides:**
+A developer's jobs projection is the developer's figure; an opposition
+group's commissioned study is the opposition group's figure. Route
+Fifty reported the Hicks study leaned on comparisons to other sites rather
+than a count specific to the Ridgeline project itself, and a state
+commerce-department page separately promotes hundreds of permanent jobs at
+the site — neither side's number is independently audited. Ask who paid
+for the study and what it measured before repeating either one at a
+hearing. See the [West Virginia state page](/states/west-virginia.html), the
+[community page for Mason County](/communities/mason-county-wv.html), and
+the [community page for Tucker County](/communities/tucker-county-wv.html).
+
+*Sources: [Construction Dive](https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/);
+[TechCrunch, Dec 10](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/);
+[Bisnow](https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project);
+[Route Fifty / West Virginia Watch, Dec 8](https://www.route-fifty.com/infrastructure/2026/12/tucker-county-data-center-could-result-no-jobs-plummeting-home-values-according-study/417654/)*
+
+---
+
+### 4. Aurora, Colorado: Amazon buys land in the one part of the city its data center moratorium doesn't reach
+
+**What happened:** Amazon Data Services paid $78.65 million for roughly 150
+acres near Denver International Airport, in a part of Aurora that the
+city's own data center moratorium does not cover, according to county
+records reported by
+[9News](https://www.9news.com/article/money/business/amazon-buys-land-possible-data-center-aurora/73-d0653b07-2b6c-407f-8505-cbccd8a93032)
+and independently confirmed by
+[Wisevoter](https://wisevoter.com/world/us/co/aurora/2026/12/09/amazon-buys-aurora-data-center-site).
+Amazon told 9News it is only "exploring" the site; the city said any future
+application would be judged under whatever rules are in effect when it's
+actually filed, not necessarily today's moratorium. 9News separately noted
+Microsoft has its own pending data center application near E-470 and East
+56th Avenue — inside the moratorium's boundary, unlike Amazon's new parcel.
+
+**Why it matters:** Aurora's council passed its moratorium on Nov. 23, hours
+after a different developer, Vantage, dropped its own proposed site in the
+city, as we
+[covered at the time](/blog/aurora-colorado-moratorium-trident-vantage-2026)
+— and that pause only covers part of the city and exempts applications
+already accepted. Amazon's purchase is the same pattern showing up on a map
+instead of in an ordinance's exemption clause: a company buying land just
+outside the boundary a city drew, rather than inside it.
+
+**What to learn — a moratorium's map is as important as its text:** A
+geographically partial pause creates an obvious incentive to site a project
+on the other side of the line, the same way a size-based exemption creates
+an incentive to build just under the threshold. Before relying on a
+moratorium to stop a specific project, check whether the parcel in question
+is actually inside the mapped boundary — not just inside the city limits.
+See the [Colorado state page](/states/colorado.html), the
+[community page for Aurora](/communities/aurora-co.html), and our
+[moratorium tracker](/moratoriums.html).
+
+*Sources: [9News, Dec 9](https://www.9news.com/article/money/business/amazon-buys-land-possible-data-center-aurora/73-d0653b07-2b6c-407f-8505-cbccd8a93032);
+[Wisevoter, Dec 9](https://wisevoter.com/world/us/co/aurora/2026/12/09/amazon-buys-aurora-data-center-site)*
+
+---
+
+### 5. Spartanburg County, South Carolina advances three more data centers, each built to fit under the moratorium's own size cap
+
+**What happened:** Spartanburg County Council advanced three AIB Data
+Centers projects through second reading at a Dec. 7 special meeting on
+development agreements and tax incentives, according to
+[FOX Carolina](https://www.foxcarolina.com/2026/12/07/spartanburg-county-council-holding-special-meeting-proposed-data-centers-tax-credits/)
+and [WSPA 7News](https://www.wspa.com/). Multiple residents were removed
+from the chamber amid heated exchanges, FOX Carolina and WSPA both reported;
+Eric Allison, who runs the Facebook group "No Data Centers in Spartanburg,"
+called council members "cowards" and said they should resign. Two days
+later, FOX Carolina
+[reported](https://www.foxcarolina.com/2026/12/09/aib-data-centers-says-it-is-working-be-good-neighbor-spartanburg-county-weighs-data-center-projects/)
+an AIB Data Centers vice president said the company is "working to be a good
+neighbor," and that each AIB facility will draw 65 megawatts or less — the
+cap the county's own moratorium amendments allow for new data centers sited
+in its industrial parks. The county's one-year moratorium passed 5-1 in
+September and applies only to facilities above that 65-megawatt threshold;
+final third-reading votes on three further AIB projects are scheduled for
+Dec. 14.
+
+**Why it matters:** Spartanburg didn't ban data centers — it banned the
+large ones and left a door open for anything sized under the cap it wrote.
+AIB's own framing of its projects, staying "at or under" that number, shows
+a developer treating the moratorium's threshold less as a prohibition and
+more as a design spec to build to.
+
+**What to learn — a size-based moratorium is a line companies will design
+around:** When an ordinance exempts facilities below a megawatt (or
+square-footage, or acreage) threshold, that number becomes public
+information a developer can engineer toward — including by proposing
+several smaller facilities instead of one large one. Residents negotiating
+a CBA or reviewing a project application should ask whether a string of
+"just under the cap" proposals adds up to more total load than the
+moratorium was written to stop. See the
+[South Carolina state page](/states/south-carolina.html), the
+[community page for Spartanburg County](/communities/spartanburg-county-sc.html),
+our [moratorium tracker](/moratoriums.html), and our piece on
+[negotiation patterns across operators](/blog/negotiation-patterns-all-operators-2026).
+
+*Sources: [FOX Carolina, Dec 7](https://www.foxcarolina.com/2026/12/07/spartanburg-county-council-holding-special-meeting-proposed-data-centers-tax-credits/);
+[WSPA 7News, Dec 7](https://www.wspa.com/);
+[FOX Carolina, Dec 9](https://www.foxcarolina.com/2026/12/09/aib-data-centers-says-it-is-working-be-good-neighbor-spartanburg-county-weighs-data-center-projects/)*
+
+---
+
+### 6. Savannah and Pittsburg both buy themselves more time — without touching what's already approved
+
+**What happened:** Savannah, Georgia's City Council unanimously voted this
+week to extend its data center moratorium by 60 days, pushing the new
+expiration to April 13, 2027, according to
+[WTOC](https://www.wtoc.com/2026/12/08/savannah-extend-data-center-moratorium/)
+and [Wisevoter](https://wisevoter.com/world/us/ga/savannah/2026/12/12/savannah-extends-data-center-moratorium).
+WTOC reported Mayor Van Johnson said the city needs more time to decide what
+data-center rules to put in place; the original 155-day moratorium, covering
+large-load facilities of 10 megawatts or more, was adopted unanimously back
+in [August](https://www.wtoc.com/2026/08/28/savannah-city-council-approves-155-day-moratorium-large-scale-data-centers/).
+In Pittsburg, California, the City Council voted unanimously on Dec. 8 to
+add 60 more days to its own data center moratorium, according to
+[Wisevoter](https://wisevoter.com/world/us/ca/pittsburg/2026/12/09/pittsburg-extends-data-center-moratorium),
+which reported the city's community and economic development director,
+Jordan Davis, said Pittsburg has received zero new data-center applications
+since the original 45-day pause took effect in October. That original
+moratorium, as
+[KTVU](https://www.ktvu.com/news/pittsburg-approves-45-day-data-center-moratorium-amidst-heated-pushback)
+and [Local News Matters](https://localnewsmatters.org/2026/10/28/pittsburg-data-center-moratorium/)
+both reported at the time, does not cover Phase 1 of AVAIO Digital's
+already-approved 99-megawatt "Project Perseus" facility — a carve-out
+opponents called "completely useless" when the moratorium first passed.
+
+**Why it matters:** Neither city has decided anything permanent. Savannah
+is still working out what data-center rules it will eventually allow;
+Pittsburg's extension buys more time for a council that, by its own
+telling, hasn't had a new application to act on since October anyway — and
+the one large project already in the pipeline keeps moving regardless of
+either pause.
+
+**What to learn — an extension renews a pause, it doesn't rewrite what the
+pause covers:** A carve-out written into a moratorium's first version — for
+an already-approved project, a specific site, or anything else — persists
+through every renewal unless the council amends it. "The moratorium was
+extended" tells you a deadline moved; it doesn't tell you whether anything
+that was previously allowed to proceed is still allowed to proceed. See our
+[moratorium tracker](/moratoriums.html), the
+[community page for Savannah](/communities/savannah-ga.html), the
+[community page for Pittsburg](/communities/pittsburg-ca.html), and our
+piece on [California's moratorium wave](/blog/california-moratorium-wave-2026).
+
+*Sources: [WTOC, Dec 8](https://www.wtoc.com/2026/12/08/savannah-extend-data-center-moratorium/);
+[Wisevoter, Dec 12](https://wisevoter.com/world/us/ga/savannah/2026/12/12/savannah-extends-data-center-moratorium);
+[WTOC, Aug 28](https://www.wtoc.com/2026/08/28/savannah-city-council-approves-155-day-moratorium-large-scale-data-centers/);
+[Wisevoter, Dec 9](https://wisevoter.com/world/us/ca/pittsburg/2026/12/09/pittsburg-extends-data-center-moratorium);
+[KTVU](https://www.ktvu.com/news/pittsburg-approves-45-day-data-center-moratorium-amidst-heated-pushback);
+[Local News Matters, Oct 28](https://localnewsmatters.org/2026/10/28/pittsburg-data-center-moratorium/)*
+
+---
+
+### What to watch next week
+
+- **Fayetteville, NC** — whether the new task force's required public
+  meetings produce a permanent ordinance before the 180-day pause lapses in
+  early June
+- **Botetourt County, VA** — whether Judge Doucette rules on what the
+  stop-work order actually covers, and whether the county schedules its
+  court-ordered do-over hearing
+- **Mason County, WV** — whether Nscale's bridge financing actually closes
+  in the first quarter of 2027 as the company projects
+- **Tucker County, WV** — whether Fundamental Data responds to the Hicks
+  study, and the outcome of Tucker United's pending challenge to the
+  project's air permit
+- **Aurora, CO** — whether Amazon files an actual application for the
+  DIA-area parcel, and what rules the city applies if it does
+- **Spartanburg County, SC** — the Dec. 14 third-reading vote on three more
+  AIB Data Centers projects
+- **Savannah, GA / Pittsburg, CA** — what permanent rules, if any, either
+  council adopts before its extended pause runs out
+
+---
+
+*Every Sunday we cover the week's most important data center stories,
+explain the underlying concepts, and point you to the tools you need. Know
+a story we should cover? Reach out at hello@aigridwatch.com or sign up for
+the newsletter below.*
+""",
+    },
+    {
         "id": "colossus-2-southaven-nox-satellite-study-2026",
         "art": "oversight",
         "section": "stories",
