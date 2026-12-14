@@ -485,6 +485,14 @@ published pages are static files.
   but moves no `lastmod`. Before this, adding one menu item on 2026-11-28
   marked 1,344 of 1,345 URLs as modified. Records carry `"v": 2`; an older
   record without it is compared against the whole-file hash once.
+- **Search snippets are built from data, not boilerplate.** Project pages:
+  `_project_title()` keeps the stage ahead of a repeated place name, and
+  `_project_description()` ends with the newest dated event instead of the
+  old tail shared by all 295 pages ("Sourced timeline, permit trail and next
+  steps."), which now only shows on pages with no logged event. State pages:
+  `_state_title()` opens "Data centers in <State>" (how those searches are
+  phrased) with the count of moratoriums in force. Added 2026-12-14 after
+  Search Console showed project pages at ~0.7% CTR and state pages at ~0.3%.
 - **`changes.html` is the change log's indexable twin.** `changes.xml`
   serves feed readers; `build_changes_page()` renders the same
   `_MORA_CHANGES_LOG` grouped by ISO week at a stable URL, linked from the

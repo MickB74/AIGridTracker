@@ -2435,6 +2435,30 @@ def _state_briefings_html(state, abbrev, news_only):
         f'Story tracker &rarr;</a></p></section>')
 
 
+def _state_title(state, moras):
+    """SERP title for a state page, 60-char ladder.
+
+    Searches that reach these pages are phrased "data centers in Ohio" /
+    "Ohio data centers", so the title opens with those words, then the one
+    number that sets the page apart: how many local moratoriums are in
+    force there today (effective status, so a lapsed term drops out the day
+    it ends).
+    """
+    n = int((moras["effective_status"] == "Enacted").sum()) if len(moras) else 0
+    forms = []
+    if n:
+        noun = "moratorium" if n == 1 else "moratoriums"
+        forms += [f"Data centers in {state}: {n} local {noun} in force",
+                  f"Data centers in {state}: {n} {noun} in force",
+                  f"{state} data centers: {n} {noun} in force"]
+    forms += [f"Data centers in {state}: power, water & officials",
+              f"{state} data centers: power, water & officials"]
+    for t in forms:
+        if len(t) <= 60:
+            return t
+    return forms[-1]
+
+
 def _state_lead_sentence(state, moras, dc_count, twh, plain=False):
     """The one sentence an answer engine should quote for '<state> data
     center moratoriums': dated, counted, and true on the day it was built."""
@@ -2829,9 +2853,7 @@ def build_state(state, news_only=None):
         f'href="{SITE_URL}/feeds/{slugify(state)}.xml">')
 
     return page(
-        (f"{state} data centers: electricity, water & who to call"
-         if len(state) <= 13 else
-         f"{state} data centers: power, water & officials"),
+        _state_title(state, moras),
         _state_lead_sentence(state, moras, dc_count, twh, plain=True)
         + " Projects, permits, officials and 2026 candidates, all sourced.",
         body, f"{SITE_URL}/states/{slugify(state)}", depth=1,
@@ -8977,7 +8999,8 @@ def build_moratoriums():
 </section>
 """
     return page(
-        "Data center moratoriums & community pushback — AI GridWatch",
+        (f"Data center moratoriums by state: {enacted} in force "
+         f"({_build_dt.date.today().strftime('%b %Y')})"),
         f"As of {BUILD_DATE_LONG}: {total} data center moratoriums and "
         f"community actions across {n_states} states, {enacted} in force, "
         f"each with a primary source and end date.",
@@ -10268,16 +10291,29 @@ PROJECT_SEO = {
 
 
 def _project_title(p, stage):
-    """SERP title, 60-char ladder: most specific form that fits."""
+    """SERP title, 60-char ladder: most specific form that fits.
+
+    The stage ("Approved", "Under construction") is what a searcher who
+    already knows the project's name came to learn, so it is kept ahead of
+    a repeated place name: when the project's own name already says where
+    it is ("QTS Cedar Rapids Data Center Campus"), the locality is dropped
+    for the state code rather than dropping the stage.
+    """
     name = str(p.get("name", "")).strip()
     loc = str(p.get("locality", "")).strip()
     st = str(p.get("state", "")).strip()
     head = name if re.search(r"data\s*cent", name, re.I) else f"{name} data center"
     loc_part = f"{loc}, {st}" if loc and st else (st or loc)
+    loc_base = loc.split(" (")[0].strip().lower()
+    loc_in_name = bool(loc_base) and loc_base in name.lower()
     forms = []
-    if loc_part:
+    if loc_part and not loc_in_name:
         forms.append(f"{head} — {loc_part}: {stage}")
+    if st:
+        forms.append(f"{head}, {st}: {stage}")
+    if loc_part and not loc_in_name:
         forms.append(f"{head} — {loc_part}")
+    forms.append(f"{head}: {stage}")
     if st:
         forms.append(f"{head} — {st}")
     forms.append(head)
@@ -10287,7 +10323,9 @@ def _project_title(p, stage):
     return forms[-1]
 
 
-def _project_description(p, status):
+def _project_summary(p, status):
+    """One-sentence what/where/stage line: the page lede and the start of
+    the meta description."""
     state_name = _abbr_to_state().get(str(p.get("state")), str(p.get("state", "")))
     loc = str(p.get("locality", "")).strip()
     where = f"{loc}, {state_name}" if loc else state_name
@@ -10298,7 +10336,43 @@ def _project_description(p, status):
     stage = status["stage"]
     if status["phase"] == "hearing" and has_value(p.get("hearing_date")):
         stage = f"{stage} {p['hearing_date']}"
-    return f"{lead} in {where}. {stage}. Sourced timeline, permit trail and next steps."
+    return f"{lead} in {where}. {stage}."
+
+
+def _project_latest_event(p):
+    """(date, summary) of the newest dated log entry with a summary, or None."""
+    best = None
+    for e in p.get("events") or []:
+        d, summ = str(e.get("date") or ""), str(e.get("summary") or "").strip()
+        if re.match(r"\d{4}-\d{2}-\d{2}$", d) and summ and (best is None or d > best[0]):
+            best = (d, summ)
+    return best
+
+
+def _project_description(p, status, limit=158):
+    """Meta description: the summary line, then the newest logged event.
+
+    Most searches that reach a project page are news searches ("meta
+    hyperion data center", a street address, a vote). The old tail,
+    "Sourced timeline, permit trail and next steps.", was the same on all
+    295 pages and told that searcher nothing; the latest dated event is
+    the line most likely to be what they came for. Pages with no logged
+    event keep the old tail.
+    """
+    base = _project_summary(p, status)
+    latest = _project_latest_event(p)
+    if not latest:
+        return f"{base} Sourced timeline, permit trail and next steps."
+    d = _build_dt.date.fromisoformat(latest[0])
+    prefix = f"{base} Latest, {d.strftime('%b')} {d.day}, {d.year}: "
+    room = limit - len(prefix)
+    summ = latest[1]
+    if room < 40:
+        return f"{base} Updated {d.strftime('%b')} {d.day}, {d.year}."
+    if len(summ) > room:
+        cut = summ[:room - 1].rsplit(" ", 1)[0].rstrip(",;:—-")
+        summ = cut + "…"
+    return prefix + summ
 
 
 def _project_mora_match(p):
@@ -10634,7 +10708,7 @@ def build_project_page(p, news_group=None):
     elif has_value(p.get("note")):
         lede = esc(str(p["note"]))
     else:
-        lede = esc(_project_description(p, status).split(" Sourced timeline")[0])
+        lede = esc(_project_summary(p, status))
 
     unverified_html = ""
     if not has_value(p.get("source")):
