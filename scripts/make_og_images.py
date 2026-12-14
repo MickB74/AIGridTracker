@@ -134,15 +134,6 @@ def main():
         "health-risks": card(
             "The health risks of data centers",
             "6 risks", "every claim sourced"),
-        "hearing-questions": card(
-            "Questions to ask at your next hearing",
-            "23 questions", "force answers onto the record"),
-        "cba-clauses": card(
-            "Model CBA clauses communities have won",
-            "Copy-paste", "community benefit agreement language"),
-        "dividend": card(
-            "The data dividend your town could negotiate",
-            "The Alaska model", "for data centers"),
     }
     for name, img in key_pages.items():
         img.save(OUT / f"{name}.png", optimize=True)

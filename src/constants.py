@@ -6291,8 +6291,8 @@ def project_status(row, today=None):
     `row` is a mapping with keys announced / rezoning_filed / hearing_date /
     decided_date / outcome. Returns a dict: human `stage`, a machine `phase`
     key, whether it is `terminal`, `days_to_hearing` (None, or negative once
-    past), a `hearing_soon` flag, and a plain-language `next_action` a resident
-    can act on. Computed on every render, never stored — see the block comment.
+    past), a `hearing_soon` flag, and a plain-language `next_action` saying
+    what is expected next in the public record. Computed on every render, never stored — see the block comment.
     """
     today = today or _dt.date.today()
     out = {"stage": "Rumored", "phase": "rumored", "terminal": False,
@@ -6312,19 +6312,16 @@ def project_status(row, today=None):
                  "withdrawn": "Withdrawn",
                  "moratorium": "Blocked by ban"}[outcome]
         action = {
-            "approved": "Approved — pivot from stopping it to a binding CBA: "
-                        "enforceable caps on noise, water and cost, plus a "
-                        "community benefit.",
-            "denied": "Denied — watch for a re-filing or a scaled-down "
-                      "resubmission; ask the clerk to add you to the "
-                      "notification list.",
-            "withdrawn": "Withdrawn — confirm it is dead in the record and "
-                         "watch for the same site resurfacing under a new name "
-                         "or LLC.",
+            "approved": "Approved. Site plan review, permits and "
+                        "construction are the next milestones in the record.",
+            "denied": "Denied. Developers sometimes re-file or come back "
+                      "with a scaled-down plan.",
+            "withdrawn": "Withdrawn. Sites sometimes resurface under a new "
+                         "project name or LLC.",
             "moratorium": "Blocked by a local ban or moratorium - the project "
                           "stopped at the ordinance, not at an application. "
-                          "Watch for the ordinance being challenged in court "
-                          "or allowed to lapse.",
+                          "The ordinance could be challenged in court or "
+                          "allowed to lapse.",
         }[outcome]
         out.update(stage=stage, phase=outcome, terminal=True, next_action=action)
         return out
@@ -6338,20 +6335,17 @@ def project_status(row, today=None):
             out.update(stage="Hearing scheduled", phase="hearing",
                        hearing_soon=days <= PROJECT_HEARING_SOON_DAYS,
                        next_action=(f"Public hearing in {days} day{plural} "
-                                    f"({hd.isoformat()}). Sign up to speak and "
-                                    f"file written comment before then."))
+                                    f"({hd.isoformat()})."))
             return out
         out.update(stage="Awaiting decision", phase="awaiting",
                    next_action=(f"Heard {hd.isoformat()}; decision pending. "
-                                f"Call the board clerk for the vote date and "
-                                f"get on the notification list."))
+                                f"No vote date on record yet."))
         return out
 
     if has_value(row.get("rezoning_filed")):
         out.update(stage="In review", phase="review",
-                   next_action=("Application filed. Ask the planning office "
-                                "for the hearing date and request formal "
-                                "notice."))
+                   next_action=("Application filed. No hearing date on "
+                                "record yet."))
         return out
 
     # Built or building campuses. Bulk-imported rows (Epoch AI, PA DEP)
@@ -6365,32 +6359,27 @@ def project_status(row, today=None):
              for e in (row.get("events") or []) if isinstance(e, dict)}
     if "operational" in kinds:
         out.update(stage="Operating", phase="operating", terminal=True,
-                   next_action=("Already operating — the leverage now is "
-                                "enforcement: noise and water conditions, "
-                                "tax revenue tracking, and any expansion "
-                                "filing, which reopens the record."))
+                   next_action=("Already operating. An expansion filing "
+                                "would reopen the public record."))
         return out
     if "construction" in kinds:
         out.update(stage="Under construction", phase="construction",
                    terminal=True,
-                   next_action=("Under construction — pull the approved "
-                                "conditions and permits and hold the builder "
-                                "to them; an expansion or a new building "
-                                "reopens the record."))
+                   next_action=("Under construction. An expansion or a new "
+                                "building would reopen the public record."))
         return out
     if kinds & {"filing", "rezoning", "hearing", "public-comment", "vote"}:
         out.update(stage="In review", phase="review",
-                   next_action=("An application is in the record. Ask the "
-                                "planning office for the next hearing date "
-                                "and request formal notice."))
+                   next_action=("An application is in the record. No "
+                                "hearing date on record yet."))
         return out
     if has_value(row.get("announced")) or "announcement" in kinds:
         out.update(stage="Proposed", phase="proposed",
-                   next_action=("Early stage. File a public-records request "
-                                "for the application and site plan."))
+                   next_action=("Early stage. No application or site plan "
+                                "on record yet."))
         return out
-    out["next_action"] = ("Rumored only. Confirm with the planning office and "
-                          "file a records request to pin down what is real.")
+    out["next_action"] = ("Rumored only. Not yet confirmed by a filing or "
+                          "an official announcement.")
     return out
 
 
@@ -14216,15 +14205,15 @@ PERMIT_KINDS = [
      "what": "The full application: site plan, traffic study, noise study, "
              "proffers, staff report, and every submitted revision.",
      "leverage": "The staff report names the conditions staff thought were "
-                 "necessary. Conditions dropped between versions are the "
-                 "single most productive thing to read aloud at a hearing."},
+                 "necessary, and conditions dropped between versions show "
+                 "what changed during review."},
     {"name": "Interconnection / large-load service request",
      "holder": "Grid operator (RTO/ISO) and the serving utility",
      "what": "Queue position, requested MW, in-service date, and any "
              "network upgrades the project triggers.",
      "leverage": "Shows the real megawatts and who pays for the wires. "
-                 "A queue request far larger than the public figure is a "
-                 "phased build the community has not been told about."},
+                 "A queue request far larger than the public figure usually "
+                 "means a phased build that has not been announced."},
     {"name": "Special contract / rate filing at the PUC",
      "holder": "State public utility commission docket",
      "what": "Any special tariff, large-load class, or contract the utility "
@@ -14452,7 +14441,7 @@ STATE_STUDIES = {
 
 # ── Model CBA clauses ────────────────────────────── #
 # Moved here from src/ui/toolkit_tab.py when the Streamlit app was retired.
-# Rendered by build_site.py::build_cba_clauses() -> web/cba-clauses.html.
+# No longer rendered: the cba-clauses page was retired in December 2026.
 MODEL_CLAUSES = {
     "Landowner bloc: no-individual-deals pact": {
         "icon": "🤝",

@@ -16,51 +16,43 @@ import datetime as _dt
 # ──────────────────────────────────────────────────────────────────────────────
 
 ABOUT_SECTION = {
-    "title": "Our Mission",
-    "tagline": "Transparency tools for the communities living next to AI infrastructure.",
+    "title": "About AI GridWatch",
+    "tagline": "News and sourced data on AI data centers, the grid, and the places they are built.",
     "body": """\
-**GridWatch AI** exists because the people who live near data centers deserve the
-same quality of information that the people who *build* them already have.
+**AI GridWatch** covers the build-out of AI data centers in the United States:
+where campuses are proposed, what local and state governments decide about them,
+and what they mean for electricity, water and bills.
 
-Every week a new hyperscaler or colocation developer files interconnection paperwork
-for another 500 MW campus. Every week a local planning board holds a public hearing
-where residents ask the same unanswered questions: *How much water will it use?
-Will my electric bill go up? What happens to property values?*
+What we publish:
 
-We built this tracker to close that information gap:
-
-- **Open coefficients, cited sources.** Every number on the
-  [impact calculator](/impact.html) links to the primary disclosure or peer-reviewed
-  study it came from — IEA, Google, Epoch AI, ML.ENERGY, EPRI, EIA, PJM. Nothing is
-  inferred or editorialized, and where a figure is an estimate we say so.
+- **Daily news and analysis.** [Top stories](/news/) ranks the day's reporting by
+  outlet quality, the [blog](/blog/) carries our own reporting and weekly reviews,
+  and the [story tracker](/story-tracker.html) archives local coverage by place.
+  Automated groupings are labelled as such.
 - **Every claim carries its date and its document.** The
-  [moratorium tracker](/moratoriums.html) records where communities have paused or
-  banned data centers, and each row carries the ordinance or council record behind it
-  plus the date we last read it. A row we could not source is labelled unverified
-  rather than quietly presented as fact, and a moratorium that has lapsed says so —
-  because a resident who cites an expired pause at a hearing loses the room.
+  [moratorium tracker](/moratoriums.html) records where local and state governments
+  have paused or banned data centers, and each row carries the ordinance or council
+  record behind it plus the date we last read it. A row we could not source is
+  labelled unverified, and a moratorium that has lapsed says so.
 - **The paper trail, not the press release.** The
   [project tracker](/projects.html) points at where a campus's public record actually
   lives — state environmental permits, county filings, the interconnection queue, the
   PUC docket — and distinguishes a public register from a search query, because those
   are different claims.
-- **Community voice, front and center.** The [story tracker](/story-tracker.html)
-  archives local reporting by locality so the concerns of residents — noise, water
-  draw, rate hikes, zoning fights — are as visible as a company's sustainability
-  report. Headlines are grouped automatically and labelled as such.
-- **Direct civic action.** [Officials](/officials.html) and the
-  [scorecard](/scorecard.html) put every senator, representative, and governor one
-  click away, with documented data-center positions where they exist and *no record
-  found* where they do not. [Start here](/start-here.html) walks you through the
-  three weeks before a zoning vote.
+- **Open coefficients, cited sources.** Every number on the
+  [impact calculator](/impact.html) links to the primary disclosure or peer-reviewed
+  study it came from — IEA, Google, Epoch AI, ML.ENERGY, EPRI, EIA, PJM. Where a
+  figure is an estimate we say so.
+- **Officials on the record.** The [officials directory](/officials.html) and the
+  [scorecard](/scorecard.html) list documented data-center positions for senators,
+  representatives and governors where they exist, and *no record found* where they
+  do not.
 
-Everything here is a static page built from committed data. There are no accounts,
-no trackers beyond a privacy-preserving page counter, and nothing to install — the
-site loads on a phone in a council parking lot, which is where a lot of it gets read.
+Everything here is a static page built from committed data. There are no accounts
+and no trackers beyond a privacy-preserving page counter.
 
 This project is independent, unfunded, and open-source. It is not affiliated with any
-cloud provider, data-center developer, or advocacy group. Our only agenda is that public
-decisions should be informed by public data.
+cloud provider, data-center developer, or advocacy group.
 
 *— The GridWatch AI team*
 """,
@@ -339,8 +331,7 @@ a CBA or reviewing a project application should ask whether a string of
 moratorium was written to stop. See the
 [South Carolina state page](/states/south-carolina.html), the
 [community page for Spartanburg County](/communities/spartanburg-county-sc.html),
-our [moratorium tracker](/moratoriums.html), and our piece on
-[negotiation patterns across operators](/blog/negotiation-patterns-all-operators-2026).
+and our [moratorium tracker](/moratoriums.html).
 
 *Sources: [FOX Carolina, Dec 7](https://www.foxcarolina.com/2026/12/07/spartanburg-county-council-holding-special-meeting-proposed-data-centers-tax-credits/);
 [WSPA 7News, Dec 7](https://www.wspa.com/);
@@ -631,9 +622,6 @@ while it waits for a grid connection, put these in writing before the vote:
    data. Regional monitors miles away can miss a plume.
 5. **What happens if the end date slips?** Write the consequence into the
    agreement.
-
-Our [model CBA clause library](/cba-clauses.html) has monitoring and
-enforcement language you can adapt.
 
 ## See also
 
@@ -1004,15 +992,8 @@ In the episode, the town learns everything and changes nothing. The exposure
 is the climax, and then the people in the room accept the first offer that
 ends the inconvenience.
 
-Finding out about the deal is the start of a negotiation, not the end of
-one. If your council is at that point now:
-
-- **[The 26-question checklist](questions-to-ask-data-center-checklist-2026)**
-  covers what to put on the record before any vote.
-- **[Model CBA clauses](/cba-clauses)** shows the language communities have
-  actually won.
-- **[Start here](/start-here)** builds a meeting brief for your specific
-  hearing.
+For a real town, finding out about the deal is usually where the public
+part of the process starts, not where it ends.
 
 *Sources: [South Park Studios](https://southpark.cc.com/news/nv7o3y/city-endings);
 [SoapCentral](https://www.soapcentral.com/shows/south-park-season-29-ending-breakdown-kenny-s-resurrection-gang-unravel-ai-data-center-conspiracy);
@@ -1221,8 +1202,6 @@ protects no one.
 - [Wisconsin state page](/states/wisconsin.html): projects, moratoriums and
   utility regulators in the state.
 - [Three Southern Cities Let Their Data Center Moratoriums End. Here Is What They Wrote Instead.](/blog/when-the-moratorium-ends-augusta-birmingham-roswell-2026)
-- [Model CBA clauses](/cba-clauses.html): language for the things zoning
-  cannot reach.
 """,
     },
     {
@@ -1723,8 +1702,7 @@ body with a stake in the outcome: a school district that isn't a signatory
 has no claim on the settlement, even though it's the one that will see new
 students, new infrastructure demands, or new tax base depending on how the
 deal is actually structured. Before your town trades hearings for cash,
-ask who else is affected and whether they're in the room. See our
-[model CBA clause library](/cba-clauses.html) and the
+ask who else is affected and whether they're in the room. See the
 [community page for Olyphant](/communities/olyphant-pa.html).
 
 *Sources: [WVIA, Nov 18](https://www.wvia.org/);
@@ -1979,8 +1957,7 @@ them. If a developer in your county says the tenant is Anthropic, print the
 policy page and bring it to the meeting. Then ask, on the record:
 
 1. Will you sign a community benefit agreement here, for how much, and who
-   enforces it? Our [model clauses](/cba-clauses.html) show what enforceable
-   language looks like.
+   enforces it?
 2. Is this site receiving any local tax abatement, including one granted to
    the landlord?
 3. Has any official been asked to sign a nondisclosure agreement, by you or
@@ -2330,8 +2307,6 @@ announced and on a federal permitting track.
   state utility commission.
 - [Your electric bill](/bills.html): how grid upgrade costs reach customers
   who never asked for them.
-- [Model CBA clauses](/cba-clauses.html): what a community fund looks like
-  when it is written to be enforced.
 """,
     },
     {
@@ -3421,8 +3396,7 @@ real standards replace it:** Don't assume "no moratorium" means "no
 protection." Ask to see the actual ordinance text that passed instead, and
 check whether it sets numeric limits (decibels, gallons, setback feet) or
 just directs staff to "consider" impacts — the first is enforceable, the
-second is a suggestion. See [our CBA clause library](/cba-clauses.html)
-for what a specific standard looks like, and the
+second is a suggestion. See the
 [North Carolina state page](/states/north-carolina.html).
 
 *Sources: [WFAE, Oct 27](https://www.wfae.org/);
@@ -3669,7 +3643,7 @@ If you live in a town where a developer is being introduced through a utility le
 
 None of this is an approval of a data center. It is a council choosing to study first, with the developer paying part of the bill and the political option of a moratorium still open at a price.
 
-*See also: [Salix, IA community briefing](/communities/salix-ia.html) · [Iowa state page](/states/iowa.html) · [Moratorium tracker](/moratoriums) · [Start here](/start-here) for the three-week zoning-vote playbook.*
+*See also: [Salix, IA community briefing](/communities/salix-ia.html) · [Iowa state page](/states/iowa.html) · [Moratorium tracker](/moratoriums).*
 """,
     },
     {
@@ -3869,8 +3843,7 @@ positioned than one that sees only the first.
 
 ---
 
-*See also: [Moratorium tracker](/moratoriums) for the full registry,
-[Start here](/start-here) for the three-week zoning-vote playbook, and your
+*See also: [Moratorium tracker](/moratoriums) for the full registry, and your
 [state page](/states) for local context.*
 """,
     },
@@ -3993,8 +3966,7 @@ Built Together is the first time a hyperscaler has put a dollar figure on
 community investment at this scale. That is worth noting. Whether the figure
 is large enough to change the economics of a data center deal in any
 individual community is a question the community has to answer with its own
-numbers — and that is what the [meeting brief generator](/start-here) and the
-[CBA clause library](/cba-clauses) on this site are built to help with.
+numbers.
 
 ---
 
@@ -4166,8 +4138,6 @@ next applicant only has to meet.
 - [Birmingham, AL community briefing](/communities/birmingham-al.html)
 - [Roswell, GA community briefing](/communities/roswell-ga.html)
 - [Pierce Township, OH community briefing](/communities/pierce-township-oh.html)
-- [Model CBA clauses](/cba-clauses.html), for the protections these
-  ordinances only encourage
 - [Moratorium tracker](/moratoriums.html)
 """,
     },
@@ -4536,8 +4506,7 @@ CPUC Proceeding A.24-11-007.
 **See also:**
 [California's 23 moratoriums and bans](/states/california) |
 [The bills on Newsom's desk (Sep 11 post)](/blog/california-moratorium-wave-2026) |
-[Moratorium tracker](/moratoriums) |
-[Start here: the three weeks before a vote](/start-here)
+[Moratorium tracker](/moratoriums)
 """,
     },
     {
@@ -4728,8 +4697,7 @@ telling his party's candidates to demand.
 [Trump's federal data center program](/blog/trump-data-center-support-2026) |
 [Moratorium tracker](/moratoriums) |
 [Texas state page](/states/texas) |
-[California state page](/states/california) |
-[Start here: the three weeks before a vote](/start-here)
+[California state page](/states/california)
 """,
     },
     {
@@ -5076,7 +5044,6 @@ make any commitment bind the entity that will actually be there in ten years.
 - [Amazon Fort Stockton campus dossier](/projects.html#p-amazon-fort-stockton-pecos): dated, sourced timeline
 - [Our August post on the Pecos County plant](/blog/amazon-pecos-county-gas-plant-2026.html)
 - [Texas state briefing](/states/texas.html): moratoriums, officials, and the PUC
-- [Start here](/start-here.html): the meeting-prep wizard for a vote in the next three weeks
 """,
     },
     {
@@ -5466,8 +5433,6 @@ Five California moratoriums expire before the end of October: [Tulare County](..
 
 San Francisco Supervisor Shamann Walton is [expected to introduce](https://missionlocal.org/2026/09/data-center-moratorium-sf-board-of-supervisors/) a 45-day data center moratorium on September 15. And Fresno is drafting a 10-year prohibition. The wave is still building.
 
-For communities in an active moratorium: our [Start here wizard](../start-here) walks through what to negotiate before the clock runs out.
-
 ---
 
 *See also: [California state briefing](../states/california) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-races) · [Senate tracker](../senators)*
@@ -5713,8 +5678,6 @@ Fifteen Michigan moratoriums have already expired, and several more are approach
 
 The gubernatorial race adds another dimension. With John James running on local control after voting four times to preempt it, and with 64 communities having already asserted that control, data center policy is a live campaign issue in Michigan in a way it is nowhere else.
 
-For communities in an active moratorium: our [Start here wizard](../start-here) walks through what to negotiate before the clock runs out.
-
 ---
 
 *See also: [Michigan state briefing](../states/michigan) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-races)*
@@ -5784,8 +5747,6 @@ Six of Ohio's 15 U.S. House members have taken documented positions on data cent
 Ohio's moratorium wave is not slowing down. Four moratoriums are set to expire within the next 90 days, including Cleveland's October 16 deadline. What those communities decide when the clock runs out — extend, let lapse, or convert to permanent zoning rules — will shape whether the wave consolidates or recedes.
 
 The state's Joint Data Center Committee hearings are the other pressure point. The tax exemption freeze has no end date; it lasts as long as the legislature says it does. Whether the committee recommends new siting standards, rate protections, or simply lifts the freeze will determine how much leverage local moratoriums have in the long run.
-
-For communities currently in a moratorium window: the clock is yours to use. Our [Start here wizard](../start-here) walks through what to negotiate before the pause expires.
 
 ---
 
@@ -5910,9 +5871,7 @@ all 50 states plus D.C.
 invent a new rule. It applied a standard regulatory principle: the customer
 that causes a grid upgrade pays for it. If your state's PUC has not yet
 applied this principle to data center load, ask your commissioners — by name,
-on the record — whether they intend to. The
-[Start here wizard](/start-here.html) generates a public-comment script
-with your state's numbers baked in.
+on the record — whether they intend to.
 
 **4. Transmission is where the money hides.** In both Virginia and Wisconsin,
 the contested costs are **transmission** — the high-voltage lines connecting
@@ -6129,9 +6088,8 @@ normal zoning process, ask whether your state has a fast-track certification
 or siting law like West Virginia's, and if so, what it does and does not
 require locally. Mason County's earlier data-center buyout program for
 neighboring homeowners — the first of its kind, profiled in our own reporting
-— is the kind of local leverage that still exists even when the zoning fight
-doesn't: see
-[The Playbook Communities Are Already Using](/blog/resource-extraction-precedent-2026).
+— is one arrangement that still exists even when the zoning fight
+doesn't.
 
 *Sources: [West Virginia Public Broadcasting, Sep 4](https://wvpublic.org/);
 [WV MetroNews, Sep 3](https://wvmetronews.com/);
@@ -6600,8 +6558,7 @@ A moratorium is a pause, not a policy. Every one of the eight is explicitly a
 window for staff to write rules, and the rules are where the substance will be:
 setbacks, noise limits, water sourcing, who pays for grid upgrades. Several of
 these jurisdictions have said drafts are due this winter. That is the meeting
-to prepare for. The [Start here](/start-here.html) guide walks through what to
-ask for when the ordinance draft lands.
+to watch.
 
 ## See also
 
@@ -7263,9 +7220,7 @@ committed to bringing their own power, paying for delivery infrastructure, and
 paying **whether or not they use it**. The pledge has no federal enforcement.
 A community benefits agreement does. Ask, on the record, whether they will
 put commitments 1, 2 and 3 into a binding CBA and a signed tariff — and note
-the answer in the minutes either way. Our
-[model clause library](/cba-clauses.html) has the take-or-pay and
-cost-causation language.
+the answer in the minutes either way.
 
 **4. "They'll just go elsewhere" is testable, not axiomatic.** Brookings cites
 Sightline Climate's estimate that as much as half of announced 2026 projects
@@ -7300,7 +7255,6 @@ becomes real in the room where the vote happens. Bring a copy.
 
 *See also: [Moratorium tracker](/moratoriums.html) —
 what other communities have enacted, with sources and expiry dates ·
-[Start here](/start-here.html) — a three-week plan for a zoning fight ·
 [2026 Senate winners](/senate-winners.html) — where the senators elected in
 2026 stand on making data centers pay their own way.*
 
@@ -7480,9 +7434,8 @@ the consent-order model holds up in court.
 
 - **Read the [full executive order](https://www.pa.gov/content/dam/copapwp-pagov/en/governor/documents/eo2026_05_protecting%20pennsylvania%20consumers%20from%20data%20center%20impacts_final_executed.pdf)**
   — print the GRID requirements list for your next planning meeting
-- **If you're in Pennsylvania**, your municipality now has veto power. Use our
-  [Start Here wizard](../start-here) to build a meeting brief with the GRID framework
-  as leverage
+- **If you're in Pennsylvania**, your municipality now has veto power under
+  the GRID framework
 - **If you're anywhere else**, bring the "growth pays for growth" principle
   and the NDA ban to your council. Pennsylvania just proved a governor can do
   this without the legislature
@@ -7868,8 +7821,7 @@ words, "an explosion of off-grid gas projects" in Texas and beyond.
 ### Why this doesn't fit the usual playbook
 
 Every negotiating framework on this site — the [impact
-calculator](/impact.html), the [PUC directory](/puc.html), the [model CBA
-clauses](/cba-clauses.html) — assumes a data center is buying its power from
+calculator](/impact.html), the [PUC directory](/puc.html) — assumes a data center is buying its power from
 a regulated utility, which means there's a rate case, a docket, and a
 ratepayer-impact number a community can put in front of a commissioner. An
 off-grid, behind-the-meter power plant sidesteps that structure entirely.
@@ -8006,8 +7958,7 @@ negotiating right now:
   economist Carl Benedikt Frey: "if they don't invest, they are
   acknowledging defeat") is under real time pressure to get local approval
   fast. That urgency is exactly what makes binding community-benefit terms
-  negotiable *before* groundbreaking — see the [model CBA
-  clauses](/cba-clauses.html) — in a way they may not be once a project is
+  negotiable *before* groundbreaking, in a way they may not be once a project is
   already operating.
 - **Decommissioning and stranded-asset language matters more, not less.**
   If capital spending this far ahead of realized revenue does correct, the
@@ -8022,8 +7973,7 @@ negotiating right now:
 
 1. **Don't wait to see if the boom slows before you organize.** The
    Times' own numbers say it's accelerating, not cooling — if a proposal
-   is active near you, the [Start here wizard](/start-here.html) builds a
-   negotiating packet in minutes.
+   is active near you, the decisions are being made now.
 2. **Translate "gigawatts of compute" into your own numbers.** The
    \\$40–60B-per-gigawatt figure is a national average, not what's proposed
    in your county — run the actual facility size through the [impact
@@ -8039,8 +7989,7 @@ negotiating right now:
 4. **The capital is real, which means the ask can be too.** \\$750 billion
    in hyperscaler spending this year alone means a "we can't afford
    community benefits" objection from a developer this size rarely
-   survives scrutiny — see what [similar communities have already
-   won](/dividend.html).
+   survives scrutiny.
 
 The Times went looking for a comparison big enough to describe this
 build-out and landed on the Manhattan Project. Whatever you think of that
@@ -8165,7 +8114,7 @@ actually experiences. Those are the externalities to name at a hearing:
 - **Noise** — a continuous low-frequency hum from cooling systems and
   generator testing that travels farther than ordinary sound and penetrates
   walls. The WHO's night-noise guideline sits around **40–45 dB**, which is
-  exactly why our [model CBA clause](/cba-clauses) caps a facility at **45 dBA
+  why some local noise rules cap a facility at **45 dBA
   at the nearest residential property line**. Ask what the projected level is
   at *your* lot line, not at the fence.
 - **Construction traffic** for the 12–18 months of the build — heavy trucks,
@@ -8186,7 +8135,7 @@ immediate adjacency in a normal market.
 
 So don't get pulled into arguing the studies — **neutralize the risk
 instead.** Communities facing pipelines, wind farms, and mines have won
-[property-value guarantees and voluntary buyout programs](resource-extraction-precedent-2026)
+property-value guarantees and voluntary buyout programs
 for fifty years; there is no reason a \\$30-billion data center can't fund the
 same. Make a property-value protection a condition of approval, not a hope.
 Then run your own local numbers on the
@@ -8194,130 +8143,6 @@ Then run your own local numbers on the
 """,
     },
 
-    # ── Evergreen SEO guide: unmasking the LLC ──
-    {
-        "id": "unmask-data-center-llc-2026",
-        "art": "oversight",
-        "section": "stories",
-        "title": "How to Unmask the Shell Company Behind a Data Center",
-        "date": _dt.date(2026, 8, 6),
-        "author": "GridWatch AI",
-        "tags": ["shell companies", "LLC", "transparency", "NDAs",
-                 "Project Blue", "Amazon", "public records", "site selection",
-                 "community advocacy", "how-to"],
-        "summary": (
-            "A project lands in your town under a code name — \"Project "
-            "Blue,\" \"Project Rowan\" — bought by an LLC no one has heard "
-            "of. That anonymity is a strategy, not an accident. Here's the "
-            "five-step method to find the hyperscaler actually behind it, "
-            "worked through the real chain of shell companies that hid Amazon "
-            "behind Tucson's Project Blue — and why naming them changes your "
-            "leverage."
-        ),
-        "body": """\
-A proposal appears in your county under a code name — *Project Blue*, *Project
-Rowan*, *Project Ludi* — and the land is bought by a limited liability company
-no one has heard of, formed a few weeks earlier. You can't find out who is
-behind it, and that is not an accident. It is the plan.
-
-### Why they hide
-
-Developers manage what they call
-[\"social license to operate\"](social-license-risk-2026) as a financial risk.
-A code name and a shell LLC buy time: they let a project lock in land,
-rezoning, and incentives *before* organized opposition can form around the
-name of a company people recognize. By the time "Project Blue" is revealed as
-a hyperscaler, the entitlements are often already granted.
-
-### The patterns, by operator
-
-Anonymity has fingerprints. From our own [site registry](/data-centers), the
-major operators each shell their land deals in recognizable ways — and knowing
-the family is often step zero:
-
-- **Google** buys through land-acquisition shells named **Jet Stream LLC** and
-  **Sharka LLC** — the same two names recur from The Dalles, Oregon to Northern
-  Virginia.
-- **Meta** rotates codename shells: **Greater Kudu, Raven Northbrook, Stadion,
-  Pinnacle Mountain**, and **Wobniar** — which is "Rainbow" spelled backwards.
-- **Microsoft** leans on project names and generic **"Holdings LLC"** entities,
-  less consistently codenamed.
-- **xAI (Colossus)** files through site- and retrofit-specific LLCs — the
-  former Electrolux plant in Memphis is the known one.
-- **OpenAI–Oracle (Stargate)** works through per-site developer LLCs like
-  **Crusoe** and **Lancium** at Abilene, Texas.
-
-If the LLC on your deed matches a name one of these companies has used
-elsewhere, you may already have your answer before you file a single request.
-
-### A worked example: how Amazon hid behind "Project Blue"
-
-Tucson's Project Blue is the textbook case, because the layers eventually came
-apart in public:
-
-- The land was purchased by **Humphrey's Peak Property, LLC**, which then
-  assigned its rights to a second shell, **Bobcat B1 LLC**, before the deal
-  [closed on 290 acres](https://www.tucsonsentinel.com/local/report/122425_project_blue_close/).
-- The named developer was **Beale Infrastructure**.
-- The actual client was **Amazon Web Services** — a fact confirmed only when a
-  Pima County
-  [non-disclosure agreement surfaced](https://azluminaria.org/2025/10/01/pima-county-nda-confirms-amazon-is-behind-project-blue-data-center/),
-  an agreement to keep Amazon's identity secret for *five years*.
-
-Two shell LLCs, a development company, and a hidden hyperscaler behind an NDA:
-that is the standard structure, not the exception. We documented the same
-pattern of one project wearing
-[different faces for different agencies](oversight-gaps-agency-shopping-2026)
-in Tucker County, West Virginia.
-
-### The five-step unmasking method
-
-You can run most of this from a laptop before the next hearing.
-
-**1. Pull the deed.** Your county recorder or assessor's property records name
-the LLC that bought or optioned the land. In most counties this is free and
-online. Note the sale date and the exact LLC name.
-
-**2. Look up the LLC.** Search that name in your Secretary of State's business
-registry. You're after the **registered agent**, the **organizer**, and the
-**formation date**. A generic corporate agent (CT Corporation, a big law firm)
-and a formation date weeks before the land deal are both tells that this is a
-purpose-built shell.
-
-**3. Match the pattern.** Hyperscalers reuse naming conventions, law firms, and
-site-selection consultants across projects. Cross-reference the LLC and its
-agent against our
-[operator and site registry](/data-centers), which maps known operators to the
-shell entities and campuses they've used elsewhere.
-
-**4. Read the utility filings.** The land deal may be anonymous, but the power
-isn't. Interconnection-queue entries and rate filings frequently name the load,
-its size in megawatts, or the consultant representing it — even when the deed
-does not.
-
-**5. Request the development agreement and any NDA.** The public body
-negotiating tax incentives holds the documents — including, as in Tucson, the
-agreement specifying *who* they promised to keep secret. A public-records
-request is the single highest-leverage step; the
-[hearing-prep questions](/hearing-questions) page has language you can adapt.
-
-### Why it's worth the effort
-
-You cannot negotiate with a shell company. Putting the real name on the
-project changes everything: it tells you the true power and water demand, it
-gives you the corporate climate and community commitments you can hold the
-company to, and it reveals
-[what that operator has already conceded](/data-centers) to other communities.
-
-Los Lunas, New Mexico is the proof. When the village traced **Greater Kudu
-LLC** back to Meta, it didn't just win a name — it negotiated a water agreement
-with real teeth: up to 3 million gallons a day, **automatically suspended in a
-declared Stage 3 water emergency**, plus Meta funding for Rio Grande watershed
-restoration worth roughly 172 million gallons a year. You cannot get a clause
-like that from "Greater Kudu LLC." You get it from Meta. Anonymity is leverage
-— for them. Naming them takes it back.
-""",
-    },
 
     # ── Evergreen SEO guide: jobs ──
     {
@@ -8407,21 +8232,18 @@ alone raised its projected FY2026 loss to **\\$2.5 billion**. The jobs are real.
 They are just, per job, among the most expensive economic development a state
 can buy.
 
-### The move: three questions for the record
+### The three numbers that settle it
 
-Don't argue the banner number — pin down the real one. Ask these at the
-hearing, and ask for the answers *in writing* (the
-[hearing-prep page](/hearing-questions) has more):
+The banner number rarely answers the question. Three figures do:
 
-1. **How many permanent, full-time jobs employed by the operator** — not
-   contractors — and will that floor be guaranteed in the agreement?
-2. **What is the total public subsidy, and the subsidy *per permanent job*?**
-3. **Is there a clawback** if the promised job numbers aren't met?
+1. **How many permanent, full-time jobs the operator itself employs**, not
+   contractors, and whether that floor is guaranteed in the agreement.
+2. **The total public subsidy, and the subsidy *per permanent job*.**
+3. **Whether there is a clawback** if the promised job numbers aren't met.
 
-Then set the answer next to the [tax breaks on the table](/tax-breaks) and run
-your own local figures on the [impact calculator](/impact). A project that
-genuinely creates lasting jobs will answer all three without flinching. Most
-can't.
+Few project announcements publish all three. The
+[impact calculator](/impact) estimates the local power, water and rate
+effects for a given project size.
 """,
     },
 
@@ -8518,7 +8340,7 @@ asking anyone.
 For communities, the honest answer is: it doesn't matter, and the
 distinction mostly benefits developers. Every concrete grievance in the
 first category is negotiable — that's what
-[CBAs](questions-to-ask-data-center-checklist-2026), water agreements,
+CBAs, water agreements,
 noise limits in permits, and
 [tax-deal transparency](data-center-tax-break-blowouts-2026) are for.
 The second category is why the leverage exists. A developer who can no
@@ -8545,18 +8367,8 @@ the year preparing, not celebrating.
 
 ### If the revolt is here, be ready to negotiate
 
-A national spotlight raises leverage; it doesn't exercise it for you.
-Three places to start:
-
-- **[The 26-question checklist](questions-to-ask-data-center-checklist-2026)**
-  — the questions to put on the record while attention is high.
-- **[The moratorium tracker](/moratoriums)** — what 47 other
-  jurisdictions did, and what happened next.
-- **[Model CBA clauses](/cba-clauses)** and the
-  **[data-dividend calculator](/dividend)** — the language communities have
-  actually won, and what the revenue is worth to yours.
-- **[Start here](/start-here)** — a meeting-prep brief generated for your
-  specific hearing.
+The [moratorium tracker](/moratoriums) shows what 47 other jurisdictions
+did, and what happened next.
 
 The episode's title is a diagnosis. Whether the revolt produces
 enforceable community wins or just louder hearings is decided county by
@@ -8707,9 +8519,7 @@ eligibility to anything that survives.
 ### What this means at your county hearing
 
 Every one of these numbers started as a fiscal note that said \"no
-significant impact.\" That's question 13 on our
-[26-question checklist](questions-to-ask-data-center-checklist-2026):
-demand the tax revenue projection **after** all abatements, signed by an
+significant impact.\" The useful number is the tax revenue projection **after** all abatements, signed by an
 independent economist — not the developer. This report is the evidence
 for why that demand is reasonable. When the official estimates in
 Georgia, Ohio, and North Carolina were off by 8×, 12×, and 14×, \"trust
@@ -8719,309 +8529,11 @@ Three GridWatch tools pair with this story:
 
 - **[Your bill, explained](/bills)** — how data center load shows up on
   residential electric bills, the other half of the subsidy story.
-- **[Data dividend calculator](/dividend)** — what a revenue-sharing
-  deal would look like if your community negotiated one instead.
 - **[PUC directory](/puc)** — where to file comments in your state.
 
 If a developer's pitch deck says the tax break \"pays for itself,\" ask
 which of these ten states' fiscal offices reviewed the math. The answer
 so far, everywhere anyone has checked, is that nobody did.
-""",
-    },
-    # ── Questions to ask before approving a data center (checklist) ─────
-    {
-        "id": "questions-to-ask-data-center-checklist-2026",
-        "art": "checklist",
-        "section": "stories",
-        "title": "Before You Approve a Data Center: 26 Questions Every Community Should Ask",
-        "seo_title": "26 questions to ask before approving a data center",
-        "date": _dt.date(2026, 8, 2),
-        "author": "GridWatch AI",
-        "tags": ["checklist", "community advocacy", "CBA", "negotiation",
-                 "public engagement", "NDAs", "decommissioning",
-                 "ratepayers", "process", "analysis"],
-        "summary": (
-            "A working synthesis of the checklists published by RFD-TV, "
-            "Public Knowledge, EDF, the AI Now Institute, and the Alliance "
-            "for the Great Lakes — collapsed into 26 questions, grouped by "
-            "topic, with the reason each one matters and what a good answer "
-            "looks like. Print it, bring it to the hearing, ask them all."
-        ),
-        "body": """\
-Half a dozen advocacy groups have published \"questions to ask a data center
-developer\" guides in the last six months. They mostly agree with each other
-— and that consensus is the point. When RFD-TV's rural readers, Public
-Knowledge's D.C. tech-policy shop, EDF's environmental lawyers, the AI Now
-Institute, and the Alliance for the Great Lakes all converge on the same
-questions, a community that walks into a hearing with those 26 questions is
-walking in with the current professional consensus of what a diligent local
-official is supposed to ask.
-
-This is that combined list. Each question has a **why it matters** line and
-a **what a good answer looks like** line — because a question you can't
-interpret is easy for a developer to deflect. Nothing here is exotic. What's
-exotic is asking them all before the ink is dry.
-
-**Sources synthesized:** RFD-TV
-([Tony St. James, Jul 2026](https://www.rfdtv.com/before-approving-a-data-center-experts-say-communities-should-ask-tough-questions)),
-Public Knowledge
-([Nat Purser, Apr 2026](https://publicknowledge.org/what-to-ask-when-a-data-center-comes-to-town/)),
-EDF Energy Exchange
-([Benson & Calhoun, Jul 2026](https://blogs.edf.org/energyexchange/2026/07/14/laying-the-foundation-communities-deserve-a-voice-in-the-data-center-boom/)),
-AI Now Institute community toolkit, and the Alliance for the Great Lakes
-[Community Checklist for Evaluating Data Center Impacts](https://greatlakes.org/wp-content/uploads/2026/03/AGL_CommCheck_EvalDataCenter_2026_Final.pdf).
-
----
-
-### 1. Who pays for the infrastructure this facility demands?
-
-This is the single most important question and the one developers try
-hardest to compress into a soundbite. A hyperscale campus routinely requires
-new substations, new transmission lines, water main upgrades, road
-improvements, and often new generation capacity. All five sources agree that
-communities must ask, in writing, **who pays for each of those**.
-
-**1. Will the developer cover the cost of the new substation and any
-distribution upgrades — or will the utility recover them from all
-ratepayers?**
-*Why it matters:* Most large-load tariffs make the developer pay for
-\"direct\" upgrades but silently place \"shared\" upgrades into the general
-rate base. That's how a single tenant can raise everyone's bill.
-*What a good answer looks like:* A dollar figure, a cost-allocation clause
-in the tariff filing, and a public commitment to a **minimum bill floor** or
-**exit fee** if the tenant leaves early.
-
-**2. Who pays for new transmission lines built to serve the load?**
-*Why it matters:* Transmission is the biggest hidden subsidy in the current
-buildout. Louisiana's Meta deal put a \\$470M+ 60-mile line into Entergy's
-general rate base — costs shared across every household in the state
-([Alliance for Affordable Energy](https://www.all4energy.org/watchdog/meta-data-center-to-cause-entergy-bill-increase/)).
-*What a good answer looks like:* A signed cost-allocation agreement that
-names the developer as the sole beneficiary and assigns them the incremental
-cost.
-
-**3. What is the term of the developer's power contract vs. the payback
-period of the infrastructure being built?**
-*Why it matters:* A 15-year contract that requires 30 years of infrastructure
-means ratepayers own the second half. Meta/Entergy is the current textbook
-case.
-*What a good answer looks like:* Matched terms, or explicit stranded-asset
-protection paid for by the developer.
-
-**4. Has the developer signed a Large Load Interconnection Agreement, and
-can we see the tariff?**
-*Why it matters:* The public tariff is the enforceable document. Everything
-in press releases is marketing.
-*What a good answer looks like:* A publicly filed tariff and a link to the
-Public Utility Commission docket.
-
-### 2. Water
-
-**5. What is the projected annual and peak-summer water consumption, and in
-what units?**
-*Why it matters:* Peak summer draw is the number that stresses drought-year
-supplies. Annual averages hide it.
-*What a good answer looks like:* Gallons per day at peak, an independent
-hydrologist's review, and a commitment to publish actual consumption
-quarterly.
-
-**6. What is the water source — groundwater, municipal, surface, or
-recycled?**
-*Why it matters:* Groundwater draw depletes aquifers permanently in some
-basins; municipal draw competes with residential supply during shortages.
-*What a good answer looks like:* A signed water-supply agreement naming the
-source, volume, and priority tier during drought restrictions.
-
-**7. What cooling technology will be used — evaporative, closed-loop, dry
-cooling, or hybrid?**
-*Why it matters:* Cooling choice is the single biggest lever on water use.
-Dry cooling uses ~1% of the water of evaporative cooling but costs more
-capex.
-*What a good answer looks like:* Named technology, PUE and WUE
-(Water Usage Effectiveness) commitments, and a design review shared with
-the local water utility.
-
-**8. During declared drought restrictions, does the facility comply — or
-is it exempt?**
-*Why it matters:* Several state deals exempt data centers from local
-watering restrictions. Residents cutting lawn watering while a facility
-draws millions of gallons is a political flashpoint.
-*What a good answer looks like:* Explicit inclusion under existing drought
-ordinances with no carve-outs.
-
-### 3. Power, emissions, and backup generation
-
-**9. What is the peak electrical demand in megawatts, and over what
-ramp-up period?**
-*Why it matters:* The MW number determines everything downstream — grid
-upgrades, gas plants, capacity charges.
-*What a good answer looks like:* A single, unqualified number and a
-commissioning schedule.
-
-**10. How many backup generators, what fuel, how much on-site fuel storage,
-and how many hours per year of testing?**
-*Why it matters:* Backup generators are usually diesel or natural gas. Their
-testing schedule determines local air quality — and in some cases, they
-operate as \"non-emergency\" peakers that skip air-permit review entirely.
-xAI's Memphis facility ran gas turbines without air permits in a
-predominantly Black community with the region's highest pollution-related
-illness rates
-([Public Knowledge](https://publicknowledge.org/what-to-ask-when-a-data-center-comes-to-town/)).
-*What a good answer looks like:* Named generator count, fuel type, testing
-hours capped in the permit, and full air-permit compliance before turn-on.
-
-**11. Will the facility meet or exceed carbon-intensity benchmarks
-(hourly matching, 24/7 CFE), or only annual RECs?**
-*Why it matters:* Annual renewable energy credits let a developer claim
-\"100% renewable\" while running on gas at night. Hourly matching or 24/7
-carbon-free energy is the real test.
-*What a good answer looks like:* A public 24/7 CFE commitment with
-transparent reporting.
-
-### 4. Local economics — what your community actually gets
-
-**12. How many permanent jobs after construction ends, and at what wages?**
-*Why it matters:* Construction employment is real but temporary. Permanent
-staffing is usually 30–150 people for a hyperscale campus — often far less
-than the developer's talking points imply.
-*What a good answer looks like:* A contractually binding minimum, broken
-out by role and wage, with a local-hire clause.
-
-**13. What is the tax revenue projection AFTER all abatements, exemptions,
-and PILOT agreements?**
-*Why it matters:* Headline tax revenue is gross. Net revenue after
-abatements can be a small fraction. Prince William County, VA saw data
-center tax revenues rise from \\$6.5M to \\$166.4M between 2012 and 2023
-— but rate pressure on residents rose with it
-([Public Knowledge](https://publicknowledge.org/what-to-ask-when-a-data-center-comes-to-town/)).
-*What a good answer looks like:* A ten-year net-revenue projection signed
-by an independent economist, not the developer.
-
-**14. Is there a Community Benefit Agreement, and is it enforceable in
-the permit — not a side letter?**
-*Why it matters:* A CBA that lives outside the permit is a promise with no
-teeth. A CBA written into the permit is a legal obligation.
-*What a good answer looks like:* A CBA drafted as a permit condition, with
-clear remedies for breach and a named community signatory who can enforce
-it.
-
-### 5. Noise, land use, and daily life
-
-**15. What are the noise levels at the property boundary and at the nearest
-residence — measured in dBA and in low-frequency dB(C)?**
-*Why it matters:* dBA understates the low-frequency hum that data center
-cooling produces. The 24/7 low-frequency component is what triggers
-resident lawsuits.
-*What a good answer looks like:* Both measurements, with limits written
-into the permit and third-party acoustic monitoring after commissioning.
-
-**16. What are the setbacks from residences, schools, and hospitals?**
-*Why it matters:* Setbacks are the cheapest and most durable community
-protection. They cannot be negotiated away later.
-*What a good answer looks like:* Larger than the zoning minimum, in
-writing.
-
-**17. Can the developer expand the site later without triggering a new
-public review?**
-*Why it matters:* Many projects double or triple in size after approval.
-Language allowing \"as-of-right\" expansion is a trap door.
-*What a good answer looks like:* Every phase requires a fresh public
-hearing.
-
-### 6. Transparency and process
-
-**18. Has any local official been asked to sign an NDA?**
-*Why it matters:* The AI Now toolkit and every other source in this list
-say the same thing: **local officials should not sign NDAs**, and communities
-should adopt ordinances banning them.
-*What a good answer looks like:* No NDAs. Full disclosure of every entity
-in the developer's corporate structure — shell LLCs included.
-
-**19. Who exactly is the developer, and every parent, subsidiary, and
-tenant?**
-*Why it matters:* Data-center deals routinely surface through shell LLCs
-that hide the ultimate tenant (Amazon, Microsoft, Meta, xAI). Communities
-have a right to know who they are negotiating with.
-*What a good answer looks like:* A signed disclosure identifying the LLC
-chain and the anchor tenant. If the tenant is \"confidential,\" walk away.
-
-**20. Have there been public meetings advertised in advance, held at times
-when working people can attend?**
-*Why it matters:* A 2 p.m. Tuesday hearing is engineered for low turnout.
-*What a good answer looks like:* Minimum two evening or weekend meetings
-before approval, with 30 days' notice.
-
-**21. Will the developer publish an annual environmental impact report to
-the community — water, power, emissions, noise complaints — with third-party
-audit?**
-*Why it matters:* Without ongoing reporting, promises decay.
-*What a good answer looks like:* A binding reporting clause in the permit
-with a named enforcement path.
-
-### 7. Closure and accountability
-
-**22. Is a decommissioning plan required, filed, and approved BEFORE
-construction begins?**
-*Why it matters:* Data centers are built to depreciate over 10–15 years,
-but the buildings, transformers, batteries, and cooling infrastructure can
-sit derelict for decades if the operator walks. Fixing decommissioning
-after the fact is impossible.
-*What a good answer looks like:* A plan filed as a permit exhibit before
-groundbreaking.
-
-**23. Is there a financial assurance mechanism — a surety bond, escrow, or
-letter of credit — sized to the full removal cost?**
-*Why it matters:* Bankruptcy or sale can leave the community with an
-abandoned facility. Financial assurance is the only thing that protects
-against that.
-*What a good answer looks like:* A bond sized by an independent cost
-estimator, updated every five years for inflation.
-
-**24. Who is liable if the parent company sells, spins off, or goes
-bankrupt?**
-*Why it matters:* Corporate structures shift. Rights of first refusal on
-sale, successor-liability language, and personal guarantees from the
-parent are all standard tools.
-*What a good answer looks like:* Successor liability written into the CBA
-and land-use agreement.
-
-**25. Does the site have to be restored to its prior productive use — and
-who decides what \"restored\" means?**
-*Why it matters:* \"Restoration\" without a definition means slab and
-gravel. Farmland restoration means topsoil.
-*What a good answer looks like:* A written restoration standard signed by
-a state agricultural or land-use agency, not the developer.
-
-**26. What's the enforcement mechanism if any commitment is broken?**
-*Why it matters:* All of the above is worthless without a way to enforce
-it. Communities usually assume the county attorney will handle enforcement.
-County attorneys are usually not staffed for a multi-year fight with a
-Fortune 100 company.
-*What a good answer looks like:* Named enforcement authority, funded
-enforcement budget, and third-party arbitration.
-
----
-
-### How to use this list
-
-You are unlikely to get 26 clean answers in one hearing. That's the point.
-Ask them, publish the ones the developer refuses to answer, and let the
-gap between the questions asked and the answers given become part of the
-public record.
-
-If your community is at the beginning of a fight, GridWatch has three tools
-that pair with this checklist:
-
-- **[Start Here wizard](/start-here.html)** — pick your state, size the impact,
-  see what similar communities have won.
-- **The negotiation toolkit in the app** — CBA templates, model clauses,
-  and a meeting-prep generator that produces a downloadable brief for your
-  specific hearing.
-- **[PUC directory](/puc.html)** — every state Public Utility Commission
-  and where to file a comment on the tariff.
-
-The best time to ask these questions was before the developer picked your
-county. The second-best time is at the next public hearing.
 """,
     },
     # ── Meta Hyperion (Richland Parish, LA) — who pays for 5 GW ──────────
@@ -9225,10 +8737,7 @@ filed under oath — is the one commissioners have to answer for.
 > Louisiana isn't alone. If you want to see whether your state's PUC has
 > opened a docket on data-center cost allocation, the
 > [PUC directory](/puc.html) has commission websites and complaint links
-> for all 50 states plus D.C. If you're facing a similar buildout, the
-> [Start here wizard](/start-here.html) will generate
-> a comment script, meeting brief, and letter template with your numbers
-> baked in.
+> for all 50 states plus D.C.
 
 ### Sources
 
@@ -11300,304 +10809,6 @@ Three things maximize that leverage:
 > record with the people who actually vote on the rezoning.
 """,
     },
-    # ── Resource-extraction precedent: property-value guarantees & data dividends ──
-    {
-        "id": "resource-extraction-precedent-2026",
-        "art": "extraction",
-        "section": "stories",
-        "title": "They Figured This Out Fifty Years Ago: What Oil, Wind, and Pipeline Towns Already Know About Protecting Neighbors",
-        "seo_title": "Oil, wind, pipeline towns: lessons for data center neighbors",
-        "date": _dt.date(2026, 7, 26),
-        "author": "GridWatch AI",
-        "tags": ["property values", "buyouts", "Alaska model", "data dividends",
-                 "community benefits", "precedent", "wind", "pipeline", "oil",
-                 "negotiation", "toolkit"],
-        "summary": (
-            "Property-value guarantees, voluntary buyouts, and community dividend "
-            "funds aren't new ideas — they're battle-tested tools from decades of "
-            "oil, wind, and pipeline fights. Data center communities are just the "
-            "latest to need them, and the first to have the leverage to demand "
-            "them all at once."
-        ),
-        "body": """\
-Every few years a new extractive industry discovers rural America and acts
-like no one has ever negotiated with a community before. Right now it's data
-centers. A decade ago it was wind farms. Before that, pipelines. Before that,
-oil and gas. The technology changes; the playbook doesn't — and the communities
-that know the playbook get fundamentally different deals than the ones that don't.
-
-This post is about three tools that resource-extraction communities perfected
-long before anyone heard the phrase "hyperscaler" — and why data center towns
-should be demanding all three right now.
-
----
-
-### Tool 1: Property-value guarantees
-
-**The precedent:** In the early 2010s, wind energy developers in the Midwest
-ran into a problem. Residents near proposed turbine sites objected that the
-projects would crater their property values. The developers responded by
-citing studies — most notably [Lawrence Berkeley National Laboratory's
-2013 analysis of 50,000+ home sales](https://emp.lbl.gov/publications/spatial-hedonic-analysis-effects) —
-that found "no statistical evidence" of measurable regional impact. Both
-sides had a point: regional averages did wash out, but the family 800 feet
-from a 300-foot turbine had a different experience than the family two
-miles away.
-
-The resolution was a mechanism called a **property-value assurance program
-(PVAP)**: the developer gets an independent appraisal of nearby homes
-*before* construction, then commits in writing that if the homeowner sells
-within a set period (typically 5–10 years) and the sale price is below the
-pre-project appraisal, **the developer pays the difference.**
-
-PVAPs showed up in wind siting agreements across the Midwest. Notable
-examples: [Invenergy's Bishop Hill and Big Sky wind projects in
-Illinois](https://www.invenergy.com/) built PVAPs into their county siting
-agreements; the Ontario Ministry of the Environment required a
-comparable [property value protection plan under the Green Energy Act](https://www.ontario.ca/laws/statute/09g12);
-and the American Wind Energy Association's model siting handbook has
-[cataloged PVAP terms](https://www.cleanpower.org/) since 2014. Pipeline
-companies offered similar "diminution of value" payments during contentious
-FERC certificate proceedings — see FERC's discussion in
-[Mountain Valley Pipeline, 161 FERC ¶61,043 (2017)](https://www.ferc.gov/media/mountain-valley-pipeline).
-The legal structure exists. The accounting is straightforward. The mechanism works.
-
-**Why data centers should be next:** The argument is identical. Developers
-cite regional studies. Neighbors 300 feet from the fence line experience
-noise, light pollution, traffic, and visual blight that don't register in a
-county-wide average. A property-value guarantee doesn't argue about whether
-the impact is real — it simply says: if you're right that it won't hurt
-values, this costs you nothing; if the neighbors are right, you make them
-whole.
-
-**The honest caveat:** PVAPs are well-established in wind and pipeline siting
-but still uncommon in data center deals specifically. That means the community
-that demands one *first* sets the benchmark — and it's a reasonable ask
-precisely because the mechanism is proven in analogous contexts.
-
----
-
-### Tool 2: Voluntary buyouts
-
-When mitigation and guarantees aren't enough — when the home is simply too
-close to live comfortably — the next step is a **voluntary buyout**: the
-developer purchases the property at a fair or above-market price so the
-family can relocate.
-
-This isn't hypothetical.
-
-**Mason County, West Virginia** — the site of the 2 GW Fundamental Data
-campus profiled by [Mountain State Spotlight](https://mountainstatespotlight.org/2026/07/23/data-center-sidestep-oversight/) —
-became the first jurisdiction to formalize a "Good Neighbors" style buyout
-program for homes closest to a data center site. The program offers the
-highest of three independent appraisals plus a relocation premium — meaning
-the homeowner gets *above* fair market value by design. The structure borrows
-directly from [FEMA's Hazard Mitigation Grant Program buyouts](https://www.fema.gov/grants/mitigation/hazard-mitigation),
-which have relocated more than 45,000 flood-prone properties since 1989,
-adapted for industrial siting.
-
-**Ashburn, Virginia** — the epicenter of U.S. data center development, with
-[roughly 25 million square feet of capacity](https://www.washingtonpost.com/business/2024/01/29/data-centers-loudoun-power-northern-virginia/)
-concentrated in Loudoun County — has seen developers offer homeowners
-adjacent to expanding campuses approximately **\\$4 million per home**
-([Washington Post, 2024](https://www.washingtonpost.com/business/2024/01/29/data-centers-loudoun-power-northern-virginia/))
-to assemble buffer land around their facilities. These aren't charitable
-gestures; they're land-assembly economics. A \\$4M buyout is a rounding
-error on a \\$2B campus, and clearing the adjacent parcels eliminates the
-noise complaints (documented at 60–75 dBA at the fence line by
-[Piedmont Environmental Council monitoring](https://www.pecva.org/work/data-centers/)),
-the zoning opposition, and the litigation risk in one transaction.
-
-**The key principles** for a fair buyout program:
-
-- **Voluntary.** The owner decides whether to sell. A program that pressures
-  holdouts is a forced taking in disguise.
-- **Above-market pricing.** The highest of multiple independent appraisals,
-  plus a premium for involuntary disruption.
-- **Relocation assistance.** Moving costs, temporary housing, and a
-  reasonable timeline (6–12 months minimum).
-- **Leverage note:** If the project requires a rezoning that needs unanimous
-  or near-unanimous consent, holdouts have real negotiating power. Use it
-  to negotiate, not just to block.
-
----
-
-### Tool 3: The Alaska Model — community dividend funds
-
-This is the big idea, and it comes from the biggest resource-extraction deal
-in American history.
-
-In 1976, as North Slope oil revenues flooded into Alaska, Governor Jay Hammond
-faced a choice: let the legislature spend the windfall year by year, or create
-a structure that would pay Alaskans directly — and permanently. He chose the
-[**Alaska Permanent Fund**](https://apfc.org/): a constitutionally protected
-trust ([Article IX, § 15 of the Alaska Constitution](https://ltgov.alaska.gov/information/alaskas-constitution/))
-that invests oil royalties and distributes annual dividends to every resident
-of the state. Since 1982, the [Permanent Fund Dividend](https://pfd.alaska.gov/)
-has paid out over **\\$30,000 per person** in cumulative dividends. The
-principal [now exceeds **\\$80 billion**](https://apfc.org/report-archive/).
-
-The logic is simple: *if they're extracting your resources, you deserve a
-share of the value — not just jobs and a press release, but actual money.*
-
-**Why this applies to data centers:**
-
-A data center consumes the same kinds of community resources that oil
-extraction does — just in a different form:
-
-| Oil & gas | Data center equivalent |
-|-----------|----------------------|
-| Mineral rights | Land (often farmland at 10–40x agricultural value) |
-| Water for fracking | Water for cooling (millions of gallons/day) |
-| Pipeline capacity | Grid capacity (substations, transmission lines) |
-| Road damage from trucks | Grid strain on ratepayers' bills |
-| Royalty payments | Nothing — unless you negotiate |
-
-The last row is the one that matters. Oil-producing states levy severance
-taxes and require royalty payments because the resource is finite and the
-community bears the costs of extraction. Data center communities bear
-equivalent costs — water drawdown, grid strain, noise, property-value
-risk — but most get nothing beyond the developer's property tax bill
-(which is often abated anyway).
-
-**The data dividend model:**
-
-1. **Levy the fee.** A small surcharge (1–3%) on the facility's annual
-   electricity consumption — not a tax on the company, but a fee for the
-   community infrastructure their load demands. Virginia's
-   [H.B. 30 (2026)](https://lis.virginia.gov/cgi-bin/legp604.exe?261+ful+HB30)
-   already established a \\$0.011/kWh consumption tax on data centers with
-   a \\$600M annual revenue cap; see the
-   [JLARC analysis of Virginia's data center tax structure](http://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf)
-   for the fiscal modeling.
-2. **Create the fund.** Revenues flow into a ring-fenced Community Data
-   Dividend Trust — a separate account that cannot be raided for general
-   spending, governed by an independent board with resident representation.
-3. **Distribute the dividend.** The fund pays out annually as direct
-   payments to households, free or reduced childcare, technical education
-   scholarships, or residential utility bill credits. The community votes
-   on the allocation.
-
-A 200 MW facility paying a 2% infrastructure fee would generate roughly
-**\\$2M per year** — or **\\$80 per household per year** in a community of
-25,000 homes. Over 20 years, that's a \\$40M trust fund from a single facility.
-
-The Alaska Permanent Fund works because it was constitutionally protected
-from legislative raids and because the revenue source (oil) was large
-enough to matter. Data centers meet both conditions: the revenue is real,
-and a ring-fenced trust can be structured to survive changes in local
-government.
-
----
-
-### Tool 4: Severance-style taxation
-
-Oil, gas, and mining states have used **severance taxes** for a century to
-capture value from resource extraction. Wyoming, Alaska, North Dakota, and
-Texas all levy per-unit taxes on hydrocarbons produced — the
-[National Conference of State Legislatures maintains a state-by-state
-comparison](https://www.ncsl.org/energy/oil-and-gas-severance-taxes).
-Wyoming's severance tax alone [generates over \\$800M/year](https://revenue.wyo.gov/divisions/mineral-tax)
-and funds the state's Permanent Mineral Trust Fund, a smaller cousin of
-Alaska's structure.
-
-The data-center equivalent is a **per-megawatt or per-kWh compute severance
-tax** — treating grid capacity and water withdrawal as the extractable
-resources they functionally are. Ohio and Georgia have quietly begun
-debating versions of this;
-[Georgia's 2024 sales-tax exemption fight](https://www.ajc.com/politics/data-center-tax-break-veto-georgia/) —
-where Governor Kemp vetoed a suspension of the exemption after industry
-lobbying — is a preview of what the political fight looks like when a state
-tries to *remove* an existing subsidy, let alone add a new fee.
-
-The takeaway: the tax code already knows how to price extractive industry.
-The question is whether legislators apply the same framework to compute
-that they applied to coal.
-
----
-
-### Why all four at once
-
-These aren't alternatives — they're layers. A community facing a data center
-proposal should demand:
-
-1. **Property-value guarantees** for the closest neighbors — because the
-   developer claims there's no impact, so the guarantee should cost them
-   nothing.
-2. **A voluntary buyout program** for homes within the immediate impact
-   zone — because some proximity effects can't be mitigated by a sound
-   wall.
-3. **A community dividend fund** for everyone — because the facility
-   extracts community resources for 20+ years and the community deserves
-   an ongoing share of that value.
-4. **Severance-style taxation** at the state level — because the local CBA
-   captures site-specific impact but the state carries the aggregate grid
-   and water cost.
-
-None of these are radical. Property-value guarantees are standard in wind
-siting. Buyout programs exist in flood zones, pipeline corridors, and now
-in Mason County, WV. Community dividend funds are the operating model of a
-state that has paid residents from resource extraction since 1982.
-Severance taxation is how every major energy-producing state already
-handles extractive industry.
-
-What's radical is accepting a data center without any of them.
-
----
-
-### The leverage moment
-
-Data center developers need three things from your community that they
-cannot get anywhere else: **your land, your water, and your grid.** Those
-are the same categories of resource that oil companies need from Alaska,
-that pipeline companies need from Appalachia, and that wind developers need
-from the Great Plains.
-
-In every one of those industries, the communities that organized early and
-demanded structured protections — royalties, value guarantees, buyout
-programs, trust funds — got fundamentally different outcomes than the ones
-that took the first offer. The playbook exists. The legal structures exist.
-The precedent exists.
-
-The only question is whether your community knows to ask.
-
-> Use the **Negotiation Toolkit** tab to model the Data Dividend for your
-> community, explore model CBA clauses, and see the "Protecting the closest
-> neighbors" section for the full five-remedy ladder — from developer-paid
-> mitigation through litigation as a backstop.
-
----
-
-### Sources
-
-**Property-value guarantees (PVAPs):**
-
-- [Lawrence Berkeley National Laboratory, *A Spatial Hedonic Analysis of the Effects of Wind Energy Facilities on Surrounding Property Values* (2013)](https://emp.lbl.gov/publications/spatial-hedonic-analysis-effects) — foundational study on wind and property values
-- [Ontario Green Energy Act, 2009, S.O. 2009, c. 12](https://www.ontario.ca/laws/statute/09g12) — statutory basis for Ontario's PVP requirements
-- [FERC, Mountain Valley Pipeline Order, 161 FERC ¶61,043 (2017)](https://www.ferc.gov/media/mountain-valley-pipeline) — pipeline diminution-of-value precedent
-
-**Voluntary buyouts:**
-
-- [FEMA, Hazard Mitigation Grant Program — property acquisitions](https://www.fema.gov/grants/mitigation/hazard-mitigation) — 45,000+ flood buyouts since 1989
-- [Mountain State Spotlight, "How West Virginia's data center law sidesteps oversight" (July 2026)](https://mountainstatespotlight.org/2026/07/23/data-center-sidestep-oversight/) — Mason County context
-- [Washington Post, "The staggering ecological impact of Northern Virginia's data centers" (Jan 2024)](https://www.washingtonpost.com/business/2024/01/29/data-centers-loudoun-power-northern-virginia/) — Ashburn \\$4M buyout economics
-- [Piedmont Environmental Council, Data Center coverage](https://www.pecva.org/work/data-centers/) — Northern Virginia fence-line noise monitoring
-
-**Alaska Permanent Fund & community dividends:**
-
-- [Alaska Permanent Fund Corporation — annual reports](https://apfc.org/report-archive/) — current AUM and dividend history
-- [Alaska Constitution, Article IX, § 15](https://ltgov.alaska.gov/information/alaskas-constitution/) — constitutional protection of the fund
-- [Permanent Fund Dividend Division](https://pfd.alaska.gov/) — historical PFD payout data
-- [Virginia H.B. 30 (2026)](https://lis.virginia.gov/cgi-bin/legp604.exe?261+ful+HB30) — \\$0.011/kWh data-center consumption tax
-- [JLARC, *Data Centers in Virginia* (Rpt. 598, 2024)](http://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf) — fiscal analysis of Virginia's data-center tax structure
-
-**Severance taxation:**
-
-- [NCSL, Oil and Gas Severance Taxes — state-by-state comparison](https://www.ncsl.org/energy/oil-and-gas-severance-taxes)
-- [Wyoming Department of Revenue, Mineral Tax Division](https://revenue.wyo.gov/divisions/mineral-tax) — \\$800M+/yr in severance receipts
-- [Atlanta Journal-Constitution, "Kemp vetoes data center tax break suspension" (2024)](https://www.ajc.com/politics/data-center-tax-break-veto-georgia/) — political economy of removing an existing subsidy
-""",
-    },
     # ── Week in Review ──────────────────────────────────────────────────────
     {
         "id": "week-in-review-2026-08-16",
@@ -11821,8 +11032,7 @@ A moratorium is the opening move, not the endgame. The real work is what
 the community writes during the pause.
 
 > Track active moratoriums on the
-> [Moratorium Tracker](/moratoriums.html) and see what other communities
-> have won on the [Start here](../start-here) tab.
+> [Moratorium Tracker](/moratoriums.html).
 
 ---
 
@@ -11864,205 +11074,6 @@ Virginia. Information asymmetry was the industry's advantage.
 week's most important data center stories, explain the underlying concepts,
 and point you to the tools you need. Know a story we should cover? Reach
 out through the signup form in the site footer.*
-""",
-    },
-    # ── Negotiation patterns across all 17 operators ──
-    {
-        "id": "negotiation-patterns-all-operators-2026",
-        "art": "negotiation",
-        "section": "stories",
-        "title": "How to Negotiate with Every Major Data Center Developer: A Strategy Guide",
-        "seo_title": "How to negotiate with every major data center developer",
-        "date": _dt.date(2026, 8, 18),
-        "author": "GridWatch AI",
-        "tags": ["negotiation", "concession", "CBA", "strategy", "leverage",
-                 "hyperscaler", "colocation", "AI", "community", "analysis"],
-        "summary": (
-            "We've built negotiation profiles for all 17 major data center "
-            "operators — from Google and Amazon to CoreWeave and xAI. Here's "
-            "what the patterns reveal: who has actually conceded terms, who "
-            "hasn't, and where your leverage really sits."
-        ),
-        "body": """\
-If your community is facing a data center proposal, the single most important
-thing to know is: **who are you actually negotiating with?**
-
-That sounds obvious. It isn't. The entity on your rezoning notice is usually
-a shell LLC — "Greater Kudu," "Vadata Inc.," "Jet Stream LLC" — and the
-company behind it determines what kind of negotiation you're walking into.
-A Google campus and a CoreWeave lease inside someone else's building are
-fundamentally different fights, even if they draw the same amount of power.
-
-We've now built [negotiation profiles for all 17 major operators](/case-studies.html)
-in our tracker — every hyperscaler, every major colocation provider, and the
-new wave of AI-native builders. Here's what the data shows.
-
----
-
-### The uncomfortable headline: almost nobody has conceded anything
-
-Of 17 operators, only five have **any** documented concessions. And of those
-five, only the hyperscalers (Google, Meta, Microsoft, Amazon) have given up
-terms that communities could point to as wins — and even those come with
-serious caveats.
-
-| Tier | Operators | With documented concessions |
-|------|-----------|----------------------------|
-| Hyperscalers | Google, Meta, Microsoft, Amazon | 4 of 4 |
-| AI-native builders | CoreWeave, xAI, Stargate (OpenAI/Oracle) | 0 of 3 |
-| Colocation/wholesale | QTS, Digital Realty, Equinix, Vantage, CyrusOne, Aligned, Switch, Stack, EdgeConneX, Core Scientific | 1 of 10 (QTS — and it's a cautionary tale) |
-
-That 1-of-10 for the colo tier is striking. These are the companies building
-the **majority** of new data center capacity in the United States. Communities
-negotiate with them constantly. And yet we cannot find a single documented
-case of a colo operator voluntarily accepting binding community-benefit terms.
-
-That doesn't mean it hasn't happened — it means it hasn't been reported,
-recorded, or made public. Which is its own problem.
-
----
-
-### Three tiers, three different fights
-
-The 17 operators break into three groups, and the negotiation dynamics are
-completely different for each.
-
-**Tier 1: Hyperscalers (Google, Meta, Microsoft, Amazon)** — These companies
-own and operate their own facilities. They have a public brand to protect,
-sustainability reports to defend, and PR teams that care about headlines.
-That gives communities two kinds of leverage:
-
-1. **Reputational** — a hyperscaler's own published commitments become the
-   floor of your ask. Microsoft has already built zero-water cooling; that
-   means "evaporative draw is unavoidable" is no longer available to any
-   developer proposing a wet-cooled facility in your town.
-2. **Regulatory** — hyperscalers need permits, water allocations, and grid
-   interconnections. Every one of those is a choke point.
-
-The concessions they've made follow a pattern: they give up environmental
-commitments (water infrastructure, renewable PPAs) more readily than financial
-ones. Google paid \\$28.5M toward The Dalles water treatment. Amazon paid
-\\$40M over 15 years in Morrow County — but got an estimated \\$1B in
-tax abatements in return.
-
-**The lesson:** Read both halves of every deal. A concession that costs the
-developer less than the abatement it unlocks is not a community win.
-
-**Tier 2: AI-native builders (CoreWeave, xAI, Stargate)** — These are the
-newest and fastest-moving entrants, and they present a completely different
-challenge. They have **no documented concessions anywhere**, no
-sustainability track record, and in xAI's case, a history of moving faster
-than local government can respond.
-
-But they also have the most to lose from delay:
-
-- **CoreWeave** has a \\$12B+ contracted revenue backlog and leases space
-  inside partners' buildings. Every month of delay costs real GPU-rental
-  revenue. The catch: because CoreWeave is a tenant, the entity on your
-  permit may be the landlord (Core Scientific, Digital Realty, Switch), not
-  CoreWeave — and the landlord may be less motivated to concede.
-- **xAI** built the Memphis Colossus cluster in ~122 days. Speed is its
-  entire business model. That makes permitting leverage unusually potent —
-  if you exercise it early. Memphis residents learned this the hard way:
-  noise, generator exhaust, and unpermitted cooling towers appeared before
-  any public meeting.
-- **Stargate** carries federal "national infrastructure" branding and
-  political cover, but state and local land-use authority still applies.
-  The JV structure (OpenAI, Oracle, SoftBank) means the developer on a
-  local permit is often Crusoe, Lancium, or Vantage — not OpenAI.
-
-**The lesson:** With AI-native builders, speed is both their advantage and
-your leverage. Get conditions on the record before ground is broken, because
-once GPUs are racked, the political calculus changes entirely.
-
-**Tier 3: Colocation and wholesale (QTS, Digital Realty, Equinix, etc.)** —
-These ten operators build the buildings that everyone else rents. They're
-the plumbing of the data center industry, and they are almost completely
-invisible to the communities they affect.
-
-The negotiation dynamics are bleak:
-
-- **Private-equity-owned operators** (QTS/Blackstone, CyrusOne/KKR,
-  Switch/DigitalBridge, Stack/Blue Owl, Aligned/pending Nvidia-BlackRock)
-  have no public brand to protect and no sustainability report to cite back
-  at them. You negotiate with a financial sponsor whose metric is IRR, not
-  headlines.
-- **Public REITs** (Digital Realty, Equinix) are the partial exception —
-  institutional investors and ESG ratings create pressure that private
-  operators don't face. Equinix's published science-based targets and 96%
-  renewable energy coverage are leverage if you can cite them in a permit
-  hearing.
-- **The QTS cautionary tale** — The only documented colo concession is a
-  warning, not a model. QTS added proffers during the contested Prince
-  William County Digital Gateway rezoning after 24 hours of public comment.
-  Staff said the amendments came too late to evaluate. The rezoning was
-  voided on appeal in 2026. **Late proffers are worth nothing.**
-
-**The lesson:** With colo operators, your leverage is almost entirely
-structural — you control land-use approvals, utility interconnection
-sign-offs, and building permits. Use them. There is no reputational lever
-to pull.
-
----
-
-### Five things every negotiator should know
-
-Across all 17 operators, a few patterns emerge:
-
-**1. Timeline pressure is your best friend.** Every operator — hyperscaler,
-AI builder, or colo — is in a race. Data center demand is growing faster
-than supply. Every month of delay costs real revenue. This is the single
-most universal piece of leverage any community has, and it works regardless
-of who the developer is.
-
-**2. Get terms recorded as binding conditions before the vote.** The QTS/Prince
-William case is the clearest cautionary example: proffers offered during
-deliberation were judged too late to evaluate, and the entire rezoning
-was voided. If conditions aren't in writing before the public hearing,
-they aren't conditions — they're promises.
-
-**3. Distinguish the operator from the landlord.** In the AI tier especially,
-the entity on your permit may not be the company driving the power demand.
-CoreWeave leases space from Core Scientific, Digital Realty, and Switch.
-Stargate sites are developed by Crusoe, Lancium, and Vantage. You may
-need to negotiate with both.
-
-**4. Hold companies to their own published commitments.** Microsoft has
-already deployed zero-water cooling. Google funds water infrastructure.
-Meta runs watershed restoration. These are not favors — they're precedents.
-If the developer in your town proposes less than what their own company
-has done elsewhere, say so on the record.
-
-**5. Tax abatements are the hidden cost.** Amazon's \\$40M payment to
-Morrow County looks like a win until you learn the abatement it unlocked
-was worth an estimated \\$1B. Most colo operators receive abatements as a
-matter of course, and most communities don't calculate the net cost.
-Before celebrating a payment-in-lieu deal, do the math on what you're
-giving up.
-
----
-
-### What's missing — and how you can help
-
-The biggest gap in this dataset is the colocation tier. Ten major operators,
-one documented concession (and it's a failure case). We don't believe
-communities have never negotiated terms with Digital Realty, Equinix, or
-Vantage — we believe those terms were never made public.
-
-If your community has negotiated binding conditions with any data center
-developer, we want to hear about it. Every documented concession makes the
-next community's negotiation stronger, because it proves the ask is
-realistic.
-
-{{CONCESSION_FORM}}
-
----
-
-*All 17 operator profiles — including negotiation patterns, documented
-concessions, and strategy reads — are available on our
-[case studies page](/case-studies.html). The meeting prep generator in the
-[negotiation toolkit](../start-here) pulls from these profiles automatically when
-you select an operator.*
 """,
     },
     # ── Data center politics go national ───────────────────────────────────
@@ -12177,9 +11188,8 @@ Gray won a primary on an anti-data-center platform in Wyoming. These are
 facts your planning board can't ignore.
 
 **Demand binding conditions, not promises.** The industry is offering
-community funds and workforce programs. Good — get them in writing. Use our
-[negotiation toolkit](../start-here) to see what similar communities have won and
-generate a meeting brief with specific asks.
+community funds and workforce programs, and the question is whether those
+end up in writing.
 
 **Connect with the national movement.** Your town's fight is no longer
 isolated. The [moratorium tracker](/moratoriums.html) now lists over 100
@@ -12311,9 +11321,7 @@ argues a zoning change went so far it amounts to the government seizing the
 property without paying for it. Courts set a high bar for these claims, but
 towns should expect them any time a ban follows a specific project's
 announcement rather than a general policy review. Track the state's growing
-list on the [moratorium tracker](/moratoriums.html), and see how other
-operators have responded to bans in
-[How to Negotiate with Every Major Data Center Developer](/blog/negotiation-patterns-all-operators-2026).
+list on the [moratorium tracker](/moratoriums.html).
 
 *Sources: [Hudson County View, Aug 20](https://hudsoncountyview.com/);
 [inc.com, Aug 21](https://www.inc.com/)*
@@ -12344,8 +11352,7 @@ theoretical risk; it's math the state had already done.
    worried about water" comment at a hearing — it's the state's own finding.
 3. Ask what cooling technology is proposed. Evaporative cooling draws far
    more water than air-cooled or closed-loop systems — see our breakdown in
-   last week's issue and in
-   [They Figured This Out Fifty Years Ago](/blog/resource-extraction-precedent-2026).
+   last week's issue.
 
 *Sources: [Nevada Current, Aug 20](https://nevadacurrent.com/);
 [KSNV, Aug 19](https://news3lv.com/)*
@@ -12603,8 +11610,7 @@ collecting this data, expect it to become public record — mark your
 calendar to request it, the way advocates already do with New Jersey's
 [hidden water costs](/blog/hidden-water-cost). Pair a reporting requirement
 with a request in your own town's community benefit agreement for the same
-disclosure at the local level — see the model clauses on
-[cba-clauses.html](/cba-clauses.html), and how tax breaks like the one New
+disclosure at the local level — see how tax breaks like the one New
 Jersey just ended got scrutinized nationally in
 [The \\$327 Million Guess That Became \\$2.5 Billion](/blog/data-center-tax-break-blowouts-2026).
 
@@ -13101,10 +12107,7 @@ that document (or ask your state's economic development agency for it)
 before assuming a deal already signed in your community can simply be
 undone by statute — that is exactly the harder fight some Ohio legislators
 are now attempting, distinct from the new-application freezes most other
-states have managed so far. Our
-[model CBA clause library](/cba-clauses.html) includes language communities
-have used to write clawbacks into the agreement from the start, rather than
-fighting to add one after the fact.
+states have managed so far.
 
 *Sources: [Wall Street Journal, Sep 9](https://www.wsj.com/);
 [Daily Signal, Sep 9](https://www.dailysignal.com/);
@@ -13649,10 +12652,7 @@ where it isn't yet illegal:** Before assuming your local development
 authority signed away its ability to disclose terms, ask directly (in
 writing, so it's a record) whether any confidentiality agreement covers the
 project, what it covers, and whether your state's open-records law creates
-an exception for it regardless of what the NDA says. Our
-[model CBA clause library](/cba-clauses.html) includes language communities
-have used to require disclosure as a condition of any agreement going
-forward.
+an exception for it regardless of what the NDA says.
 
 *Sources: [Rep. Tom Barrett, Sep 24](https://barrett.house.gov/);
 [Rep. Raja Krishnamoorthi, Sep 23](https://krishnamoorthi.house.gov/)*
@@ -13971,9 +12971,7 @@ text, not a summary — and compare it to what residents are asking for.
 Raleigh's six months buys time for one planning cycle; a group asking for 32
 months is asking for enough time to rewrite the zoning code entirely. Those
 are different asks and your testimony should match which one your council is
-actually voting on. See
-[our model CBA clause library](/cba-clauses.html) for the kind of time-bound
-language negotiators use, and the
+actually voting on. See the
 [North Carolina state page](/states/north-carolina.html).
 
 *Sources: [WRAL, Oct 6](https://www.wral.com/);
@@ -14352,8 +13350,7 @@ backup power, which means every data center of any size is a potential
 spill site, not just an electricity user. If you're negotiating with a
 developer, ask specifically about tank capacity, containment design, and
 who the facility is required to notify — and how fast — if a tank fails.
-See [our CBA clause library](/cba-clauses.html) for model language on
-incident reporting and the [New Jersey state page](/states/new-jersey.html).
+See the [New Jersey state page](/states/new-jersey.html).
 
 *Sources: [W.Media, Oct 12](https://w.media/)*
 
@@ -14667,9 +13664,7 @@ the flooding complaints are a reminder that a facility doesn't need a
 finished building to start affecting its neighbors — erosion during site
 work is itself an enforceable violation, and the enforcement order here
 came from the state regulator, not from a lawsuit. See the
-[West Virginia state page](/states/west-virginia.html), our piece on
-[what communities have won in similar resource fights](/blog/resource-extraction-precedent-2026),
-and the [community page for Mason County](/communities/mason-county-wv.html).
+[West Virginia state page](/states/west-virginia.html) and the [community page for Mason County](/communities/mason-county-wv.html).
 
 *Sources: [West Virginia Watch](https://westvirginiawatch.com/);
 [Register-Herald, Nov 27](https://www.register-herald.com/);
@@ -14706,8 +13701,7 @@ company's switching station, a hospital's server room, a water utility's
 SCADA building. Hawaii County's monthslong delay isn't a sign the ban is
 failing; it's what happens when a planning commission actually does the
 work of checking a draft against cases its sponsors hadn't considered. See
-the [Hawaii state page](/states/hawaii.html) and our
-[data center checklist](/blog/questions-to-ask-data-center-checklist-2026).
+the [Hawaii state page](/states/hawaii.html).
 
 *Sources: [Civil Beat](https://www.civilbeat.org/);
 [Hawaii Public Radio](https://www.hawaiipublicradio.org/);
