@@ -6,12 +6,13 @@ Context for AI agents working in this repo.
 
 A static site — **[aigridwatch.com](https://aigridwatch.com)** — that (1)
 estimates the energy, water, and carbon footprint of LLM token usage, from a
-single prompt to the global data-center grid, and (2) serves as a community
-advocacy platform: a moratorium tracker, a project tracker, CBA negotiation
-tools, data dividend calculators, PUC and executive directories, and policy
-templates. The audience is community members facing data center development who
-need data and tools to negotiate effectively — typically inside a ~3-week
-window before a zoning vote.
+single prompt to the global data-center grid, and (2) is a straight news and
+data site on AI data centers: a news feed and blog, a moratorium tracker, a
+project tracker, state and community briefings, an impact calculator, and PUC,
+executive and officials directories. The advocacy toolkit (Start here wizard,
+CBA clauses, hearing questions, data dividend, siting score, opposition and
+case-study pages, the senator letter tool) was retired in December 2026; keep
+new pages to reporting and sourced data, not calls to action.
 
 Everything ships as generated HTML. `build_site.py` renders `web/` from the
 registries in `src/constants.py`; Vercel serves `web/` as-is with no build step.
@@ -148,8 +149,8 @@ its own constants.
     multi-locality roundup articles, not duplicates, so dedupe on
     `(locality, state)` rather than on the URL.
   - `MORATORIUM_OUTCOMES` — six case studies, each with `sources` (a list of
-    URLs) and `as_of`. The Start here wizard labels these "precedents worth
-    citing" and a resident reads them aloud at a hearing, so the bar is higher
+    URLs) and `as_of`. The moratorium tracker shows them as outcomes and
+    readers cite them, so the bar is higher
     than for the tracker: **say only what the sources say, and render the
     sources alongside the claim** (`_outcome_card()` in `build_site.py`, the
     expander in `start_here_tab.py`). All six were rewritten on 2026-08-04
@@ -241,7 +242,7 @@ its own constants.
     utility is the only authority on which queue a site is in. Maintained by
     `scripts/verify_permit_portals.py`.
   - `COMPANY_CONCESSIONS` — per-operator negotiation intel: documented concessions won elsewhere + a strategy read; feeds the meeting brief / action pack
-  - `CBA_BENCHMARKS` — what similar communities won (Start here impact step)
+  - `CBA_BENCHMARKS` — documented community benefit agreements, shown on state pages
   - `OUTREACH_TIPS` — platform-by-platform digital organizing playbook (Nextdoor/Ring/Facebook/WhatsApp/forums)
   - `HEALTH_RISKS` — six health-risk panels (air/noise/light/bills/water/climate); every fact carries a SOURCES key; rendered by `build_site.py::build_health_risks()` and `build_health_pdf`
   - Environmental report headline data for all four hyperscalers:
@@ -313,8 +314,7 @@ its own constants.
   `permit` events already sourced on the row (PA DEP rows arrive with permit
   numbers). `document_checklist()` returns `PERMIT_KINDS`. Pure functions, no
   network. Rendered by `build_site.py::_project_paper_trail`
-  (every dossier on `web/projects.html`, plus the `#records` section) and by
-  Step 2 of the Start here wizard.
+  (every dossier on `web/projects.html`, plus the `#records` section).
 
 - **src/race_common.py** — shared machinery for both race trackers: the
   `LEANS` vocabulary, full-name record keys, staleness (`STALE_AFTER_DAYS`),
@@ -326,17 +326,17 @@ its own constants.
   `as_of`, or an item without a source URL. The failure mode on these pages is
   not a crash — it is confidently attributing a position to the wrong person.
 
-- **src/briefs.py** — `build_meeting_brief_data(state, operator, meeting_type, mw)`: structured meeting-brief assembly (sections of kv/bullets/numbered/advice) plus the `MEETING_ADVICE` strategy dict. Only `MEETING_ADVICE` is imported by the build; the site's own meeting brief is generated client-side in `build_start_here()`. Output is plain text — don't escape `$` here.
+- **src/briefs.py** — `build_meeting_brief_data(state, operator, meeting_type, mw)`: structured meeting-brief assembly (sections of kv/bullets/numbered/advice) plus the `MEETING_ADVICE` strategy dict. Not imported by the build since the Start here wizard was retired (December 2026). Output is plain text — don't escape `$` here.
 
 - **src/pdf_pack.py** — **only `build_health_pdf()` is on the build path** (it draws `web/assets/gridwatch_health_risks.pdf`); the rest served the retired app's downloads. `build_action_pack_pdf(state, stage, stage_info, brief_data, dated_moves=, scripts=, letters=, social_posts=, outreach_tips=)`: branded PDF rendering of the Start here action pack (fpdf2; natively drawn logo, header/footer with page numbers), plus `build_flyer_pdf(...)`: one-page EN/ES community flyer + petition/sign-up sheet. Consumes `build_meeting_brief_data()` output; core fonts are cp1252-only, so all text goes through its `_latin1()` sanitizer (drops emoji). Layout gotchas the helpers already handle: call `_ensure_room()` before any row that captures `get_y()` (else orphaned bullets at page breaks), and multi_cell leaves x at the right edge (paragraph() resets it).
 
 ### Static site (web/ — Vercel front door)
 
-- **Pages built** — landing page, Start here wizard (`start-here.html`), 51 state one-pagers (`states/<slug>.html`), moratorium tracker (`moratoriums.html`, plus `moratoriums-list.html`: every row on one crawlable page, sortable by state and status, because the tracker ships only 25 rows in HTML), 2026 Senate winners (`senate-winners.html`), project tracker (`projects.html`, with one dossier page per project at `projects/<id>.html`), 379 community briefings (`communities/<loc>-<st>.html`), story tracker (`story-tracker.html`), client-side impact calculator (`impact.html`), bills / outlook / learn / puc / executives / data-centers / environment / studies / cba-clauses, company scorecards, blog posts, the health infographic PDF, per-state RSS feeds, JSON+CSV open-data downloads, and sitemap/robots/vercel.json. Blog posts are markdown converted via the `markdown` library.
+- **Pages built** — landing page, 51 state one-pagers (`states/<slug>.html`), moratorium tracker (`moratoriums.html`, plus `moratoriums-list.html`: every row on one crawlable page, sortable by state and status, because the tracker ships only 25 rows in HTML), 2026 Senate winners (`senate-winners.html`), project tracker (`projects.html`, with one dossier page per project at `projects/<id>.html`), 379 community briefings (`communities/<loc>-<st>.html`), story tracker (`story-tracker.html`), client-side impact calculator (`impact.html`), bills / outlook / learn / puc / executives / data-centers / environment / studies, company scorecards, blog posts, the health infographic PDF, per-state RSS feeds, JSON+CSV open-data downloads, and sitemap/robots/vercel.json. Blog posts are markdown converted via the `markdown` library.
 
 - **Deployment** — Vercel serves `web/` as-is (Root Directory = `web`, framework "Other", no build step). `web/` is committed output: rebuild it in the same commit as any data change. The **root** `vercel.json` is the load-bearing one.
 
-- **Long pages get collapsible sections.** `build_site.py::_md_sections()` (markdown source) and `_html_sections()` (pages already written as flat `<section><h2>…` blocks) both feed `_sections_shell()`, which emits an "On this page" jump nav plus one numbered `<details class="more sect">` per heading, first section open. Used by `community-value.html` and `learn.html`. The nav's **Expand all** button is not decoration — closed `<details>` are invisible to Ctrl-F and to printing, which is how a resident actually uses these pages. Section ids are slugged from the heading, and the inline script opens the target on `#s-…` deep links, so existing anchors keep working. Reach for this whenever a page passes ~4,000px of scroll.
+- **Long pages get collapsible sections.** `build_site.py::_md_sections()` (markdown source) and `_html_sections()` (pages already written as flat `<section><h2>…` blocks) both feed `_sections_shell()`, which emits an "On this page" jump nav plus one numbered `<details class="more sect">` per heading, first section open. Used by `learn.html`. The nav's **Expand all** button is not decoration — closed `<details>` are invisible to Ctrl-F and to printing, which is how a resident actually uses these pages. Section ids are slugged from the heading, and the inline script opens the target on `#s-…` deep links, so existing anchors keep working. Reach for this whenever a page passes ~4,000px of scroll.
 
 - **src/story_tracker.py** — Pure grouping/summarization for the story tracker: `build_gazetteer()` (known localities from `DC_SITES_DF`/`LOCAL_BODIES_DF`/`MORATORIUMS_DF`, longest-name-first, excluding entries that collapse to a bare state name — see the code comment on `"Ohio (ballot measure)"`), `guess_locality(title, gazetteer)`, `group_stories(stories, min_for_summary=4)`. Each build, `build_site.py::_persist_story_candidates()` merges the same live-fetched community-impact feed used by `/news/` into `data/story_candidates.json` (dedup by link; `first_seen` is set once and kept, `last_seen` bumps on every re-fetch — this is what makes it a running archive rather than the news page's rolling 7-day window). Unlike `moratorium_candidates.json`/`project_candidates.json`, this queue is **not** a human-review gate — headlines publish straight to `story-tracker.html`, same as the live news feed already does, just with an "automated, not verified" caveat on the page. A locality with 4+ archived stories gets `summarize_group()`'s heuristic extractive summary (keyword/outlet counts, no LLM call) — that's the "AI summary" trigger.
 
@@ -579,7 +579,7 @@ An earlier version of this file listed five things as legacy that are in fact
 |---|---|
 | `src/services/officials.py` | `build_official_scorecard()` → `scorecard.html` |
 | `src/local_officials.py` | `build_officials()` → `officials.html` |
-| `src/impact_model.py` | imported by `src/briefs.py`, which is on the build path |
+| `src/impact_model.py` | imported by `src/briefs.py`; neither is on the build path since December 2026 |
 | `src/research/` | standalone CLI: `python -m src.research.dc_finder` → `research_output/` |
 | `parse_reports.py` | standalone CLI: extracts metrics from report PDFs |
 

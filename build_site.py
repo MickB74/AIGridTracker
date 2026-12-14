@@ -38,21 +38,18 @@ import pandas as pd
 from src.blog_art import art_svg, ART_THEMES, theme_for
 from src.blog_content import BLOG_STORIES, ABOUT_SECTION
 from src.alerts import build_alerts, LOOKAHEAD_DAYS as ALERT_LOOKAHEAD
-from src.briefs import MEETING_ADVICE
 from src.permit_lookup import (
     document_checklist, grid_operators, known_permits, provenance_note,
     sections as permit_sections, state_portal,
 )
 from src.constants import (
     STATE_RATE_TREND,
-    AI_COMPETITORS_DF, STATE_STUDIES, MODEL_CLAUSES,
+    AI_COMPETITORS_DF, STATE_STUDIES,
     STATE_GRID_PROFILES, STATE_DC_DF, STATE_DC_NATIONAL,
     STATE_PUCS_DF, MORATORIUMS_DF,
     PROJECTS, PROJECTS_DF, PROJECT_EVENTS, project_status,
     MORATORIUM_OUTCOMES, HEALTH_RISKS, HEALTH_RISK_GROUPS,
-    CBA_BENCHMARKS, COMPANY_CONCESSIONS, INDUSTRY_LOBBY, LOBBY_META_SOURCES,
-    TACTICS_PLAYBOOK,
-    PROJECT_STAGES, OUTREACH_TIPS, ENTITY_TELLS, FILING_ENTITIES,
+    CBA_BENCHMARKS, COMPANY_CONCESSIONS,
     DC_SITES_DF, LOCAL_OFFICIALS_DF, LOCAL_BODIES_DF, STATE_MUNI_LEAGUES,
     OPERATORS_DF, EXECUTIVES_DF, MEGA_PROJECTS_DF,
     ERCOT_LL_VINTAGE, ERCOT_LL_DC_SHARE, ERCOT_LL_FUNNEL,
@@ -119,12 +116,8 @@ DCMAP_BASE = "https://www.datacentermap.com/usa"
 # same dashboard as pages, prefixed to sort together.
 #
 # Events are click-delegated so every page gets them without per-page
-# wiring. Names are few and low-cardinality on purpose — the funnel
-# questions are "which pages send people to the toolkit" and "which
-# artifacts get taken to meetings", not per-visitor telemetry:
-#   toolkit-click/<page>  — any link into the Start here wizard (the #1
-#                           conversion). Kept under the old event name so the
-#                           GoatCounter history stays one series.
+# wiring. Names are few and low-cardinality on purpose — the question is
+# which files people take away, not per-visitor telemetry:
 #   pdf-download/<file>   — our printable artifacts (same-origin only, not
 #                           the long tail of external ordinance PDFs)
 #   data-download/<file>  — moratoriums.json / .csv / the embed preview
@@ -146,9 +139,7 @@ document.addEventListener('click', function (e) {
   if (!a) return;
   var href = a.getAttribute('href') || '';
   var file = href.split('/').pop().split('?')[0];
-  if (/start-here\\.html$/.test(href)) {
-    gwevent('toolkit-click' + location.pathname.replace(/\\.html$/, ''));
-  } else if (/\\.pdf($|\\?)/.test(href) && a.host === location.host) {
+  if (/\\.pdf($|\\?)/.test(href) && a.host === location.host) {
     gwevent('pdf-download/' + file);
   } else if (href.indexOf('data/moratoriums.') !== -1 || href.indexOf('embed/moratoriums') !== -1
              || href.indexOf('data/projects.') !== -1) {
@@ -821,9 +812,8 @@ b.setAttribute('aria-label',c==='dark'?'Switch to light mode':'Switch to dark mo
 </script>"""
 
 
-# Nav grouped into five task-shaped menus, mirroring the app's tab logic and
-# ordered by urgency: what you do about a proposal, then your locality, then
-# the evidence, then the industry, then the feed. Home stays a standalone
+# Nav grouped into four menus: the news feed, then your locality, then the
+# evidence, then the industry. Home stays a standalone
 # link (the logo also points there). Flattens to a single accordion inside
 # the mobile burger. Keep group membership in sync with the section any page
 # belongs to — the first path element of its canonical URL — so the parent
@@ -837,15 +827,6 @@ NAV_GROUPS = [
         ("Projects tracker", "projects.html"),
         ("Videos", "videos.html"),
     ]),
-    ("Act", [
-        ("Start here", "start-here.html"),
-        ("Siting score", "siting.html"),
-        ("Hearing prep", "hearing-questions.html"),
-        ("Know the opposition", "opposition.html"),
-        ("Model clauses", "cba-clauses.html"),
-        ("Case studies", "case-studies.html"),
-        ("Impact calculator", "impact.html"),
-    ]),
     ("Your area", [
         ("Your state", "states/index.html"),
         ("Map & projects", "map.html"),
@@ -858,15 +839,14 @@ NAV_GROUPS = [
         # ("Legislation tracker", "legislation.html"),  # unlinked until
         # data/legislation_cache.json exists: run scripts/fetch_legislation.py
         # with LEGISCAN_API_KEY, else the page renders a placeholder.
-        ("Community playbook", "community-value.html"),
         ("Clean energy laws", "clean-energy-laws.html"),
     ]),
     ("The facts", [
         ("Health risks", "health-risks.html"),
         ("Your electric bill", "bills.html"),
-        ("Tax breaks", "tax-breaks.html"),
         ("Environment", "environment.html"),
         ("Learn the basics", "learn.html"),
+        ("Impact calculator", "impact.html"),
     ]),
     ("Industry", [
         ("Data centers", "data-centers.html"),
@@ -1009,7 +989,7 @@ def _newsletter_html():
     surface the signup came from.
     """
     pitch = ("<strong>📬 The GridWatch Dispatch</strong> — one email a week: "
-             "new moratoriums, rate cases, and negotiation wins. No spam.")
+             "new moratoriums, rate cases, and project decisions. No spam.")
     if not FORMSPREE_ID:
         return (f'<div class="nl-box"><p>{pitch} '
                 f'<a href="mailto:hello@aigridwatch.com'
@@ -1136,7 +1116,7 @@ def page(title, description, body, canonical, depth=0,
   <div class="nav-links">
     {_nav_links_html(p, canonical)}
   </div>
-  <a class="cta" href="{p}start-here.html">Open the toolkit &rarr;</a>
+  <a class="cta" href="{p}news/index.html">Top stories &rarr;</a>
 </nav>
 <main id="main">
 {body}
@@ -1147,20 +1127,18 @@ def page(title, description, body, canonical, depth=0,
     <a href="{p}communities/index.html">Community pages</a> ·
     <a href="{p}studies.html">State studies</a> ·
     <a href="{p}officials.html">Officials directory</a> ·
-    <a href="{p}glossary.html">Glossary</a> ·
-    <a href="{p}tax-breaks.html">Tax breaks</a> ·
-    <a href="{p}dividend.html">Data dividend</a></p>
+    <a href="{p}glossary.html">Glossary</a></p>
   <p style="margin-bottom:8px"><strong>Site</strong> ·
     <a href="{p}about.html">About</a> ·
     <a href="{p}open-data.html">Open data</a> ·
     <a href="{p}search.html">Search</a></p>
-  <p>AI GridWatch — community energy intelligence. Planning estimates, not
-  engineering studies; every number is sourced in the
-  <a href="{p}start-here.html">toolkit</a>. Built from public data.</p>
+  <p>AI GridWatch — news and data on AI data centers, power and the grid.
+  Planning estimates, not engineering studies; every number links to its
+  source. Built from public data.</p>
 </footer>
 </div>
 <div class="mob-bar" aria-label="Quick actions">
-  <a href="{p}start-here.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>Toolkit</a>
+  <a href="{p}news/index.html"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg>News</a>
   <a href="{p}states/index.html"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>States</a>
   <a href="{p}moratoriums.html"><svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>Tracker</a>
   <a href="{p}search.html"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>Search</a>
@@ -1183,9 +1161,9 @@ _ORG = {
     "@type": "Organization",
     "name": "AI GridWatch",
     "url": SITE_URL,
-    "description": "Free community tools for negotiating with data center "
-                   "developers: impact calculators, CBA templates, health "
-                   "evidence, and sourced data.",
+    "description": "News, analysis and sourced data on AI data centers, "
+                   "electricity and the grid: a moratorium tracker, project "
+                   "dossiers, and state briefings.",
     "logo": f"{SITE_URL}/assets/logo.png",
 }
 
@@ -1433,20 +1411,15 @@ def build_index(top_stories=None, news_only_communities=None):
     states_links = "\n".join(
         f'<a href="states/{slugify(s)}.html">{esc(s)}</a>'
         for s in sorted(STATE_GRID_PROFILES))
-    benches = "\n".join(
-        f"<li><strong>{esc(b['community'])}, {esc(b['state'])}</strong> "
-        f"({esc(b['company'])}) — {esc(b['won'])}{_prov_links(b)}</li>"
-        for b in CBA_BENCHMARKS)
     _search_json = _hero_search_json(news_only_communities)
     body = f"""
 <div class="hero-grid">
 <header>
   <div class="kicker">AI GridWatch</div>
-  <h1>The data center fight,<br>tracked daily.</h1>
+  <h1>AI data centers,<br>tracked daily.</h1>
   <p class="sub">News, analysis and the numbers behind them: a moratorium
   tracker covering {n_mora} local and state actions, project dossiers, health
-  evidence, and free tools for communities facing a data center. Every claim
-  links to its source.</p>
+  evidence and grid data. Every claim links to its source.</p>
   <div class="hero-search-wrap">
     <input type="text" id="hero-q" placeholder="Find your town or county…"
            autocomplete="off" aria-label="Search for your community">
@@ -1454,7 +1427,7 @@ def build_index(top_stories=None, news_only_communities=None):
   </div>
   <p>
     <a class="btn" href="news/index.html">Today's top stories</a>
-    <a class="btn ghost" href="start-here.html">Start here — the 5-step wizard</a>
+    <a class="btn ghost" href="moratoriums.html">Moratorium tracker</a>
   </p>
   <p class="muted feeds">Subscribe:
     <a href="blog/feed.xml">Blog</a> ·
@@ -1466,10 +1439,10 @@ def build_index(top_stories=None, news_only_communities=None):
 {_hero_art_svg()}
 </div>
 <div class="quick-actions">
-  <a href="start-here.html"><span class="qa-title">Start here</span><span class="qa-desc">5-step toolkit for your hearing</span></a>
+  <a href="story-tracker.html"><span class="qa-title">Story tracker</span><span class="qa-desc">Local coverage, grouped by place</span></a>
   <a href="moratoriums.html"><span class="qa-title">{n_enacted} pauses in force</span><span class="qa-desc">Full moratorium tracker</span></a>
   <a href="projects.html"><span class="qa-title">Project tracker</span><span class="qa-desc">Every campus, dossier &amp; paper trail</span></a>
-  <a href="impact.html"><span class="qa-title">Impact calculator</span><span class="qa-desc">Your community&rsquo;s numbers</span></a>
+  <a href="impact.html"><span class="qa-title">Impact calculator</span><span class="qa-desc">Power, water &amp; bills by state</span></a>
 </div>
 {_home_top_stories_html(top_stories)}
 {_home_posts_html()}
@@ -1480,34 +1453,6 @@ def build_index(top_stories=None, news_only_communities=None):
   <div class="stat"><b>{twh:,.0f} TWh</b><span>estimated annual electricity, all 50 states + D.C.</span></div>
   <div class="stat"><b>325&ndash;580 TWh</b><span>projected U.S. data center demand by 2030 (Berkeley Lab)</span></div>
 </div>
-<section>
-  <h2>Tools for the hearing</h2>
-  <div class="grid3">
-    <div class="card"><div class="iconcard">
-      <div class="ico">{_ico_doc()}</div><div class="body">
-      <h3>Action pack</h3><p class="muted">A personalized
-      PDF: impact numbers, meeting strategy, CBA targets, a 2-minute speech,
-      and ready-to-send letters.</p></div></div></div>
-    <div class="card"><div class="iconcard">
-      <div class="ico">{_ico_flyer()}</div><div class="body">
-      <h3>Flyer + petition</h3><p class="muted">A one-page
-      hand-out with your community's numbers, in English and Spanish, with a
-      sign-up sheet.</p></div></div></div>
-    <div class="card"><div class="iconcard">
-      <div class="ico">{_ico_globe()}</div><div class="body">
-      <h3>Campaign site</h3><p class="muted">A complete
-      one-page website with your numbers baked in — free to host, no coding
-      needed.</p></div></div></div>
-  </div>
-  <p class="muted" style="margin-top:10px">All generated in the free
-  <a href="start-here.html">GridWatch toolkit</a> — no signup required.</p>
-</section>
-<section>
-  <h2>Communities that organized, won</h2>
-  <ul>{benches}</ul>
-  <p class="muted">Every one of these happened <em>before</em> final
-  approval. Timing is the leverage.</p>
-</section>
 <section>
   <h2>The trajectory</h2>
   <p class="muted" style="margin-bottom:6px">U.S. data-center electricity demand, actual and projected — TWh per year, with the equivalent number of average U.S. homes powered and the share of all U.S. electricity.</p>
@@ -1629,10 +1574,9 @@ def build_index(top_stories=None, news_only_communities=None):
              "query-input": "required name=search_term_string"}},
     ]
     return page(
-        "AI GridWatch — data center news, analysis and tools for communities",
+        "AI GridWatch — data center news, analysis and data",
         "Daily data center news, sourced analysis, a moratorium tracker "
-        f"covering {n_mora} local actions, and free tools for communities "
-        "facing data center development.",
+        f"covering {n_mora} local actions, project dossiers and grid data.",
         body, f"{SITE_URL}/", jsonld=home_ld, modified=BUILD_DATE)
 
 
@@ -2300,9 +2244,7 @@ def _state_delegation_html(state, abbrev):
         f'<th>Documented action (sourced)</th><th>Reach them</th></tr>'
         f'{trs}</table>'
         f'<p class="src">Roster: {esc(ogen)}.</p>'
-        f'<p><a class="btn" href="../senators.html#write-{esc(abbrev.lower())}">'
-        f'Write to your senators &rarr;</a> '
-        f'<a class="btn ghost" href="../senators.html#state-{esc(abbrev.lower())}">'
+        f'<p><a class="btn ghost" href="../senators.html#state-{esc(abbrev.lower())}">'
         f'Your senators in detail &rarr;</a> '
         f'<a class="btn ghost" href="../scorecard.html">'
         f'Full officials scorecard &rarr;</a> '
@@ -2627,7 +2569,7 @@ def build_state(state, news_only=None):
             f"— {esc(b['won'])}{_prov_links(b)}</li>"
             for b in state_cbas)
         cba_html = (
-            f'<section><h2>What communities in {esc(state)} have won</h2>'
+            f'<section><h2>Community benefit agreements in {esc(state)}</h2>'
             f'<ul>{items}</ul></section>')
 
     # Moratorium outcomes / case studies for this state
@@ -2636,7 +2578,7 @@ def build_state(state, news_only=None):
     if state_outcomes:
         cards = "\n".join(_outcome_card(o) for o in state_outcomes)
         outcome_html = (
-            f'<section><h2>Case studies</h2>{cards}</section>')
+            f'<section><h2>Moratorium outcomes</h2>{cards}</section>')
 
     # Local officials (curated, only for covered localities)
     officials = LOCAL_OFFICIALS_DF[LOCAL_OFFICIALS_DF["state"] == abbrev]
@@ -2652,9 +2594,6 @@ def build_state(state, news_only=None):
                 f'{", " + esc(o["district"]) if o.get("district") else ""}'
                 f'</span></div>'
                 for _, o in loc_officials.iterrows())
-            comment = (f'<p class="muted">Public comment: '
-                       f'{esc(b["comment_process"])}</p>'
-                       if b.get("comment_process") else "")
             meets = (f'<p class="muted">Meets: {esc(b["meets"])}'
                      f'{" · " + esc(b["where"]) if b.get("where") else ""}'
                      f'</p>' if b.get("meets") else "")
@@ -2664,7 +2603,7 @@ def build_state(state, news_only=None):
             officials_html += (
                 f'<section><h2>{esc(loc)} — {esc(b["body"])}</h2>'
                 f'<div class="grid2">{people}</div>'
-                f'{meets}{comment}{agenda}'
+                f'{meets}{agenda}'
                 f'<p class="src">Source: <a href="{esc(b["source"])}">'
                 f'{esc(b["source"][:60])}</a> · as of {b["as_of"]}</p>'
                 f'</section>')
@@ -2765,29 +2704,17 @@ def build_state(state, news_only=None):
     study_html = _state_study_html(state)
     briefings_html = _state_briefings_html(state, abbrev, news_only)
 
-    cta_html = """
-<section>
-  <h2>A data center was proposed near you?</h2>
-  <p>The free toolkit walks you through it in five steps: who's really
-  behind the LLC, what it costs your community, what to do this week, and
-  a downloadable action pack — speech, letters, flyer, and CBA targets
-  included.</p>
-  <p><a class="btn" href="../start-here.html">Start here &rarr;</a>
-  <a class="btn ghost" href="../health-risks.html">The health risks, sourced</a></p>
-</section>"""
-
-    # Grouped so the jump nav reads as a map, not a 16-item list. The order
-    # is the resident's order: the live fights first, then what already
-    # exists, then the material that wins a negotiation, then the people who
-    # decide, then the feeds that keep the page current.
+    # Grouped so the jump nav reads as a map, not a 16-item list: what is
+    # happening now, then what already exists, then agreements, studies and
+    # regulators, then elected officials, then the feeds.
     grouped = [
         ("Happening now",
          projects_html + mora_html + briefings_html),
         ("Already built",
          sites_html + dcmap_html),
-        ("Your leverage",
+        ("Agreements, studies & regulators",
          cba_html + outcome_html + study_html + puc_html + trail_html),
-        ("Who represents you",
+        ("Elected officials",
          officials_html + delegation_html + senate_html + house_html),
         ("Stay informed",
          news_html + videos_html),
@@ -2813,7 +2740,6 @@ def build_state(state, news_only=None):
 {provenance_html("STATE_DC_DF")}
 {_rate_trend_html(state)}
 {_html_sections_grouped(grouped)}
-{cta_html}
 {muni_html}
 """
     mora_count = len(moras)
@@ -2837,8 +2763,8 @@ def build_state(state, news_only=None):
         faq_pairs.append((
             f"Are there data center moratoriums in {state}?",
             f"No documented moratoriums or bans are currently on file for "
-            f"{state}. Communities can still negotiate community benefit "
-            f"agreements — see the toolkit for model language."))
+            f"{state}. The moratorium tracker is updated as new local "
+            f"actions are reported."))
     if rate_c:
         faq_pairs.append((
             f"How much does electricity cost in {state}?",
@@ -2937,27 +2863,6 @@ def _hero_art_svg():
     <text x="250" y="260">Hyperscale campus</text>
   </g>
 </svg>'''
-
-
-def _ico_doc():
-    return ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
-            'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
-            '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>'
-            '<path d="M14 3v5h5"/><path d="M9 14l2 2 4-4"/></svg>')
-
-
-def _ico_flyer():
-    return ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
-            'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
-            '<path d="M4 4h16v13H4z"/><path d="M4 21h16"/>'
-            '<path d="M8 8h8"/><path d="M8 12h5"/></svg>')
-
-
-def _ico_globe():
-    return ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
-            'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
-            '<circle cx="12" cy="12" r="9"/>'
-            '<path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg>')
 
 
 def _grid_flow_svg():
@@ -3088,7 +2993,7 @@ def build_health():
 {"".join(_health_panel(r) for r in members)}"""
     body = f"""
 <header>
-  <div class="kicker">Community briefing</div>
+  <div class="kicker">Explainer</div>
   <h1>Health &amp; community impacts of data centers</h1>
   <p class="sub">Six ways a facility affects the people who live near one —
   from the documented health risks to higher bills and the environment. Every
@@ -3096,7 +3001,6 @@ def build_health():
   it. Format inspired by the
   <a href="{esc(SOURCES['ehp_health'][1])}">Environmental Health Project's
   community infographic</a>.</p>
-  <p><a class="btn ghost" href="start-here.html">Open the full toolkit</a></p>
   {_dl_grid(_download_card(
       "assets/gridwatch_health_risks.pdf",
       "Health & community impacts — infographic", "pdf",
@@ -5631,67 +5535,12 @@ def build_blog_index():
         jsonld=_breadcrumb(("Home", SITE_URL), ("Blog", f"{SITE_URL}/blog/")))
 
 
-def _concession_form():
-    """Inline 'Report a concession' Formspree form for blog posts."""
-    if not FORMSPREE_SUBMIT_ID:
-        return ""
-    operator_options = "".join(
-        f'<option value="{esc(op)}">{esc(op)}</option>'
-        for op in sorted(COMPANY_CONCESSIONS))
-    return f"""<div class="submit-box" id="report-concession">
-  <h3 style="color:var(--teal);margin:0 0 8px;font-size:18px">
-    Report a negotiation outcome</h3>
-  <p style="color:var(--muted);font-size:14px;margin:0 0 14px">
-    Has your community negotiated binding terms with a data center developer?
-    Every documented concession makes the next community's ask stronger.</p>
-  <form action="https://formspree.io/f/{FORMSPREE_SUBMIT_ID}" method="POST">
-    <input type="hidden" name="_subject" value="Concession report via GridWatch blog">
-    <input type="hidden" name="source" value="blog-concession-form">
-    <div class="row2">
-      <div>
-        <label for="con-operator">Developer / operator</label>
-        <select id="con-operator" name="operator" required>
-          <option value="">Select&hellip;</option>
-          {operator_options}
-          <option value="Other">Other (specify below)</option>
-        </select>
-      </div>
-      <div>
-        <label for="con-location">City / county, state</label>
-        <input id="con-location" name="location" required
-               placeholder="e.g. Prince William County, VA">
-      </div>
-    </div>
-    <label for="con-what">What terms were won?</label>
-    <textarea id="con-what" name="concession" required
-              placeholder="Water cap, noise limit, payment-in-lieu, decommissioning bond, hiring commitment&hellip;"></textarea>
-    <label for="con-source">Link to source (agreement, news article, meeting minutes)</label>
-    <input id="con-source" name="source_url" type="url"
-           placeholder="A public link helps us verify and cite the outcome">
-    <p class="hint">County meeting minutes, local news articles, and recorded
-    agreements work best. We won't publish without a verifiable source.</p>
-    <div class="row2">
-      <div>
-        <label for="con-year">Year negotiated</label>
-        <input id="con-year" name="year" type="text"
-               placeholder="e.g. 2025">
-      </div>
-      <div>
-        <label for="con-email">Your email (optional)</label>
-        <input id="con-email" name="email" type="email"
-               placeholder="So we can follow up">
-      </div>
-    </div>
-    <button type="submit">Submit concession report</button>
-  </form>
-</div>"""
-
-
 def build_blog_post(story, prev_post, next_post):
     title_clean = story["title"].replace("\\$", "$")
     summary_clean = story["summary"].replace("\\$", "$")
     body_html = _md_to_html(story["body"])
-    body_html = body_html.replace("{{CONCESSION_FORM}}", _concession_form())
+    # A retired reader-submission form used to render at this placeholder.
+    body_html = body_html.replace("{{CONCESSION_FORM}}", "")
     tags_html = " ".join(
         f'<span class="tag">{esc(t)}</span>' for t in story.get("tags", []))
 
@@ -5750,862 +5599,6 @@ def build_blog_post(story, prev_post, next_post):
         ])
 
 
-_START_HERE_HTML = r"""
-<style>
-  .wiz select,.wiz input[type=text],.wiz input[type=date],
-  .wiz input[type=time],.wiz textarea{
-    background:var(--card);color:var(--ink);border:1px solid var(--rule);
-    border-radius:8px;padding:9px 12px;font-size:15px;width:100%;
-    font-family:inherit}
-  .wiz textarea{min-height:150px;line-height:1.5;resize:vertical}
-  /* Make the native calendar/clock picker obvious on the dark theme and let
-     a click anywhere in the field open it (see the showPicker wiring in JS). */
-  .wiz input[type=date],.wiz input[type=time]{cursor:pointer}
-  .wiz input[type=date]::-webkit-calendar-picker-indicator,
-  .wiz input[type=time]::-webkit-calendar-picker-indicator{
-    filter:invert(1) brightness(1.7);opacity:.85;cursor:pointer;
-    font-size:1.1em}
-  .wiz label.fld{display:block;font-size:13px;color:var(--muted);
-    margin:0 0 5px;font-weight:600}
-  .wiz .row{display:grid;gap:16px;grid-template-columns:1fr;margin:0 0 4px}
-  @media(min-width:640px){.wiz .row.two{grid-template-columns:1fr 1fr}}
-  .wiz .step{background:var(--card);border:1px solid var(--rule);
-    border-radius:16px;padding:22px;margin:20px 0}
-  .wiz .step>h2{border:0;padding:0;margin:0 0 4px;color:var(--ink);font-size:19px}
-  .wiz .steptag{color:var(--teal);font-weight:700;font-size:12px;
-    letter-spacing:.1em;text-transform:uppercase}
-  .wiz .btn2{display:inline-flex;align-items:center;gap:6px;background:transparent;
-    color:var(--teal);border:1px solid var(--teal);border-radius:8px;
-    padding:8px 14px;font-size:14px;font-weight:600;cursor:pointer;
-    font-family:inherit}
-  .wiz .btn2.primary{background:var(--teal);color:#06251f;border-color:var(--teal)}
-  .wiz .btn2:hover{filter:brightness(1.08)}
-  .wiz .copyrow{display:flex;gap:10px;align-items:center;
-    justify-content:space-between;margin:14px 0 4px;flex-wrap:wrap}
-  .wiz .miniftr{font-size:12.5px;color:var(--muted);margin-top:6px}
-  .wiz .lettercard{border:1px solid var(--rule);border-radius:10px;
-    padding:14px;margin:12px 0}
-  @media print{
-    nav,footer,.skip,.wiz-noprint,#wiz-app{display:none !important}
-    body,.wrap{background:#fff !important;color:#000 !important;
-      max-width:none;padding:0}
-    #wiz-print{display:block !important}
-    #wiz-print pre{white-space:pre-wrap;word-break:break-word;
-      font:12px/1.45 ui-monospace,"SFMono-Regular",Menlo,monospace;color:#000}
-  }
-  #wiz-print{display:none}
-</style>
-<div class="wiz" id="wiz-app">
-  <header>
-    <div class="kicker">Start here</div>
-    <h1>A data center was proposed near me.</h1>
-    <p class="sub">Five quick steps: your situation &rarr; who's behind it
-    &rarr; what it costs you &rarr; what to do this week &rarr; a downloadable
-    action pack for your next meeting. Free, sourced, and works without an
-    account.</p>
-  </header>
-
-  <div class="step">
-    <div class="steptag">Step 1</div>
-    <h2>Your situation</h2>
-    <div class="row two">
-      <div><label class="fld" for="w-state">Your state</label>
-        <select id="w-state"></select></div>
-      <div><label class="fld" for="w-hearing">Next hearing or vote (if known)</label>
-        <input type="date" id="w-hearing"></div>
-    </div>
-    <div class="row"><div>
-      <label class="fld" for="w-stage">Where does the project stand?</label>
-      <select id="w-stage"></select></div></div>
-    <div id="w-state-info"></div>
-  </div>
-
-  <div class="step">
-    <div class="steptag">Step 2</div>
-    <h2>Who's really behind it</h2>
-    <div class="row"><div>
-      <label class="fld" for="w-who">Who's building it?</label>
-      <select id="w-who"></select></div></div>
-    <div id="w-llc-wrap" style="margin-top:14px;display:none">
-      <label class="fld" for="w-llc">Name on the deed, permit, or utility filing</label>
-      <input type="text" id="w-llc" placeholder="e.g. Jet Stream LLC, Greater Kudu LLC">
-      <div id="w-llc-out" style="margin-top:12px"></div>
-    </div>
-    <div id="w-op-out" style="margin-top:12px"></div>
-  </div>
-
-  <div class="step">
-    <div class="steptag">Step 3</div>
-    <h2>What it will cost your community</h2>
-    <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
-      <input type="range" id="w-mw" min="50" max="1000" value="200" step="50"
-        style="flex:1;min-width:200px;accent-color:var(--teal)">
-      <span id="w-mwlabel" style="font-size:26px;font-weight:700;color:var(--teal);min-width:92px">200 MW</span>
-    </div>
-    <p class="muted" style="margin:6px 0 0">If you only know acreage: a typical
-    campus runs 50&ndash;100 MW per large building; mid-size campuses are
-    200&ndash;500 MW.</p>
-    <div class="stats" id="w-metrics"></div>
-    <div id="w-benchmarks"></div>
-    <div class="copyrow wiz-noprint">
-      <div class="miniftr">Share this page with your numbers already filled in.</div>
-      <button class="btn2" id="w-share" type="button">&#128279; Copy share link</button>
-    </div>
-    <div id="w-share-out" class="miniftr"></div>
-  </div>
-
-  <div class="step">
-    <div class="steptag">Step 4</div>
-    <h2 id="w-stage-h">What to do this week</h2>
-    <div class="note info" id="w-stage-headline"></div>
-    <div id="w-moves" style="margin-top:12px"></div>
-    <div id="w-alerts"></div>
-    <div id="w-mora"></div>
-    <h3 style="margin:18px 0 4px;font-size:16px">Precedents worth citing</h3>
-    <p class="muted">Open the source links before you quote one — a precedent
-    you cannot cite is worse than none at all.</p>
-    <div id="w-precedents"></div>
-    <div id="w-puc" style="margin-top:14px"></div>
-  </div>
-
-  <div class="step">
-    <div class="steptag">Step 5</div>
-    <h2>Your action kit</h2>
-    <p class="muted">Everything below is pre-filled with your numbers: a
-    printable action pack (speech, letters, and outreach playbook),
-    ready-to-paste social posts, and a one-page campaign website you can host
-    for free.</p>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin:14px 0">
-      <button class="btn2 primary" id="w-print" type="button">&#128424; Print / Save as PDF</button>
-      <button class="btn2" id="w-txt" type="button">&#128196; Download action pack (.txt)</button>
-    </div>
-    <details class="more"><summary>&#127908; Your 2-minute public comment (pre-filled)</summary>
-      <div class="copyrow">
-        <div><span class="fld" style="display:inline">Language:</span>
-          <label style="margin:0 10px 0 6px"><input type="radio" name="w-lang" value="en" checked> English</label>
-          <label><input type="radio" name="w-lang" value="es"> Espa&ntilde;ol</label></div>
-        <button class="btn2" type="button" data-copy="w-script-main">Copy</button>
-      </div>
-      <textarea id="w-script-main" readonly></textarea>
-      <div id="w-script-topics" style="margin-top:10px"></div>
-    </details>
-    <details class="more"><summary>&#9993; Ready-to-send letters (records &middot; PUC &middot; council)</summary>
-      <p class="muted">Replace the [BRACKETED] placeholders and send. All three
-      are also in the action pack.</p>
-      <div id="w-letters"></div>
-    </details>
-    <details class="more"><summary>&#128226; Post it &mdash; Nextdoor, Ring, Facebook &amp; more</summary>
-      <p class="muted">Copy-paste posts with your numbers filled in &mdash;
-      replace the [BRACKETS]. Then the platform playbook.</p>
-      <div id="w-posts"></div>
-      <div id="w-outreach" style="margin-top:10px"></div>
-    </details>
-    <h3 style="margin:20px 0 8px;font-size:16px">&#129706; Rally your neighbors</h3>
-    <div class="row two">
-      <div><label class="fld" for="w-meet-date">Meeting date &amp; time</label>
-        <div style="display:flex;gap:8px">
-          <input type="date" id="w-meet-date" style="flex:1" aria-label="Meeting date">
-          <input type="time" id="w-meet-time" style="flex:0 0 44%" aria-label="Meeting time"></div></div>
-      <div><label class="fld" for="w-meet-where">Location</label>
-        <input type="text" id="w-meet-where" placeholder="Town Hall, 123 Main St"></div>
-    </div>
-    <details class="more"><summary>&#127760; Your campaign website (free to host)</summary>
-      <p class="muted">A complete one-page site with your numbers baked in.
-      Download <code>index.html</code>, then drag it onto
-      <a href="https://app.netlify.com/drop" rel="nofollow">Netlify Drop</a> or
-      GitHub Pages &mdash; both free &mdash; and share the link.</p>
-      <div class="row two">
-        <div><label class="fld" for="w-group">Group name</label>
-          <input type="text" id="w-group" placeholder="Smith County Residents for Responsible Development"></div>
-        <div><label class="fld" for="w-email">Contact email (shown on the site)</label>
-          <input type="text" id="w-email" placeholder="ourgroup@gmail.com"></div>
-      </div>
-      <button class="btn2" id="w-site" type="button" style="margin-top:12px">&#127760; Download your site (index.html)</button>
-    </details>
-  </div>
-
-  <section>
-    <h2>Go deeper</h2>
-    <p><a class="btn" href="cba-clauses.html">Model CBA clauses &rarr;</a>
-    <a class="btn ghost" href="hearing-questions.html">Hearing questions</a>
-    <a class="btn ghost" href="impact.html">Full impact calculator</a>
-    <a class="btn ghost" href="bills.html">How this hits your bill</a></p>
-  </section>
-</div>
-<div id="wiz-print"><pre id="wiz-print-pre"></pre></div>
-"""
-
-
-_START_HERE_JS = r"""
-(function(){
-var D = __DATA__;
-var UNKNOWN_UI = "I don't know — I only have an LLC or company name from a filing";
-var UNKNOWN_BRIEF = "Unknown / not listed";
-var opNames = D.operators.map(function(o){return o.operator;});
-var stageKeys = Object.keys(D.stages);
-
-function $(id){return document.getElementById(id);}
-function esc(s){var d=document.createElement('div');d.textContent=(s==null?'':String(s));return d.innerHTML;}
-function c0(n){return Math.round(n).toLocaleString('en-US');}
-function d1(n){return n.toFixed(1);}
-function r0(n){return String(Math.round(n));}
-function uniq(a){var o=[];a.forEach(function(x){if(o.indexOf(x)<0)o.push(x);});return o;}
-function dl(name,text,mime){var b=new Blob([text],{type:mime||'text/plain;charset=utf-8'});
-  var u=URL.createObjectURL(b);var a=document.createElement('a');a.href=u;a.download=name;
-  document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},1500);}
-
-// ---- impact model (src/impact_model.py) ------------------------------- //
-function estimateImpact(mw, state){
-  var p = D.profiles[state] || {rate:0.12, gco2:400, water_stress:'medium'};
-  var PUE=1.12, WG=2.0, HOME=10500, INV=2000000, DIV=0.02;
-  var wmult = (D.waterMult && D.waterMult[p.water_stress]) || 1.0;
-  var kwh = mw*8760*1.0*PUE*1000, mwh = kwh/1000, invMusd = mw*INV/1e6;
-  return {annual_twh:mwh/1e6, annual_mwh:mwh, annual_water_mgal:kwh*WG*wmult/1e6,
-    annual_co2_t:mwh*p.gco2/1e6, homes_equiv:kwh/HOME, investment_musd:invMusd,
-    data_dividend_usd:invMusd*1e6*DIV, rate:p.rate, gco2:p.gco2,
-    water_stress:p.water_stress};
-}
-function billPerHome(mw){return mw*2000000/5e6/20;}
-
-// ---- comment scripts (src/scripts_letters.py) ------------------------- //
-// The Dalles / Groton precedent lines match the verified MORATORIUM_OUTCOMES
-// registry: ~$28.5M water funding (no cap) and a 12,500 sq ft size cap.
-function commentScripts(state, mw, imp, bill, operator, lang){
-  var homes=c0(imp.homes_equiv), twh=d1(imp.annual_twh), water=c0(imp.annual_water_mgal),
-      b=r0(bill), cba=d1(imp.data_dividend_usd/1e6), bond=d1(mw*10000/1e6);
-  var known = operator!==UNKNOWN_BRIEF;
-  if(lang==='es'){
-    var oc = known?(' respaldado por '+operator):'';
-    var main =
-      'Buenas noches. Me llamo ____________ y vivo en esta comunidad.\n\n'+
-      'Estoy aquí por el centro de datos de '+mw+' MW que se propone'+oc+'. Tres números merecen su atención esta noche.\n\n'+
-      'Primero, la electricidad. A plena capacidad, esta sola instalación consumiría unos '+twh+' TWh al año — tanta electricidad como '+homes+' hogares.\n\n'+
-      'Segundo, el agua: aproximadamente '+water+' millones de galones al año para enfriamiento.\n\n'+
-      'Tercero, el costo. Si esta junta no exige que el desarrollador pague las mejoras de la red eléctrica, terminarán en nuestras facturas — cerca de $'+b+' por hogar al año.\n\n'+
-      'Las comunidades que se organizaron lograron protecciones reales: The Dalles obtuvo de Google unos $28.5 millones para su sistema de agua; Groton hizo de un límite de 12,500 pies cuadrados por edificio una condición de zonificación.\n\n'+
-      'No pedimos que rechacen el desarrollo. Pedimos condiciones: (1) un acuerdo de beneficios comunitarios vinculante de al menos $'+cba+' millones al año; (2) que el desarrollador pague el 100% de las mejoras de la red; (3) límites de agua exigibles y reportes públicos.\n\n'+
-      'Una aprobación sin condiciones es un subsidio. Por favor, no firmen nuestros nombres en él. Gracias.';
-    var topics=[
-      ['Tarifas eléctricas','Soy cliente residencial. Las mejoras de red para una instalación de '+mw+' MW cuestan millones, y sin una orden de esta junta se reparten entre todos nosotros — unos $'+b+' por hogar al año. Pido una sola condición: que el desarrollador pague el 100% de las mejoras que causa. Eso es causalidad de costos, y otros estados ya lo exigen.'],
-      ['Agua','Esta instalación evaporaría unos '+water+' millones de galones al año. Pido tres condiciones: un límite de agua exigible en el permiso, medición pública trimestral, y que la expansión requiera nueva aprobación. En The Dalles, Google pagó unos $28.5 millones en infraestructura de agua — nosotros no deberíamos aceptar menos transparencia.'],
-      ['Responsabilidad','¿Qué pasa si esta instalación cierra en diez años? Pido una fianza de desmantelamiento de $'+bond+' millones como condición del permiso, y un acuerdo de beneficios comunitarios vinculante — no una carta de intención — de al menos $'+cba+' millones al año. Si el proyecto es tan bueno como dicen, ponerlo por escrito no debería ser un problema.']
-    ];
-    return {main:main, topics:topics};
-  }
-  var oc = known?(' backed by '+operator):'';
-  var main =
-    'Good evening. My name is ____________, and I live in this community.\n\n'+
-    "I'm here about the proposed "+mw+' MW data center'+oc+'. Three numbers deserve your attention tonight.\n\n'+
-    'First, electricity. At full build-out this single facility would draw about '+twh+' TWh a year — as much electricity as '+homes+' homes.\n\n'+
-    'Second, water: roughly '+water+' million gallons a year for cooling.\n\n'+
-    'Third, cost. Unless this board requires the developer to pay for grid upgrades, they land on our bills — about $'+b+' per household per year.\n\n'+
-    'Communities that organized won real protections: The Dalles got about $28.5 million in water-system funding from Google; Groton, CT capped data-center buildings at 12,500 sq ft as a zoning condition after a one-year moratorium.\n\n'+
-    'We are not asking you to reject growth. We are asking you to attach conditions: (1) a binding community benefit agreement of at least $'+cba+' million per year; (2) the developer pays 100% of grid upgrades; (3) enforceable water caps with public reporting.\n\n'+
-    "Approval without conditions is a subsidy. Please don't sign our names to it. Thank you.";
-  var topics=[
-    ['Electric rates',"I'm a residential ratepayer. Grid upgrades for a "+mw+' MW facility cost millions, and without an order from this board they are spread across all of us — about $'+b+' per household per year. I’m asking for one condition: the developer pays 100% of the upgrades it causes. That’s cost causation, and other states already require it.'],
-    ['Water','This facility would evaporate roughly '+water+' million gallons a year. I’m asking for three conditions: an enforceable water cap in the permit, quarterly public metering, and re-approval before any expansion. The Dalles got about $28.5 million of water infrastructure from Google — we should not accept less transparency.'],
-    ['Accountability','What happens if this facility closes in ten years? I’m asking for a $'+bond+' million decommissioning bond as a permit condition, and a binding community benefit agreement — not a letter of intent — of at least $'+cba+' million per year. If the project is as good as promised, putting it in writing should be no problem.']
-  ];
-  return {main:main, topics:topics};
-}
-
-// ---- letters (src/scripts_letters.py) --------------------------------- //
-function letters(state, operator, mw, pucName, pucComplaint){
-  var opRef = operator===UNKNOWN_BRIEF ? 'the proposed data center development'
-    : 'the proposed '+operator+' data center development';
-  var records = {title:'Public records request — planning department',
-    to:'Records Officer, [Town/County] Planning Department',
-    re:'Public records request — '+opRef,
-    body:'To whom it may concern:\n\nUnder '+state+"'s public records law, I request copies of the following records from the past 24 months:\n\n"+
-      '1. All applications, site plans, studies, and permits referencing [PARCEL NUMBER / LLC NAME / PROJECT NAME];\n'+
-      '2. Minutes, notes, presentations, or correspondence from any pre-application or economic-development meetings concerning a data center or large electric load;\n'+
-      '3. Any water or sewer will-serve letters, capacity studies, or utility correspondence for the parcel(s) above;\n'+
-      '4. Any proposed or executed tax abatement, incentive, or non-disclosure agreements related to the project.\n\n'+
-      'I ask that fees be waived because this request concerns a matter of significant public interest and is not for commercial use. If any portion of this request is denied, please cite the specific statutory exemption and release all segregable portions.\n\n'+
-      'Please confirm receipt of this request and the expected response date.\n\nSincerely,\n[NAME]\n[STREET ADDRESS]\n[EMAIL / PHONE]'};
-  var puc = {title:'Inquiry to your public utility commission', to:pucName,
-    re:'Large-load interconnection inquiry — '+opRef+' (approx. '+mw+' MW)',
-    body:'Dear Commission staff:\n\nI am a residential ratepayer in [CITY/COUNTY], '+state+'. A data center of approximately '+mw+' MW has been proposed in my community, and I request the Commission’s help with the following:\n\n'+
-      '1. Has any utility filed a large-load interconnection request, special contract, or will-serve commitment that would serve this project? If so, please provide docket numbers.\n'+
-      '2. Has a residential rate impact analysis been performed for the associated transmission and distribution upgrades?\n'+
-      '3. What is the procedure for residents to intervene or comment in any related proceeding, and what are the current deadlines?\n\n'+
-      'I would appreciate a response in writing. Thank you for your assistance.\n\nSincerely,\n[NAME]\n[STREET ADDRESS]\n[EMAIL / PHONE]\n\n(Consumer complaint portal, for reference: '+pucComplaint+')'};
-  var council = {title:'Public comment letter — council / board',
-    to:'[Council members / Planning board], [Town/County]',
-    re:'Conditions requested before any approval of '+opRef,
-    body:'Dear members of the board:\n\nI am writing about the proposed '+mw+' MW data center. I am not asking you to reject growth — I am asking you to attach binding conditions before any approval, as other communities have successfully done:\n\n'+
-      '1. A community benefit agreement, recorded as a condition of approval rather than a side letter;\n'+
-      '2. Cost causation: the developer pays 100% of substation and transmission upgrades, so they do not appear on residential bills;\n'+
-      '3. An enforceable water cap with quarterly public reporting;\n'+
-      '4. A noise limit of 45 dBA at the nearest residential property line, measured, not modeled;\n'+
-      '5. A decommissioning bond so the site is not abandoned scrap if the operator leaves.\n\n'+
-      'Precedents: The Dalles, OR secured about $28.5M in water infrastructure from Google; Groton, CT capped data-center buildings at 12,500 sq ft as a zoning condition. Communities that asked, received; communities that didn’t, paid.\n\n'+
-      'I ask that this letter be entered into the public record.\n\nRespectfully,\n[NAME]\n[STREET ADDRESS]'};
-  return [records, puc, council];
-}
-
-// ---- social posts (src/scripts_letters.py) ---------------------------- //
-function socialPosts(state, mw, imp, bill, operator, hearingStr){
-  var homes=c0(imp.homes_equiv), water=c0(imp.annual_water_mgal), b=r0(bill);
-  var opBit = operator===UNKNOWN_BRIEF ? '' : ' (operator: '+operator+')';
-  var when = hearingStr ? hearingStr : '[DATE/TIME]';
-  var nextdoor='Heads up, neighbors — a '+mw+' MW data center has been proposed near [LOCATION]'+opBit+'. That’s a facility drawing as much electricity as '+homes+' homes and evaporating ~'+water+'M gallons of water a year. Unless the developer is required to pay for grid upgrades, the cost lands on our bills (~$'+b+'/household/yr). There’s a public meeting on '+when+' — showing up is the single most effective thing we can do. I have a one-page fact sheet with sources; comment or message me and I’ll share it.';
-  var ring='Community alert: a large data center ('+mw+' MW) is proposed near [LOCATION]. Public meeting '+when+'. It affects local electric bills and water use. Reply for a one-page fact sheet — decisions are being made now.';
-  var facebook='🚨 [TOWN] — a '+mw+' MW data center is proposed near [LOCATION]'+opBit+'.\n\nWhat that means, with sources:\n⚡ Electricity: as much as '+homes+' homes\n💧 Water: ~'+water+'M gallons/year for cooling\n💸 Your bill: ~$'+b+'/household/year IF ratepayers fund the grid upgrades\n\nCommunities that organized won real protections — The Dalles got about $28.5M in water-system funding from Google; Groton capped data-center buildings at 12,500 sq ft as a zoning condition. We can too, but only BEFORE approval.\n\n🗓️ Public meeting: '+when+' at [LOCATION]\n✅ Comment ‘INFO’ and I’ll send the fact sheet + 3 asks\nPlease share to [TOWN] groups.';
-  return [['Nextdoor',nextdoor],['Ring Neighbors',ring],['Facebook',facebook]];
-}
-
-// ---- meeting brief (src/briefs.py) ------------------------------------ //
-function briefData(state, operator, meetingType, mw){
-  var imp = estimateImpact(mw, state);
-  var dc = D.stateDC[state] || {count:0, twh:0};
-  var puc = D.pucs[state] || {abbrev:'', name:'N/A', website:'', complaint:''};
-  var sections=[];
-  var glance=[['Existing DC facilities',String(dc.count)],
-    ['Existing DC load',d1(dc.twh)+' TWh/year'],
-    ['Grid carbon intensity',imp.gco2+' gCO2/kWh'],
-    ['Residential electricity rate','$'+imp.rate.toFixed(3)+'/kWh'],
-    ['Water stress',imp.water_stress],['PUC',puc.name],
-    ['PUC website',puc.website],['PUC complaint portal',puc.complaint]];
-  var mc = D.moraCounts[puc.abbrev];
-  if(mc){var parts=[];if(mc.enacted)parts.push(mc.enacted+' enacted');
-    if(mc.proposed)parts.push(mc.proposed+' proposed');
-    if(parts.length)glance.push(['Moratorium activity',parts.join(', ')]);}
-  sections.push({title:'YOUR STATE AT A GLANCE',kind:'kv',items:glance});
-  sections.push({title:'FACILITY IMPACT ESTIMATES',kind:'kv',items:[
-    ['Annual electricity',d1(imp.annual_twh)+' TWh'],
-    ['Annual carbon',c0(imp.annual_co2_t)+' tCO2e'],
-    ['Annual water (evaporative)',c0(imp.annual_water_mgal)+'M gallons'],
-    ['Homes equivalent',c0(imp.homes_equiv)],
-    ['Estimated investment','$'+r0(imp.investment_musd)+'M']]});
-  if(operator!==UNKNOWN_BRIEF){
-    var op=null;for(var i=0;i<D.operators.length;i++){if(D.operators[i].operator===operator){op=D.operators[i];break;}}
-    if(op){sections.push({title:'OPERATOR PROFILE: '+operator,kind:'kv',items:[
-      ['Tier',op.tier||'N/A'],['Owner',op.owner||'N/A'],['Business model',op.model||'N/A']]});}
-    var ol=operator.toLowerCase();
-    var ex=D.execs.filter(function(e){return e.company&&e.company.toLowerCase().indexOf(ol)>=0;}).slice(0,5);
-    if(ex.length)sections.push({title:'KEY EXECUTIVES & HOW TO REACH THEM',kind:'execs',
-      items:ex.map(function(e){return {name:e.name,title:e.title,focus:e.focus,linkedin:e.linkedin};})});
-    var cc=D.concessions[operator];
-    if(cc)sections.push({title:'TRACK RECORD — WHAT '+operator.toUpperCase()+' HAS CONCEDED ELSEWHERE',
-      kind:'concessions',pattern:cc.pattern,items:cc.concessions});
-  }
-  sections.push({title:'MEETING STRATEGY: '+meetingType.toUpperCase(),kind:'advice',
-    text:D.advice[meetingType]||''});
-  sections.push({title:'CBA TARGETS (bring these to the table)',kind:'kv',items:[
-    ['Data dividend','$'+d1(imp.data_dividend_usd/1e6)+'M/year (2% of investment)'],
-    ['Noise limit','45 dBA at residential property line'],
-    ['Water cap',c0(imp.annual_water_mgal*0.5)+'M gallons/year'],
-    ['Grid upgrades','Developer pays 100%'],
-    ['Decommissioning bond','$'+d1(mw*10000/1e6)+'M'],
-    ['Local hiring','80%+ construction labor, prevailing wage'],
-    ['Property tax lock','No abatement below $'+r0(imp.investment_musd*0.02)+'M/year']]});
-  sections.push({title:'QUESTIONS TO ASK',kind:'numbered',items:[
-    'How many MW will this facility draw at full build-out?',
-    'Who pays for grid upgrades (substation, transmission)?',
-    'What is the projected impact on residential electricity rates?',
-    'How many gallons/day will cooling consume? From which source?',
-    'What specific tax incentives are being offered, and for how long?',
-    'How many permanent local jobs (not construction)?',
-    'What is the projected noise level at the nearest home?',
-    'Is there a binding CBA? What are the annual payments?',
-    'What happens if the facility closes — is there a decommissioning bond?',
-    'Will water, noise, and emissions data be publicly reported?']});
-  return {meeting_type:meetingType, state:state, operator:operator, mw:mw, sections:sections};
-}
-function briefText(state, operator, meetingType, mw){
-  var d=briefData(state, operator, meetingType, mw);
-  var b='MEETING PREP BRIEF\n'+'='.repeat(60)+'\nGenerated by AI GridWatch\n\n'+
-    'MEETING: '+d.meeting_type+'\nSTATE: '+d.state+'\nOPERATOR: '+d.operator+'\nFACILITY: '+d.mw+' MW proposed\n';
-  d.sections.forEach(function(s){
-    b+='\n'+'─'.repeat(60)+'\n'+s.title+'\n'+'─'.repeat(60)+'\n';
-    if(s.kind==='kv'){s.items.forEach(function(it){b+='  '+it[0]+': '+it[1]+'\n';});}
-    else if(s.kind==='numbered'){s.items.forEach(function(it,i){b+='  '+(i+1)+'. '+it+'\n';});}
-    else if(s.kind==='advice'){b+=s.text+'\n';}
-    else if(s.kind==='execs'){s.items.forEach(function(e){b+='  - '+e.name+', '+e.title+'\n';
-      if(e.focus)b+='      Focus: '+e.focus+'\n';if(e.linkedin)b+='      LinkedIn: '+e.linkedin+'\n';});}
-    else if(s.kind==='concessions'){b+=s.pattern+'\n\n';s.items.forEach(function(c){
-      b+='  - '+c.where+' ('+c.year+'): '+c.what+'\n';
-      (c.sources||[]).forEach(function(u){b+='      source: '+u+'\n';});
-      if(!c.sources||!c.sources.length)b+='      (unverified — do not cite)\n';});}
-  });
-  return b;
-}
-
-// ---- campaign micro-site (src/site_builder.py; corrected precedents) --- //
-function campaignSite(state, mw, imp, bill, group, email, when, where, operator){
-  var g = group ? esc(group) : (esc(state)+' Residents');
-  var title = g+' — '+mw+' MW data center: get the facts';
-  var homes=c0(imp.homes_equiv), twh=d1(imp.annual_twh), water=c0(imp.annual_water_mgal)+'M',
-      b='$'+c0(bill), cba='$'+d1(imp.data_dividend_usd/1e6)+'M';
-  var opLine = (operator && operator!==UNKNOWN_BRIEF) ? (' The operator behind it: <strong>'+esc(operator)+'</strong>.') : '';
-  var w = when ? esc(when) : '[DATE & TIME]';
-  var wh = where ? esc(where) : '[LOCATION]';
-  var contact = email ? ('<a class="btn" href="mailto:'+esc(email)+'?subject=Count me in">Email us — count me in</a>')
-    : '<p class="muted">[Add your group’s contact email when you publish this page.]</p>';
-  return '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'+
-    '<meta name="viewport" content="width=device-width, initial-scale=1">\n'+
-    '<title>'+esc(title)+'</title>\n'+
-    '<meta property="og:title" content="'+esc(title)+'">\n'+
-    '<meta property="og:description" content="A '+mw+' MW data center is proposed near us. Electricity of '+homes+' homes, '+water+' gallons of water/yr, and ~'+b+'/household/yr on our bills unless conditions are attached. Meeting: '+w+'.">\n'+
-    '<style>\n:root{--bg:#0b1220;--card:#121c30;--ink:#eaf0f7;--muted:#93a1b5;--teal:#2dd4bf;--amber:#fbbf24;--rule:#22304a}\n'+
-    '*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}\n'+
-    '.wrap{max-width:860px;margin:0 auto;padding:24px 20px 64px}header{padding:40px 0 8px}\n'+
-    '.kicker{color:var(--teal);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px}\n'+
-    'h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:10px 0}.sub{color:var(--muted);max-width:640px}\n'+
-    '.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:32px 0}@media(min-width:640px){.stats{grid-template-columns:repeat(4,1fr)}}\n'+
-    '.stat{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 16px}.stat b{display:block;font-size:26px;color:var(--teal)}.stat span{font-size:13px;color:var(--muted)}\n'+
-    'section{margin:36px 0}h2{font-size:20px;color:var(--teal);margin-bottom:12px;border-bottom:1px solid var(--rule);padding-bottom:8px}ul{padding-left:22px}li{margin:10px 0}\n'+
-    '.meeting{background:var(--card);border:2px solid var(--teal);border-radius:14px;padding:22px;text-align:center}.meeting .when{font-size:22px;font-weight:700;margin:6px 0}\n'+
-    '.btn{display:inline-block;background:var(--teal);color:#06251f;font-weight:700;padding:12px 22px;border-radius:10px;text-decoration:none;margin-top:12px}.muted{color:var(--muted);font-size:14px}.prec b{color:var(--amber)}\n'+
-    'footer{margin-top:48px;border-top:1px solid var(--rule);padding-top:16px;font-size:13px;color:var(--muted)}\n</style>\n</head>\n<body>\n<div class="wrap">\n'+
-    '<header><div class="kicker">'+g+'</div><h1>A '+mw+' MW data center is proposed near us.</h1>'+
-    '<p class="sub">We’re not against growth — we’re for conditions. Here’s what this facility means for '+esc(state)+' households, using planning-level estimates.'+opLine+'</p></header>\n'+
-    '<div class="stats"><div class="stat"><b>'+homes+'</b><span>homes’ worth of electricity ('+twh+' TWh/yr)</span></div>'+
-    '<div class="stat"><b>'+water+'</b><span>gallons of cooling water per year</span></div>'+
-    '<div class="stat"><b>'+b+'</b><span>per household per year if ratepayers fund the grid upgrades</span></div>'+
-    '<div class="stat"><b>'+cba+'</b><span>per year — the community benefit agreement we should ask for</span></div></div>\n'+
-    '<section><h2>What we’re asking for — before any approval</h2><ul>'+
-    '<li>A <strong>binding community benefit agreement</strong> (~'+cba+'/year), recorded as a condition of approval — not a side letter.</li>'+
-    '<li>The developer pays <strong>100% of grid upgrades</strong>, so they never appear on our electric bills.</li>'+
-    '<li>An <strong>enforceable water cap</strong>, a 45 dBA noise limit at homes, and quarterly public reporting.</li>'+
-    '<li>A <strong>decommissioning bond</strong> so the site isn’t abandoned scrap if the operator leaves.</li></ul></section>\n'+
-    '<section class="prec"><h2>Communities that organized, won</h2><ul>'+
-    '<li><b>The Dalles, OR</b> — Google funded about $28.5M of the city’s water system (though it won no cap on its own draw — ask for the volume limit in writing).</li>'+
-    '<li><b>Groton, CT</b> — capped data-center buildings at 12,500 sq ft as a zoning condition after a one-year moratorium.</li>'+
-    '<li><b>Loudoun County, VA</b> — declined abatements and taxed data centers instead, ~45% of county tax revenue.</li></ul>'+
-    '<p class="muted">Every one of these happened <em>before</em> or in place of an unconditional approval. Timing is the leverage.</p></section>\n'+
-    '<section><div class="meeting"><div class="kicker">Show up</div><div class="when">'+w+'</div><div>'+wh+'</div>'+contact+'</div></section>\n'+
-    '<footer>Estimates are planning-level, generated with the GridWatch AI impact model (grid data by state, PUE/water by cooling type). They are not engineering studies. Page produced by '+g+'.</footer>\n</div>\n</body>\n</html>\n';
-}
-
-// ---- action pack text ------------------------------------------------- //
-function actionPack(stage, headline, checklist, brief, scripts, letters){
-  var topics = scripts.topics.map(function(t){return '['+t[0]+']\n'+t[1];}).join('\n\n');
-  var letterTxt = letters.map(function(l){return '-'.repeat(60)+'\n'+l.title.toUpperCase()+'\nTo: '+l.to+'\nRe: '+l.re+'\n\n'+l.body;}).join('\n\n');
-  return 'START-HERE ACTION PACK\n'+'='.repeat(60)+'\nSITUATION: '+stage+'\n'+headline+'\n\nTHIS WEEK\n'+checklist+'\n'+
-    brief+'\n'+'='.repeat(60)+'\nYOUR 2-MINUTE PUBLIC COMMENT\n'+'='.repeat(60)+'\n'+scripts.main+'\n\n30-SECOND TOPIC SCRIPTS\n\n'+topics+'\n\n'+
-    '='.repeat(60)+'\nREADY-TO-SEND LETTERS\n'+'='.repeat(60)+'\n\n'+letterTxt+'\n';
-}
-
-// ---- state ------------------------------------------------------------ //
-var cur = {};  // shared with download buttons
-
-function fmtShortDate(dt){
-  return dt.toLocaleDateString('en-US',{month:'short',day:'2-digit'});
-}
-
-// ---- state database of projects (DC_SITES_DF / STATE_DC_DF) ----------- //
-function stateInfoHtml(state, puc){
-  var dc = D.stateDC[state] || {count:0, twh:0};
-  var abbrev = puc.abbrev;
-  var sites = D.sites.filter(function(s){return s.state===abbrev;});
-  var slug = state.toLowerCase().replace(/ /g,'-');
-  var out = '<div class="note info" style="margin-top:12px">';
-  if(dc.count){
-    out+='<p><strong>'+esc(state)+'</strong> already hosts an estimated <strong>'+dc.count+'</strong> tracked data center facilit'+(dc.count===1?'y':'ies')+', drawing about <strong>'+d1(dc.twh)+' TWh/year</strong>.</p>';
-  } else {
-    out+='<p>GridWatch doesn’t have a facility-count estimate for <strong>'+esc(state)+'</strong> yet.</p>';
-  }
-  if(sites.length){
-    var shown=sites.slice(0,6);
-    out+='<p style="margin-top:8px"><strong>Known campuses GridWatch tracks here:</strong></p><ul style="margin:4px 0 0 20px">'+
-      shown.map(function(s){return '<li>'+esc(s.operator)+' — '+esc(s.location)+(s.tenant?' ('+esc(s.tenant)+')':'')+'</li>';}).join('')+
-      '</ul>';
-    if(sites.length>shown.length) out+='<p class="muted" style="margin-top:4px">+'+(sites.length-shown.length)+' more — see the full profile below.</p>';
-  }
-  out+='<p class="muted" style="margin-top:8px"><a href="states/'+esc(slug)+'.html">Full '+esc(state)+' profile — moratoriums, officials, PUC &rarr;</a></p>';
-  out+='</div>';
-  return out;
-}
-
-function llcSection(q){
-  var out='', operator=UNKNOWN_BRIEF;
-  q=(q||'').trim();
-  if(!q.length) return {html:'', operator:operator};
-  var ql=q.toLowerCase();
-  var ent = ql.length>=3 ? D.entities.filter(function(e){return e.entity.toLowerCase().indexOf(ql)>=0;}) : [];
-  ent.forEach(function(e){
-    var whoIs = e.parent!==e.entity ? e.parent : e.entity;
-    out+='<div class="note good"><p><strong>'+esc(e.entity)+' → '+esc(whoIs)+'</strong> ('+esc(e.role)+' entity, '+esc(e.locality)+(e.state?', '+esc(e.state):'')+')</p>'+
-      '<p style="margin-top:6px">'+esc(e.note)+' <a href="'+esc(e.source)+'" rel="nofollow">Source</a> · read '+esc(e.as_of)+'</p></div>';
-    if(opNames.indexOf(e.parent)>=0) operator=e.parent;
-  });
-  if(ent.length) out+='<p class="muted">Take the source to the meeting. An operator named from a citation is a fact on the record; one named from a hunch is the thing their lawyer corrects you on.</p>';
-  var hits = D.sites.filter(function(s){
-    return (s.filing_llc&&s.filing_llc.toLowerCase().indexOf(ql)>=0)||
-           (s.operator&&s.operator.toLowerCase().indexOf(ql)>=0)||
-           (s.owner&&s.owner.toLowerCase().indexOf(ql)>=0);});
-  if(hits.length){
-    var found=uniq(hits.map(function(h){return h.operator;}).filter(Boolean));
-    out+='<div class="note good"><p><strong>Match.</strong> "'+esc(q)+'" appears in our site registry, linked to: <strong>'+esc(found.join(', '))+'</strong>.</p>'+
-      '<div class="table-scroll"><table><thead><tr><th>Operator</th><th>Owner</th><th>Tenant</th><th>Location</th><th>State</th><th>LLC</th></tr></thead><tbody>';
-    var seen={};
-    hits.forEach(function(h){var k=[h.operator,h.owner,h.location,h.filing_llc].join('|');if(seen[k])return;seen[k]=1;
-      out+='<tr><td>'+esc(h.operator)+'</td><td>'+esc(h.owner)+'</td><td>'+esc(h.tenant)+'</td><td>'+esc(h.location)+'</td><td>'+esc(h.state)+'</td><td>'+esc(h.filing_llc)+'</td></tr>';});
-    out+='</tbody></table></div></div>';
-    if(found.length===1&&opNames.indexOf(found[0])>=0) operator=found[0];
-  } else if(!ent.length){
-    out+='<div class="note warn"><p>No match for "'+esc(q)+'" in our registry — that doesn’t mean it’s not a data center. Most filings are one-off shells that appear in no public list until someone pulls the records. Here’s how to do that:</p></div>'+
-      '<ul><li><strong>County recorder:</strong> pull the deed — note the LLC’s mailing address and the law firm that filed it</li>'+
-      '<li><strong>Secretary of State business search:</strong> look up the LLC; the registered agent or organizer often traces to the real developer</li>'+
-      '<li><strong>Utility filings:</strong> ask your utility or PUC whether a large-load interconnection request covers the parcel</li>'+
-      '<li><strong>Planning department:</strong> records requests for pre-application meetings usually name the actual company</li></ul>'+
-      '<details class="more"><summary>What to look for once you have the filing</summary><ul>'+
-      D.tells.map(function(t){return '<li><strong>'+esc(t[0])+'</strong> — '+esc(t[1])+'</li>';}).join('')+
-      '</ul></details>';
-  }
-  return {html:out, operator:operator};
-}
-
-function render(){
-  var state=$('w-state').value;
-  var stageKey=stageKeys[+$('w-stage').value]||stageKeys[0];
-  var stage=D.stages[stageKey];
-  var mw=+$('w-mw').value;
-  var whoSel=$('w-who').value;
-  var hearingVal=$('w-hearing').value;
-  // Seed the rally meeting date from the hearing date (only when still blank,
-  // so it never overrides a date the user picked themselves).
-  if(hearingVal && !$('w-meet-date').value) $('w-meet-date').value=hearingVal;
-  $('w-mwlabel').textContent=mw+' MW';
-
-  // Step 1 — state database of tracked projects
-  var puc=D.pucs[state]||{abbrev:'',name:'',website:'',complaint:''};
-  $('w-state-info').innerHTML=stateInfoHtml(state,puc);
-
-  // Step 2 — operator resolution
-  var operator=UNKNOWN_BRIEF;
-  if(whoSel===UNKNOWN_UI){
-    $('w-llc-wrap').style.display='';
-    $('w-op-out').innerHTML='';
-    var r=llcSection($('w-llc').value);
-    $('w-llc-out').innerHTML=r.html; operator=r.operator;
-  } else {
-    $('w-llc-wrap').style.display='none';
-    $('w-llc-out').innerHTML='';
-    operator=whoSel;
-    var op=null;for(var i=0;i<D.operators.length;i++){if(D.operators[i].operator===whoSel){op=D.operators[i];break;}}
-    $('w-op-out').innerHTML= op ? ('<p class="muted"><strong>'+esc(whoSel)+'</strong> — tier: '+esc(op.tier||'N/A')+' · owner: '+esc(op.owner||'N/A')+' · model: '+esc(op.model||'N/A')+'</p>') : '';
-  }
-
-  // Step 3 — impact
-  var imp=estimateImpact(mw,state);
-  var bill=billPerHome(mw);
-  $('w-metrics').innerHTML=
-    '<div class="stat"><b>'+d1(imp.annual_twh)+' TWh/yr</b><span>electricity — '+c0(imp.homes_equiv)+' homes’ worth</span></div>'+
-    '<div class="stat"><b>'+c0(imp.annual_water_mgal)+'M gal/yr</b><span>water — '+esc(imp.water_stress)+' stress region</span></div>'+
-    '<div class="stat"><b>$'+r0(bill)+'/yr</b><span>bill risk per household if ratepayers fund upgrades</span></div>'+
-    '<div class="stat"><b>$'+d1(imp.data_dividend_usd/1e6)+'M/yr</b><span>CBA target — 2% of est. investment</span></div>';
-  $('w-benchmarks').innerHTML='<p style="margin:6px 0 4px"><strong>What similar communities actually won:</strong></p><ul>'+
-    D.cba.map(function(x){return '<li><strong>'+esc(x.community)+', '+esc(x.state)+'</strong> ('+esc(x.company)+') — '+esc(x.won)+'</li>';}).join('')+
-    '</ul><p class="muted">Your CBA target above isn’t aspirational — it’s in line with what organized communities have negotiated. Scale the ask to the MW.</p>';
-
-  // Step 4 — playbook
-  $('w-stage-h').textContent=(stage.emoji?stage.emoji+' ':'')+'What to do this week';
-  $('w-stage-headline').innerHTML='<p>'+esc(stage.headline)+'</p>';
-  var dated=null, movesHtml='';
-  if(hearingVal){
-    var today=new Date();today.setHours(0,0,0,0);
-    var hd=new Date(hearingVal+'T00:00:00');
-    var days=Math.round((hd-today)/86400000);
-    if(!isNaN(days)){
-      var n=stage.moves.length;dated=[];
-      for(var m=0;m<n;m++){
-        var offset=Math.max(1,Math.round((m+1)*Math.max(days-2,1)/n));
-        var due=new Date(today.getTime()+Math.min(offset,Math.max(days-2,1))*86400000);
-        dated.push([fmtShortDate(due),stage.moves[m]]);
-      }
-      movesHtml='<p><strong>⏳ '+days+' days until your hearing</strong> — your countdown plan:</p><ul>'+
-        dated.map(function(d){return '<li><strong>By '+esc(d[0])+'</strong> — '+esc(d[1])+'</li>';}).join('')+'</ul>';
-    }
-  }
-  if(!movesHtml) movesHtml='<ul>'+stage.moves.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>';
-  $('w-moves').innerHTML=movesHtml;
-
-  var alerts=D.alerts[puc.abbrev]||[];
-  $('w-alerts').innerHTML=alerts.map(function(a){
-    var cls=a.severity==='expired'?'bad':'warn';
-    return '<div class="note '+cls+'"><p>⏰ <strong>'+esc(a.title)+'</strong> — '+esc(a.body)+'</p></div>';}).join('');
-
-  var mc=D.moraCounts[puc.abbrev];
-  $('w-mora').innerHTML=(mc&&mc.total)?('<div class="note warn"><p><strong>You are not alone:</strong> '+mc.total+' tracked moratorium/pushback effort(s) in '+esc(state)+'. See the <a href="moratoriums.html?state='+encodeURIComponent(puc.abbrev)+'">moratorium tracker</a>.</p></div>'):'';
-
-  var localOut=D.outcomes.filter(function(o){return o.state===puc.abbrev;});
-  var shown = localOut.length?localOut:D.outcomes.filter(function(o){return ['The Dalles','Groton','Cheyenne'].indexOf(o.locality)>=0;});
-  $('w-precedents').innerHTML=shown.map(function(o){
-    var srcs=(o.sources||[]).map(function(u,i){return '<a href="'+esc(u)+'" rel="nofollow">Source '+(i+1)+'</a>';}).join(' · ');
-    var ftr=srcs?('<p class="muted" style="margin-top:8px">'+srcs+' · verified '+esc(o.as_of||'—')+'</p>'):'<div class="note bad"><p>Unverified — do not cite this one.</p></div>';
-    return '<details class="more"><summary>'+esc(o.locality)+', '+esc(o.state)+' — '+esc(o.headline)+' ('+esc(o.category)+')</summary><p>'+esc(o.outcome)+'</p>'+ftr+'</details>';}).join('');
-
-  $('w-puc').innerHTML = puc.name?('<p><strong>Your regulator:</strong> '+esc(puc.name)+' — <a href="'+esc(puc.website)+'" rel="nofollow">website</a> · <a href="'+esc(puc.complaint)+'" rel="nofollow">file a complaint</a></p>'):'';
-
-  // Step 5 — action kit
-  var lang=(document.querySelector('input[name=w-lang]:checked')||{}).value||'en';
-  var scriptsEn=commentScripts(state,mw,imp,bill,operator,'en');
-  var scriptsShow=lang==='es'?commentScripts(state,mw,imp,bill,operator,'es'):scriptsEn;
-  $('w-script-main').value=scriptsShow.main;
-  $('w-script-topics').innerHTML='<p class="muted">30-second topic scripts — assign one per speaker so ten neighbors make ten different arguments:</p>'+
-    scriptsShow.topics.map(function(t){return '<p><strong>'+esc(t[0])+':</strong> '+esc(t[1])+'</p>';}).join('');
-
-  var lets=letters(state,operator,mw,puc.name||'Your state public utility commission',puc.complaint||'');
-  $('w-letters').innerHTML=lets.map(function(l,i){
-    return '<div class="lettercard"><div class="copyrow" style="margin-top:0"><div><strong>'+esc(l.title)+'</strong><br><span class="muted">To: '+esc(l.to)+' &middot; Re: '+esc(l.re)+'</span></div><button class="btn2" type="button" data-copytext="'+i+'">Copy</button></div><textarea readonly>'+esc(l.body)+'</textarea></div>';}).join('');
-  cur.letters=lets;
-
-  var hearingStr = hearingVal ? new Date(hearingVal+'T00:00:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}) : '';
-  var posts=socialPosts(state,mw,imp,bill,operator,hearingStr);
-  $('w-posts').innerHTML=posts.map(function(p,i){
-    return '<div class="lettercard"><div class="copyrow" style="margin-top:0"><strong>'+esc(p[0])+'</strong><button class="btn2" type="button" data-copypost="'+i+'">Copy</button></div><textarea readonly style="min-height:120px">'+esc(p[1])+'</textarea></div>';}).join('');
-  cur.posts=posts;
-  $('w-outreach').innerHTML='<hr style="border:0;border-top:1px solid var(--rule);margin:12px 0">'+
-    D.outreach.map(function(o){return '<p style="margin:8px 0 2px"><strong>'+esc(o.platform)+'</strong></p><ul>'+o.tips.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>';}).join('');
-
-  // assemble action pack + print view
-  var checklist = dated ? dated.map(function(d){return '  [ ] By '+d[0]+' — '+d[1];}).join('\n')+'\n'
-                        : stage.moves.map(function(m){return '  [ ] '+m;}).join('\n')+'\n';
-  var brief=briefText(state,operator,stage.meeting_type,mw);
-  var pack=actionPack(stageKey,stage.headline,checklist,brief,scriptsEn,lets);
-  cur.pack=pack; cur.state=state;
-  cur.impact=imp; cur.bill=bill; cur.mw=mw; cur.operator=operator;
-  $('wiz-print-pre').textContent=pack;
-}
-
-// ---- init ------------------------------------------------------------- //
-function opt(v,t){var o=document.createElement('option');o.value=v;o.textContent=t;return o;}
-var params=new URLSearchParams(location.search);
-var stateSel=$('w-state');
-Object.keys(D.profiles).forEach(function(s){stateSel.appendChild(opt(s,s));});
-var whoSel=$('w-who');
-whoSel.appendChild(opt(UNKNOWN_UI,UNKNOWN_UI));
-opNames.forEach(function(o){whoSel.appendChild(opt(o,o));});
-var stageSel=$('w-stage');
-stageKeys.forEach(function(k,i){stageSel.appendChild(opt(String(i),k));});
-
-// restore from share params
-if(params.get('state')&&D.profiles[params.get('state')]) stateSel.value=params.get('state');
-if(params.get('mw')) $('w-mw').value=params.get('mw');
-if(params.get('stage')!==null&&stageKeys[+params.get('stage')]) stageSel.value=params.get('stage');
-if(params.get('hearing')) $('w-hearing').value=params.get('hearing');
-if(params.get('who')){var w=params.get('who');if(w===UNKNOWN_UI||opNames.indexOf(w)>=0)whoSel.value=w;}
-if(params.get('llc')) $('w-llc').value=params.get('llc');
-
-['w-state','w-stage','w-mw','w-who','w-hearing'].forEach(function(id){
-  $(id).addEventListener(id==='w-mw'?'input':'change',render);});
-$('w-llc').addEventListener('input',render);
-Array.prototype.forEach.call(document.querySelectorAll('input[name=w-lang]'),function(r){r.addEventListener('change',render);});
-
-// copy delegation
-document.addEventListener('click',function(e){
-  var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
-  function copy(txt,btn){if(navigator.clipboard){navigator.clipboard.writeText(txt).then(function(){var o=btn.textContent;btn.textContent='Copied ✓';setTimeout(function(){btn.textContent=o;},1400);});}}
-  if(t.dataset.copy){copy($(t.dataset.copy).value,t);}
-  else if(t.dataset.copytext!=null&&cur.letters){copy(cur.letters[+t.dataset.copytext].body,t);}
-  else if(t.dataset.copypost!=null&&cur.posts){copy(cur.posts[+t.dataset.copypost][1],t);}
-});
-
-$('w-print').addEventListener('click',function(){window.print();});
-$('w-txt').addEventListener('click',function(){
-  dl('gridwatch_action_pack_'+cur.state.replace(/ /g,'_')+'.txt',cur.pack);
-  if(window.gwevent)gwevent('action-pack/'+cur.state);});
-// Meeting date/time come from native pickers; compose the friendly string
-// ("Tuesday, August 12 · 6:30 PM") the flyer/campaign site want.
-function meetingWhenStr(){
-  var dv=$('w-meet-date').value, tv=$('w-meet-time').value, out='';
-  if(dv){out=new Date(dv+'T00:00:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});}
-  if(tv){var p=tv.split(':'),h=+p[0],ap=h>=12?'PM':'AM',h12=(h%12)||12;out+=(out?' · ':'')+h12+':'+p[1]+' '+ap;}
-  return out;
-}
-$('w-site').addEventListener('click',function(){
-  var html=campaignSite(cur.state,cur.mw,cur.impact,cur.bill,$('w-group').value,$('w-email').value,meetingWhenStr(),$('w-meet-where').value,cur.operator);
-  dl('index.html',html,'text/html;charset=utf-8');
-  if(window.gwevent)gwevent('campaign-site/'+cur.state);});
-// A click anywhere in a date/time field opens the native calendar/clock —
-// easier than hunting for the small picker icon. Falls back silently where
-// showPicker() is unsupported (the field still works as a normal input).
-Array.prototype.forEach.call(
-  document.querySelectorAll('#wiz-app input[type=date],#wiz-app input[type=time]'),
-  function(inp){inp.addEventListener('click',function(){try{if(inp.showPicker)inp.showPicker();}catch(e){}});});
-$('w-share').addEventListener('click',function(){
-  var p=new URLSearchParams();p.set('state',$('w-state').value);p.set('mw',$('w-mw').value);
-  p.set('stage',$('w-stage').value);var w=$('w-who').value;if(w!==UNKNOWN_UI)p.set('who',w);
-  else if($('w-llc').value)p.set('llc',$('w-llc').value);
-  if($('w-hearing').value)p.set('hearing',$('w-hearing').value);
-  var url=location.origin+location.pathname+'?'+p.toString();
-  if(navigator.clipboard)navigator.clipboard.writeText(url);
-  $('w-share-out').textContent='Link copied — opens this page with your state, size and stage pre-filled.';});
-
-render();
-})();
-"""
-
-
-def build_start_here():
-    """The 'Start here' crisis-journey wizard — the site's front door.
-
-    A resident who just learned a data center is proposed nearby completes five
-    steps and leaves with pre-filled comment scripts, letters, social posts, a
-    meeting brief, a printable/downloadable action pack, and a hostable
-    campaign micro-site — entirely client-side. Every generator is
-    reimplemented in JS from the same registries the app uses. Keep them in
-    sync with src/impact_model.py, src/scripts_letters.py, src/briefs.py and
-    src/site_builder.py.
-
-    Two precedent claims that the app's text generators still carry were
-    corrected here to match the verified MORATORIUM_OUTCOMES / CBA_BENCHMARKS
-    registries (no "$2.5M Groton CBA", no "The Dalles water cap") — a resident
-    reads these aloud at a hearing, so the page states only what the sources
-    support. See scripts_letters.py / site_builder.py for the app-side fix.
-    """
-    import json
-
-    def _s(v):
-        return "" if v is None or (
-            not isinstance(v, str) and pd.isna(v)) else str(v)
-
-    stages = {
-        name: {"emoji": s["emoji"], "meeting_type": s["meeting_type"],
-               "headline": s["headline"], "moves": list(s["moves"])}
-        for name, s in PROJECT_STAGES.items()
-    }
-    pucs = {
-        _s(r["state"]): {"abbrev": _s(r["abbrev"]), "name": _s(r["name"]),
-                         "website": _s(r["website"]),
-                         "complaint": _s(r["complaint"])}
-        for _, r in STATE_PUCS_DF.iterrows()
-    }
-    state_dc = {
-        _s(r["state"]): {
-            "count": int(r["dc_count"]) if has_value(r["dc_count"]) else 0,
-            "twh": float(r["twh_year"]) if has_value(r["twh_year"]) else 0.0}
-        for _, r in STATE_DC_DF.iterrows()
-    }
-    operators = [
-        {"operator": _s(r["operator"]), "tier": _s(r["tier"]),
-         "owner": _s(r["owner"]), "model": _s(r["model"])}
-        for _, r in OPERATORS_DF.sort_values("operator").iterrows()
-    ]
-    execs = [
-        {"company": _s(r["company"]), "name": _s(r["name"]),
-         "title": _s(r["title"]), "focus": _s(r["focus"]),
-         "linkedin": _s(r["linkedin"])}
-        for _, r in EXECUTIVES_DF.iterrows()
-    ]
-    sites = [
-        {"operator": _s(r["operator"]), "owner": _s(r["owner"]),
-         "tenant": _s(r["tenant"]), "location": _s(r["location"]),
-         "state": _s(r["state"]), "filing_llc": _s(r["filing_llc"])}
-        for _, r in DC_SITES_DF.iterrows()
-    ]
-    mora_counts = {
-        _s(abbrev): {
-            "enacted": int((grp["effective_status"] == "Enacted").sum()),
-            "proposed": int((grp["effective_status"] == "Proposed").sum()),
-            "total": int(len(grp))}
-        for abbrev, grp in MORATORIUMS_DF.groupby("state")
-    }
-    alerts_by = {}
-    for a in build_alerts():
-        alerts_by.setdefault(a["state"], []).append(
-            {"severity": a["severity"], "title": a["title"],
-             "body": a["body"]})
-
-    data = {
-        "siteUrl": SITE_URL,
-        "profiles": {s: STATE_GRID_PROFILES[s]
-                     for s in sorted(STATE_GRID_PROFILES)},
-        "waterMult": WATER_STRESS_CLIMATE_MULTIPLIER,
-        "stages": stages, "pucs": pucs, "stateDC": state_dc,
-        "operators": operators, "execs": execs,
-        "concessions": COMPANY_CONCESSIONS, "advice": MEETING_ADVICE,
-        "cba": CBA_BENCHMARKS, "outcomes": MORATORIUM_OUTCOMES,
-        "outreach": OUTREACH_TIPS,
-        "tells": [[n, t] for n, t in ENTITY_TELLS],
-        "entities": FILING_ENTITIES, "sites": sites,
-        "moraCounts": mora_counts, "alerts": alerts_by,
-    }
-    data_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-
-    body = (_START_HERE_HTML
-            + "\n<script>\n"
-            + _START_HERE_JS.replace("__DATA__", data_json)
-            + "\n</script>\n"
-            + '<section>' + provenance_html("STATE_GRID_PROFILES") + '</section>')
-
-    return page(
-        "Start here — a data center was proposed near me",
-        "A free five-step plan for anyone facing a new data center proposal: "
-        "size up the impact, unmask the LLC, and generate a ready-to-use "
-        "action pack — comment scripts, letters, and social posts.",
-        body, f"{SITE_URL}/start-here",
-        jsonld=[
-            _breadcrumb(("Home", SITE_URL),
-                        ("Start here", f"{SITE_URL}/start-here")),
-            _speakable_schema(f"{SITE_URL}/start-here",
-                              ["header .sub", ".steptag", ".step > h2"]),
-            _howto_schema(
-                "How to respond when a data center is proposed near you",
-                "A free five-step plan for anyone facing a new data center "
-                "proposal: size up the impact, unmask the LLC, and generate "
-                "a ready-to-use action pack with comment scripts, letters, "
-                "and social posts for your next meeting.",
-                f"{SITE_URL}/start-here",
-                [
-                    ("Assess your situation",
-                     "Select your state, identify where the project stands "
-                     "(rumors, application filed, hearing scheduled, approved, "
-                     "or operating), and note the next hearing or vote date. "
-                     "Your leverage and next moves are different at each stage."),
-                    ("Unmask who is really behind it",
-                     "Data center developers file under single-purpose shell "
-                     "LLCs. Look up the name on the deed, permit, or utility "
-                     "filing and check it against a registry of known filing "
-                     "entities and their parent companies to find the real "
-                     "operator."),
-                    ("Calculate what it will cost your community",
-                     "Estimate the facility's annual electricity, water draw, "
-                     "carbon emissions, and rate pressure using your state's "
-                     "grid profile. Set the facility size in MW and see what "
-                     "similar communities won in CBA benchmarks."),
-                    ("Plan what to do this week",
-                     "Get stage-specific moves: who to call, what to file, "
-                     "and which precedents to cite. Review moratorium outcomes "
-                     "from other communities and find your state PUC's "
-                     "complaint portal."),
-                    ("Download your action kit",
-                     "Generate a pre-filled action pack with a 2-minute public "
-                     "comment script, letters to elected officials, social "
-                     "media posts, a community outreach playbook, and a "
-                     "one-page campaign website — all with your project's "
-                     "numbers baked in."),
-                ],
-                total_time="PT30M",
-            ),
-            _faq_schema([
-                ("A data center is proposed near me — what do I do first?",
-                 "Find out where the project stands (rumors, application filed, "
-                 "hearing scheduled, approved, or operating), because your "
-                 "leverage and your next moves are different at each stage. "
-                 "This five-step plan walks you through sizing up the impact, "
-                 "unmasking the LLC behind the filing, and generating comment "
-                 "scripts and letters you can use at the next meeting."),
-                ("How do I find out who is really behind a data center LLC?",
-                 "Developers usually file under single-purpose shell LLCs. Pull "
-                 "the county recorder's deed and the Secretary of State business "
-                 "registry — the registered agent or organizer often traces to "
-                 "the real developer. This page checks a name against a registry "
-                 "of known filing entities and their parent companies."),
-                ("What conditions should a community negotiate before approval?",
-                 "A binding community benefit agreement recorded as a condition "
-                 "of approval, the developer paying 100% of grid upgrades, an "
-                 "enforceable water cap with public reporting, a noise limit at "
-                 "the property line, and a decommissioning bond. The action pack "
-                 "on this page fills these in with your project's numbers."),
-            ]),
-        ])
-
-
 def build_impact_calculator():
     import json
     profiles_json = json.dumps(
@@ -6620,12 +5613,11 @@ def build_impact_calculator():
 
     body = f"""
 <header>
-  <div class="kicker">Community calculator</div>
-  <h1>What does a data center cost your community?</h1>
-  <p class="sub">Pick a size and your state. The calculator estimates annual
-  electricity, water draw, carbon emissions, rate pressure, and the CBA
-  target your community should be negotiating — all sourced from the same
-  model the full toolkit uses.</p>
+  <div class="kicker">Calculator</div>
+  <h1>Data center impact calculator</h1>
+  <p class="sub">Pick a size and a state. The calculator estimates annual
+  electricity, water draw, carbon emissions and rate pressure, using the
+  sourced state grid profiles below.</p>
 </header>
 <section>
   <h2>Facility size</h2>
@@ -6660,9 +5652,9 @@ def build_impact_calculator():
       center pays per kWh (<span id="r-resrate">—</span> vs $0.05).</p>
     </div>
     <div class="card">
-      <h3>CBA target</h3>
-      <p>At 2% of estimated investment, your community should negotiate at
-      least <strong id="r-dividend">—</strong>/year in community benefits.</p>
+      <h3>Estimated investment</h3>
+      <p>At a planning assumption of about $2 million per MW, a project this
+      size is roughly <strong id="r-dividend">—</strong> in capital spending.</p>
     </div>
   </div>
   <p class="muted" style="margin-top:8px">Grid carbon:
@@ -6675,19 +5667,15 @@ def build_impact_calculator():
   <a href="{esc(wri_url)}">{esc(wri_name)}</a>).</p>
 </section>
 <section>
-  <h2>What to do with these numbers</h2>
-  <p>Print this page, or use the full toolkit to generate a complete action
-  pack — a meeting brief, comment scripts, letters to officials, and a
-  community flyer with these numbers baked in.</p>
-  <p><a class="btn" href="start-here.html">Generate your action pack &rarr;</a>
-  <a class="btn ghost" href="health-risks.html">The health risks, sourced</a></p>
+  <p><a class="btn ghost" href="health-risks.html">The health risks, sourced</a>
+  <a class="btn ghost" href="bills.html">How costs reach electric bills</a></p>
   {provenance_html("STATE_GRID_PROFILES")}
 </section>
 <script>
 (function() {{
   var P = {profiles_json};
   var WMULT = {water_mult_json};
-  var PUE = 1.12, WG = 2.0, HOME = 10500, INV = 2000000, DIV = 0.02, DCR = 0.05;
+  var PUE = 1.12, WG = 2.0, HOME = 10500, INV = 2000000, DCR = 0.05;
   var slider = document.getElementById('mw-slider');
   var label = document.getElementById('mw-label');
   var sel = document.getElementById('state-select');
@@ -6717,7 +5705,7 @@ def build_impact_calculator():
     document.getElementById('r-co2').textContent = fmt(mwh * prof.gco2 / 1e6);
     document.getElementById('r-ratio').textContent = (prof.rate / DCR).toFixed(1);
     document.getElementById('r-resrate').textContent = '$' + prof.rate.toFixed(3);
-    document.getElementById('r-dividend').textContent = usd(mw * INV * DIV);
+    document.getElementById('r-dividend').textContent = usd(mw * INV);
     document.getElementById('r-gco2').textContent = prof.gco2;
     document.getElementById('r-stress').textContent = prof.water_stress;
   }}
@@ -6745,16 +5733,16 @@ def build_impact_calculator():
     return page(
         "Data center impact calculator — AI GridWatch",
         "Estimate the electricity, water, carbon, and rate impact of a "
-        "data center in your state — free community calculator.",
+        "data center of any size, state by state.",
         body, f"{SITE_URL}/impact",
         og_image=_og_image("impact"),
         jsonld=[
             _breadcrumb(("Home", SITE_URL), ("Calculator", f"{SITE_URL}/impact")),
             _howto_schema(
-                "How to estimate the impact of a data center on your community",
+                "How to estimate the impact of a data center",
                 "Use this free calculator to estimate the annual electricity, "
-                "water, carbon emissions, rate pressure, and CBA negotiation "
-                "target for a data center in your state.",
+                "water, carbon emissions and rate pressure for a data center "
+                "in any state.",
                 f"{SITE_URL}/impact",
                 [
                     ("Choose the facility size",
@@ -6770,11 +5758,6 @@ def build_impact_calculator():
                      "water draw in million gallons, and CO2 emissions in "
                      "metric tons. These are planning estimates, not engineering "
                      "studies."),
-                    ("Use the CBA target in negotiations",
-                     "The calculator estimates 2% of project investment as a "
-                     "community benefit agreement floor. Print the page or use "
-                     "the full toolkit to generate a complete action pack with "
-                     "these numbers."),
                 ],
                 total_time="PT5M",
             ),
@@ -6793,11 +5776,6 @@ def build_impact_calculator():
                  "This model estimates roughly 2 gallons per kWh of facility energy, "
                  "so a 100 MW campus is on the order of 2 billion gallons a year. "
                  "Actual use depends on cooling type and local climate."),
-                ("How much should my community negotiate in a community benefit agreement?",
-                 "As a starting benchmark, this model targets 2% of estimated project "
-                 "investment — about $2 million per MW — as an annual community-benefit "
-                 "floor. For a 100 MW project that is roughly $4 million a year. Treat "
-                 "it as a negotiating target, not a cap."),
             ]),
         ])
 
@@ -7336,15 +6314,6 @@ def build_bills():
   </div>
 </section>
 
-<section>
-  <h2>Take this to your utility commission</h2>
-  <p>Your state PUC decides rate cases — that's where the cost-shift argument on
-  this page actually gets made. Your state briefing has its contact details and
-  complaint link, and the free toolkit has model CBA clauses for grid-upgrade
-  cost allocation and rate caps.</p>
-  <p><a class="btn" href="states/index.html">Find your state &rarr;</a>
-  <a class="btn ghost" href="start-here.html">Open the toolkit</a></p>
-</section>
 """
     return page(
         "Why your electric bill is going up: data centers & capacity",
@@ -7513,10 +6482,10 @@ def build_outlook():
     DataCenterMap. Counts, not megawatts — a small network room counts the same
     as a gigawatt campus. {_srcref('pew_rural_2026')}</p>
   </details>
-  <div class="note warn"><p><strong>Why this lands on you:</strong> a county
+  <div class="note warn"><p><strong>Why it matters locally:</strong> a county
   that has never permitted a data center has no template — no zoning overlay,
   no noise ordinance, no water study, and often no staff who have read one of
-  these applications before. That is the gap the toolkit is built for.</p></div>
+  these applications before.</p></div>
 </section>
 
 <section>
@@ -7863,11 +6832,6 @@ def build_learn():
   checklist:</strong> community input, cumulative impact on local water and
   power resources, noise standards, and long-term rate impacts on existing
   ratepayers. These are the gaps this tracker aims to make visible.</p></div>
-  <div class="note info"><p><strong>Could they build in your town?</strong>
-  The <a href="start-here.html">full toolkit</a> includes a
-  <strong>Community Siting Evaluator</strong> &mdash; enter your town or
-  address to see how it scores on these 8 factors, with auto-populated data
-  from public sources.</p></div>
 </section>
 
 <section>
@@ -7883,13 +6847,11 @@ def build_learn():
 
     tail = """
 <section>
-  <h2>What to do with this</h2>
-  <p>Now you know how these facilities work and what makes your community a
-  target. Next steps:</p>
+  <h2>Related reading</h2>
   <p>
-    <a class="btn" href="start-here.html">Start here &mdash; the 5-step wizard</a>
     <a class="btn ghost" href="health-risks.html">The health risks, sourced</a>
     <a class="btn ghost" href="bills.html">How this reaches your bill</a>
+    <a class="btn ghost" href="moratoriums.html">Moratorium tracker</a>
   </p>
   <p class="src">Sources: IEA <em>Energy and AI</em> (2025), Uptime Institute
   Global Survey (2024), EPRI <em>Powering Intelligence</em> (2025), Google
@@ -7997,11 +6959,10 @@ def build_puc():
 </section>
 
 <section>
-  <h2>What to do next</h2>
+  <h2>Related reading</h2>
   <p>
-    <a class="btn" href="start-here.html">Open the toolkit &mdash; meeting prep &amp; CBA templates</a>
     <a class="btn ghost" href="bills.html">How data center costs reach your bill</a>
-    <a class="btn ghost" href="states/index.html">Your state briefing</a>
+    <a class="btn ghost" href="states/index.html">State briefings</a>
   </p>
 </section>
 
@@ -8195,11 +7156,8 @@ def build_executives():
 </section>
 
 <section>
-  <h2>What to do with this</h2>
-  <p>Know who you&rsquo;re negotiating with. These are the decision-makers and
-  the projects driving the build-out.</p>
+  <h2>Related reading</h2>
   <p>
-    <a class="btn" href="start-here.html">Open the toolkit &mdash; meeting prep generator</a>
     <a class="btn ghost" href="companies/index.html">Company environmental scorecards</a>
     <a class="btn ghost" href="moratoriums.html">Moratorium tracker</a>
   </p>
@@ -8933,8 +7891,8 @@ def build_moratoriums():
   }})();
   </script>
   {provenance_html("MORATORIUMS_DF")}
-  <p class="muted" style="margin-top:10px">See the full interactive map and
-  filters in the <a href="start-here.html">GridWatch toolkit</a>, or read
+  <p class="muted" style="margin-top:10px">See every action on the
+  <a href="map.html">map</a>, or read
   <a href="moratoriums-methodology.html">how we count</a> — what qualifies as
   a tracked action, and why our number differs from every other public
   tracker's.</p>
@@ -8985,17 +7943,10 @@ def build_moratoriums():
 </section>
 {_mora_report_html()}
 <section>
-  <h2>What happened next: case studies</h2>
-  <p class="muted" style="margin-bottom:14px">Six communities that took
-  action — what they won, what they lost, and what changed.</p>
+  <h2>What happened next: moratorium outcomes</h2>
+  <p class="muted" style="margin-bottom:14px">Six moratoriums and what
+  followed them.</p>
   {outcomes}
-</section>
-<section>
-  <h2>Your community is next?</h2>
-  <p>The toolkit generates a full action pack — impact numbers, CBA targets,
-  meeting scripts, and letters — customized for your state and situation.</p>
-  <p><a class="btn" href="start-here.html">Start here &rarr;</a>
-  <a class="btn ghost" href="health-risks.html">The health risks, sourced</a></p>
 </section>
 """
     return page(
@@ -9178,13 +8129,11 @@ def _local_body_section_html(locality, state):
   <p><strong>{esc(str(b["body"]))}</strong> — {esc(str(b["decides"]))}</p>
   <p><strong>Meets:</strong> {esc(str(b["meets"]))}<br>
   <strong>Where:</strong> {esc(str(b["where"]))}</p>
-  <p><strong>Public comment:</strong> {esc(str(b["comment_process"]))}</p>
   {f'<p>{contact_bits}</p>' if contact_bits else ''}
   {agenda}
   <p class="muted">Read from
   <a href="{esc(str(b["source"]))}" rel="nofollow noopener" target="_blank">the
-  official page</a> on {esc(str(b["as_of"]))}. Meeting details change —
-  confirm before you go.</p>
+  official page</a> on {esc(str(b["as_of"]))}.</p>
 </section>"""
 
 
@@ -9621,18 +8570,13 @@ def build_community(m, news_group=None):
 {body_html}
 {officials_html}
 <section>
-  <h2>What to do next</h2>
+  <h2>Related</h2>
   <ul>
-    <li><a href="../hearing-questions.html">Questions to ask at the
-    hearing</a> — force specific answers onto the record.</li>
-    <li><a href="../impact.html">Estimate the impact</a> — electricity, water,
-    and rate pressure for any facility size in {esc(state_name)}.</li>
-    <li><a href="../cba-clauses.html">Model CBA clauses</a> — copy-paste
-    language communities have actually won.</li>
     <li><a href="../states/{state_slug}.html">{esc(state_name)} briefing</a> —
-    rates, grid carbon, PUC contacts, and every fight in the state.</li>
+    rates, grid carbon, regulators, and every tracked action in the state.</li>
+    <li><a href="../impact.html">Impact calculator</a> — electricity, water,
+    and rate estimates for any facility size in {esc(state_name)}.</li>
   </ul>
-  <p><a class="btn" href="../start-here.html">Build a full action pack &rarr;</a></p>
 </section>
 {sibs_html}
 <section>
@@ -9713,18 +8657,13 @@ def build_locality_news_page(locality, state, group):
 {body_html}
 {officials_html}
 <section>
-  <h2>What to do next</h2>
+  <h2>Related</h2>
   <ul>
-    <li><a href="../hearing-questions.html">Questions to ask at the
-    hearing</a> — force specific answers onto the record.</li>
-    <li><a href="../impact.html">Estimate the impact</a> — electricity, water,
-    and rate pressure for any facility size in {esc(state_name)}.</li>
-    <li><a href="../cba-clauses.html">Model CBA clauses</a> — copy-paste
-    language communities have actually won.</li>
     <li><a href="../states/{state_slug}.html">{esc(state_name)} briefing</a> —
-    rates, grid carbon, PUC contacts, and every fight in the state.</li>
+    rates, grid carbon, regulators, and every tracked action in the state.</li>
+    <li><a href="../impact.html">Impact calculator</a> — electricity, water,
+    and rate estimates for any facility size in {esc(state_name)}.</li>
   </ul>
-  <p><a class="btn" href="../start-here.html">Build a full action pack &rarr;</a></p>
 </section>
 <section>
   <p class="muted">Part of the <a href="../story-tracker.html">story
@@ -10242,7 +9181,7 @@ def _project_dossier(p):
   <h3>{esc(str(p.get('name','')))} {_status_badge(status['stage'])}</h3>
   <p class="meta">{where} · {_project_size(p)} · {meta}</p>
   <p>{esc(str(p.get('note','')))}</p>
-  <p class="next"><strong>Next step:</strong> {esc(status['next_action'])}</p>
+  <p class="next"><strong>What's next:</strong> {esc(status['next_action'])}</p>
   <p>{_project_source_cell(p)}</p>
   {tl_block}
   {_project_paper_trail(p)}
@@ -10720,10 +9659,8 @@ def build_project_page(p, news_group=None):
 
     next_cls = "note warn" if status["hearing_soon"] else "note info"
     next_html = (
-        f'<div class="{next_cls}"><p><strong>Next step:</strong> '
-        f'{esc(status["next_action"])}</p></div>'
-        f'<p><a class="btn" href="../start-here.html">Build an action pack '
-        f'for this project &rarr;</a></p>')
+        f'<div class="{next_cls}"><p><strong>What\'s next:</strong> '
+        f'{esc(status["next_action"])}</p></div>')
 
     events = PROJECT_EVENTS.get(pid, [])
     site_html = _site_view_html(p, events)
@@ -10818,7 +9755,7 @@ def _project_card(p):
 <div class="proj" id="p-{pid}">
   <h3><a href="projects/{pid}.html">{esc(str(p.get('name','')))}</a> {_status_badge(status['stage'])}</h3>
   <p class="meta">{esc(str(p.get('locality','')))}, {esc(str(p.get('state','')))} · {_project_size(p)} · {builder}</p>
-  <p class="next"><strong>Next step:</strong> {esc(status['next_action'])}</p>
+  <p class="next"><strong>What's next:</strong> {esc(status['next_action'])}</p>
   <p>{_project_source_cell(p)} · <a href="projects/{pid}.html">Full dossier &amp; timeline &rarr;</a></p>
 </div>"""
 
@@ -11007,7 +9944,7 @@ def build_projects():
         f'<details class="more"><summary>{esc(k["name"])}</summary>'
         f'<p class="why"><strong>Who holds it:</strong> {esc(k["holder"])}</p>'
         f'<p>{esc(k["what"])}</p>'
-        f'<p><strong>Why it is worth having:</strong> {esc(k["leverage"])}</p>'
+        f'<p><strong>Why it matters:</strong> {esc(k["leverage"])}</p>'
         f'</details>'
         for k in document_checklist())
     permit_note = provenance_note()
@@ -11131,13 +10068,6 @@ def build_projects():
   we'll verify and add it. Alternatively, email
   <a href="mailto:hello@aigridwatch.com?subject=Project%20to%20track">hello@aigridwatch.com</a>.</p>
   {_project_submit_form()}
-</section>
-<section>
-  <h2>Facing one of these?</h2>
-  <p>The free wizard turns a proposal near you into an impact estimate, a
-  stage-by-stage playbook, and a downloadable action pack.</p>
-  <p><a class="btn" href="start-here.html">Start here &rarr;</a>
-  <a class="btn ghost" href="moratoriums.html">Moratorium tracker</a></p>
 </section>
 <style>
 #proj-table th[data-key] {{ cursor: pointer; user-select: none; white-space: nowrap; }}
@@ -11696,9 +10626,8 @@ def build_scorecards_index():
   <div class="kicker">Corporate scorecards</div>
   <h1>Who builds the AI grid — and what they disclose</h1>
   <p class="sub">Environmental data from 14 data center companies —
-  hyperscalers, operators, and developers — side by side. The gap between
-  what they claim and what they report is the gap your community should
-  ask about.</p>
+  hyperscalers, operators, and developers — side by side, including the gap
+  between what they claim and what they report.</p>
 </header>
 <section>
   <h2>Hyperscalers</h2>
@@ -11772,9 +10701,7 @@ def build_scorecard(h):
             f'<td>{esc(c["what"])}{_prov_links(c)}</td></tr>'
             for c in concessions["concessions"])
         concession_html = (
-            f'<section><h2>What communities have won from {esc(h["name"])}</h2>'
-            f'<p class="muted" style="margin-bottom:10px">'
-            f'{esc(concessions.get("pattern", ""))}</p>'
+            f'<section><h2>Community agreements with {esc(h["name"])}</h2>'
             f'<table><tr><th>Where</th><th>Year</th><th>What</th></tr>'
             f'{rows}</table></section>')
 
@@ -11783,7 +10710,7 @@ def build_scorecard(h):
   <div class="kicker">Corporate scorecard</div>
   <h1>{esc(h['name'])} environmental profile</h1>
   <p class="sub">Key environmental metrics from the {esc(h['report'])}
-  sustainability report. Numbers communities cite at hearings.</p>
+  sustainability report.</p>
 </header>
 <div class="stats">
   <div class="stat"><b>{h['twh']} TWh{est}</b><span>data center electricity</span></div>
@@ -11803,15 +10730,14 @@ def build_scorecard(h):
 </section>
 {concession_html}
 <section>
-  <h2>What this means for your community</h2>
+  <h2>How to read these numbers</h2>
   <p>The gap between <strong>market-based</strong> and
   <strong>location-based</strong> Scope 2 emissions shows how much carbon
   the grid actually emits vs. what the company claims after buying renewable
   energy certificates (RECs). A large gap means the facility runs on fossil
-  power but papers it over with certificates — your community breathes the
-  actual emissions.</p>
-  <p><a class="btn" href="../impact.html">Run the numbers for your community &rarr;</a>
-  <a class="btn ghost" href="../companies/index.html">All scorecards</a></p>
+  power and offsets it on paper with certificates; the location-based figure
+  is closer to what the local grid actually emits.</p>
+  <p><a class="btn ghost" href="../companies/index.html">All scorecards</a></p>
 </section>
 """
     return page(
@@ -11883,14 +10809,13 @@ def build_operator_scorecard(h):
   {notes_html}
 </section>
 <section>
-  <h2>What this means for your community</h2>
+  <h2>How to read this</h2>
   <p>These operators lease capacity to hyperscalers — when Google, Microsoft,
-  or AWS announces a campus in your area, the building may carry a different
-  name on the permit. The environmental footprint belongs to the facility,
-  not the tenant's brand. Ask the operator, not just the tenant, for their
-  PUE, water, and emissions data.</p>
-  <p><a class="btn" href="../impact.html">Run the numbers for your community &rarr;</a>
-  <a class="btn ghost" href="../companies/index.html">All scorecards</a></p>
+  or AWS announces a campus, the building may carry a different name on the
+  permit. The environmental footprint belongs to the facility, not the
+  tenant's brand, so the operator's PUE, water, and emissions data are the
+  ones that describe the site.</p>
+  <p><a class="btn ghost" href="../companies/index.html">All scorecards</a></p>
 </section>
 """
     desc_parts = []
@@ -11947,12 +10872,10 @@ def build_limited_scorecard(ld):
 {not_reported_html}
 <section>
   <h2>Why this matters</h2>
-  <p>Companies building gigawatts of data center capacity without publishing
-  environmental data are asking communities to approve projects on trust.
-  If a developer won't disclose PUE, water consumption, and emissions
-  before construction, that's a question for your planning board.</p>
-  <p><a class="btn" href="../impact.html">Run the numbers for your community &rarr;</a>
-  <a class="btn ghost" href="../companies/index.html">All scorecards</a></p>
+  <p>These companies are building gigawatts of data center capacity without
+  publishing PUE, water consumption, or emissions data, so local approvals
+  are made without those figures on the record.</p>
+  <p><a class="btn ghost" href="../companies/index.html">All scorecards</a></p>
 </section>
 """
     return page(
@@ -12232,13 +11155,9 @@ currently self-reports nothing.
 
     tail = f"""
 <section>
-  <h2>What to do with this</h2>
-  <p>Use the state data to benchmark your community, the operator table to
-  identify who you&rsquo;re negotiating with, and the queue data to gauge
-  how much more is coming.</p>
+  <h2>Related reading</h2>
   <p>
-    <a class="btn" href="start-here.html">Open the toolkit &mdash; meeting prep &amp; CBA templates</a>
-    <a class="btn ghost" href="states/index.html">Your state briefing</a>
+    <a class="btn ghost" href="states/index.html">State briefings</a>
     <a class="btn ghost" href="executives.html">Executives &amp; megaprojects</a>
   </p>
 </section>
@@ -12894,8 +11813,7 @@ def build_environment():
 </section>
 
 <section>
-  <p><a class="btn" href="start-here.html">Open the toolkit &rarr;</a>
-  <a class="btn ghost" href="companies/index.html">Company scorecards</a></p>
+  <p><a class="btn ghost" href="companies/index.html">Company scorecards</a></p>
 </section>
 """
     return page(
@@ -13087,81 +12005,6 @@ def build_studies():
         jsonld=_breadcrumb(("Home", SITE_URL), ("Studies", f"{SITE_URL}/studies")))
 
 
-def build_cba_clauses():
-    """Model CBA clause library — copy-paste language communities have won."""
-    clauses = MODEL_CLAUSES
-    cards = []
-    for name, c in clauses.items():
-        rng = ""
-        if c.get("range_low"):
-            unit = esc(c.get("unit") or "")
-            rng = (f'<p class="muted">Typical range: <strong>'
-                   f'${c["range_low"]:,}–${c["range_high"]:,}</strong> '
-                   f'{unit}</p>')
-        clause_text = esc(c["clause"]).replace("\\$", "$").replace("$", "&#36;")
-        why_html = _md_to_html(c["why"].replace("\\$", "$"))
-        cards.append(f"""
-<section id="{slugify(name)}">
-  <h2>{esc(c.get('icon',''))} {esc(name)}</h2>
-  <div class="note info"><p><strong>Model clause:</strong></p>
-    <pre style="white-space:pre-wrap;font:14px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;margin-top:8px">{clause_text}</pre>
-  </div>
-  <div class="prose">{why_html}</div>
-  {rng}
-</section>""")
-
-    toc = "\n".join(f'<li><a href="#{slugify(n)}">{esc(n)}</a></li>' for n in clauses)
-    body = f"""
-<header>
-  <div class="kicker">Model clauses</div>
-  <h1>Model Community Benefits Agreement clauses</h1>
-  <p class="sub">Copy-paste contract language for the terms communities most
-  often need to secure in a data-center approval: water caps, noise limits,
-  grid-cost allocation, decommissioning bonds, waste-heat recovery, and more.
-  Every clause carries the reasoning and precedent behind it.</p>
-</header>
-<div class="note warn"><p><strong>Not legal advice.</strong> These are
-starting points drafted from real precedents; a licensed attorney in your
-state should tailor them before they go in front of a commission.</p></div>
-<input type="text" id="cba-search" placeholder="Filter clauses — e.g. water, noise, bond..."
-       autocomplete="off"
-       style="width:100%;max-width:440px;background:var(--card);color:var(--ink);
-       border:1px solid var(--rule);border-radius:10px;padding:10px 14px;
-       font-size:15px;margin-bottom:14px">
-<p class="muted" id="cba-count"></p>
-<details class="more" open><summary>On this page</summary><ol>{toc}</ol></details>
-<div id="cba-sections">{"".join(cards)}</div>
-<p class="muted" id="cba-noresult" style="display:none;margin:24px 0">No clauses match your search.</p>
-<script>
-(function() {{
-  var q = document.getElementById('cba-search');
-  var secs = Array.from(document.querySelectorAll('#cba-sections > section'));
-  var ct = document.getElementById('cba-count');
-  var nr = document.getElementById('cba-noresult');
-  q.addEventListener('input', function() {{
-    var s = q.value.toLowerCase();
-    var n = 0;
-    secs.forEach(function(sec) {{
-      var show = !s || sec.textContent.toLowerCase().indexOf(s) >= 0;
-      sec.style.display = show ? '' : 'none';
-      if (show) n++;
-    }});
-    ct.textContent = s ? (n + ' clause' + (n === 1 ? '' : 's') + ' match' + (n === 1 ? 'es' : '')) : '';
-    nr.style.display = n ? 'none' : '';
-  }});
-}})();
-</script>
-"""
-    return page(
-        "Model CBA clauses — AI GridWatch",
-        "Copy-paste contract language for community benefits agreements: water caps, noise limits, grid-cost allocation, decommissioning bonds, waste heat.",
-        body, f"{SITE_URL}/cba-clauses",
-        og_image=_og_image("cba-clauses"),
-        jsonld=_breadcrumb(
-            ("Home", SITE_URL),
-            ("CBA clauses", f"{SITE_URL}/cba-clauses")))
-
-
 def build_clean_energy_laws():
     """Data center clean energy laws & requirements tracker."""
     df = DC_CLEAN_ENERGY_LAWS_DF.copy()
@@ -13301,8 +12144,7 @@ made fossil-powered operation artificially cheap.</p>
 </section>
 
 <section>
-<p class="muted">See also: <a href="cba-clauses">Model CBA clauses</a> |
-<a href="bills">AI &amp; Data Center Legislation</a> |
+<p class="muted">See also: <a href="bills">AI &amp; Data Center Legislation</a> |
 <a href="moratoriums">Moratorium tracker</a></p>
 </section>
 """
@@ -13314,203 +12156,6 @@ made fossil-powered operation artificially cheap.</p>
         jsonld=_breadcrumb(
             ("Home", SITE_URL),
             ("Clean energy laws", f"{SITE_URL}/clean-energy-laws")))
-
-
-_COMMUNITY_VALUE_MD = """
-**The core idea.** A data center is a one-time chance to trade a local resource
-— land, grid access, water, and a permit — for lasting community value. The
-benefits are almost never automatic. What you don't negotiate up front, you
-generally don't get. Everything below is about turning a big private facility
-into a good deal for the people who live next to it.
-
-## What a community can capture
-
-Data centers are capital-heavy and staff-light. A single campus can be a
-$1–10B+ investment yet employ only 30–100 permanent people once built. That
-shapes where the real value is: **not payroll, but tax base, infrastructure,
-and negotiated payments.**
-
-#### 🏦 Tax base & direct payments
-- **Property tax on the buildings and land** — the durable win. The servers inside get replaced every 3–5 years, resetting value.
-- **Business personal property tax** on the IT equipment itself — in Texas this can dwarf the real-estate value, but watch for abatements.
-- **Sales tax** on construction materials and, in some cases, equipment (Texas has a data-center sales-tax exemption — know whether it applies and what you're giving up).
-- **Payment In Lieu Of Taxes (PILOT)** or a Chapter 380/381 agreement — a negotiated annual payment when an abatement zeroes out normal tax.
-- **Community benefit fund** — a fixed $/MW or $/year contribution to a local fund you control (schools, parks, first responders).
-
-#### 👷 Jobs & local economy
-- **Construction phase** — hundreds to thousands of jobs for 1–3 years. Push for **local-hire and local-vendor commitments.**
-- **Operations** — modest headcount but high-wage (technicians, security, facilities). Tie any incentive to **verified wage floors.**
-- **Workforce pipeline** — fund a community-college / trade program so local residents fill the operations roles, not out-of-town hires.
-
-#### 🔌 Infrastructure the community keeps
-- **Grid upgrades** — new substations and transmission the operator pays for can improve local reliability. Get it in writing that **residents benefit, not just the campus.**
-- **Water & wastewater** — mains, treatment capacity, and reuse systems sized for the facility can also serve the town.
-- **Roads & broadband** — road improvements for construction traffic, and fiber that can be extended to underserved neighborhoods.
-- **Backup power / microgrid** — negotiate community access to on-site generation during grid emergencies.
-
-#### ⚡ Grid & energy leverage (ERCOT-specific)
-- **Demand response** — large loads that curtail during scarcity get paid and relieve the grid. Push for a **curtailment commitment** so the campus isn't competing with homes for power on peak days.
-- **New generation** — some operators fund solar/storage/gas to cover their load. Negotiate that clean capacity stays in your region.
-- **'Bring your own power'** — the strongest deals require the data center to add generation ≥ its demand, so it doesn't raise everyone else's bills.
-
-**Rule of thumb:** the headline investment number is for the press release. The
-number that matters to residents is the **net annual value after abatements** —
-new tax revenue + negotiated payments + infrastructure value, minus the cost of
-added services, water, and grid strain. Insist on seeing that net figure before
-any vote.
-
-## How a community protects itself
-
-Protection comes from **leverage used before the permit is granted** and
-**enforceable terms written into a binding agreement.** After approval, leverage
-is mostly gone. Sequence matters more than goodwill.
-
-#### Use your leverage while you still have it
-- **Zoning, permits, and utility hookups are your leverage.** The developer needs local approvals; that is the moment to negotiate.
-- **Never grant a tax abatement without matched commitments** — jobs, wages, water limits, noise limits, and a community fund, all with clawbacks if they're not met.
-- **Independent review, paid by the developer** — require the applicant to fund the town's own engineer, hydrologist, and attorney so you're not relying on the developer's studies.
-- **Phase the incentives** — abatements that step down and only continue if commitments are verified each year.
-
-#### Financial protections
-- **Clawback / recapture clauses** — if promised jobs, wages, or investment don't materialize, the abatement is repaid.
-- **Performance bonds & decommissioning escrow** — money set aside up front to remove the facility and restore the land if it's abandoned (a real risk as hardware and AI demand shift).
-- **Rate protection** — written assurance, ideally via the utility and PUC, that the campus's transmission costs are **not socialized onto residential ratepayers.**
-- **Assessment floor** — guard against the equipment value being appraised down to near-zero after a few years.
-
-#### Process protections
-- **Public hearings with real notice** and documents released *before* the meeting, not the night of.
-- **Annual public compliance reporting** — jobs, wages, water use, noise readings, tax paid — published, not filed away.
-- **A community oversight seat** — a resident/committee role in monitoring the agreement over its life.
-- **Assignment clause** — protections travel with the property if the data center is sold to another operator.
-
-**Watch for the split-vote trap.** Benefits (jobs, tax) are pitched to the whole
-county; costs (noise, water, traffic, a substation) land on the handful of
-families next to the site. A fair deal compensates the people who bear the local
-burden — not just the general fund.
-
-## Protecting residents' health & environment
-
-Data centers don't have smokestacks, but three real nuisances drive most
-community complaints: **noise, water, and backup-generator emissions.** Each is
-manageable — but only with limits written into the permit.
-
-#### 🔊 Noise — the #1 complaint at existing campuses
-- Thousands of cooling fans and chillers run 24/7, producing a constant low-frequency hum neighbors describe as the hardest to escape.
-- **Ask for:** a pre-construction **sound study**, an enforceable **property-line dB limit** (day and night), and a low-frequency standard — broad 'dBA' limits often miss the hum.
-- **Require:** setbacks from homes, sound walls / berms, enclosed or acoustically-treated equipment, and a **prohibition on evaporative/open-air fans** near residences.
-- **Enforce:** continuous noise monitoring with public data and penalties for exceedances — not a one-time test at commissioning.
-
-#### 💧 Water — cooling can consume a lot, in a state that's short on it
-- Evaporative cooling can use **millions of gallons per day**; in a drought-prone Texas county that competes directly with farms and households.
-- **Ask for:** a full **water-use disclosure** (gallons/day, source, peak-summer draw) and an independent hydrology review of aquifer / utility impact.
-- **Require:** **closed-loop, air-cooled, or reclaimed-water cooling** instead of potable water; a hard cap on consumption; and priority curtailment for the campus (not residents) during drought.
-- **Protect:** groundwater levels for neighboring wells, and wastewater/blowdown discharge quality.
-
-#### 🛢️ Backup generators — the real air-quality issue
-- Campuses keep large banks of **diesel backup generators**. Routine testing and grid outages run them, emitting NOₓ and diesel particulate — a genuine local air concern.
-- **Ask for:** the number and size of generators, fuel type, and permitted testing hours.
-- **Require:** **Tier 4 / low-emission or non-diesel backup** (natural gas, batteries, fuel cells), limited daytime testing, and setbacks from homes and schools.
-- **Verify:** air-permit compliance reporting to the community, not just to the state.
-
-#### 🌡️ Land, light, heat & habitat
-- **Visual & light** — require dark-sky-compliant, shielded lighting and vegetative screening so a 24/7 lit campus doesn't wash out a rural night sky.
-- **Heat & stormwater** — large impervious campuses shed heat and runoff; require stormwater management and landscaping.
-- **Construction phase** — dust control, truck-route limits, and restricted hours protect residents during the 1–3 year build.
-- **Site selection** — pushing the campus toward industrial land and away from homes, schools, and wells is the cheapest protection of all.
-
-**Health bottom line:** a well-sited, closed-loop, low-noise data center with
-clean backup power is a genuinely good neighbor. A poorly-conditioned one becomes
-a decade of noise, water, and air complaints. The difference is entirely in the
-conditions attached **before** the permit.
-
-## Putting it in a binding Community Benefits Agreement
-
-Goodwill is not enforceable. The tool that is: a **Community Benefits Agreement
-(CBA)** or **development agreement** — a signed contract, tied to the incentive
-and the permit, that spells out every commitment and the penalty for breaking it.
-
-| Section | What to lock in |
-|---|---|
-| **Investment & tax** | Minimum capital investment; net new tax revenue after any abatement; PILOT/380 payment schedule; assessment floor |
-| **Jobs & wages** | Permanent-job count, wage floor, local-hire %, construction local-vendor target, workforce-training funding |
-| **Community fund** | Fixed $/year or $/MW to a locally-controlled fund; escalation over time |
-| **Water** | Max gallons/day, cooling technology required, source, drought curtailment priority, well-impact protection |
-| **Noise** | Property-line dB limits (day/night + low-frequency), setbacks, continuous monitoring, penalties |
-| **Air / backup power** | Generator emissions tier, testing limits, setbacks, compliance reporting |
-| **Grid / energy** | Curtailment commitment, ratepayer-protection clause, bring-your-own-generation requirement |
-| **Accountability** | Annual public reporting, clawbacks, performance & decommissioning bonds, oversight seat, assignment clause |
-
-**The one-sentence test for any clause:** *If the operator simply ignores this,
-what specifically happens?* If the answer is 'nothing' or 'we'd ask them nicely,'
-it isn't a protection yet — it needs a number, a deadline, and a penalty.
-
-## Questions to ask before you vote
-
-A checklist for officials and residents at the public hearing.
-
-**Money**
-1. What is the **net** new annual tax revenue *after* every abatement and exemption?
-2. What added public costs (services, roads, water, grid) offset that?
-3. Is there a community benefit fund, and who controls it?
-
-**Jobs**
-4. How many *permanent* jobs, at what wages, and are those guaranteed with clawbacks?
-5. What's the commitment to hiring and buying locally?
-
-**Water**
-6. Exactly how many gallons per day, from what source, and what cooling technology?
-7. Who gets curtailed first in a drought — the campus or residents?
-
-**Power**
-8. Will this raise residential electric bills, and who guarantees it won't?
-9. Will the campus add its own generation, and curtail during grid emergencies?
-
-**Health & quality of life**
-10. What are the enforceable noise limits at the nearest home, and how are they monitored?
-11. What backup-generator emissions and testing limits apply?
-12. How far is the nearest home, school, and drinking-water well?
-
-**Accountability**
-13. Is every promise in a signed, enforceable agreement with penalties?
-14. Who reports compliance publicly each year, and what happens if the operator falls short — or sells the site?
-15. Who pays to remove the facility if it's abandoned?
-
-**If you remember one thing:** the community's leverage peaks the moment *before*
-approval and never returns. Every protection you want for the next 30 years has
-to be written down, priced, and signed **now.**
-"""
-
-
-def build_community_value():
-    """Plain-language playbook: how a community captures value from a data-center
-    deal and protects residents. Ported from the ERCOT suite (belongs here)."""
-    body = f"""
-<header>
-  <div class="kicker">Community playbook</div>
-  <h1>Data centers &amp; your community</h1>
-  <p class="sub">What value a community can capture from a data center, how to
-  write it into an enforceable deal, and how to protect residents' health, water,
-  and quality of life. Educational reference — not legal or financial advice.
-  Texas/ERCOT-oriented, but the leverage and protections apply anywhere.</p>
-</header>
-<section>{_md_sections(_COMMUNITY_VALUE_MD)}</section>
-<section>
-  <p class="muted">General educational reference. Specific abatement law, water
-  rights, and permitting vary by jurisdiction — engage independent legal,
-  engineering, and hydrology counsel (ideally developer-funded) before entering
-  any agreement. See also the <a href="cba-clauses.html">model CBA clauses</a>,
-  <a href="hearing-questions.html">hearing questions</a>, and
-  <a href="siting.html">siting score</a>.</p>
-</section>
-"""
-    return page(
-        "Data centers & your community — AI GridWatch",
-        "How a community captures value from a data-center deal and protects "
-        "residents' health, water, and quality of life — tax, jobs, CBA terms, "
-        "noise/water/air limits, and questions to ask before you vote.",
-        body, f"{SITE_URL}/community-value",
-        jsonld=_breadcrumb(("Home", SITE_URL),
-                           ("Community value", f"{SITE_URL}/community-value")))
 
 
 _GRADE_COLORS = {"A": "#16a34a", "B": "#65a30d", "C": "#d97706",
@@ -14134,8 +12779,6 @@ def _sw_card(w, p="", compact=False):
     parts.append(_sr_mentions(w))
     links = []
     if w["sitting"]:
-        links.append(f'<a class="btn ghost" href="{p}senators.html#write-{st}">'
-                     f'Write to {esc(w["name"])} &rarr;</a>')
         links.append(f'<a class="btn ghost" href="{p}senators.html#sen-'
                      f'{esc(w["bioguide"].lower())}">On the senators page</a>')
     else:
@@ -14370,7 +13013,7 @@ appears on <a href="senators.html">the page for all 100 senators</a>.</p>
   <h2>See also</h2>
   <ul>
     <li><a href="senators.html">All 100 senators</a> — the sitting Senate,
-      with a letter, call script and meeting request for yours.</li>
+      and what each has done on data centers.</li>
     <li><a href="house-races.html">2026 House races</a> — all 435 districts.</li>
     <li><a href="scorecard.html">Officials scorecard</a> — A–F grades on
       documented actions.</li>
@@ -14736,149 +13379,6 @@ def _sen_block(s):
             + "".join(parts) + '</div>')
 
 
-def _sen_write_section(rows, names):
-    """Contact links plus three editable templates, filled in client-side.
-
-    Same bargain as the Start here wizard: plain JS, one JSON blob, no
-    requests — and a download at the end so the letter can leave the page.
-    The templates ask for one specific, sourced thing (the ratepayer bills
-    already cited on this page) rather than for vague concern, because a
-    staffer logs a letter by the bill it names. A senator who already
-    cosponsored gets a thank-you-and-keep-going version instead of an ask;
-    sending the ask to a cosponsor tells the office the writer did not look.
-    """
-    blob = {}
-    for s in rows:
-        st = s.get("stance") or {}
-        blob.setdefault(s["state"], []).append({
-            "name": s["name"], "party": s["party"], "last": s["last"],
-            "contact": s.get("contact") or s.get("website") or "",
-            "website": s.get("website") or "", "phone": s.get("phone") or "",
-            "grade": st.get("grade") or "", "action": st.get("text") or "",
-            "ballot": s["on_ballot_2026"], "next": s["next_election"],
-        })
-    state_opts = "".join(
-        f'<option value="{esc(abbr)}">{esc(names.get(abbr, abbr))}</option>'
-        for abbr in sorted(blob, key=lambda a: names.get(a, a)))
-    data = json.dumps({"sen": blob, "names": {a: names.get(a, a) for a in blob}},
-                      ensure_ascii=False).replace("</", "<\\/")
-    return f"""
-<section id="write" class="panel" style="margin:28px 0">
-  <h2 style="margin-top:0">Write to your senators</h2>
-  <p>Pick your state. You get both senators' contact links and phone numbers,
-  and three templates already filled in with their names and the bills on
-  this page. Edit the bracketed parts, then copy or download. A letter that
-  names a specific bill gets logged by the bill; a letter that says "I'm
-  worried about data centers" gets logged as correspondence.</p>
-  <div style="display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
-    <label>Your state<br><select id="wst" onchange="snRender()" style="width:100%;padding:8px;
-      border-radius:8px;border:1px solid #2a3a55;background:#0b1220;color:#eaf0f7">
-      <option value="">— choose —</option>{state_opts}</select></label>
-    <label>Your name<br><input id="wname" placeholder="Jane Resident" oninput="snRender()"
-      style="width:100%;padding:8px;border-radius:8px;border:1px solid #2a3a55;background:#0b1220;color:#eaf0f7"></label>
-    <label>Your town or county<br><input id="wtown" placeholder="Vineland, NJ" oninput="snRender()"
-      style="width:100%;padding:8px;border-radius:8px;border:1px solid #2a3a55;background:#0b1220;color:#eaf0f7"></label>
-    <label>Project near you (optional)<br><input id="wproj" placeholder="the 300 MW campus proposed on Route 55" oninput="snRender()"
-      style="width:100%;padding:8px;border-radius:8px;border:1px solid #2a3a55;background:#0b1220;color:#eaf0f7"></label>
-  </div>
-  <div id="wcontacts" style="margin-top:14px"></div>
-  <div id="wtabs" style="margin-top:14px;display:none">
-    <p style="margin:0 0 8px">
-      <button class="btn ghost" type="button" onclick="snTab('letter')">Letter or email</button>
-      <button class="btn ghost" type="button" onclick="snTab('call')">30-second phone script</button>
-      <button class="btn ghost" type="button" onclick="snTab('meet')">Request a meeting</button>
-    </p>
-    <textarea id="wout" rows="18" style="width:100%;padding:10px;border-radius:8px;
-      border:1px solid #2a3a55;background:#0b1220;color:#eaf0f7;font:14px/1.45 inherit"></textarea>
-    <p style="margin:8px 0 0">
-      <button class="btn" type="button" onclick="snCopy()">Copy</button>
-      <button class="btn ghost" type="button" onclick="snDownload()">Download .txt</button>
-      <span id="wmsg" class="muted" style="margin-left:8px"></span></p>
-    <p class="muted" style="font-size:13px;margin-top:8px">Senate offices don't
-    publish direct email addresses; "Contact" opens the official webform. Paste
-    the letter there, or read the phone script to whoever answers — a staffer
-    tallies calls by issue and bill.</p>
-  </div>
-</section>
-<script>
-var SN={data};
-var snTabName='letter';
-function snPick(st){{var el=document.getElementById('wst');el.value=st;snRender();}}
-(function(){{var m=/^#write-([a-z]{{2}})$/i.exec(location.hash);
-  if(m){{snPick(m[1].toUpperCase());
-    var w=document.getElementById('write'); if(w) w.scrollIntoView();}}}})();
-function snTab(t){{snTabName=t;snRender();}}
-function snEl(id){{return document.getElementById(id).value.trim();}}
-function snRender(){{
-  var st=snEl('wst'); var box=document.getElementById('wcontacts');
-  var tabs=document.getElementById('wtabs');
-  if(!st){{box.innerHTML='';tabs.style.display='none';return;}}
-  var sens=SN.sen[st]; var h='';
-  sens.forEach(function(s){{
-    var links=[];
-    if(s.contact)links.push('<a href="'+s.contact+'" rel="nofollow">Contact form</a>');
-    if(s.website)links.push('<a href="'+s.website+'" rel="nofollow">Website</a>');
-    if(s.phone)links.push('<a href="tel:'+s.phone+'">'+s.phone+'</a>');
-    var rec=s.action?'<br><span class="muted">On record: '+s.action+'</span>':
-      '<br><span class="muted">No documented action on data centers located.</span>';
-    h+='<p style="margin:0 0 8px"><strong>Sen. '+s.name+'</strong> <span class="muted">('+s.party+
-       (s.ballot?', on the 2026 ballot':', next on the ballot '+s.next)+')</span> — '+links.join(' · ')+rec+'</p>';
-  }});
-  box.innerHTML=h; tabs.style.display='';
-  document.getElementById('wout').value=snText(st,sens);
-}}
-function snText(st,sens){{
-  var name=snEl('wname')||'[your name]', town=snEl('wtown')||'[your town], '+st;
-  var proj=snEl('wproj'); var stname=SN.names[st];
-  var bills='the Power for the People Act, the GRID Act, and the Ratepayer Protection Act';
-  var ask='I am asking you to cosponsor and push for a floor vote on '+bills+
-    ' — the bills that require large loads like data centers to pay for the generation and grid upgrades they cause, instead of passing those costs to households through utility rates.';
-  var local=proj?('In '+town+', we are facing '+proj+'. ') : ('I live in '+town+'. ');
-  var out=[];
-  sens.forEach(function(s){{
-    var thanks=s.grade==='A'||s.grade==='B';
-    if(snTabName==='letter'){{
-      out.push('Dear Senator '+s.last+',\\n\\n'+local+
-        (thanks?('Thank you for your work on this: '+s.action+' Please keep pushing — and please press leadership for a floor vote on '+bills+'.')
-               :ask)+
-        '\\n\\nData centers are the largest new source of electricity demand in '+stname+' and nationally. Utilities are already asking regulators to approve new generation and transmission for them, and the cost of that buildout lands on residential bills unless Congress and the states require the customers who cause it to pay for it. Local governments also need the authority to say no or to condition approval — a moratorium or a community benefits agreement should not be preempted from Washington.\\n\\n'+
-        'Specifically, I ask you to:\\n'+
-        '1. '+(thanks?'Keep cosponsoring, and':'Cosponsor')+' the ratepayer-protection bills above, and ask for a hearing in the Energy and Natural Resources Committee.\\n'+
-        '2. Oppose any federal preemption of local zoning, moratoriums, or water rules for data centers.\\n'+
-        '3. Support requiring data-center operators to disclose their electricity and water use publicly, by site.\\n'+
-        '4. Tell me, in writing, where you stand on each of these.\\n\\n'+
-        'I would welcome a reply, and I would be glad to meet with your '+stname+' staff.\\n\\nSincerely,\\n'+name+'\\n'+town);
-    }} else if(snTabName==='call'){{
-      out.push('CALL: Sen. '+s.name+(s.phone?' — '+s.phone:'')+'\\n\\n'+
-        'Hi, my name is '+name+' and I am a constituent in '+town+'. '+
-        (proj?'We have '+proj+' proposed near us. ':'')+
-        'I am calling to ask Senator '+s.last+' to '+(thanks?'keep pushing':'cosponsor')+' the Power for the People Act, the GRID Act and the Ratepayer Protection Act, so data centers pay for the grid upgrades they cause instead of putting them on our electric bills. '+
-        (thanks?'Please thank the senator for what they have already done on this. ':'')+
-        'I would also like to know whether the senator opposes federal preemption of local zoning and moratoriums for data centers. Can you tell me where the senator stands, or have someone follow up? My contact is [phone or email]. Thank you.');
-    }} else {{
-      out.push('Subject: Meeting request — data-center costs in '+town+'\\n\\nDear Scheduler for Senator '+s.last+',\\n\\n'+
-        'I am writing on behalf of residents of '+town+' to request a meeting with the senator or the '+stname+' state director. '+
-        (proj?'We are facing '+proj+', and ':'')+'we want to brief the office on what data-center growth is doing to local electric bills, water, and land use, and to ask the senator to '+(thanks?'keep leading on':'support')+' ratepayer-protection legislation ('+bills+').\\n\\n'+
-        'We can meet in the district office, by phone, or bring the senator to a site visit. We will bring a one-page brief and residents who can speak to specifics.\\n\\n'+
-        'Proposed dates: [two or three options]\\nContact: '+name+', [phone], [email]\\n\\nThank you for your time.\\n\\n'+name+'\\n'+town);
-    }}
-  }});
-  return out.join('\\n\\n' + '─'.repeat(40) + '\\n\\n');
-}}
-function snCopy(){{
-  var t=document.getElementById('wout'); t.select();
-  try{{navigator.clipboard.writeText(t.value);}}catch(e){{document.execCommand('copy');}}
-  document.getElementById('wmsg').textContent='Copied.';
-}}
-function snDownload(){{
-  var st=snEl('wst')||'senators';
-  var b=new Blob([document.getElementById('wout').value],{{type:'text/plain'}});
-  var a=document.createElement('a');a.href=URL.createObjectURL(b);
-  a.download='letter-to-'+st.toLowerCase()+'-senators-'+snTabName+'.txt';a.click();
-}}
-</script>"""
-
-
 # The legislation tracker publishes only once scripts/fetch_legislation.py
 # (LEGISCAN_API_KEY) has written its cache. Without it build_legislation()
 # renders a "being populated" placeholder, so main() skips the page and the
@@ -15187,9 +13687,7 @@ def build_senators():
   <h3 style="margin:0 0 4px">{esc(st)}</h3>
   {_sr_stakes(abbr)}
   {''.join(_sen_block(x) for x in sens)}
-  <p style="margin:10px 0 0"><a class="btn ghost" href="#write"
-     onclick="snPick('{esc(abbr)}')">Write to {esc(st)}'s senators &rarr;</a>
-     <a class="btn ghost" href="states/{slugify(st)}.html">{esc(st)} data-center page</a></p>
+  <p style="margin:10px 0 0"><a class="btn ghost" href="states/{slugify(st)}.html">{esc(st)} data-center page</a></p>
 </section>"""
 
     body = f"""
@@ -15228,8 +13726,6 @@ source for one of them, <a href="#method">send it to us</a>.</p></div>
 
 <h2 id="states">By state</h2>
 {cards}
-
-{_sen_write_section(rows, names)}
 
 <section id="method">
   <h2>How this page is built</h2>
@@ -15468,10 +13964,9 @@ def build_officials():
 <section>
   <p class="muted">Sources: senate.gov, house.gov, OpenStates, NACo, USA.gov,
   state municipal leagues. Each state's PUC has its own dedicated
-  <a href="puc.html">PUC directory page</a>. Curated town/county rosters for
-  localities with an active fight live in the
-  <a href="start-here.html">GridWatch toolkit</a> (they change too often for a
-  static page).</p>
+  <a href="puc.html">PUC directory page</a>. Curated town and county rosters
+  for localities with an active data center proposal are on their
+  <a href="communities/index.html">community pages</a>.</p>
 </section>
 <script>
 (function() {{
@@ -15500,587 +13995,6 @@ def build_officials():
         jsonld=_breadcrumb(
             ("Home", SITE_URL),
             ("Officials", f"{SITE_URL}/officials")))
-
-
-def build_case_studies():
-    """Merge MORATORIUM_OUTCOMES + CBA_BENCHMARKS + COMPANY_CONCESSIONS."""
-    cat_class = {
-        "CBA secured": "good",
-        "Ban sustained": "info",
-        "No protections": "bad",
-        "Political shift": "warn",
-    }
-    outcome_cards = []
-    for o in MORATORIUM_OUTCOMES:
-        cls = cat_class.get(o["category"], "info")
-        outcome_cards.append(f"""
-<div class="note {cls}">
-  <p><strong>{esc(o['locality'])}, {esc(o['state'])}</strong> —
-  <span class="muted" style="font-size:12px;text-transform:uppercase;letter-spacing:.05em">
-  {esc(o['category'])}</span></p>
-  <p><strong>{esc(o['headline'])}</strong></p>
-  <p>{esc(o['outcome'])}</p>
-</div>""")
-
-    bench_rows = "\n".join(
-        f"<tr><td><strong>{esc(b['community'])}, {esc(b['state'])}</strong></td>"
-        f"<td>{esc(b['company'])}</td>"
-        f"<td>{esc(b['won'])}{_prov_links(b)}</td></tr>"
-        for b in CBA_BENCHMARKS)
-
-    concession_sections = []
-    for company, info in COMPANY_CONCESSIONS.items():
-        concession_items = info["concessions"]
-        if concession_items:
-            concessions = "\n".join(
-                f"<li><strong>{esc(c['where'])}</strong> "
-                f"({esc(c['year'])}) — {esc(c['what'])}{_prov_links(c)}</li>"
-                for c in concession_items)
-            concessions_html = f"<ul>{concessions}</ul>"
-        else:
-            concessions_html = ('<p class="muted"><em>No documented concessions yet '
-                                '— if your community has negotiated with this company, '
-                                '<a href="mailto:info@aigridwatch.com">let us know</a>.</em></p>')
-        concession_sections.append(f"""
-<section id="{slugify(company)}">
-  <h3 style="color:var(--teal);font-size:16px;margin-top:24px">{esc(company)}</h3>
-  <p class="muted"><em>Negotiation pattern:</em> {esc(info['pattern'])}</p>
-  {concessions_html}
-</section>""")
-
-    body = f"""
-<header>
-  <div class="kicker">Case studies</div>
-  <h1>What communities have actually won — and lost</h1>
-  <p class="sub">Documented outcomes from six moratorium fights, four
-  benchmark CBAs, and every hyperscaler's documented pattern of concession.
-  If you want to know what's realistic to ask for, this is where to start.</p>
-</header>
-
-<section>
-  <h2>Moratorium outcomes</h2>
-  <p class="muted">Six real cases; the categories reflect what the community
-  ended up with, not what was originally proposed.</p>
-  {"".join(outcome_cards)}
-</section>
-
-<section>
-  <h2>Benchmark CBAs — what similar communities won</h2>
-  <div style="overflow-x:auto"><table>
-    <tr><th>Community</th><th>Developer</th><th>What they won</th></tr>
-    {bench_rows}
-  </table></div>
-  <p class="muted">Every one of these happened <em>before</em> final approval.
-  Timing is the leverage.</p>
-</section>
-
-<section>
-  <h2>How each hyperscaler negotiates</h2>
-  <p class="muted">Documented concessions and the pattern behind them. Use
-  these to anchor your ask to what the same company has already agreed to
-  elsewhere.</p>
-  {"".join(concession_sections)}
-</section>
-
-<section>
-  <p class="muted"><strong>See also:</strong>
-  <a href="tax-breaks.html">The opportunity cost of subsidy packages</a> ·
-  <a href="cba-clauses.html">Model CBA clauses</a> ·
-  <a href="moratoriums.html">Full moratorium tracker</a> ·
-  <a href="start-here.html">Generate a meeting brief with these precedents pre-loaded</a></p>
-</section>
-"""
-    return page(
-        "Case studies — AI GridWatch",
-        "What communities have actually won and lost in data-center fights: moratorium outcomes, benchmark CBAs, per-hyperscaler negotiation patterns.",
-        body, f"{SITE_URL}/case-studies",
-        jsonld=_breadcrumb(
-            ("Home", SITE_URL),
-            ("Case studies", f"{SITE_URL}/case-studies")))
-
-
-def build_hearing_questions():
-    """Printable one-pager: questions to ask at your hearing."""
-    body = f"""
-<header>
-  <div class="kicker">Hearing prep</div>
-  <h1>Questions to ask at your next hearing</h1>
-  <p class="sub">A one-page cheat sheet distilled from the wizard. Print it,
-  screenshot it, hand it to a neighbor. Every question is designed to force
-  a specific answer onto the record.</p>
-</header>
-<input type="text" id="hq-search" placeholder="Filter questions — e.g. water, noise, tax..."
-       autocomplete="off"
-       style="width:100%;max-width:440px;background:var(--card);color:var(--ink);
-       border:1px solid var(--rule);border-radius:10px;padding:10px 14px;
-       font-size:15px;margin-bottom:14px">
-<p class="muted" id="hq-count"></p>
-
-<section class="hq-sec">
-  <h2>Power &amp; the grid</h2>
-  <ol>
-    <li>What is the <strong>peak MW draw</strong> at full build-out, not
-    at commissioning?</li>
-    <li>What transmission and substation upgrades does this project require,
-    and <strong>which side of the utility fence</strong> pays for each?</li>
-    <li>If any transmission goes into the utility's rate base, what is the
-    <strong>projected monthly impact on residential customers</strong>, per
-    the utility's own filed testimony?</li>
-    <li>Will the developer accept a <strong>large-load tariff</strong>
-    guaranteeing 100% of grid-upgrade costs stay off residential bills?</li>
-    <li>What backup generation is planned, how many hours per year is it
-    permitted to run, and are the units <strong>Tier 4 or battery</strong>
-    rather than legacy diesel?</li>
-  </ol>
-</section>
-
-<section class="hq-sec">
-  <h2>Water</h2>
-  <ol>
-    <li>What is the <strong>daily and annual water withdrawal</strong> at
-    full build-out?</li>
-    <li>What percentage of the municipal supply does that represent?</li>
-    <li>Will the developer commit to a <strong>hard cap in gallons per
-    day</strong>, with a surcharge for exceeding it, filed as a permit
-    condition?</li>
-    <li>If evaporative cooling is proposed, will the developer commit to
-    <strong>recycled or non-potable water</strong> as Microsoft has for
-    its new builds?</li>
-    <li>Will water usage reports be filed as <strong>public record</strong>,
-    not marked proprietary?</li>
-  </ol>
-</section>
-
-<section class="hq-sec">
-  <h2>Money &amp; taxes</h2>
-  <ol>
-    <li>What is the <strong>total value of all tax abatements</strong>
-    (property, equipment, sales) over the abatement period?</li>
-    <li>What annual <strong>community benefit payment</strong> is on offer,
-    in $/MW/year, and is it CPI-adjusted?</li>
-    <li>Are there <strong>clawback provisions</strong> if the developer
-    doesn't hit hiring or investment targets?</li>
-    <li>Will data-center tax revenue be <strong>allocated to reduce
-    residential property taxes</strong>, as Loudoun County does?</li>
-    <li>What is the <strong>decommissioning bond</strong>, in $/MW, and when
-    is it posted?</li>
-  </ol>
-</section>
-
-<section class="hq-sec">
-  <h2>Noise &amp; light</h2>
-  <ol>
-    <li>What is the <strong>maximum modeled noise level</strong> at the
-    nearest residential property line, and what limit will be recorded as
-    a permit condition?</li>
-    <li>Will noise be <strong>measured after commissioning</strong>, not
-    just modeled beforehand, and reported publicly?</li>
-    <li>Will exterior lighting be <strong>full-cutoff, shielded, and at or
-    below 3000K</strong> per AMA community guidance?</li>
-  </ol>
-</section>
-
-<section class="hq-sec">
-  <h2>Process &amp; transparency</h2>
-  <ol>
-    <li>Who is the <strong>ultimate parent</strong> of the LLC on the
-    application? What is the tenant chain?</li>
-    <li>Are there <strong>NDAs</strong> between the developer and any
-    municipal official or utility that limit what can be disclosed at this
-    hearing?</li>
-    <li>What is the <strong>proposed build-out ceiling</strong> on this
-    parcel — not phase one, but the full site plan?</li>
-    <li>Will the developer agree to <strong>quarterly public reporting</strong>
-    on water, noise, and generator hours as a permit condition?</li>
-    <li>What happens if the tenant walks after <strong>year ten</strong> of
-    the abatement — who owns the stranded infrastructure?</li>
-  </ol>
-</section>
-
-<section>
-  <div class="note info"><p><strong>Bring receipts.</strong> Every one of
-  these questions has a documented precedent elsewhere. The
-  <a href="case-studies.html">case studies</a> page has the citations; the
-  <a href="cba-clauses.html">CBA clause library</a> has drop-in language
-  to attach to any answer you're not satisfied with.</p></div>
-  <p><a class="btn" href="start-here.html">Generate a personalized brief with your community's numbers &rarr;</a></p>
-</section>
-<script>
-(function() {{
-  var q = document.getElementById('hq-search');
-  var secs = Array.from(document.querySelectorAll('.hq-sec'));
-  var ct = document.getElementById('hq-count');
-  q.addEventListener('input', function() {{
-    var s = q.value.toLowerCase();
-    var shown = 0;
-    secs.forEach(function(sec) {{
-      var items = Array.from(sec.querySelectorAll('li'));
-      var any = false;
-      items.forEach(function(li) {{
-        var match = !s || li.textContent.toLowerCase().indexOf(s) >= 0;
-        li.style.opacity = match ? '1' : '0.25';
-        if (match) any = true;
-      }});
-      sec.style.display = any ? '' : 'none';
-      if (any) shown += items.filter(function(li) {{ return li.style.opacity !== '0.25'; }}).length;
-    }});
-    ct.textContent = s ? (shown + ' question' + (shown === 1 ? '' : 's') + ' match') : '';
-  }});
-}})();
-</script>
-"""
-    return page(
-        "Questions to ask at your hearing — AI GridWatch",
-        "A printable one-pager of the specific questions communities should ask a data-center developer at a planning or PUC hearing.",
-        body, f"{SITE_URL}/hearing-questions",
-        og_image=_og_image("hearing-questions"),
-        jsonld=_breadcrumb(
-            ("Home", SITE_URL),
-            ("Hearing questions", f"{SITE_URL}/hearing-questions")))
-
-
-def build_opposition():
-    """Know the Opposition — catalog of industry lobby groups, their claims,
-    and sourced counter-arguments."""
-
-    tier_icons = {
-        "Primary lobby": "⚠️",
-        "Green cover": "\U0001f333",
-        "Policy & technical authority": "\U0001f3db️",
-        "Technical authority": "\U0001f4ca",
-        "Community engagement": "\U0001f91d",
-        "State-level / commissioned": "\U0001f4cd",
-    }
-    tier_cls = {
-        "Primary lobby": "bad",
-        "Green cover": "warn",
-        "Policy & technical authority": "warn",
-        "Technical authority": "info",
-        "Community engagement": "info",
-        "State-level / commissioned": "info",
-    }
-
-    org_sections = []
-    total_claims = 0
-    for org in INDUSTRY_LOBBY:
-        slug = slugify(org["name"])
-        icon = tier_icons.get(org["tier"], "")
-        cls = tier_cls.get(org["tier"], "info")
-        abbr_label = f' ({esc(org["abbr"])})' if org.get("abbr") else ""
-
-        res_links = ""
-        if org["resources"]:
-            res_items = " &middot; ".join(
-                f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(label)}</a>'
-                for label, url in org["resources"])
-            res_links = f'<p class="muted" style="font-size:13px">{res_items}</p>'
-
-        claim_cards = []
-        for c in org["claims"]:
-            total_claims += 1
-            src_link = ""
-            if c.get("source"):
-                src_link = (f' <a href="{esc(c["source"])}" target="_blank" '
-                            f'rel="noopener" style="font-size:12px">[source]</a>')
-            claim_cards.append(f"""
-<div class="opp-claim" style="background:var(--card);border:1px solid var(--rule);
-  border-radius:10px;padding:16px;margin:10px 0">
-  <p style="margin:0 0 8px"><strong>Industry claim:</strong> {esc(c['claim'])}{src_link}</p>
-  <p style="margin:0;color:var(--teal)"><strong>Counter:</strong> {esc(c['counter'])}</p>
-</div>""")
-
-        funding = ""
-        if org.get("funding_note"):
-            funding = (f'<p style="font-size:13px;color:var(--muted);margin-top:8px">'
-                       f'<em>{esc(org["funding_note"])}</em></p>')
-
-        org_sections.append(f"""
-<section id="{slug}" class="opp-org">
-  <div class="note {cls}" style="margin:0">
-    <p><strong style="font-size:17px">{icon} {esc(org['name'])}{abbr_label}</strong>
-    <span class="muted" style="font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-left:8px">{esc(org['tier'])}</span></p>
-    <p class="muted" style="font-size:13px"><a href="{esc(org['url'])}" target="_blank" rel="noopener">{esc(org['url'])}</a></p>
-    {res_links}
-    {funding}
-  </div>
-  {"".join(claim_cards)}
-</section>""")
-
-    meta_cards = "\n".join(f"""
-<li><a href="{esc(m['url'])}" target="_blank" rel="noopener">
-<strong>{esc(m['title'])}</strong></a> ({esc(m['outlet'])}) &mdash;
-{esc(m['summary'])}</li>"""
-        for m in LOBBY_META_SOURCES)
-
-    # --- Tactics playbook — auto-mined from story archive ---
-    all_stories = []
-    try:
-        import json as _json
-        _sc = pathlib.Path("data/story_candidates.json")
-        if _sc.exists():
-            _sa = _json.loads(_sc.read_text(encoding="utf-8"))
-            all_stories = _sa.get("stories", [])
-    except Exception:
-        pass
-
-    industry_tactics = [t for t in TACTICS_PLAYBOOK if t["side"] == "industry"]
-    community_tactics = [t for t in TACTICS_PLAYBOOK if t["side"] == "community"]
-    total_story_matches = 0
-
-    def _tactic_card(t, stories):
-        nonlocal total_story_matches
-        kws = t["keywords"]
-        hits = []
-        for s in stories:
-            tl = s.get("title", "").lower()
-            if any(kw in tl for kw in kws):
-                hits.append(s)
-            if len(hits) >= 5:
-                break
-        total_story_matches += len(hits)
-        examples_html = ""
-        if hits:
-            items = "\n".join(
-                f'<li><a href="{esc(h.get("link",""))}" target="_blank" '
-                f'rel="noopener">{esc(h["title"][:120])}</a> '
-                f'<span class="muted">({esc(h.get("outlet",""))})</span></li>'
-                for h in hits)
-            examples_html = (
-                f'<details style="margin-top:8px"><summary style="cursor:pointer;'
-                f'font-size:13px;color:var(--teal)">📰 {len(hits)} headline'
-                f'{"s" if len(hits) != 1 else ""} in the archive</summary>'
-                f'<ul style="font-size:13px;margin:6px 0 0">{items}</ul></details>')
-        side_cls = "bad" if t["side"] == "industry" else "good"
-        counter_html = ""
-        if t.get("how_to_counter"):
-            label = "How to counter" if t["side"] == "industry" else "How to use"
-            counter_html = (
-                f'<p style="margin:8px 0 0;font-size:13px;color:var(--teal)">'
-                f'<strong>{label}:</strong> {esc(t["how_to_counter"])}</p>')
-        return f"""
-<div class="tactic-card" style="background:var(--card);border:1px solid var(--rule);
-  border-radius:10px;padding:16px;margin:10px 0">
-  <p style="margin:0 0 6px"><strong>{t['icon']} {esc(t['name'])}</strong>
-  <span class="pill {side_cls}" style="font-size:11px;padding:2px 8px;border-radius:99px;
-    margin-left:6px">{esc(t['side'])}</span></p>
-  <p style="margin:0 0 4px;font-size:14px">{esc(t['summary'])}</p>
-  <p style="margin:0;font-size:13px;color:var(--muted)"><strong>Why it works:</strong>
-  {esc(t['why_it_works'])}</p>
-  {counter_html}
-  {examples_html}
-</div>"""
-
-    industry_cards = "\n".join(_tactic_card(t, all_stories) for t in industry_tactics)
-    community_cards = "\n".join(_tactic_card(t, all_stories) for t in community_tactics)
-
-    # --- "In the wild" (legacy categories kept for broader coverage) ---
-    wild_categories = [
-        ("Electricity rates", [
-            "lowering your electric", "not raising rate", "don't raise rate",
-            "e3 report", "no rate impact",
-        ]),
-        ("Good neighbor claims", [
-            "good neighbor", "data center day",
-        ]),
-    ]
-    wild_html = ""
-    for cat_name, cat_kws in wild_categories:
-        hits = []
-        for s in all_stories:
-            tl = s.get("title", "").lower()
-            if any(kw in tl for kw in cat_kws):
-                hits.append(s)
-            if len(hits) >= 6:
-                break
-        if hits:
-            items = "\n".join(
-                f'<li><a href="{esc(h.get("link",""))}" target="_blank" '
-                f'rel="noopener">{esc(h["title"][:120])}</a> '
-                f'<span class="muted">({esc(h.get("outlet",""))})</span></li>'
-                for h in hits[:5])
-            wild_html += (
-                f'<h3 style="font-size:15px;margin-top:16px">{esc(cat_name)}</h3>'
-                f'<ul style="font-size:14px">{items}</ul>')
-
-    wild_section = ""
-    if wild_html:
-        wild_section = (
-            '<section>\n'
-            '  <h2>Specific claims in the wild</h2>\n'
-            '  <p class="muted">Headlines where specific industry talking points met '
-            'community pushback. Pulled automatically from our '
-            '<a href="story-tracker.html">story tracker</a> archive.</p>\n'
-            + wild_html +
-            '\n</section>')
-
-    body = f"""
-<header>
-  <div class="kicker">Know the opposition</div>
-  <h1>Industry lobby &amp; tactics playbook</h1>
-  <p class="sub">{len(INDUSTRY_LOBBY)} lobby organizations, {len(TACTICS_PLAYBOOK)} documented tactics
-  ({len(industry_tactics)} industry, {len(community_tactics)} community),
-  and {total_story_matches}+ matching headlines auto-mined from our archive of {len(all_stories):,}
-  community-impact stories. Know their moves before you walk into the room.</p>
-</header>
-<input type="text" id="opp-search" placeholder="Search organizations, tactics, claims..."
-       autocomplete="off"
-       style="width:100%;max-width:440px;background:var(--card);color:var(--ink);
-       border:1px solid var(--rule);border-radius:10px;padding:10px 14px;
-       font-size:15px;margin-bottom:14px">
-<p class="muted" id="opp-count"></p>
-
-<nav style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px">
-  <a href="#lobby-orgs" class="btn btn-sm">Lobby organizations</a>
-  <a href="#industry-tactics" class="btn btn-sm">Industry tactics</a>
-  <a href="#community-tactics" class="btn btn-sm">Community tactics</a>
-  <a href="#playbook-summary" class="btn btn-sm">Playbook summary</a>
-</nav>
-
-<section id="lobby-orgs">
-  <h2>Lobby organizations</h2>
-  <p class="muted">{len(INDUSTRY_LOBBY)} groups shaping the narrative around data center development.</p>
-</section>
-
-<div id="opp-sections">
-{"".join(org_sections)}
-</div>
-
-<section>
-  <h2>Investigative reporting on the lobby</h2>
-  <ul>{meta_cards}</ul>
-</section>
-
-<section id="industry-tactics">
-  <h2>Industry tactics &mdash; what they do</h2>
-  <p class="muted">{len(industry_tactics)} documented tactics used by data center developers
-  and their lobbyists. Each is paired with real headlines from our archive and
-  a concrete counter-strategy.</p>
-  <div class="tactics-grid">
-  {industry_cards}
-  </div>
-</section>
-
-<section id="community-tactics">
-  <h2>Community tactics &mdash; what works</h2>
-  <p class="muted">{len(community_tactics)} proven approaches communities have used to win
-  protections, delay bad projects, or stop them entirely. Headlines show
-  these tactics in action.</p>
-  <div class="tactics-grid">
-  {community_cards}
-  </div>
-</section>
-
-{wild_section}
-
-<section id="playbook-summary">
-  <h2>The playbook at a glance</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));gap:16px">
-  <div class="note bad" style="margin:0">
-  <p><strong>Their playbook (what to watch for):</strong></p>
-  <ol style="font-size:14px">
-    <li><strong>Secrecy first</strong> &mdash; NDAs, LLCs, and rushed timelines
-    prevent organized opposition from forming.</li>
-    <li><strong>Inflate the benefits</strong> &mdash; Headline job and tax numbers
-    use multipliers or ignore abatements.</li>
-    <li><strong>Obscure the costs</strong> &mdash; Water use is "proprietary," grid
-    costs are socialized, noise is "within code."</li>
-    <li><strong>Divide the community</strong> &mdash; Target different messages to
-    different groups. Offer small concessions to peel off moderates.</li>
-    <li><strong>Sue if blocked</strong> &mdash; Threaten regulatory-takings suits
-    to chill moratorium votes.</li>
-    <li><strong>Greenwash</strong> &mdash; PPA announcements without additionality.
-    Net-zero pledges with decade-long timelines.</li>
-  </ol></div>
-  <div class="note good" style="margin:0">
-  <p><strong>Your playbook (what actually works):</strong></p>
-  <ol style="font-size:14px">
-    <li><strong>Buy time</strong> &mdash; Moratoriums give communities months to study
-    impacts and organize.</li>
-    <li><strong>Pack the room</strong> &mdash; Visible turnout is the single most
-    effective pressure on elected officials.</li>
-    <li><strong>Force transparency</strong> &mdash; FOIA the agreements. Demand
-    water/energy/noise disclosure as permit conditions.</li>
-    <li><strong>Build a broad coalition</strong> &mdash; Environmental + fiscal +
-    property-rights allies are harder to dismiss.</li>
-    <li><strong>Go to the ballot</strong> &mdash; Direct democracy bypasses captured
-    councils (90% no in Scio Township).</li>
-    <li><strong>Make it a pattern story</strong> &mdash; Media coverage of noise,
-    broken promises, or tax giveaways creates political risk.</li>
-  </ol></div>
-  </div>
-</section>
-
-<section>
-  <p class="muted"><strong>See also:</strong>
-  <a href="hearing-questions.html">Questions to ask at your hearing</a> &middot;
-  <a href="case-studies.html">What communities have won and lost</a> &middot;
-  <a href="cba-clauses.html">Model CBA clauses</a> &middot;
-  <a href="tax-breaks.html">The real cost of tax breaks</a></p>
-  <p class="muted" style="font-size:12px">Last updated: {INDUSTRY_LOBBY[0]['as_of'] if INDUSTRY_LOBBY else 'unknown'}.
-  Tactics are matched to headlines automatically from our {len(all_stories):,}-story archive &mdash;
-  this page refreshes with every site rebuild.
-  Industry claims and counter-arguments are sourced; see individual links.
-  This page is educational reference, not legal advice.</p>
-</section>
-
-<script>
-(function() {{
-  var q = document.getElementById('opp-search');
-  var orgs = Array.from(document.querySelectorAll('.opp-org'));
-  var tactics = Array.from(document.querySelectorAll('.tactic-card'));
-  var ct = document.getElementById('opp-count');
-  q.addEventListener('input', function() {{
-    var s = q.value.toLowerCase();
-    var shown = 0;
-    orgs.forEach(function(sec) {{
-      var claims = Array.from(sec.querySelectorAll('.opp-claim'));
-      var anyMatch = false;
-      if (!s) {{
-        sec.style.display = '';
-        claims.forEach(function(c) {{ c.style.opacity = '1'; }});
-        shown++;
-        return;
-      }}
-      var headerMatch = sec.querySelector('.note').textContent.toLowerCase().indexOf(s) >= 0;
-      claims.forEach(function(c) {{
-        var match = headerMatch || c.textContent.toLowerCase().indexOf(s) >= 0;
-        c.style.opacity = match ? '1' : '0.25';
-        if (match) anyMatch = true;
-      }});
-      if (claims.length === 0 && headerMatch) anyMatch = true;
-      sec.style.display = anyMatch ? '' : 'none';
-      if (anyMatch) shown++;
-    }});
-    var tacticShown = 0;
-    tactics.forEach(function(card) {{
-      if (!s) {{
-        card.style.display = '';
-        tacticShown++;
-        return;
-      }}
-      var match = card.textContent.toLowerCase().indexOf(s) >= 0;
-      card.style.display = match ? '' : 'none';
-      if (match) tacticShown++;
-    }});
-    if (s) {{
-      ct.textContent = shown + ' org' + (shown === 1 ? '' : 's') +
-        ', ' + tacticShown + ' tactic' + (tacticShown === 1 ? '' : 's');
-    }} else {{
-      ct.textContent = '';
-    }}
-  }});
-}})();
-</script>
-"""
-    return page(
-        "Know the opposition — AI GridWatch",
-        "The data center industry's lobby groups, their claims, and the "
-        "sourced counter-arguments communities need at hearings.",
-        body, f"{SITE_URL}/opposition",
-        og_image=_og_image("opposition"),
-        jsonld=_breadcrumb(
-            ("Home", SITE_URL),
-            ("Know the opposition", f"{SITE_URL}/opposition")))
 
 
 def build_glossary():
@@ -16147,503 +14061,6 @@ def build_glossary():
             ("Glossary", f"{SITE_URL}/glossary")))
 
 
-_ZIP3_TO_STATE = {
-    # USPS zip3 → USPS state code. Ranges compressed to (lo, hi, state).
-    "MA": [(10, 27)], "RI": [(28, 29)], "NH": [(30, 38)], "ME": [(39, 49)],
-    "VT": [(50, 59)], "CT": [(60, 69)], "NJ": [(70, 89)],
-    "NY": [(100, 149), (63, 63)],  # 005 is Holtsville NY (IRS)
-    "PA": [(150, 196)], "DE": [(197, 199)],
-    # Northern VA (Ashburn/Loudoun) uses the 201 prefix but neighboring 200
-    # and 202-205 stay with DC. Keep the two ranges separate.
-    "DC": [(200, 200), (202, 205), (569, 569)],
-    "MD": [(206, 219)],
-    "VA": [(201, 201), (220, 246)],
-    "WV": [(247, 268)],
-    "NC": [(270, 289)], "SC": [(290, 299)], "GA": [(300, 319), (398, 399)],
-    "FL": [(320, 349)], "AL": [(350, 369)], "TN": [(370, 385)],
-    "MS": [(386, 397)],
-    "KY": [(400, 427)], "OH": [(430, 459)], "IN": [(460, 479)],
-    "MI": [(480, 499)], "IA": [(500, 528)], "WI": [(530, 549)],
-    "MN": [(550, 567)], "SD": [(570, 577)], "ND": [(580, 588)],
-    "MT": [(590, 599)], "IL": [(600, 629)], "MO": [(630, 658)],
-    "KS": [(660, 679)], "NE": [(680, 693)],
-    "LA": [(700, 714)], "AR": [(716, 729)], "OK": [(730, 749)],
-    "TX": [(750, 799), (885, 885)],
-    "CO": [(800, 816)], "WY": [(820, 831)], "ID": [(832, 838)],
-    "UT": [(840, 847)], "AZ": [(850, 865)], "NM": [(870, 884)],
-    "NV": [(889, 898)], "CA": [(900, 961)], "HI": [(967, 968)],
-    "OR": [(970, 979)], "WA": [(980, 994)], "AK": [(995, 999)],
-}
-
-
-def _siting_profiles():
-    """Per-state siting scorecard, built from constants at build time and
-    embedded into the /siting page as JSON. Six subscores 0-100 (higher =
-    more attractive to a data-center developer)."""
-    hubs = {
-        # Rough proximity-to-existing-cluster scores. Fiber follows clusters.
-        "VA": 100, "TX": 95, "CA": 90, "OH": 85, "GA": 85, "AZ": 85,
-        "OR": 82, "WA": 82, "IL": 80, "NY": 78, "NJ": 78, "IA": 75,
-        "NV": 74, "NE": 72, "IN": 70, "NC": 68, "PA": 68, "CO": 65,
-        "MN": 60, "FL": 60, "SC": 58, "TN": 58, "MI": 55, "MO": 55,
-        "OK": 55, "UT": 55, "LA": 55, "WI": 50, "MD": 50,
-        "KY": 48, "MA": 48, "CT": 45, "NM": 45, "KS": 45,
-        "AL": 42, "AR": 40, "MS": 40, "ID": 40, "SD": 38, "ND": 38,
-        "MT": 35, "WY": 35, "ME": 35, "NH": 35, "VT": 30, "RI": 35,
-        "DE": 40, "WV": 35, "HI": 20, "AK": 15, "DC": 55,
-    }
-    scores = {}
-    for state, prof in STATE_GRID_PROFILES.items():
-        row = STATE_DC_DF[STATE_DC_DF["state"] == state]
-        abbr = _ABBREV.get(state, "")
-        dc_count = int(row.iloc[0]["dc_count"]) if not row.empty else 0
-        twh = float(row.iloc[0]["twh_year"]) if not row.empty else 0.0
-        major_hubs = str(row.iloc[0]["major_hubs"]) if not row.empty else ""
-        upcoming = bool(row.iloc[0]["upcoming"]) if not row.empty else False
-        moras = MORATORIUMS_DF[MORATORIUMS_DF["state"] == abbr]
-
-        # Power: cheap + carbon-considered. Rates and carbon both normalized.
-        rate = prof.get("rate", 0.14)
-        gco2 = prof.get("gco2", 400)
-        power_price = max(0, min(100, int((0.30 - rate) / 0.20 * 100)))
-        power_carbon = max(0, min(100, int((600 - gco2) / 400 * 100)))
-        power = int(power_price * 0.65 + power_carbon * 0.35)
-
-        # Fiber: based on cluster proximity table.
-        fiber = hubs.get(abbr, 40)
-
-        # Land: bigger existing footprint = more industrial availability,
-        # but too-established markets are saturated. U-shaped scoring.
-        if dc_count == 0:
-            land = 20
-        elif dc_count < 20:
-            land = 55
-        elif dc_count < 100:
-            land = 80
-        elif dc_count < 250:
-            land = 75
-        else:
-            land = 60
-
-        # Water: from stress category. High-stress states are harder now.
-        stress = prof.get("water_stress", "medium")
-        water = {"low": 85, "medium": 55, "high": 25}.get(stress, 50)
-
-        # Tax climate: presence in the SALT-friendly / DC-tax-exemption cohort.
-        friendly = {"VA", "TX", "GA", "OH", "OR", "AZ", "NV", "NC", "NE",
-                    "IA", "OK", "SC", "TN", "MS", "IN", "KS", "PA", "MO",
-                    "IL", "MI", "WI", "MN"}
-        hostile = {"NY", "NJ", "CT", "MA", "RI", "VT", "CA", "HI"}
-        if abbr in friendly:
-            tax = 85
-        elif abbr in hostile:
-            tax = 35
-        else:
-            tax = 60
-
-        # Politics: existing moratoriums = harder path.
-        mora_count = len(moras)
-        if mora_count == 0:
-            politics = 80
-        elif mora_count <= 2:
-            politics = 55
-        elif mora_count <= 5:
-            politics = 35
-        else:
-            politics = 20
-
-        overall = int((power * 0.28 + fiber * 0.22 + land * 0.15
-                       + water * 0.14 + tax * 0.13 + politics * 0.08))
-        if overall >= 80: grade = "A"
-        elif overall >= 70: grade = "B"
-        elif overall >= 60: grade = "C"
-        elif overall >= 45: grade = "D"
-        else: grade = "F"
-
-        scores[abbr] = {
-            "state": state, "abbr": abbr, "slug": slugify(state),
-            "grade": grade, "overall": overall,
-            "power": power, "fiber": fiber, "land": land,
-            "water": water, "tax": tax, "politics": politics,
-            "rate_cents": round(rate * 100, 1), "gco2": gco2,
-            "water_stress": stress, "dc_count": dc_count, "twh": twh,
-            "major_hubs": major_hubs, "upcoming": upcoming,
-            "moratoriums": mora_count,
-            "tax_class": ("friendly" if abbr in friendly
-                          else "hostile" if abbr in hostile else "neutral"),
-        }
-    return scores
-
-
-def build_siting():
-    import json as _json
-    profiles = _siting_profiles()
-    zip_map = _json.dumps(_ZIP3_TO_STATE)
-    profile_json = _json.dumps(profiles)
-    body = f"""
-<header>
-  <div class="kicker">Siting evaluator</div>
-  <h1>Would a data center want to build in your town?</h1>
-  <p class="sub">Enter a zip code or pick a state. You'll get a
-  six-factor siting scorecard — power, fiber, land, water, tax climate,
-  political risk — plus a plain-English read on why a hyperscaler's
-  site-selection team probably has your county on a spreadsheet
-  somewhere.</p>
-</header>
-
-<section>
-  <h2>Look up your area</h2>
-  <div class="card">
-    <label for="s-zip" style="display:block;font-weight:600;margin-bottom:6px">Zip code (5 digits) or town name</label>
-    <input id="s-zip" type="text" placeholder="e.g. 20147 or Ashburn"
-      style="width:100%;padding:10px 12px;border:1px solid var(--rule);
-      border-radius:8px;background:var(--bg);color:var(--ink);
-      font:15px system-ui;">
-    <p style="margin:12px 0 6px;color:var(--muted);font-size:13px">…or pick a state:</p>
-    <select id="s-state" style="width:100%;padding:10px 12px;
-      border:1px solid var(--rule);border-radius:8px;background:var(--bg);
-      color:var(--ink);font:15px system-ui">
-      <option value="">— pick a state —</option>
-      {"".join(f'<option value="{p["abbr"]}">{esc(p["state"])}</option>' for p in profiles.values())}
-    </select>
-    <p><button id="s-go" class="btn" style="margin-top:14px;border:none;cursor:pointer">Show me the report &rarr;</button></p>
-    <p id="s-err" class="muted" style="color:#fca5a5;display:none;margin-top:6px"></p>
-  </div>
-</section>
-
-<div id="s-report" style="display:none">
-  <section id="s-summary"></section>
-  <section id="s-cards"></section>
-  <section id="s-narrative"></section>
-  <section id="s-nextsteps">
-    <h2>What to do with this</h2>
-    <ul>
-      <li>Read the <a href="tax-breaks.html">opportunity-cost briefing</a> before your next council meeting — the higher your score, the more leverage you have.</li>
-      <li>Bring the <a href="hearing-questions.html">hearing questions</a> and the <a href="cba-clauses.html">CBA clause library</a> to any public comment period.</li>
-      <li>Use the <a href="start-here.html">Start here wizard</a> for an interactive impact estimate and a downloadable action pack tailored to your state and situation.</li>
-      <li>Check the <a href="case-studies.html">case studies</a> for what similar communities won or lost.</li>
-    </ul>
-  </section>
-  <p class="src" style="margin-top:18px">Scores are heuristic composites built
-  from state-level data on the site: retail electricity rates, grid carbon,
-  known data-center count and TWh, water-stress category, state tax posture
-  toward data centers, and moratorium tracker counts. They describe the
-  <em>state</em> a zip code sits in — actual siting decisions are made at
-  the parcel level and depend on factors this tool can't see (fiber routes,
-  substation capacity, land title). Treat as a starting frame, not a
-  verdict.</p>
-</div>
-
-<script>
-const ZIP_MAP = {zip_map};
-const PROFILES = {profile_json};
-
-function zipToState(zip) {{
-  const z = parseInt(zip.substring(0,3), 10);
-  if (isNaN(z)) return null;
-  for (const [state, ranges] of Object.entries(ZIP_MAP)) {{
-    for (const [lo, hi] of ranges) {{
-      if (z >= lo && z <= hi) return state;
-    }}
-  }}
-  return null;
-}}
-
-const NARRATIVES = {{
-  power: (p) => p.power >= 75
-    ? `${{p.state}}'s retail electricity is around ${{p.rate_cents}}¢/kWh — well below the coastal average — and its grid carbon runs about ${{p.gco2}} gCO₂/kWh. Cheap firm power is the single strongest signal for hyperscaler siting.`
-    : p.power >= 50
-    ? `${{p.state}} sits mid-pack on power: retail rates around ${{p.rate_cents}}¢/kWh and grid carbon near ${{p.gco2}} gCO₂/kWh. Attractive if a specific tariff or PPA is on the table; not a decisive advantage.`
-    : `${{p.state}}'s retail power runs high (${{p.rate_cents}}¢/kWh) and the grid emissions profile (${{p.gco2}} gCO₂/kWh) puts it below the shortlist for cost-sensitive tenants. Developers who build here usually have a specific renewables deal locked.`,
-  fiber: (p) => p.fiber >= 75
-    ? `${{p.state}} sits on the top tier of the US fiber map — dense backbone, low latency to the coasts, and a well-worn path for permitting. Peer developers are already there, which is both a positive (proven) and a negative (competition for the best parcels).`
-    : p.fiber >= 50
-    ? `${{p.state}} has adequate fiber for edge and mid-tier cloud, but is not a Tier-1 backbone hub. A developer with a specific latency requirement is more likely to look at neighboring states.`
-    : `${{p.state}} is fiber-thin for hyperscale. Long-haul routes exist but a new campus would likely need to co-fund fiber build-out — that shows up as an operator ask early in negotiations.`,
-  land: (p) => p.dc_count >= 100
-    ? `${{p.state}} already hosts ${{p.dc_count}} tracked facilities. Land in the established hubs is spoken for; new campuses tend to push into second-tier counties nearby. Expect displacement pressure.`
-    : p.dc_count >= 20
-    ? `${{p.state}}'s ${{p.dc_count}} tracked facilities mean the industrial land market understands data-center buyers — brokers know the drill, county assessors have templates.`
-    : `${{p.state}} has only ${{p.dc_count}} tracked facilities. Land is cheaper but the local permitting apparatus is unfamiliar; expect a longer entitlement cycle.`,
-  water: (p) => p.water_stress === "low"
-    ? `Low water stress. Municipal or well supply is unlikely to constrain a cooling design here, which is exactly why arid-state hyperscalers are increasingly hunting parcels in states like this.`
-    : p.water_stress === "high"
-    ? `High water stress. Evaporative cooling is politically radioactive; expect any credible proposal to lead with air-cooling or closed-loop designs — and expect the community to still push back on both.`
-    : `Medium water stress. Cooling design will be scrutinized; watershed authorities are the most likely veto point.`,
-  tax: (p) => p.tax_class === "friendly"
-    ? `${{p.state}} has an existing data-center sales-tax exemption or equivalent posture. That's the incentive most developers assume before they walk in. Don't treat it as a concession you got — you gave it.`
-    : p.tax_class === "hostile"
-    ? `${{p.state}} runs a heavier tax regime and lacks the standard data-center carve-outs. A hyperscaler looking here is doing so despite the tax bill, which means the other factors have to compensate.`
-    : `${{p.state}} sits in the middle of the tax-posture pack. Custom abatements are usually still on the table for large enough projects.`,
-  politics: (p) => p.moratoriums === 0
-    ? `No moratoriums tracked in-state. Politically, the runway is clear — that's an argument for organizing early, not for assuming the fight isn't coming.`
-    : p.moratoriums <= 2
-    ? `${{p.moratoriums}} tracked moratorium(s) in-state. Precedent for pushback exists; find the organizers and read what they filed.`
-    : `${{p.moratoriums}} tracked moratoriums in-state — a real political pattern. Any new proposal here will run into an experienced opposition network.`,
-}};
-
-function factorCard(label, score, narrative, key) {{
-  const color = score >= 70 ? "#34d399" : score >= 50 ? "#fbbf24" : "#f87171";
-  return `<div class="card" style="margin-bottom:14px">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-      <h3 style="margin:0">${{label}}</h3>
-      <span style="font-size:22px;font-weight:700;color:${{color}}">${{score}}</span>
-    </div>
-    <div style="height:6px;border-radius:3px;background:var(--tint-md);overflow:hidden;margin-bottom:10px">
-      <div style="height:6px;width:${{score}}%;background:${{color}};border-radius:3px"></div>
-    </div>
-    <p class="muted" style="margin:0;font-size:14px">${{narrative}}</p>
-  </div>`;
-}}
-
-function render(state) {{
-  const p = PROFILES[state];
-  if (!p) {{
-    document.getElementById("s-err").style.display = "block";
-    document.getElementById("s-err").textContent = "State not recognized.";
-    return;
-  }}
-  document.getElementById("s-err").style.display = "none";
-  document.getElementById("s-report").style.display = "block";
-
-  const gradeColor = ({{"A":"#34d399","B":"#6ee7b7","C":"#fbbf24","D":"#f97316","F":"#ef4444"}})[p.grade] || "#93a1b5";
-  document.getElementById("s-summary").innerHTML = `
-    <h2>${{p.state}} — siting attractiveness</h2>
-    <div class="card" style="display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center">
-      <div style="text-align:center">
-        <div style="font-size:64px;line-height:1;font-weight:800;color:${{gradeColor}}">${{p.grade}}</div>
-        <div class="muted" style="margin-top:4px">overall</div>
-      </div>
-      <div>
-        <p style="margin:0 0 6px"><strong>Composite score:</strong> ${{p.overall}} / 100</p>
-        <p class="muted" style="margin:0">${{p.dc_count}} tracked data centers · ${{p.twh}} TWh/yr · ${{p.moratoriums}} moratorium(s) recorded · ${{p.major_hubs || "no major hubs yet"}}${{p.upcoming ? " · upcoming projects flagged" : ""}}</p>
-      </div>
-    </div>`;
-
-  document.getElementById("s-cards").innerHTML = `
-    <h2>The six factors</h2>
-    ${{factorCard("Power (price + carbon)", p.power, NARRATIVES.power(p), "power")}}
-    ${{factorCard("Fiber & cluster proximity", p.fiber, NARRATIVES.fiber(p), "fiber")}}
-    ${{factorCard("Land availability", p.land, NARRATIVES.land(p), "land")}}
-    ${{factorCard("Water", p.water, NARRATIVES.water(p), "water")}}
-    ${{factorCard("Tax climate", p.tax, NARRATIVES.tax(p), "tax")}}
-    ${{factorCard("Political risk", p.politics, NARRATIVES.politics(p), "politics")}}`;
-
-  const leverage = p.overall >= 75
-    ? "Your area is on any serious hyperscaler shortlist. That's leverage — the developer will invest months of siting cost before ever walking into your hearing. Treat the tax package as a negotiation, not a check-the-box approval."
-    : p.overall >= 55
-    ? "Your area is competitive but not automatic. A developer here has options; so do you. Focus on what raises your score (fiber, tariff design) as a bargaining chip in either direction."
-    : "Your area is unlikely to see a hyperscale project without a specific push — a state incentive or a nearby cluster spillover. If a proposal appears anyway, ask why: something on the developer's spreadsheet is compensating for what this scorecard says is missing.";
-
-  document.getElementById("s-narrative").innerHTML = `
-    <h2>What this means for your leverage</h2>
-    <div class="note info"><p>${{leverage}}</p></div>
-    <p><a href="states/${{p.slug}}.html" class="btn ghost">Full ${{p.state}} state briefing &rarr;</a></p>`;
-}}
-
-function lookup() {{
-  const zip = document.getElementById("s-zip").value.trim();
-  const stateSel = document.getElementById("s-state").value;
-  if (zip && /^\\d{{3,5}}$/.test(zip)) {{
-    const state = zipToState(zip);
-    if (state) return render(state);
-    document.getElementById("s-err").style.display = "block";
-    document.getElementById("s-err").textContent =
-      "Zip prefix not recognized (military APO/FPO or a US territory outside the 50 states + DC). Try picking a state below.";
-    return;
-  }}
-  if (stateSel) return render(stateSel);
-  // Try town lookup by matching against known localities.
-  if (zip) {{
-    const needle = zip.toLowerCase();
-    for (const p of Object.values(PROFILES)) {{
-      if (p.major_hubs && p.major_hubs.toLowerCase().includes(needle)) {{
-        return render(p.abbr);
-      }}
-    }}
-  }}
-  document.getElementById("s-err").style.display = "block";
-  document.getElementById("s-err").textContent =
-    "Enter a 5-digit US zip code, a recognizable town, or pick a state from the dropdown.";
-}}
-
-document.getElementById("s-go").addEventListener("click", lookup);
-document.getElementById("s-zip").addEventListener("keydown", (e) => {{
-  if (e.key === "Enter") {{ e.preventDefault(); lookup(); }}
-}});
-</script>
-"""
-    return page(
-        "Siting evaluator — AI GridWatch",
-        "Enter a zip code or state and get a six-factor scorecard of how attractive that area is to a data-center developer, plus what it means for your leverage.",
-        body, f"{SITE_URL}/siting",
-        jsonld=_breadcrumb(
-            ("Home", SITE_URL),
-            ("Siting evaluator", f"{SITE_URL}/siting")))
-
-
-def build_tax_breaks():
-    """The 'we'll build elsewhere' framing argument."""
-    body = f"""
-<header>
-  <div class="kicker">The opportunity cost</div>
-  <h1>"We'll build somewhere else." No, they won't.</h1>
-  <p class="sub">The single most effective negotiating line a data-center
-  developer uses is a bluff. Here's how to call it — and what stops being
-  free once you do.</p>
-</header>
-
-<section>
-  <h2>The threat</h2>
-  <p>It arrives in every hearing, in almost the same words: <em>if you
-  don't grant this abatement, this rate, this exemption, we'll build
-  somewhere else.</em> It's delivered with a folder of comparative site
-  data and the quiet suggestion that the neighboring county is more
-  reasonable.</p>
-  <div class="note bad"><p><strong>The threat is almost always a
-  bluff.</strong> A company only reaches your hearing after it has already
-  decided your site is competitive. Cheap and abundant power, a reliable
-  grid, fiber trunks, tens of acres of flat land, water — the shortlist
-  of parcels that clear all five is short, and yours is on it.</p></div>
-</section>
-
-<section>
-  <h2>What actually put you on the shortlist</h2>
-  <p>Data centers site around five constraints, in roughly this order:</p>
-  <ol>
-    <li><strong>Firm power</strong> — 50 to 500+ MW available on a
-    utility that will interconnect this decade, not next.</li>
-    <li><strong>Fiber</strong> — dense, redundant, low-latency backbone
-    within reach.</li>
-    <li><strong>Land</strong> — flat, cheap, out of flood plains, in
-    an industrial or industrial-adjacent zone.</li>
-    <li><strong>Water</strong> — reliable municipal or well supply, or
-    a permit path to it.</li>
-    <li><strong>Speed of approval</strong> — a jurisdiction that will
-    say yes on the developer's schedule.</li>
-  </ol>
-  <p>Tax abatements sit <em>below</em> all five. They shape the last mile
-  of the decision, not the shortlist. The team on the other side of the
-  table has already spent months of siting analysis to conclude yours is
-  one of the very few parcels that clears the technical bars. That
-  analysis is a sunk cost the developer doesn't want to redo.</p>
-</section>
-
-<section>
-  <h2>The revenue left on the table</h2>
-  <p>Because officials treat the abatement offer as an all-or-nothing
-  question, the negotiation collapses into <em>whether</em> to give it
-  rather than <em>how much</em>. A different starting question changes
-  the outcome:</p>
-  <div class="note info"><p><strong>Start here:</strong> what's the
-  full public value of this site to the developer, and what fraction of
-  that value is the community capturing?</p></div>
-  <p>The gap between what a hyperscaler is willing to pay for a 200 MW
-  parcel and what it usually ends up paying — after abatements — is the
-  opportunity cost. Loudoun County, Virginia is the counter-example that
-  proves the frame: by declining the standard abatement package, its
-  data-center property taxes now fund roughly a third of the county
-  budget while keeping residential rates among the lowest in the state.</p>
-  <p>A tax break is not a one-line item. It is one line in a much longer
-  ledger the community rarely sees at once.</p>
-</section>
-
-<section>
-  <h2>The full menu of giveaways</h2>
-  <p>By the time a project is approved, the same community has typically
-  handed over some combination of:</p>
-  <div class="grid2">
-    <div class="card">
-      <h3>Local &amp; state</h3>
-      <ul>
-        <li>Property-tax abatements (often 10–20 years)</li>
-        <li>Equipment / personal-property tax exemptions</li>
-        <li>Sales-tax exemptions on servers and networking gear</li>
-        <li>Data-center-specific sales-tax carve-outs on electricity</li>
-        <li>Fee waivers on permits, impact fees, connection charges</li>
-        <li>Publicly funded road, water, and sewer extensions</li>
-        <li>Enterprise-zone or opportunity-zone stacking</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>Utility &amp; federal</h3>
-      <ul>
-        <li>Large-load tariffs with grid-upgrade costs socialized onto
-        residential ratepayers</li>
-        <li>Transmission built for one tenant and placed in the general
-        rate base</li>
-        <li>Federal investment tax credits on on-site renewables and storage</li>
-        <li>Accelerated depreciation (MACRS) on server infrastructure</li>
-        <li>Federal Opportunity Zone capital-gains deferral, where applicable</li>
-      </ul>
-    </div>
-  </div>
-  <p class="muted" style="margin-top:12px">Individually each line looks
-  modest. Stacked, a single hyperscale campus can extract
-  <strong>billions of dollars</strong> in combined public support over
-  its lifetime — from some of the most profitable companies in the world.</p>
-</section>
-
-<section>
-  <h2>The right test</h2>
-  <p>Before approving the next package, the question is not <em>does
-  this attract the project?</em> The project is already here. The
-  question is:</p>
-  <blockquote style="border-left:3px solid var(--teal);margin:16px 0;
-   padding:8px 16px;font-size:17px;color:var(--ink)">
-    Does this deal serve the public interest — or is it padding the
-    profits of some of the world's wealthiest corporations at the
-    community's expense?
-  </blockquote>
-  <p>The answer depends on the numbers, not the rhetoric. Every hyperscaler
-  publishes its revenue. Compare it to the value of the package on the
-  table. If the ratio doesn't make sense on that math, it's not a good
-  deal — no matter how many jobs are in the press release.</p>
-</section>
-
-<section>
-  <h2>What to do with this at your next hearing</h2>
-  <ol>
-    <li>Ask the developer, on the record, for its
-    <strong>own siting analysis</strong> — the ranked list of alternative
-    parcels considered and the reasons each was scored below yours.
-    They rarely produce it. That refusal is itself the answer.</li>
-    <li>Ask your assessor to produce the <strong>full stacked value</strong>
-    of every subsidy line — local, state, utility, and federal — over
-    the life of the abatement. Insist on a single dollar figure.</li>
-    <li>Ask the developer to identify <strong>which subsidy lines it
-    would walk away over</strong>. If the answer is "all of them,"
-    the bluff is exposed. If the answer is specific, you know what's
-    negotiable.</li>
-    <li>Bring the <a href="case-studies.html">case-studies</a> page.
-    Loudoun County declined abatements and still hosts more data
-    centers than any jurisdiction on earth. Precedent matters.</li>
-    <li>Use the <a href="cba-clauses.html">CBA clause library</a> to
-    trade specific tax concessions for specific written commitments,
-    not soft promises.</li>
-  </ol>
-</section>
-
-<section>
-  <div class="note good"><p><strong>The bottom line:</strong> local
-  officials rarely have leverage this concrete over Fortune-100 companies.
-  A data center at your door is proof you already have it. Every subsidy
-  line the community gives away without asking is money left on the
-  table — from a counterparty whose next-best alternative is almost
-  always worse than yours.</p></div>
-  <p><a class="btn" href="start-here.html">Generate a meeting brief with these questions pre-loaded &rarr;</a>
-  <a class="btn ghost" href="hearing-questions.html">Full hearing checklist</a></p>
-</section>
-"""
-    return page(
-        "Tax breaks & the opportunity cost — AI GridWatch",
-        "\"We'll build somewhere else\" is almost always a bluff. What communities are actually leaving on the table when they hand a data center a subsidy package.",
-        body, f"{SITE_URL}/tax-breaks",
-        jsonld=_breadcrumb(
-            ("Home", SITE_URL),
-            ("Tax breaks", f"{SITE_URL}/tax-breaks")))
-
-
 def build_about():
     body_html = _md_to_html(ABOUT_SECTION["body"])
     body = f"""
@@ -16654,14 +14071,6 @@ def build_about():
 </header>
 <section class="prose">
   {body_html}
-</section>
-<section>
-  <h2>Use the tools</h2>
-  <p>Everything on this site is free and requires no account.</p>
-  <p>
-    <a class="btn" href="start-here.html">Open the toolkit &rarr;</a>
-    <a class="btn ghost" href="impact.html">Impact calculator</a>
-  </p>
 </section>
 """
     return page(
@@ -16781,127 +14190,6 @@ def build_search():
         jsonld=_breadcrumb(("Home", SITE_URL), ("Search", f"{SITE_URL}/search")))
 
 
-def build_data_dividend():
-    body = f"""
-<header>
-  <div class="kicker">Community calculator</div>
-  <h1>Data dividend calculator</h1>
-  <p class="sub">Estimate what your community should be getting back from a
-  data center — annual tax revenue, CBA investment target, and per-household
-  benefit. Bring these numbers to the negotiating table.</p>
-</header>
-<section>
-  <h2>Facility details</h2>
-  <div class="grid2">
-    <div>
-      <label class="muted" for="dd-mw">Facility size (MW)</label>
-      <div style="display:flex;align-items:center;gap:14px">
-        <input type="range" id="dd-mw" min="10" max="500" value="100"
-               step="10" style="flex:1;accent-color:var(--teal)">
-        <span id="dd-mw-label" style="font-size:22px;font-weight:700;
-              color:var(--teal);min-width:70px">100 MW</span>
-      </div>
-    </div>
-    <div>
-      <label class="muted" for="dd-homes">Households in your community</label>
-      <input type="number" id="dd-homes" value="15000" min="500" max="500000"
-             step="500" style="background:var(--card);color:var(--ink);
-             border:1px solid var(--rule);border-radius:8px;padding:8px 14px;
-             font-size:15px;width:100%">
-    </div>
-  </div>
-  <div class="grid2" style="margin-top:14px">
-    <div>
-      <label class="muted" for="dd-tax">Local property tax rate (%)</label>
-      <input type="number" id="dd-tax" value="1.0" min="0.1" max="5" step="0.1"
-             style="background:var(--card);color:var(--ink);
-             border:1px solid var(--rule);border-radius:8px;padding:8px 14px;
-             font-size:15px;width:100%">
-    </div>
-    <div>
-      <label class="muted" for="dd-cba">CBA share of investment (%)</label>
-      <input type="number" id="dd-cba" value="2.0" min="0.5" max="10" step="0.5"
-             style="background:var(--card);color:var(--ink);
-             border:1px solid var(--rule);border-radius:8px;padding:8px 14px;
-             font-size:15px;width:100%">
-    </div>
-  </div>
-</section>
-<div class="stats">
-  <div class="stat"><b id="dd-invest">—</b><span>estimated investment</span></div>
-  <div class="stat"><b id="dd-annual">—</b><span>annual CBA target</span></div>
-  <div class="stat"><b id="dd-perhome">—</b><span>per household / year</span></div>
-  <div class="stat"><b id="dd-taxrev">—</b><span>est. annual property tax</span></div>
-</div>
-<section>
-  <h2>What good CBA deals include</h2>
-  <div class="grid2">
-    <div class="card">
-      <h3>Direct payments</h3>
-      <p class="muted">Annual community benefit fund, infrastructure
-      upgrades (roads, water, sewer), school funding, recreation
-      facilities.</p>
-    </div>
-    <div class="card">
-      <h3>Protections</h3>
-      <p class="muted">Water draw caps, noise limits, visual screening,
-      decommissioning bonds, local hiring requirements, rate-impact
-      studies.</p>
-    </div>
-  </div>
-</section>
-<section>
-  <h2>Generate the full package</h2>
-  <p>The toolkit builds a complete meeting brief with these numbers, plus
-  comment scripts, letters, and CBA clause templates.</p>
-  <p><a class="btn" href="start-here.html">Generate your action pack &rarr;</a>
-  <a class="btn ghost" href="impact.html">Impact calculator</a></p>
-</section>
-<script>
-(function() {{
-  var INV_PER_MW = 2000000;
-  var mwSlider = document.getElementById('dd-mw');
-  var mwLabel = document.getElementById('dd-mw-label');
-  var homesInput = document.getElementById('dd-homes');
-  var taxInput = document.getElementById('dd-tax');
-  var cbaInput = document.getElementById('dd-cba');
-  function usd(n) {{
-    if (n >= 1e9) return '$' + (n/1e9).toFixed(1) + 'B';
-    if (n >= 1e6) return '$' + (n/1e6).toFixed(1) + 'M';
-    if (n >= 1e3) return '$' + Math.round(n).toLocaleString();
-    return '$' + Math.round(n);
-  }}
-  function calc() {{
-    var mw = +mwSlider.value;
-    var homes = +homesInput.value || 15000;
-    var taxRate = (+taxInput.value || 1.0) / 100;
-    var cbaShare = (+cbaInput.value || 2.0) / 100;
-    mwLabel.textContent = mw + ' MW';
-    var investment = mw * INV_PER_MW;
-    var annualCba = investment * cbaShare;
-    var perHome = annualCba / homes;
-    var taxRev = investment * taxRate;
-    document.getElementById('dd-invest').textContent = usd(investment);
-    document.getElementById('dd-annual').textContent = usd(annualCba);
-    document.getElementById('dd-perhome').textContent = usd(perHome);
-    document.getElementById('dd-taxrev').textContent = usd(taxRev);
-  }}
-  [mwSlider, homesInput, taxInput, cbaInput].forEach(function(el) {{
-    el.addEventListener('input', calc);
-  }});
-  calc();
-}})();
-</script>
-"""
-    return page(
-        "Data dividend calculator — AI GridWatch",
-        "Estimate the CBA target, tax revenue, and per-household benefit "
-        "your community should negotiate from a data center.",
-        body, f"{SITE_URL}/dividend",
-        og_image=_og_image("dividend"),
-        jsonld=_breadcrumb(("Home", SITE_URL), ("Dividend calculator", f"{SITE_URL}/dividend")))
-
-
 def build_404():
     """Custom not-found page. Vercel serves web/404.html for any miss; the
     default is a bare 'NOT_FOUND' that strands a resident who followed a
@@ -16911,7 +14199,7 @@ def build_404():
   <p>That page has moved or never existed. Locality pages are renamed when a
   town's own records use a different name, and old blog links now live under
   <code>/blog/</code>.</p>
-  <p><a class="btn" href="start-here.html">Start here &rarr;</a>
+  <p><a class="btn" href="news/index.html">Today's top stories &rarr;</a>
   <a class="btn ghost" href="search.html">Search the site</a></p>
   <ul>
     <li><a href="moratoriums.html">Moratorium tracker</a> — every documented
@@ -16964,12 +14252,11 @@ def build_llms_txt():
     n_states = MORATORIUMS_DF["state"].nunique()
     return f"""# AI GridWatch
 
-> Free, sourced tools for communities facing a data center proposal: impact
-> calculators, model community-benefit-agreement (CBA) language, a health-risk
-> briefing, and an open tracker of {total} U.S. data center moratoriums and
-> community actions across {n_states} states. Every number links to a primary
-> source (EIA, SEC, IEA, LBNL). Not anti-development — built so communities can
-> negotiate a better deal.
+> News, analysis and sourced data on U.S. AI data centers: daily top stories,
+> project dossiers, state briefings, a health-risk explainer, and an open
+> tracker of {total} U.S. data center moratoriums and local actions across
+> {n_states} states. Every number links to a primary source (EIA, SEC, IEA,
+> LBNL).
 
 Full text version with current counts, definitions and latest analysis:
 {SITE_URL}/llms-full.txt
@@ -17001,19 +14288,13 @@ Full text version with current counts, definitions and latest analysis:
 - [Health risks]({SITE_URL}/health-risks): air, noise, light, bills, water,
   climate — every claim sourced, each paired with the permit condition that
   addresses it.
-- [Questions to ask at your hearing]({SITE_URL}/hearing-questions): the
-  specific questions that force answers onto the record.
-- [Model CBA clauses]({SITE_URL}/cba-clauses): copy-paste community benefit
-  agreement language with precedents.
-- [Data dividend calculator]({SITE_URL}/dividend): the Alaska-model payment a
-  community could negotiate.
 - [State briefings]({SITE_URL}/states/): profiles for all 50 states + D.C. —
-  rates, grid carbon, water stress, PUC contacts, active fights.
+  rates, grid carbon, water stress, PUC contacts, local actions.
 
 ## Places and people
 
-- [Communities]({SITE_URL}/communities/): local data center fights, town by
-  town and county by county: status, sources, and next steps. Each has its own
+- [Communities]({SITE_URL}/communities/): local data center actions, town by
+  town and county by county: status and sources. Each has its own
   page at {SITE_URL}/communities/<town>-<state>, e.g.
   {SITE_URL}/communities/augusta-ga.
 - [Story tracker]({SITE_URL}/story-tracker): community-impact headlines
@@ -17039,9 +14320,6 @@ Full text version with current counts, definitions and latest analysis:
 - [Learn]({SITE_URL}/learn): how data centers work, glossary, siting basics.
 - [Company scorecards]({SITE_URL}/companies/): hyperscaler and operator
   profiles with environmental disclosures.
-- [Tax breaks]({SITE_URL}/tax-breaks): state-by-state data center subsidies.
-- [Case studies]({SITE_URL}/case-studies): what communities won, lost, and
-  learned.
 - [About]({SITE_URL}/about): who runs this and how it's sourced.
 """
 
@@ -17089,10 +14367,10 @@ was true on the date above.
 
 ## What this site is
 
-AI GridWatch tracks the local fight over U.S. data center development: a
-sourced registry of moratoriums, bans and pushback actions; project dossiers;
-news; analysis; and free negotiation tools for communities. It is not
-anti-development. Every claim on the site links to the document it came from.
+AI GridWatch covers U.S. data center development: daily news and analysis, a
+sourced registry of moratoriums, bans and other local actions, project
+dossiers, and state briefings. Every claim on the site links to the document
+it came from.
 
 ## Moratorium tracker — headline numbers (as of {BUILD_DATE})
 
@@ -17145,10 +14423,6 @@ News (ranked daily): {SITE_URL}/news/ · RSS: {SITE_URL}/news/feed.xml
 - Will a data center raise my electric bill: {SITE_URL}/bills
 - Health risks, sourced, with the permit condition that addresses each: {SITE_URL}/health-risks
 - Impact calculator (electricity, water, carbon, rates, by state): {SITE_URL}/impact
-- Questions to ask at a hearing: {SITE_URL}/hearing-questions
-- Model community benefit agreement clauses: {SITE_URL}/cba-clauses
-- State data center tax breaks: {SITE_URL}/tax-breaks
-- Case studies of what communities won and lost: {SITE_URL}/case-studies
 - Open data hub and schemas: {SITE_URL}/open-data
 - About and sourcing policy: {SITE_URL}/about
 """
@@ -18131,7 +15405,6 @@ def main():
     _n_feeds = build_state_feeds(_STORY_ARCHIVE)
     print(f"  [feeds] {_n_feeds} per-state RSS feeds -> feeds/")
     (WEB / "impact.html").write_text(build_impact_calculator(), encoding="utf-8")
-    (WEB / "start-here.html").write_text(build_start_here(), encoding="utf-8")
     (WEB / "bills.html").write_text(build_bills(), encoding="utf-8")
     (WEB / "outlook.html").write_text(build_outlook(), encoding="utf-8")
     (WEB / "learn.html").write_text(build_learn(), encoding="utf-8")
@@ -18139,7 +15412,6 @@ def main():
     (WEB / "executives.html").write_text(build_executives(), encoding="utf-8")
     (WEB / "about.html").write_text(build_about(), encoding="utf-8")
     (WEB / "search.html").write_text(build_search(), encoding="utf-8")
-    (WEB / "dividend.html").write_text(build_data_dividend(), encoding="utf-8")
     (WEB / "data-centers.html").write_text(build_data_centers(), encoding="utf-8")
     (WEB / "environment.html").write_text(build_environment(), encoding="utf-8")
     # Token/footprint methodology (build_methodology) is intentionally NOT
@@ -18147,7 +15419,6 @@ def main():
     # calculator. The function is kept for easy restore; see also the removed
     # footer link and sitemap entry.
     (WEB / "studies.html").write_text(build_studies(), encoding="utf-8")
-    (WEB / "cba-clauses.html").write_text(build_cba_clauses(), encoding="utf-8")
     (WEB / "clean-energy-laws.html").write_text(build_clean_energy_laws(), encoding="utf-8")
     (WEB / "officials.html").write_text(build_officials(), encoding="utf-8")
     (WEB / "scorecard.html").write_text(build_official_scorecard(), encoding="utf-8")
@@ -18169,14 +15440,7 @@ def main():
     (WEB / "house-races.html").write_text(build_house_races(), encoding="utf-8")
     if _LEGISLATION_READY:
         (WEB / "legislation.html").write_text(build_legislation(), encoding="utf-8")
-    (WEB / "community-value.html").write_text(build_community_value(), encoding="utf-8")
-    (WEB / "case-studies.html").write_text(build_case_studies(), encoding="utf-8")
-    (WEB / "hearing-questions.html").write_text(
-        build_hearing_questions(), encoding="utf-8")
-    (WEB / "opposition.html").write_text(build_opposition(), encoding="utf-8")
     (WEB / "glossary.html").write_text(build_glossary(), encoding="utf-8")
-    (WEB / "tax-breaks.html").write_text(build_tax_breaks(), encoding="utf-8")
-    (WEB / "siting.html").write_text(build_siting(), encoding="utf-8")
     (WEB / "states" / "index.html").write_text(
         build_states_index(), encoding="utf-8")
 
@@ -18235,14 +15499,14 @@ def main():
         (WEB / "companies" / f"{ld['slug']}.html").write_text(
             build_limited_scorecard(ld), encoding="utf-8")
 
-    paths = ["", "start-here", "health-risks", "moratoriums",
+    paths = ["", "health-risks", "moratoriums",
              "moratoriums-methodology", "moratoriums-list", "story-tracker",
              "projects", "impact", "bills", "outlook",
-             "learn", "puc", "executives", "about", "search", "dividend",
+             "learn", "puc", "executives", "about", "search",
              "data-centers", "environment", "studies", "complaints",
-             "cba-clauses", "clean-energy-laws", "officials", "case-studies",
-             "community-value", "open-data", "senate-winners", "senators", "house-races",
-             "hearing-questions", "opposition", "glossary", "tax-breaks", "siting",
+             "clean-energy-laws", "officials",
+             "open-data", "senate-winners", "senators", "house-races",
+             "glossary",
              "companies/", "states/", "blog/", "news/", "videos", "map",
              "changes",
              "communities/"]
