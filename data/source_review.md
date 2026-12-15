@@ -1,5 +1,5 @@
 # SOURCES review queue
-_Generated 2026-12-08 · 177 keys_
+_Generated 2026-12-15 · 177 keys_
 
 ## dead (3)
 - **`ga_house_2024`** — URLError: <urlopen error timed out> · <https://www.house.ga.gov/>
@@ -30,7 +30,7 @@ _Generated 2026-12-08 · 177 keys_
 - **`eia_rates_ytd`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b>
 - **`eia_state`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/electricity/state/>
 
-## blocked (12)
+## blocked (13)
 - **`az_hobbs`** — HTTP 403 — check by hand · <https://news.bloombergtax.com/daily-tax-report-state/arizona-data-center-tax-incentive-pause-signed-by-governor-hobbs>
 - **`btm_gas`** — HTTP 405 — check by hand · <https://naturalgasintel.com/news/on-site-natural-gas-generation-gains-favor-with-hyperscalers-as-bridge-to-grid/>
 - **`datacentermap`** — HTTP 429 — check by hand · <https://www.datacentermap.com/usa/>
@@ -42,5 +42,6 @@ _Generated 2026-12-08 · 177 keys_
 - **`lbnl`** — HTTP 403 — check by hand · <https://eta.lbl.gov/publications/2024-united-states-data-center-energy>
 - **`reddit`** — HTTP 403 — check by hand · <https://www.reddit.com/>
 - **`sen_fetterman`** — HTTP 403 — check by hand · <https://thehill.com/homenews/senate/5877732-fetterman-ai-data-centers/>
+- **`sen_lee`** — HTTP 403 — check by hand · <https://www.publicpower.org/periodical/article/senate-energy-natural-resources-committee-holds-ferc-oversight-hearing>
 - **`sp_451`** — HTTP 403 — check by hand · <https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/110525-global-data-center-power-demand-expected-to-almost-double-by-2030>
 
