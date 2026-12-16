@@ -17739,6 +17739,18 @@
           "summary": "WQM Sewer Extensions application submitted to PA DEP under WPC State Water Pollution Control (4026402 / eFACTS auth 1564521) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Project Hazelnut (NorthPoint Development)",
+          "kind": "data_center",
+          "address": "Hazle Township (Luzerne County)",
+          "lat": 40.956861,
+          "lon": -76.035028,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000001 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -17778,6 +17790,18 @@
           "kind": "permit",
           "summary": "Chapter 102 General NPDES Permit (PAG-02) application submitted to PA DEP under WPC Erosion & Sediment Control (PAC350210) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Project Gravity (Archbald 25 Developer LLC)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.524918,
+          "lon": -75.562403,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000003 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -17873,6 +17897,18 @@
           "summary": "Chapter 102 Individual NPDES Permit application submitted to PA DEP under WPC Erosion & Sediment Control (PAD540025 / eFACTS auth 1586913) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Kline Township Data Center Development (Amazon Web Services)",
+          "kind": "data_center",
+          "address": "Kline Township (Schuylkill County)",
+          "lat": 40.880089,
+          "lon": -76.013999,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000004 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -17924,6 +17960,18 @@
           "kind": "permit",
           "summary": "Chapter 102 Individual NPDES Permit application submitted to PA DEP under WPC Erosion & Sediment Control (PAD350071 / eFACTS auth 1575507) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Project Boson (Archbald Energy & Data Center, LLC)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.512042,
+          "lon": -75.558133,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000005 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -17989,6 +18037,18 @@
           "summary": "Chapter 102 Individual NPDES Permit application submitted to PA DEP under WPC Erosion & Sediment Control (PAD390390 / eFACTS auth 1578878) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Project Atlas (Edged US / CDE Acquisitions)",
+          "kind": "data_center",
+          "address": "South Whitehall Township (Lehigh County)",
+          "lat": 40.643472,
+          "lon": -75.537083,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000006 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18040,6 +18100,18 @@
           "kind": "permit",
           "summary": "New Land Development Plan App Component 3-Commercial application submitted to PA DEP under WPC Act 537 Municipal Sewage Planning (2-13917022-3 / eFACTS auth 1575562) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Carbon Node East / Panther Creek (Keel Infrastructure)",
+          "kind": "data_center",
+          "address": "Nesquehoning Borough (Carbon County)",
+          "lat": 40.856052,
+          "lon": -75.876873,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000007 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -18105,6 +18177,18 @@
           "summary": "Minor Facility Plan Approval New Source Performance Std application submitted to PA DEP under Air Quality (40-00162A / eFACTS auth 1578397) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "QTS Salem (QTS Data Centers)",
+          "kind": "data_center",
+          "address": "Salem Township (Luzerne County)",
+          "lat": 41.069512,
+          "lon": -76.170543,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000008 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18151,6 +18235,18 @@
           "summary": "Act 537 Waiver application submitted to PA DEP under WPC Act 537 Municipal Sewage Planning (1-15925-426-E) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Project Forge Data Center (Sentinel Green Fig LLC)",
+          "kind": "data_center",
+          "address": "East Whiteland Township (Chester County)",
+          "lat": 40.039418,
+          "lon": -75.587083,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000010 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18190,6 +18286,18 @@
           "kind": "permit",
           "summary": "Minor Facility Plan Approval New Source Performance Std application submitted to PA DEP under Air Quality (36-05169B / eFACTS auth 1575120) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1",
+          "kind": "data_center",
+          "address": "City of Lancaster (Lancaster County)",
+          "lat": 40.04868,
+          "lon": -76.259216,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000012 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -18270,6 +18378,18 @@
           "summary": "Chapter 102 Individual NPDES Permit application submitted to PA DEP under WPC Erosion & Sediment Control (PAD540030 A-1) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Project Nebius Highridge East Data Center (NorthPoint Development)",
+          "kind": "data_center",
+          "address": "Butler Township (Schuylkill County)",
+          "lat": 40.739419,
+          "lon": -76.30971,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000015 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18304,6 +18424,18 @@
           "summary": "Minor Facility Plan Approval New Source Performance Std application submitted to PA DEP under Air Quality (08-0006A / eFACTS auth 1511828) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Wyalusing Energy Center (Klondike Digital Infrastructure)",
+          "kind": "data_center",
+          "address": "Wyalusing Township (Bradford County)",
+          "lat": 41.653734,
+          "lon": -76.234913,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000016 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18331,7 +18463,19 @@
       "pa_dep_id": "10000017",
       "pa_dep_county": "Greene",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Project Hummingbird (International Electric Power)",
+          "kind": "data_center",
+          "address": "Monongahela Township (Greene County)",
+          "lat": 39.836695,
+          "lon": -79.934643,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000017 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "pittsburgh-international-race-complex-data-center-big-beaver-borough-pa",
@@ -18364,6 +18508,18 @@
           "kind": "permit",
           "summary": "Chapter 102 General NPDES Permit (PAG-02) application submitted to PA DEP under WPC Erosion & Sediment Control (PAC040210) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Pittsburgh International Race Complex Data Center (Wampum I LLC)",
+          "kind": "data_center",
+          "address": "Big Beaver Borough (Beaver County)",
+          "lat": 40.849164,
+          "lon": -80.345682,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000018 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -18422,6 +18578,18 @@
           "kind": "permit",
           "summary": "RIR and Cleanup Plan (Act 2) application submitted to PA DEP under Environmental Cleanup & Brownfields (LRP- 5-2-841-19308) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Springdale Data Center (Allegheny DC Property Co. LLC)",
+          "kind": "data_center",
+          "address": "Springdale Borough (Allegheny County)",
+          "lat": 40.538293,
+          "lon": -79.789708,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000019 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -18487,6 +18655,18 @@
           "summary": "Minor Source Operating Permit application submitted to PA DEP under Air Quality (65-01147 / eFACTS auth 1540303) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Keystone Connect (TECfusions)",
+          "kind": "data_center",
+          "address": "Upper Burrell Township (Westmoreland County)",
+          "lat": 40.548872,
+          "lon": -79.646673,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000020 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18545,6 +18725,18 @@
           "summary": "Planning Mailer Application/Exemption Request application submitted to PA DEP under WPC Act 537 Municipal Sewage Planning (M6-26-091 / eFACTS auth 1584408) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Sharon Data Center Project (Keel Infrastructure / Mercer Node)",
+          "kind": "data_center",
+          "address": "City of Sharon (Mercer County)",
+          "lat": 41.244194,
+          "lon": -80.504278,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000021 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18572,7 +18764,19 @@
       "pa_dep_id": "10000023",
       "pa_dep_county": "Carbon",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Spring Mountain Quakake Tunnel (NorthPoint Development)",
+          "kind": "data_center",
+          "address": "Spring Mountain / Packer / Banks Townships (Carbon County)",
+          "lat": 40.919672,
+          "lon": -75.919695,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000023 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "linde-corporation-unnamed-data-center-clinton-township-pa",
@@ -18599,7 +18803,19 @@
       "pa_dep_id": "10000024",
       "pa_dep_county": "Wayne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Linde Data Center / Forest City Energy Center LLC",
+          "kind": "data_center",
+          "address": "Clinton Township (Wayne County)",
+          "lat": 41.645475,
+          "lon": -75.451135,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000024 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "nescopeck-valley-view-wood-data-center-nescopeck-township-pa",
@@ -18626,7 +18842,19 @@
       "pa_dep_id": "10000025",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Nescopeck / Valley View Wood Data Center",
+          "kind": "data_center",
+          "address": "Nescopeck Township (Luzerne County)",
+          "lat": 41.038306,
+          "lon": -76.169701,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000025 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "archbald-i-llc-archbald-ii-llc-unnamed-data-centers-archbald-borough-pa",
@@ -18653,7 +18881,19 @@
       "pa_dep_id": "10000026",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Centers (Archbald I LLC / Archbald II LLC)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.52458,
+          "lon": -75.553656,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000026 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "wildcat-ridge-archbald-borough-pa",
@@ -18680,7 +18920,19 @@
       "pa_dep_id": "10000027",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Wildcat Ridge (Pine Line Inc)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.500385,
+          "lon": -75.587248,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000027 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "patrinely-provident-real-estate-data-center-archbald-borough-pa",
@@ -18707,7 +18959,19 @@
       "pa_dep_id": "10000028",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Project Scott (Patrinely-Provident Real Estate)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.516635,
+          "lon": -75.564383,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000028 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "lower-mount-bethel-technology-center-lower-mount-bethel-township-pa",
@@ -18734,7 +18998,19 @@
       "pa_dep_id": "10000029",
       "pa_dep_county": "Northampton",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Lower Mount Bethel Technology Center (Peron Development)",
+          "kind": "data_center",
+          "address": "Lower Mount Bethel Township (Northampton County)",
+          "lat": 40.803772,
+          "lon": -75.109743,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000029 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "river-pointe-data-center-upper-mount-bethel-township-pa",
@@ -18761,7 +19037,19 @@
       "pa_dep_id": "10000030",
       "pa_dep_county": "Northampton",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "River Pointe Data Center",
+          "kind": "data_center",
+          "address": "Upper Mount Bethel Township (Northampton County)",
+          "lat": 40.91249,
+          "lon": -75.099765,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000030 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "gouldsboro-data-center-project-project-gold-clifton-covington-townships-pa",
@@ -18788,7 +19076,19 @@
       "pa_dep_id": "10000031",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Gouldsboro Data Center Project / Project Gold (Quantm Group LLC / 1778 Rich Pike LLC)",
+          "kind": "data_center",
+          "address": "Clifton / Covington Townships (Lackawanna County)",
+          "lat": 41.24927,
+          "lon": -75.514587,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000031 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "newport-ridge-data-energy-center-newport-township-pa",
@@ -18815,7 +19115,19 @@
       "pa_dep_id": "10000032",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Newport Ridge Data Center (Northpoint / Invenergy)",
+          "kind": "data_center",
+          "address": "Newport Township (Luzerne County)",
+          "lat": 41.180821,
+          "lon": -76.052982,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000032 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "project-green-mountain-archbald-borough-pa",
@@ -18842,7 +19154,19 @@
       "pa_dep_id": "10000033",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Project Green Mountain (Green Mountain 6 LLC)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.507665,
+          "lon": -75.523531,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000033 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "verdantas-prologis-unnamed-data-center-allen-township-pa",
@@ -18869,7 +19193,19 @@
       "pa_dep_id": "10000034",
       "pa_dep_county": "Northampton",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Verdantas / Prologis)",
+          "kind": "data_center",
+          "address": "Allen Township (Northampton County)",
+          "lat": 40.700509,
+          "lon": -75.478886,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000034 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "lbt-investment-group-llc-unnamed-data-center-sugarloaf-township-pa",
@@ -18896,7 +19232,19 @@
       "pa_dep_id": "10000035",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (LBT Investment Group LLC)",
+          "kind": "data_center",
+          "address": "Sugarloaf Township (Luzerne County)",
+          "lat": 40.970932,
+          "lon": -76.07323,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000035 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "emaus-ave-warehouse-city-of-allentown-pa",
@@ -18923,7 +19271,19 @@
       "pa_dep_id": "10000036",
       "pa_dep_county": "Lehigh",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Keel Emaus Ave Warehouse (Quantm LLC)",
+          "kind": "data_center",
+          "address": "City of Allentown (Lehigh County)",
+          "lat": 40.567406,
+          "lon": -75.474544,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000036 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "brewster-land-company-llc-unnamed-data-center-dorrance-township-pa",
@@ -18950,7 +19310,19 @@
       "pa_dep_id": "10000037",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Brewster Land Company LLC)",
+          "kind": "data_center",
+          "address": "Dorrance Township (Luzerne County)",
+          "lat": 41.095141,
+          "lon": -75.997345,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000037 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "breaker-street-data-center-jessup-borough-pa",
@@ -18977,7 +19349,19 @@
       "pa_dep_id": "10000038",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Breaker Street Data Center (Breaker Street Associates LLC)",
+          "kind": "data_center",
+          "address": "Jessup Borough (Lackawanna County)",
+          "lat": 41.474623,
+          "lon": -75.550695,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000038 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "sunnyside-road-data-center-jessup-borough-pa",
@@ -19004,7 +19388,19 @@
       "pa_dep_id": "10000039",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Sunnyside Road Data Center (Sunnyside Road Associates LLC)",
+          "kind": "data_center",
+          "address": "Jessup Borough (Lackawanna County)",
+          "lat": 41.468192,
+          "lon": -75.550657,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000039 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "pocono-manor-investors-unnamed-data-center-tobyhanna-township-pa",
@@ -19031,7 +19427,19 @@
       "pa_dep_id": "10000040",
       "pa_dep_county": "Monroe",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Pocono Manor Investors)",
+          "kind": "data_center",
+          "address": "Tobyhanna Township (Monroe County)",
+          "lat": 41.120538,
+          "lon": -75.517713,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000040 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "west-hazelton-data-center-west-hazelton-borough-pa",
@@ -19058,7 +19466,19 @@
       "pa_dep_id": "10000042",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "West Hazelton Data Center (One Trinity Real Estate)",
+          "kind": "data_center",
+          "address": "West Hazelton Borough (Luzerne County)",
+          "lat": 40.965302,
+          "lon": -76.013331,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000042 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "scranton-materials-data-center-ransom-township-pa",
@@ -19085,7 +19505,19 @@
       "pa_dep_id": "10000043",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Scranton Materials Data Center",
+          "kind": "data_center",
+          "address": "Ransom Township (Lackawanna County)",
+          "lat": 41.443052,
+          "lon": -75.702123,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000043 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "dickson-city-data-center-dickson-city-borough-pa",
@@ -19112,7 +19544,19 @@
       "pa_dep_id": "10000044",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Dickson City Data Center (Dickson City Development LLC)",
+          "kind": "data_center",
+          "address": "Dickson City Borough (Lackawanna County)",
+          "lat": 41.468988,
+          "lon": -75.642736,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000044 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "tekpark-data-center-expansion-upper-macungie-township-pa",
@@ -19139,7 +19583,19 @@
       "pa_dep_id": "10000045",
       "pa_dep_county": "Lehigh",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "TekPark Data Center Expansion (TierPoint)",
+          "kind": "data_center",
+          "address": "Upper Macungie Township (Lehigh County)",
+          "lat": 40.545066,
+          "lon": -75.655952,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000045 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "ksr-unnamed-data-center-plains-township-pa",
@@ -19166,7 +19622,19 @@
       "pa_dep_id": "10000046",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (KSR)",
+          "kind": "data_center",
+          "address": "Plains Township (Luzerne County)",
+          "lat": 41.270147,
+          "lon": -75.810385,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000046 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "avison-young-unnamed-data-center-city-of-wilkes-barre-pa",
@@ -19193,7 +19661,19 @@
       "pa_dep_id": "10000047",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Avison Young)",
+          "kind": "data_center",
+          "address": "City of Wilkes-Barre (Luzerne County)",
+          "lat": 41.245179,
+          "lon": -75.881659,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000047 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "4-3-salem-township-data-center-salem-township-pa",
@@ -19220,7 +19700,19 @@
       "pa_dep_id": "10000048",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "4-3 Salem Township Data Center (4-3 Glen Brook Group)",
+          "kind": "data_center",
+          "address": "Salem Township (Luzerne County)",
+          "lat": 41.081402,
+          "lon": -76.197027,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000048 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "hunlock-data-center-hunlock-township-pa",
@@ -19247,7 +19739,19 @@
       "pa_dep_id": "10000049",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Hunlock Data Center (Castleton Commodities)",
+          "kind": "data_center",
+          "address": "Hunlock Township (Luzerne County)",
+          "lat": 41.23021,
+          "lon": -76.099584,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000049 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "frackville-data-new-caste-township-pa",
@@ -19274,7 +19778,19 @@
       "pa_dep_id": "10000050",
       "pa_dep_county": "Schuylkill",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Frackville Data (KRNL Data Centers)",
+          "kind": "data_center",
+          "address": "New Caste Township (Schuylkill County)",
+          "lat": 40.774345,
+          "lon": -76.237631,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000050 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "hendricks-unnamed-data-center-penn-forest-township-pa",
@@ -19301,7 +19817,19 @@
       "pa_dep_id": "10000051",
       "pa_dep_county": "Carbon",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Hendricks)",
+          "kind": "data_center",
+          "address": "Penn Forest Township (Carbon County)",
+          "lat": 40.963987,
+          "lon": -75.619176,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000051 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "amazon-web-services-unnamed-data-center-center-township-pa",
@@ -19328,7 +19856,19 @@
       "pa_dep_id": "10000053",
       "pa_dep_county": "Beaver",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Fezzik Energy)",
+          "kind": "data_center",
+          "address": "Midland Borough (Beaver County)",
+          "lat": 40.631349,
+          "lon": -80.236332,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000053 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "fezzik-energy-unnamed-data-center-midland-borough-pa",
@@ -19362,6 +19902,18 @@
           "summary": "Construction Stormwater NPDES Permitting (Chapter 102) application submitted to PA DEP under WPC Erosion & Sediment Control (PAD220027) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Londonderry Data Center",
+          "kind": "data_center",
+          "address": "Londonderry Township (Dauphin County)",
+          "lat": 40.177728,
+          "lon": -76.669959,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000054 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -19389,7 +19941,19 @@
       "pa_dep_id": "10000055",
       "pa_dep_county": "Dauphin",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Highlands East Data Center (Corscale)",
+          "kind": "data_center",
+          "address": "Lower Swatara / Swatara Townships (Dauphin County)",
+          "lat": 40.230539,
+          "lon": -76.793893,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000055 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "highlands-east-data-center-lower-swatara-swatara-townships-pa",
@@ -19416,7 +19980,19 @@
       "pa_dep_id": "10000056",
       "pa_dep_county": "Dauphin",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Highlands West Data Center (Corscale)",
+          "kind": "data_center",
+          "address": "Swatara Township (Dauphin County)",
+          "lat": 40.230539,
+          "lon": -76.793893,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000056 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "highlands-west-data-center-lower-swatara-swatara-townships-pa",
@@ -19443,7 +20019,19 @@
       "pa_dep_id": "10000057",
       "pa_dep_county": "Washington",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Zediker Station Data Center (CNX)",
+          "kind": "data_center",
+          "address": "South Strabane Township (Washington County)",
+          "lat": 40.158686,
+          "lon": -80.176944,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000057 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "zediker-station-data-center-south-strabane-township-pa",
@@ -19488,6 +20076,18 @@
           "kind": "permit",
           "summary": "Chapter 102 General NPDES Permit (PAG-02) application submitted to PA DEP under WPC Erosion & Sediment Control (PAC461072) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "PECO - Limerick Distribution Project (67 MW)",
+          "kind": "data_center",
+          "address": "East Coventry / Lower Pottsgrove / Limerick Townships (Chester / Montgomery County)",
+          "lat": 40.230703,
+          "lon": -75.593175,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000058 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -20392,7 +20992,19 @@
       "pa_dep_id": "10000052",
       "pa_dep_county": "Indiana",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Homer City Site Data Center (Amazon Web Services)",
+          "kind": "data_center",
+          "address": "Center Township (Indiana County)",
+          "lat": 40.511609,
+          "lon": -79.198647,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000052 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "amazon-bridgefield-ashburn-va",
@@ -20726,6 +21338,18 @@
           "summary": "Water Obstruction & Encroachment Pmt application submitted to PA DEP under WRM Water Obstructions & Encroachments (E3502221-006) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Triboro Commerce Park Data Center",
+          "kind": "data_center",
+          "address": "Jessup / Olyphant / Throop Boroughs (Lackawanna County)",
+          "lat": 41.449316,
+          "lon": -75.576001,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000069 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -20753,7 +21377,19 @@
       "pa_dep_id": "10000070",
       "pa_dep_county": "Northumberland",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Mount Carmel Township Data Center",
+          "kind": "data_center",
+          "address": "Mount Carmel Township (Northumberland County)",
+          "lat": 40.808411,
+          "lon": -76.447227,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000070 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "outrigger-data-center-mifflin-township-pa",
@@ -20780,7 +21416,19 @@
       "pa_dep_id": "10000071",
       "pa_dep_county": "Columbia",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Outrigger Data Center",
+          "kind": "data_center",
+          "address": "Mifflin Township (Columbia County)",
+          "lat": 41.014499,
+          "lon": -76.304823,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000071 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "pacifico-glass-mountains-brewster",
@@ -20862,6 +21510,18 @@
           "summary": "Water Obstruction & Encroachment Pmt application submitted to PA DEP under WRM Water Obstructions & Encroachments (E3603226-013 / eFACTS auth 1586119) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]",
+          "kind": "data_center",
+          "address": "City of Lancaster (Lancaster County)",
+          "lat": 40.059245,
+          "lon": -76.330783,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000072 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -20889,7 +21549,19 @@
       "pa_dep_id": "10000073",
       "pa_dep_county": "Lancaster",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 2",
+          "kind": "data_center",
+          "address": "City of Lancaster (Lancaster County)",
+          "lat": 40.04868,
+          "lon": -76.259216,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000073 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "sei-allegheny-findlay-township-pa",
@@ -20916,7 +21588,19 @@
       "pa_dep_id": "10000074",
       "pa_dep_county": "Allegheny",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "SEI Allegheny",
+          "kind": "data_center",
+          "address": "Findlay Township (Allegheny County)",
+          "lat": 40.477553,
+          "lon": -80.283389,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000074 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "trienergy-inc-stanton-farm-llc-south-huntingdon-township-pa",
@@ -20950,6 +21634,18 @@
           "summary": "Water Obstruction & Enchroachment Pmt application submitted to PA DEP under WRM Water Obstructions & Encroachments (E6505225-014 / eFACTS auth 1551946) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "TriEnergy Inc. / Stanton Farm LLC",
+          "kind": "data_center",
+          "address": "South Huntingdon Township (Westmoreland County)",
+          "lat": 40.188556,
+          "lon": -79.691129,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000075 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -20977,7 +21673,19 @@
       "pa_dep_id": "10000076",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Newport Township Data Center (Fit Energy)",
+          "kind": "data_center",
+          "address": "Newport Township (Luzerne County)",
+          "lat": 41.15946,
+          "lon": -76.082825,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000076 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "mudiita-group-data-technology-energy-campus-plains-township-pa",
@@ -21004,7 +21712,19 @@
       "pa_dep_id": "10000077",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Mudiita Group Data Technology & Energy Campus",
+          "kind": "data_center",
+          "address": "Plains Township (Luzerne County)",
+          "lat": 41.265269,
+          "lon": -75.778586,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000077 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "great-stream-commons-data-center-gregg-township-pa",
@@ -21031,7 +21751,19 @@
       "pa_dep_id": "10000078",
       "pa_dep_county": "Union",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Great Stream Commons Data Center (PNK Group)",
+          "kind": "data_center",
+          "address": "Gregg Township (Union County)",
+          "lat": 41.116123,
+          "lon": -76.900747,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000078 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "shaw-island-taylor-township-pa",
@@ -21058,7 +21790,19 @@
       "pa_dep_id": "10000079",
       "pa_dep_county": "Lawrence",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Shaw Island",
+          "kind": "data_center",
+          "address": "Taylor Township (Lawrence County)",
+          "lat": 40.948888,
+          "lon": -80.374296,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000079 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "sentinel-south-brunswick-nj",
@@ -21199,7 +21943,19 @@
       "pa_dep_id": "10000080",
       "pa_dep_county": "Beaver",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Hut 8 Ventures Hydril Data Center",
+          "kind": "data_center",
+          "address": "Rochester Township (Beaver County)",
+          "lat": 40.713119,
+          "lon": -80.270007,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000080 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "pnk-valley-view-industrial-park-data-center-archbald-borough-pa",
@@ -21226,7 +21982,19 @@
       "pa_dep_id": "10000081",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "PNK Valley View Industrial Park Data Center",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.477047,
+          "lon": -75.523588,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000081 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "2184-industrial-drive-lvip-i-city-of-bethlehem-pa",
@@ -21253,7 +22021,19 @@
       "pa_dep_id": "10000082",
       "pa_dep_county": "Lehigh",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "2184 Industrial Drive - LVIP I (Paxos)",
+          "kind": "data_center",
+          "address": "City of Bethlehem (Lehigh County)",
+          "lat": 40.647523,
+          "lon": -75.4224,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000082 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     }
   ]
 }
