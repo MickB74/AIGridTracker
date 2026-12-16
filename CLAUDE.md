@@ -80,13 +80,13 @@ its own constants.
 
   - **Top of file:** `constants`, `blog_content`, `blog_art`, `alerts`,
     `briefs`, `permit_lookup`, `pdf_pack`, `us_map_data`,
-    `company_complaints`, `story_tracker`.
+    `company_complaints`, `story_tracker`, `viz`.
   - **Inside functions** (deferred to keep the roster modules off the import
     cost of every build step): `senate_races`, `senate_winners`,
     `senate_winner_records`, `house_races`, `race_common`,
     `official_grades`, `local_officials`, `services.officials`.
 
-  Eighteen modules, not ten. An earlier version of this file listed only the
+  Nineteen modules, not ten. An earlier version of this file listed only the
   first group and called it "the whole build path", which contradicted the
   NOT-legacy table below — verify with the `ast` walk described at the end of
   this file rather than trusting either list. Keep it short, and keep every
@@ -346,6 +346,21 @@ its own constants.
 
 - **src/story_tracker.py** — Pure grouping/summarization for the story tracker: `build_gazetteer()` (known localities from `DC_SITES_DF`/`LOCAL_BODIES_DF`/`MORATORIUMS_DF`, longest-name-first, excluding entries that collapse to a bare state name — see the code comment on `"Ohio (ballot measure)"`), `guess_locality(title, gazetteer)`, `group_stories(stories, min_for_summary=4)`. Each build, `build_site.py::_persist_story_candidates()` merges the same live-fetched community-impact feed used by `/news/` into `data/story_candidates.json` (dedup by link; `first_seen` is set once and kept, `last_seen` bumps on every re-fetch — this is what makes it a running archive rather than the news page's rolling 7-day window). Unlike `moratorium_candidates.json`/`project_candidates.json`, this queue is **not** a human-review gate — headlines publish straight to `story-tracker.html`, same as the live news feed already does, just with an "automated, not verified" caveat on the page. A locality with 4+ archived stories gets `summarize_group()`'s heuristic extractive summary (keyword/outlet counts, no LLM call) — that's the "AI summary" trigger.
 - **src/community_ledger.py** + **data/community_ledger.json** — For each operating campus matched to Epoch AI (IT MW > 0), the public, sourced figures on what it cost, the tax breaks it received (`incentives`), and what it paid or pledged locally (`community`: PILOTs, guaranteed payments, fees, CBAs, infrastructure, donations, taxes paid, projected tax revenue, jobs). Every item carries `source`, `quote` and `as_of`. Hand-curated research, not a scraper: items about an earlier occupant of the site, statewide programs, or unverified claims are left out, and nothing is summed because reports overlap and periods differ. Rendered as the "Cost, tax breaks and community payments" section on each project page (`_community_ledger_html`) and as `costs-and-community-payments.html` (`build_community_ledger_page`). Keep the wording neutral: state each figure as its source does.
+
+- **src/viz.py** — the site's four data visuals, as pure functions over plain
+  dicts (rows in, HTML out; no registry imports, no network):
+  `mora_wave()` (animated map on `moratoriums.html`), `project_lanes()` and
+  `operator_matrix()` (`projects.html`), `news_heat()` (`story-tracker.html`).
+  `build_site.py` supplies slugs and hrefs. Three things are load-bearing:
+  the Albers constants in `project()` were *fitted* to the state outlines in
+  `us_map_data.py` (within ~1 px on sixteen surveyed corners), so swapping
+  the outline source means refitting them; the map's points ship as one
+  JSON blob drawn by script, which is what keeps `moratoriums.html` smaller
+  than the static-SVG scatter it replaced; and only day/month-precision
+  dates animate — year-only rows join on the last frame and are counted in
+  the caption, because filing them under January invents a surge. Series
+  colours are the dataviz skill's validated categorical slots, not the
+  site's accent teal/amber, which fail its lightness band as fills.
 
 ### Services (src/services/)
 

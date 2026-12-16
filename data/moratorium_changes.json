@@ -1244,5 +1244,33 @@
     "locality": "Frederick County, MD",
     "kind": "extended",
     "detail": "Now runs to 2027-07-01"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "san-diego-ca",
+    "locality": "San Diego, CA",
+    "kind": "added",
+    "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "salt-lake-city-ut",
+    "locality": "Salt Lake City, UT",
+    "kind": "added",
+    "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "sayreville-nj",
+    "locality": "Sayreville, NJ",
+    "kind": "added",
+    "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "pitt-county-nc",
+    "locality": "Pitt County, NC",
+    "kind": "added",
+    "detail": "Added as Enacted"
   }
 ]

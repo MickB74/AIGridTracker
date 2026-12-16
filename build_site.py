@@ -75,7 +75,7 @@ from src.constants import (
 )
 from src.pdf_pack import build_health_pdf
 from src.us_map_data import US_MAP_PATHS, US_MAP_LABELS, US_MAP_VIEWBOX
-from src import company_complaints, story_tracker
+from src import company_complaints, story_tracker, viz
 from src import epoch_estimates
 from src import community_ledger
 
@@ -1706,6 +1706,28 @@ _MORA_STATUS_DOT = {
     "Enacted": "#34d399", "Proposed": "#fbbf24", "Expired": "#9ca3af",
     "Rejected": "#f87171", "Vetoed": "#c4b5fd", "Rescinded": "#c4b5fd",
 }
+
+
+def _viz_state_href(prefix=""):
+    """abbr -> state page path, for the chart components in src/viz.py."""
+    names = _ABBREV_TO_FULL
+    return lambda abbr: f"{prefix}states/{slugify(names.get(abbr, abbr))}.html"
+
+
+def _mora_wave_html():
+    """The animated map on real state outlines (src/viz.py::mora_wave).
+
+    Replaces the bounding-box scatter below, which predates the fitted
+    projection and plotted only rows whose level is literally "Local" —
+    about two thirds of the local actions.
+    """
+    rows = [{"locality": m.locality, "state": m.state, "level": m.level,
+             "lat": m.lat, "lon": m.lon, "status": m.effective_status,
+             "date": m.date, "precision": m.date_precision, "when": m.when}
+            for m in MORATORIUMS_DF.itertuples()]
+    return viz.mora_wave(
+        rows, _ABBREV_TO_FULL, _viz_state_href(),
+        lambda loc, st: _loc_slug(loc, st), base="communities/")
 
 
 def _mora_map_svg():
@@ -4195,6 +4217,13 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
             f'<ul class="story-list">{"".join(headline_rows)}</ul></details>'
             f'{videos_html}</article>')
 
+    _heat = viz.news_heat(stories, _ABBREV_TO_FULL, _viz_state_href())
+    heat_html = f"""
+<section id="heat">
+  <h2>Where the coverage is heating up</h2>
+  {_heat}
+</section>""" if _heat else ""
+
     body = f"""
 <header>
   <div class="kicker">Community tracker</div>
@@ -4214,6 +4243,7 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
   <div class="stat"><b>{n_localized}</b><span>with a named locality</span></div>
   <div class="stat"><b>{len(patterns)}</b><span>recurring patterns (4+ stories)</span></div>
 </div>
+{heat_html}
 {patterns_html}
 <section id="browse">
   <h2>Look up a community</h2>
@@ -7761,7 +7791,7 @@ def build_moratoriums():
   {"<ul>" + _items + "</ul>" if _items else ""}
 </section>"""
 
-    _map_svg = _mora_map_svg()
+    _map_svg = _mora_wave_html() or _mora_map_svg()
     _timeline_svg = _mora_timeline_svg()
     map_timeline_html = ""
     if _map_svg or _timeline_svg:
@@ -7770,7 +7800,7 @@ def build_moratoriums():
   <h2>Where and when</h2>
   <div class="mora-viz-grid">
     <div>
-      <h3 style="margin:0 0 8px;font-size:15px">Every tracked local action</h3>
+      <h3 style="margin:0 0 8px;font-size:15px">How the pushback spread, month by month</h3>
       {_map_svg}
     </div>
     <div>
@@ -7781,8 +7811,11 @@ def build_moratoriums():
   <style>
   /* Stacked, not side by side: the timeline SVG carries a min-width that
      squeezed the map into a third of the row. The map is the page's one
-     picture of the whole country and gets the full width. */
-  .mora-viz-grid {{ display:grid; grid-template-columns:1fr; gap:24px; }}
+     picture of the whole country and gets the full width. The column is
+     minmax(0,1fr), not 1fr: a bare 1fr cannot shrink below the timeline's
+     min-width, which pushed the whole section off a phone screen. */
+  .mora-viz-grid {{ display:grid; grid-template-columns:minmax(0,1fr);
+    gap:24px; }}
   .mora-map-wrap {{ border:1px solid var(--rule); border-radius:12px;
     background:var(--card); padding:10px; }}
   .mora-map-wrap svg {{ background:var(--map-bg); border-radius:8px; }}
@@ -10237,6 +10270,23 @@ def build_projects():
   on one interactive map. Filter by company, color by stage, and click
   any marker for details.</p></div>"""
 
+    _proj_href = lambda p: f"projects/{p.get('id')}.html"
+    _lanes = viz.project_lanes(PROJECTS, _proj_href)
+    outcomes_html = f"""
+<section id="outcomes">
+  <h2>How the fights ended</h2>
+  {_lanes}
+</section>""" if _lanes else ""
+    _matrix = viz.operator_matrix(PROJECTS, _ABBREV_TO_FULL, _viz_state_href())
+    builders_html = f"""
+<section id="who-builds-where">
+  <h2>Who is building where</h2>
+  {_matrix}
+  <p class="muted" style="font-size:13.5px">See also:
+  <a href="data-centers.html">operators, owners and the shell LLCs they file
+  under</a> &middot; <a href="companies/index.html">company scorecards</a></p>
+</section>""" if _matrix else ""
+
     body = f"""
 <header>
   <div class="kicker">Project intelligence</div>
@@ -10255,6 +10305,8 @@ def build_projects():
 {map_html}
 {"" if not FORMSPREE_SUBMIT_ID else '<div class="note info" style="margin:0 0 16px"><p><strong>Know a project we are missing?</strong> <a href="#submit">Report it &rarr;</a></p></div>'}
 {hearings_html}
+{outcomes_html}
+{builders_html}
 <section>
   <h2>All tracked projects</h2>
   <p class="muted" style="margin-bottom:12px">Sorted by urgency — soonest
