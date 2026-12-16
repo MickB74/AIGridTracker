@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-09-16",
-    "id": "scott-county-ky",
-    "locality": "Scott County, KY",
-    "kind": "status_changed",
-    "detail": "Enacted \u2192 Expired"
-  },
-  {
     "date": "2026-09-20",
     "id": "augusta-ga",
     "locality": "Augusta, GA",
@@ -1165,6 +1158,48 @@
     "date": "2026-12-12",
     "id": "howland-township-oh",
     "locality": "Howland Township, OH",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "cumberland-county-nc",
+    "locality": "Cumberland County, NC",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "starke-county-in",
+    "locality": "Starke County, IN",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "brookville-pa",
+    "locality": "Brookville, PA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "lycoming-county-pa",
+    "locality": "Lycoming County, PA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "spokane-county-wa",
+    "locality": "Spokane County, WA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "milford-ut",
+    "locality": "Milford, UT",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
   }

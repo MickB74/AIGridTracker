@@ -10092,15 +10092,21 @@
       "outcome": "approved",
       "stage": "Approved",
       "days_to_hearing": null,
-      "note": "South Jersey's largest data center: 2,647,628 sq ft approved in four phases over twelve years off South Lincoln and Sheridan avenues, built by DataOne USA for Nebius, whose GPU capacity here is contracted to Microsoft under a $17.4B five-year deal. Phase one was already operating before an environmental impact statement was published (Feb 2026). Three live disputes: NOISE - a county noise violation in March 2026 and a federal nuisance class action that was voluntarily dismissed on jurisdictional grounds in June 2026, not on the merits; POWER - the board approved 300 MW of behind-the-meter Bloom Energy fuel cells plus a 1.5-million-gallon LNG tank on Aug 17, 2026, after two city stop-work orders for building that equipment without permits; AIR - NJDEP says it has issued no permits and has no applications under review for power generators at the site, while thermal drone imagery published Aug 27, 2026 showed at least 45 of 62 gas generators running. Water figures conflict: the applicant's Aug 2026 case put annual use near 8 million gallons; a 2024 Vineland water department estimate cited by opponents put it above 1.1 billion gallons a year. Vineland has no data center moratorium; neighbouring Millville banned them outright in May 2026.",
+      "note": "South Jersey's largest data center, off South Lincoln and Sheridan avenues. The Planning Board has approved three versions of the plan: 2,647,628 sq ft of data centers in four phases (2024); 3,129,726 sq ft over three phases, with two data center buildings and three gas power buildings (June 2025 amendment); and a two-phase plan - a 129,622 sq ft building plus a 587,980 sq ft expansion - approved Aug 17, 2026. It is built by DataOne USA for Nebius, whose GPU capacity here is contracted to Microsoft under a $17.4B five-year deal. Phase one was already operating before an environmental impact statement was published (Feb 2026). Three live disputes: NOISE - a county noise violation in March 2026 and a federal nuisance class action that was voluntarily dismissed on jurisdictional grounds in June 2026, not on the merits; POWER - the board approved 300 MW of behind-the-meter Bloom Energy fuel cells plus a 1.5-million-gallon LNG tank on Aug 17, 2026, after two city stop-work orders for building that equipment without permits; AIR - NJDEP says it has issued no permits and has no applications under review for power generators at the site, while thermal drone imagery published Aug 27, 2026 showed at least 45 of 62 gas generators running. Water figures conflict: the applicant's Aug 2026 case put annual use near 8 million gallons; a 2024 Vineland water department estimate cited by opponents put it above 1.1 billion gallons a year. Vineland has no data center moratorium; neighbouring Millville banned them outright in May 2026.",
       "source": "https://whyy.org/articles/vineland-planning-board-approves-data-center-plan/",
       "as_of": "2026-08-30",
       "verified": true,
       "events": [
         {
+          "date": "2024-06-26",
+          "kind": "hearing",
+          "summary": "Vineland Planning Board special meeting on NEP Real Estate's application (PBA-24-00022) for preliminary/final major site plan approval: 2,647,628 sq ft of data centers, a 169,348 sq ft office building and a 4-story parking garage, built over four phases on Block 7503, Lots 1.01 & 35.01.",
+          "source": "https://vinelandcity.org/Archive/Planning%20Board/Agendas/2024/Agenda%206-26-24%20%28Special%20Meeting%29.pdf"
+        },
+        {
           "date": "2024-08-08",
           "kind": "vote",
-          "summary": "The Vineland Planning Board approved Resolution 6652, authorizing NEP Real Estate of Vineland NJ Urban Renewal LLC to build 2,647,628 square feet of data centers in four phases over twelve years on the site off South Lincoln and Sheridan avenues.",
+          "summary": "The Vineland Planning Board approved Resolution 6652 for NEP Real Estate of Vineland NJ Urban Renewal LLC: 2,647,628 square feet of data centers in four phases on the site off South Lincoln and Sheridan avenues (over twelve years, according to the Pinelands Preservation Alliance).",
           "source": "https://pinelandsalliance.org/datacenters/"
         },
         {
@@ -10108,6 +10114,12 @@
           "kind": "announcement",
           "summary": "Nebius announced a phased New Jersey data center expandable up to 300 MW total capacity, with first capacity expected as early as summer 2025 and 100 MW targeted by end of 2025.",
           "source": "https://nebius.com/newsroom/nebius-accelerates-us-expansion-adding-up-to-300-mw-capacity-at-new-data-center-in-new-jersey"
+        },
+        {
+          "date": "2025-06-26",
+          "kind": "hearing",
+          "summary": "Vineland Planning Board heard an amended site plan (PBA-24-00028) after the applicant secured an end user: 3,129,726 sq ft over three phases. Per the minutes, data center buildings drop from six to two, the office building and garage are eliminated, data center space goes from 2,647,628 to 2,547,754 sq ft, and three natural-gas power generation buildings are added.",
+          "source": "https://www.vinelandcity.org/Archive/Planning%20Board/Minutes/2025/Minutes%206-26-25%20%28Special%20Meeting%29.pdf"
         },
         {
           "date": "2025-07-09",
@@ -10204,6 +10216,12 @@
           "kind": "announcement",
           "summary": "Governor Mikie Sherrill announced a four-pillar comprehensive plan to regulate data centers in New Jersey, including fair-share energy rules, transparency requirements, community benefit agreement standards, and prevailing wage mandates.",
           "source": "https://www.nj.gov/governor/news/2026/20260527a.shtml"
+        },
+        {
+          "date": "2026-05-28",
+          "kind": "hearing",
+          "summary": "Vineland Planning Board special-meeting agenda lists DataOne's 2nd amended site plan (PBA-26-00001) as a two-phase AI data center: Phase 1, a 129,622 sq ft building (under construction); Phase 2, a 587,980 sq ft two-story expansion of it, plus on-site power, now on Block 7503, Lots 35.01 & 33.01.",
+          "source": "https://www.vinelandcity.org/Archive/Planning%20Board/Agendas/2026/Agenda%205-28-26%20Special%20Meeting%20.pdf"
         },
         {
           "date": "2026-06-19",
