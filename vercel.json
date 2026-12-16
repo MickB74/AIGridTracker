@@ -954,6 +954,36 @@
       "permanent": true
     },
     {
+      "source": "/blog/negotiation-patterns-all-operators-2026",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/negotiation-patterns-all-operators-2026.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/questions-to-ask-data-center-checklist-2026",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/questions-to-ask-data-center-checklist-2026.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/resource-extraction-precedent-2026",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/resource-extraction-precedent-2026.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
       "source": "/blog/senators",
       "destination": "/senators",
       "permanent": true
@@ -965,12 +995,12 @@
     },
     {
       "source": "/blog/start-here",
-      "destination": "/start-here",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/blog/start-here.html",
-      "destination": "/start-here",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -1004,6 +1034,16 @@
       "permanent": true
     },
     {
+      "source": "/blog/unmask-data-center-llc-2026",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/unmask-data-center-llc-2026.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
       "source": "/blog/week-in-review-2026-10-04",
       "destination": "/blog",
       "permanent": true
@@ -1011,6 +1051,26 @@
     {
       "source": "/blog/week-in-review-2026-10-04.html",
       "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/moratoriums",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies.html",
+      "destination": "/moratoriums",
+      "permanent": true
+    },
+    {
+      "source": "/cba-clauses",
+      "destination": "/moratoriums",
+      "permanent": true
+    },
+    {
+      "source": "/cba-clauses.html",
+      "destination": "/moratoriums",
       "permanent": true
     },
     {
@@ -2024,6 +2084,16 @@
       "permanent": true
     },
     {
+      "source": "/community-value",
+      "destination": "/learn",
+      "permanent": true
+    },
+    {
+      "source": "/community-value.html",
+      "destination": "/learn",
+      "permanent": true
+    },
+    {
       "source": "/consulting",
       "destination": "/",
       "permanent": true
@@ -2034,6 +2104,16 @@
       "permanent": true
     },
     {
+      "source": "/dividend",
+      "destination": "/impact",
+      "permanent": true
+    },
+    {
+      "source": "/dividend.html",
+      "destination": "/impact",
+      "permanent": true
+    },
+    {
       "source": "/feed.xml",
       "destination": "/changes",
       "permanent": true
@@ -2041,6 +2121,16 @@
     {
       "source": "/feed.xml.html",
       "destination": "/changes",
+      "permanent": true
+    },
+    {
+      "source": "/hearing-questions",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/hearing-questions.html",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -2084,6 +2174,16 @@
       "permanent": true
     },
     {
+      "source": "/opposition",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/opposition.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/senate-races",
       "destination": "/senate-winners",
       "permanent": true
@@ -2091,6 +2191,36 @@
     {
       "source": "/senate-races.html",
       "destination": "/senate-winners",
+      "permanent": true
+    },
+    {
+      "source": "/siting",
+      "destination": "/map",
+      "permanent": true
+    },
+    {
+      "source": "/siting.html",
+      "destination": "/map",
+      "permanent": true
+    },
+    {
+      "source": "/start-here",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/start-here.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tax-breaks",
+      "destination": "/learn",
+      "permanent": true
+    },
+    {
+      "source": "/tax-breaks.html",
+      "destination": "/learn",
       "permanent": true
     },
     {

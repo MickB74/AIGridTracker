@@ -472,6 +472,10 @@ published pages are static files.
   un-retired, and a destination that is not a live page fails the build.
   Renamed localities should still get a `_COMMUNITY_SLUG_ALIASES` entry so
   they redirect to the right locality rather than to the state.
+  Commit the root `vercel.json` with every change to `retired_paths.json`:
+  the file is only half the redirect. On 2026-12-15 the daily job deleted
+  the retired advocacy pages but did not commit `vercel.json`, so 13 URLs
+  404'd until it was shipped; the job now commits both.
 - **The stylesheet is one hashed file, not inlined.** `page()` links
   `assets/site.<sha>.css` (`CSS_FILE`, hashed from `CSS` at import) and
   `main()` writes it next to the logo; `vercel.json` serves it immutable for
