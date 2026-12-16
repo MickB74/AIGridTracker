@@ -5573,6 +5573,18 @@
           "summary": "Developer publishes legal notice claiming deemed approval due to township's failure to hold hearing within 60 days.",
           "source": "https://www.sungazette.com/news/top-news/2026/07/legal-notice-claims-deemed-approval-for-muncy-township-data-center/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Muncy Twp data center site (John Brady Dr near Yetter Rd)",
+          "kind": "data_center",
+          "address": "John Brady Dr & Yetter Rd, Muncy Township, PA",
+          "lat": 41.228854,
+          "lon": -76.807226,
+          "source": "https://www.sungazette.com/news/top-news/2026/06/site-plan-offers-details-on-data-center-proposal/",
+          "coords": "Junction of John Brady Dr and Yetter Rd in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -8113,6 +8125,18 @@
           "summary": "QTS Richmond 2 DC6 (50 MW capacity, 253,752 square feet) became operational in 2026 in Henrico County, Virginia.",
           "source": "https://cleanview.co/data-centers/virginia/2956/qts-richmond-ric2-dc6"
         }
+      ],
+      "sites": [
+        {
+          "label": "QTS Richmond 2",
+          "kind": "data_center",
+          "address": "6030\u20136070 Technology Blvd, Sandston, VA 23150",
+          "lat": 37.488173,
+          "lon": -77.240062,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -8172,6 +8196,18 @@
           "kind": "coverage",
           "summary": "Richmond BizSense reported QTS is progressing on a 1,100-acre expansion adding 17 buildings across two new campuses (RIC4 and RIC5), totaling nearly 8 million square feet, with development plans approved by Henrico County; QTS already operates 12 buildings spanning over 3 million square feet at the site.",
           "source": "https://richmondbizsense.com/2026/05/18/data-center-giant-qts-preparing-1100-acre-expansion-that-would-add-17-buildings-to-its-henrico-hub/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "QTS Richmond 3",
+          "kind": "data_center",
+          "address": "3525\u20133543 Portugee Rd, Sandston, VA 23150",
+          "lat": 37.480504,
+          "lon": -77.251622,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -15437,6 +15473,18 @@
           "summary": "The Forsyth County Board of Commissioners voted 5-2 to deny the rezoning application for the Drox Group data center.",
           "source": "https://www.journalnow.com/news/local/forsyth-county-denies-data-center/article_example.html"
         }
+      ],
+      "sites": [
+        {
+          "label": "Drox Group Rural Hall site (across from Town Hall)",
+          "kind": "data_center",
+          "address": "Glade Street & Bethania-Rural Hall Road, Rural Hall, NC",
+          "lat": 36.239449,
+          "lon": -80.296883,
+          "source": "https://www.aol.com/articles/proposal-large-data-center-forsyth-232548916.html",
+          "coords": "Junction of Glade Street and Bethania-Rural Hall Road in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -15598,6 +15646,18 @@
           "kind": "filing",
           "summary": "Second public comment period opened on revised Draft AUAR and Mitigation Plan after community pushback forced a redo of the environmental review. Comment period closed July 16.",
           "source": "https://hermantownmn.com/community/community-highlights/second-comment-period-opens-for-google-data-center/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Google Hermantown AUAR study area",
+          "kind": "data_center",
+          "address": "Morris Thomas Road & Midway Road, Hermantown, MN",
+          "lat": 46.780132,
+          "lon": -92.280153,
+          "source": "https://hermantownmn.com/wp-content/uploads/2026/08/2026-08-04-Hermantown-Industrial-Final-AUAR-1.pdf",
+          "coords": "Junction of Morris Thomas Road and Midway Road in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -16652,6 +16712,18 @@
           "kind": "coverage",
           "summary": "Shreveport civic and business leaders characterized the additional $6 billion Amazon investment as a milestone for the region.",
           "source": "https://www.ksla.com/2026/08/18/shreveport-leaders-call-6-billion-amazon-investment-milestone/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Amazon campus on State Line Rd (Blanchard area)",
+          "kind": "data_center",
+          "address": "State Line Rd & Blanchard Latex Rd, Blanchard, LA",
+          "lat": 32.604477,
+          "lon": -94.043046,
+          "source": "https://www.wafb.com/2026/02/24/campuses-newly-announced-amazon-data-center-spanning-bossier-caddo-parishes-confirmed/",
+          "coords": "Junction of State Line Rd and Blanchard Latex Rd in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -18519,6 +18591,18 @@
           "kind": "environmental",
           "summary": "Microsoft reported its Catawba County data centers will use far less water than originally estimated, citing a 75-80% cut in projected peak water demand and 85-90% cut in wastewater demand since 2022, attributing this to closed-loop liquid cooling.",
           "source": "https://whky.com/microsoft-says-new-cooling-technology-will-dramatically-cut-water-use-at-catawba-county-data-centers/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Microsoft Maiden site (W Maiden Rd / Zeb Haynes Rd)",
+          "kind": "data_center",
+          "address": "W Maiden Rd & Zeb Haynes Rd, Maiden, NC",
+          "lat": 35.585546,
+          "lon": -81.231521,
+          "source": "https://hickorync.gov/node/942",
+          "coords": "Junction of W Maiden Rd and Zeb Haynes Rd in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -21249,6 +21333,18 @@
           "summary": "The city set out a power structure under which Independence Power Partners builds a privately financed generating facility at the retired Blue Valley Power Plant, delivering an initial 200 MW and 600 MW more at full operation plus 300 MW reserve, with the city taking on no debt.",
           "source": "https://www.independencemo.gov/data-center-faqs"
         }
+      ],
+      "sites": [
+        {
+          "label": "Nebius campus, EastGate Commerce Center",
+          "kind": "data_center",
+          "address": "Little Blue Parkway & MO-78, Independence, MO",
+          "lat": 39.093662,
+          "lon": -94.316601,
+          "source": "https://www.independencemo.gov/data-center-faqs",
+          "coords": "Junction of Little Blue Parkway and MO-78 in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -21380,6 +21476,18 @@
           "kind": "announcement",
           "summary": "Microsoft said it remains committed to building in southeastern Wisconsin and is working with the village and county to find an alternate site in Caledonia or elsewhere in Racine County.",
           "source": "https://www.wpr.org/news/microsoft-caledonia-data-center-site-ozaukee-county"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Microsoft Caledonia site (withdrawn)",
+          "kind": "data_center",
+          "address": "Douglas Avenue & County Line Road, Caledonia, WI",
+          "lat": 42.842436,
+          "lon": -87.852962,
+          "source": "https://biztimes.com/microsoft-exploring-data-center-project-in-caledonia/",
+          "coords": "Junction of Douglas Avenue and County Line Road in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -22313,6 +22421,18 @@
           "kind": "meeting",
           "summary": "The Board of Supervisors took no vote on Accokeek; it directed staff to draft letters to Gov. Spanberger asking for a special session on data center rules and, failing that, a temporary pause on new large-scale approvals. Supervisor Vanuch: 'I don't want us to be in a situation where we approve now and regulate later.'",
           "source": "https://www.potomaclocal.com/2026/09/04/stafford-supervisors-seek-state-and-federal-data-center-limits/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Accokeek Center data campus",
+          "kind": "data_center",
+          "address": "Richmond Hwy (US-1) & Eskimo Hill Rd, Stafford, VA",
+          "lat": 38.395714,
+          "lon": -77.429618,
+          "source": "https://www.potomaclocal.com/2026/09/01/stafford-planning-commission-recommends-accokeek-center-data-campus-4-3/",
+          "coords": "Junction of Richmond Hwy (US-1) and Eskimo Hill Rd in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },

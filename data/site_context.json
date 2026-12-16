@@ -6550,6 +6550,185 @@
           "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
         }
       ]
+    },
+    "muncy-twp-fishlips": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "qts-richmond-2": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Elko Middle",
+          "street": "5901 Elko Road",
+          "city": "Sandston",
+          "state": "VA",
+          "ncessch": "510189002757",
+          "lat": 37.50359,
+          "lon": -77.23234,
+          "miles": 1.15,
+          "nearest_site": "QTS Richmond 2"
+        }
+      ]
+    },
+    "qts-richmond-3": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Elko Middle",
+          "street": "5901 Elko Road",
+          "city": "Sandston",
+          "state": "VA",
+          "ncessch": "510189002757",
+          "lat": 37.50359,
+          "lon": -77.23234,
+          "miles": 1.91,
+          "nearest_site": "QTS Richmond 3"
+        }
+      ]
+    },
+    "drox-rural-hall-nc": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Rural Hall Elementary",
+          "street": "275 College Street",
+          "city": "Rural Hall",
+          "state": "NC",
+          "ncessch": "370150000635",
+          "lat": 36.24131,
+          "lon": -80.29059,
+          "miles": 0.37,
+          "nearest_site": "Drox Group Rural Hall site (across from Town Hall)"
+        }
+      ]
+    },
+    "google-hermantown-mn": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "aws-caddo-parish-la": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "microsoft-catawba-county-nc": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Maiden High",
+          "street": "600 West Main Street",
+          "city": "Maiden",
+          "state": "NC",
+          "ncessch": "370069000285",
+          "lat": 35.57969,
+          "lon": -81.22415,
+          "miles": 0.58,
+          "nearest_site": "Microsoft Maiden site (W Maiden Rd / Zeb Haynes Rd)"
+        },
+        {
+          "name": "Maiden Middle School",
+          "street": "518 North C Avenue",
+          "city": "Maiden",
+          "state": "NC",
+          "ncessch": "370069002884",
+          "lat": 35.5811,
+          "lon": -81.2176,
+          "miles": 0.84,
+          "nearest_site": "Microsoft Maiden site (W Maiden Rd / Zeb Haynes Rd)"
+        },
+        {
+          "name": "Maiden Elementary",
+          "street": "245 Bob Smyre Ave",
+          "city": "Maiden",
+          "state": "NC",
+          "ncessch": "370069000284",
+          "lat": 35.57941,
+          "lon": -81.20939,
+          "miles": 1.31,
+          "nearest_site": "Microsoft Maiden site (W Maiden Rd / Zeb Haynes Rd)"
+        }
+      ]
+    },
+    "nebius-independence-mo": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "SPRING BRANCH ELEM.",
+          "street": "20404 E TRUMAN RD",
+          "city": "INDEPENDENCE",
+          "state": "MO",
+          "ncessch": "291548000720",
+          "lat": 39.09191,
+          "lon": -94.33769,
+          "miles": 1.14,
+          "nearest_site": "Nebius campus, EastGate Commerce Center"
+        },
+        {
+          "name": "LITTLE BLUE ELEMENTARY",
+          "street": "2020 QUAIL DRIVE",
+          "city": "INDEPENDENCE",
+          "state": "MO",
+          "ncessch": "291548003213",
+          "lat": 39.08033,
+          "lon": -94.34073,
+          "miles": 1.59,
+          "nearest_site": "Nebius campus, EastGate Commerce Center"
+        }
+      ]
+    },
+    "project-nova-caledonia-wi": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Deerfield Elementary",
+          "street": "3871 E Bluestem Dr",
+          "city": "Oak Creek",
+          "state": "WI",
+          "ncessch": "551083002618",
+          "lat": 42.8537,
+          "lon": -87.856,
+          "miles": 0.79,
+          "nearest_site": "Microsoft Caledonia site (withdrawn)"
+        }
+      ]
+    },
+    "accokeek-center-stafford-va": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Rappahannock Juvenile Detention Home",
+          "street": "275 Wyche Rd.",
+          "city": "Stafford",
+          "state": "VA",
+          "ncessch": "510004202397",
+          "lat": 38.40971,
+          "lon": -77.42162,
+          "miles": 1.06,
+          "nearest_site": "Accokeek Center data campus"
+        },
+        {
+          "name": "Brooke Point High",
+          "street": "1700 Courthouse Rd",
+          "city": "Stafford",
+          "state": "VA",
+          "ncessch": "510366000591",
+          "lat": 38.40676,
+          "lon": -77.39592,
+          "miles": 1.98,
+          "nearest_site": "Accokeek Center data campus"
+        },
+        {
+          "name": "Elementary 19",
+          "street": "80 Black Hawk Drive",
+          "city": "Stafford",
+          "state": "VA",
+          "ncessch": "510366003150",
+          "lat": 38.40676,
+          "lon": -77.39592,
+          "miles": 1.98,
+          "nearest_site": "Accokeek Center data campus"
+        }
+      ]
     }
   }
 }
