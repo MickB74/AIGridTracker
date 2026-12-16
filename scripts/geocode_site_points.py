@@ -49,7 +49,9 @@ REPORT = ROOT / "data" / "site_point_report.md"
 
 UA = "AIGridWatch site-point geocoder (+https://aigridwatch.com)"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
-OVERPASS = "https://overpass-api.de/api/interpreter"
+OVERPASS = ("https://overpass-api.de/api/interpreter",
+            "https://overpass.private.coffee/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter")
 CENSUS = "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress"
 MAX_KM = 40.0          # locality points are town or county centroids
 ROAD_RADIUS_M = 15000  # search radius for the two named roads
@@ -117,8 +119,16 @@ def _house_number(address):
 # geocoders
 # --------------------------------------------------------------------------- #
 
+def _one_address(address):
+    """'6030–6070 Technology Blvd' -> '6030 Technology Blvd' for the geocoders."""
+    a = re.sub(r"^\s*(\d+)\s*[-–]\s*\d+\b", r"\1", address)
+    a = re.sub(r"\bLp\b", "Loop", a)
+    return re.sub(r",?\s*USA\s*$", "", a)
+
+
 def nominatim_address(address):
     """A Nominatim hit on the same house number, or None."""
+    address = _one_address(address)
     want = _house_number(address)
     if not want:
         return None
@@ -134,6 +144,7 @@ def nominatim_address(address):
 
 
 def census_address(address):
+    address = _one_address(address)
     q = urllib.parse.urlencode({"address": address, "benchmark": "Public_AR_Current",
                                 "format": "json"})
     res = _get(f"{CENSUS}?{q}", host_gap=0.3)
@@ -205,6 +216,19 @@ def road_filter(road, state):
     return [f'["name"~"^({_DIR} )?{pat}( {_DIR})?$",i]']
 
 
+def town_point(address):
+    """Centre of the town an intersection lead names. Only a search centre for
+    the two roads, never a site point itself."""
+    place = ",".join(address.split(",")[1:]).strip()
+    place = re.sub(r"\(.*?\)", "", place).strip()
+    if not place:
+        return None
+    q = urllib.parse.urlencode({"q": place, "format": "jsonv2", "limit": 1,
+                                "countrycodes": "us"})
+    hits = _get(f"{NOMINATIM}?{q}") or []
+    return (float(hits[0]["lat"]), float(hits[0]["lon"])) if hits else None
+
+
 def osm_intersection(address, anchor, state):
     """Node where the two roads in 'A & B, place' meet, nearest the anchor."""
     head = address.split(",")[0]
@@ -223,7 +247,19 @@ def osm_intersection(address, anchor, state):
 
     q = (f"[out:json][timeout:90];{union(fa, 'a')}{union(fb, 'b')}"
          "node(w.a)->.na;node(w.b)->.nb;node.na.nb;out;")
-    res = _get(OVERPASS, host_gap=2.0, data=urllib.parse.urlencode({"data": q}).encode())
+    res, err = None, None
+    for attempt in range(3):
+        for url in OVERPASS:
+            try:
+                res = _get(url, host_gap=2.0, data=urllib.parse.urlencode({"data": q}).encode())
+                break
+            except RuntimeError as exc:
+                err = exc
+        if res is not None:
+            break
+        time.sleep(20)
+    if res is None:
+        raise err
     nodes = (res or {}).get("elements") or []
     if not nodes:
         return None
@@ -252,7 +288,7 @@ def place(lead, project):
     elif prec == "street_address":
         hit = nominatim_address(lead["address"]) or census_address(lead["address"])
     elif prec == "intersection":
-        hit = osm_intersection(lead["address"], anchor, state)
+        hit = osm_intersection(lead["address"], anchor or town_point(lead["address"]), state)
     else:
         return None, f"precision {prec!r} is not a site point"
     if not hit:
@@ -276,7 +312,7 @@ def main():
     by_id = {p["id"]: p for p in payload["projects"]}
     leads = json.loads(LEADS.read_text())["leads"]
 
-    pinned, failed, kept = [], [], 0
+    pinned, failed, kept, prior = [], [], 0, []
     for lead in leads:
         pid = lead["project_id"]
         if args.only and pid != args.only:
@@ -287,6 +323,7 @@ def main():
             continue
         if any(s.get("label") == lead["label"] for s in project.get("sites") or []):
             kept += 1
+            prior.append(lead)
             continue
         try:
             hit, why = place(lead, project)
@@ -323,6 +360,9 @@ def main():
     for lead, site, _ in pinned:
         lines.append(f"- `{lead['project_id']}` {site['label']}: "
                      f"{site['lat']}, {site['lon']} ({site['coords']})")
+    if prior:
+        lines += ["", "## Placed in an earlier run", ""]
+        lines += [f"- `{l['project_id']}` {l['label']}" for l in prior]
     report = "\n".join(lines) + "\n"
     if args.dry_run:
         print(report)
