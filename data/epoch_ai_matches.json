@@ -1,0 +1,383 @@
+{
+  "_readme": [
+    "Hand-reviewed map from an Epoch AI 'AI data centers' row (matched on its Name column) to the GridWatch project page it describes.",
+    "Used by src/epoch_estimates.py to put an Epoch estimate box on that project page, and by scripts/fetch_epoch_data_centers.py to report coverage.",
+    "One Epoch row per project page. Add a row only after checking the Epoch directory page and the project describe the same campus; record the reasoning in `note` when it is not obvious.",
+    "Epoch sites with no row here have no project page yet; the fetch script lists them as candidates."
+  ],
+  "matched_on": "2026-12-15",
+  "matches": [
+    {
+      "epoch_name": "Colossus 2",
+      "epoch_slug": "colossus-2",
+      "project_id": "colossus-2"
+    },
+    {
+      "epoch_name": "OpenAI Stargate Abilene",
+      "epoch_slug": "openai-stargate-abilene",
+      "project_id": "stargate-abilene-tx"
+    },
+    {
+      "epoch_name": "Meta Prometheus",
+      "epoch_slug": "meta-prometheus",
+      "project_id": "meta-prometheus"
+    },
+    {
+      "epoch_name": "Anthropic-Amazon New Carlisle",
+      "epoch_slug": "anthropic-amazon-new-carlisle",
+      "project_id": "anthropic-amazon-new-carlisle"
+    },
+    {
+      "epoch_name": "Microsoft Fairwater Atlanta",
+      "epoch_slug": "microsoft-fairwater-atlanta",
+      "project_id": "microsoft-fairwater-atlanta"
+    },
+    {
+      "epoch_name": "Google Pryor (North)",
+      "epoch_slug": "google-pryor-north",
+      "project_id": "google-pryor-north"
+    },
+    {
+      "epoch_name": "Microsoft Fairwater Wisconsin",
+      "epoch_slug": "microsoft-fairwater-wisconsin",
+      "project_id": "microsoft-fairwater-wisconsin"
+    },
+    {
+      "epoch_name": "Google Fort Wayne",
+      "epoch_slug": "google-fort-wayne",
+      "project_id": "google-fort-wayne"
+    },
+    {
+      "epoch_name": "Google Columbus",
+      "epoch_slug": "google-columbus",
+      "project_id": "google-columbus"
+    },
+    {
+      "epoch_name": "Google New Albany",
+      "epoch_slug": "google-new-albany",
+      "project_id": "google-new-albany"
+    },
+    {
+      "epoch_name": "Anthropic Lake Mariner",
+      "epoch_slug": "anthropic-lake-mariner",
+      "project_id": "anthropic-lake-mariner"
+    },
+    {
+      "epoch_name": "Google Mesa",
+      "epoch_slug": "google-mesa",
+      "project_id": "google-mesa"
+    },
+    {
+      "epoch_name": "Google Red Oak",
+      "epoch_slug": "google-red-oak",
+      "project_id": "google-red-oak"
+    },
+    {
+      "epoch_name": "Colossus 1",
+      "epoch_slug": "colossus-1",
+      "project_id": "colossus-1"
+    },
+    {
+      "epoch_name": "Google Council Bluffs (East)",
+      "epoch_slug": "google-council-bluffs-east",
+      "project_id": "google-council-bluffs-east"
+    },
+    {
+      "epoch_name": "CoreWeave Denton TX",
+      "epoch_slug": "coreweave-denton-tx",
+      "project_id": "coreweave-denton-tx"
+    },
+    {
+      "epoch_name": "QTS Richmond 1",
+      "epoch_slug": "qts-richmond-1",
+      "project_id": "qts-richmond-1"
+    },
+    {
+      "epoch_name": "Meta Rosemount",
+      "epoch_slug": "meta-rosemount",
+      "project_id": "meta-rosemount"
+    },
+    {
+      "epoch_name": "Amazon Madison Mega Site",
+      "epoch_slug": "amazon-madison-mega-site",
+      "project_id": "amazon-madison-mega-site"
+    },
+    {
+      "epoch_name": "Google Bristow",
+      "epoch_slug": "google-bristow",
+      "project_id": "google-bristow"
+    },
+    {
+      "epoch_name": "Microsoft Goodyear",
+      "epoch_slug": "microsoft-goodyear",
+      "project_id": "microsoft-goodyear"
+    },
+    {
+      "epoch_name": "Meta Jeffersonville",
+      "epoch_slug": "meta-jeffersonville",
+      "project_id": "meta-jeffersonville"
+    },
+    {
+      "epoch_name": "Google Kansas City East",
+      "epoch_slug": "google-kansas-city-east",
+      "project_id": "google-kansas-city-east"
+    },
+    {
+      "epoch_name": "Meta Temple",
+      "epoch_slug": "meta-temple",
+      "project_id": "meta-temple"
+    },
+    {
+      "epoch_name": "Google Omaha",
+      "epoch_slug": "google-omaha",
+      "project_id": "google-omaha"
+    },
+    {
+      "epoch_name": "Google Lincoln",
+      "epoch_slug": "google-lincoln",
+      "project_id": "google-lincoln"
+    },
+    {
+      "epoch_name": "QTS Richmond 2",
+      "epoch_slug": "qts-richmond-2",
+      "project_id": "qts-richmond-2"
+    },
+    {
+      "epoch_name": "Google The Dalles",
+      "epoch_slug": "google-the-dalles",
+      "project_id": "google-the-dalles"
+    },
+    {
+      "epoch_name": "QTS Richmond 3",
+      "epoch_slug": "qts-richmond-3",
+      "project_id": "qts-richmond-3"
+    },
+    {
+      "epoch_name": "Meta Montgomery",
+      "epoch_slug": "meta-montgomery",
+      "project_id": "meta-montgomery"
+    },
+    {
+      "epoch_name": "Meta Kuna",
+      "epoch_slug": "meta-kuna",
+      "project_id": "meta-kuna"
+    },
+    {
+      "epoch_name": "Meta Cheyenne",
+      "epoch_slug": "meta-cheyenne",
+      "project_id": "meta-cheyenne"
+    },
+    {
+      "epoch_name": "Amazon Ridgeland",
+      "epoch_slug": "amazon-ridgeland",
+      "project_id": "amazon-ridgeland"
+    },
+    {
+      "epoch_name": "Meta Huntsville",
+      "epoch_slug": "meta-huntsville",
+      "project_id": "meta-huntsville"
+    },
+    {
+      "epoch_name": "Coreweave Helios",
+      "epoch_slug": "coreweave-helios",
+      "project_id": "coreweave-helios"
+    },
+    {
+      "epoch_name": "Microsoft Project Osmium",
+      "epoch_slug": "microsoft-project-osmium",
+      "project_id": "microsoft-project-osmium"
+    },
+    {
+      "epoch_name": "Meta Eagle Mountain",
+      "epoch_slug": "meta-eagle-mountain",
+      "project_id": "meta-eagle-mountain"
+    },
+    {
+      "epoch_name": "Meta Aiken",
+      "epoch_slug": "meta-aiken",
+      "project_id": "meta-aiken"
+    },
+    {
+      "epoch_name": "Google Midlothian",
+      "epoch_slug": "google-midlothian",
+      "project_id": "google-midlothian"
+    },
+    {
+      "epoch_name": "Google Storey County",
+      "epoch_slug": "google-storey-county",
+      "project_id": "google-storey-county"
+    },
+    {
+      "epoch_name": "Meta Los Lunas",
+      "epoch_slug": "meta-los-lunas",
+      "project_id": "meta-los-lunas"
+    },
+    {
+      "epoch_name": "Google Lancaster",
+      "epoch_slug": "google-lancaster",
+      "project_id": "google-lancaster"
+    },
+    {
+      "epoch_name": "Meta-QTS Hillsboro 2",
+      "epoch_slug": "meta-qts-hillsboro-2",
+      "project_id": "meta-qts-hillsboro-2"
+    },
+    {
+      "epoch_name": "Google Arcola",
+      "epoch_slug": "google-arcola",
+      "project_id": "google-arcola"
+    },
+    {
+      "epoch_name": "Google Papillion",
+      "epoch_slug": "google-papillion",
+      "project_id": "google-papillion"
+    },
+    {
+      "epoch_name": "Meta Gallatin",
+      "epoch_slug": "meta-gallatin",
+      "project_id": "meta-gallatin"
+    },
+    {
+      "epoch_name": "CoreWeave Ellendale ND",
+      "epoch_slug": "coreweave-ellendale-nd",
+      "project_id": "coreweave-ellendale-nd"
+    },
+    {
+      "epoch_name": "Meta Sarpy",
+      "epoch_slug": "meta-sarpy",
+      "project_id": "meta-sarpy"
+    },
+    {
+      "epoch_name": "CoreWeave Chester VA",
+      "epoch_slug": "coreweave-chester-va",
+      "project_id": "coreweave-chester-va"
+    },
+    {
+      "epoch_name": "AWS Berwick",
+      "epoch_slug": "aws-berwick",
+      "project_id": "aws-berwick"
+    },
+    {
+      "epoch_name": "CoreWeave Marble NC",
+      "epoch_slug": "coreweave-marble-nc",
+      "project_id": "coreweave-marble-nc"
+    },
+    {
+      "epoch_name": "Microsoft SAT40",
+      "epoch_slug": "microsoft-sat40",
+      "project_id": "microsoft-sat40"
+    },
+    {
+      "epoch_name": "STACK Infrastructure NVA02",
+      "epoch_slug": "stack-infrastructure-nva02",
+      "project_id": "stack-infrastructure-nva02"
+    },
+    {
+      "epoch_name": "Microsoft-Nebius New Jersey",
+      "epoch_slug": "microsoft-nebius-new-jersey",
+      "project_id": "microsoft-nebius-new-jersey"
+    },
+    {
+      "epoch_name": "Stream Phoenix",
+      "epoch_slug": "stream-phoenix",
+      "project_id": "stream-phoenix"
+    },
+    {
+      "epoch_name": "Microsoft SAT14",
+      "epoch_slug": "microsoft-sat14",
+      "project_id": "microsoft-sat14"
+    },
+    {
+      "epoch_name": "Vantage TX1",
+      "epoch_slug": "vantage-tx1",
+      "project_id": "vantage-tx1"
+    },
+    {
+      "epoch_name": "CoreWeave Dalton 1 & 2",
+      "epoch_slug": "coreweave-dalton-1-2",
+      "project_id": "coreweave-dalton-1-2"
+    },
+    {
+      "epoch_name": "xAI QTS Atlanta",
+      "epoch_slug": "xai-qts-atlanta",
+      "project_id": "xai-qts-atlanta"
+    },
+    {
+      "epoch_name": "Goodnight",
+      "epoch_slug": "goodnight",
+      "project_id": "goodnight"
+    },
+    {
+      "epoch_name": "Meta Hyperion",
+      "epoch_slug": "meta-hyperion",
+      "project_id": "meta-hyperion-richland-parish-la"
+    },
+    {
+      "epoch_name": "Google Cedar Rapids",
+      "epoch_slug": "google-cedar-rapids",
+      "project_id": "google-cedar-rapids"
+    },
+    {
+      "epoch_name": "QTS Cedar Rapids",
+      "epoch_slug": "qts-cedar-rapids",
+      "project_id": "qts-cedar-rapids-ia"
+    },
+    {
+      "epoch_name": "OpenAI Stargate Shackelford",
+      "epoch_slug": "openai-stargate-shackelford",
+      "project_id": "openai-stargate-shackelford"
+    },
+    {
+      "epoch_name": "Crusoe Abilene Expansion",
+      "epoch_slug": "crusoe-abilene-expansion",
+      "project_id": "crusoe-abilene-expansion"
+    },
+    {
+      "epoch_name": "OpenAI Stargate Lordstown",
+      "epoch_slug": "openai-stargate-lordstown",
+      "project_id": "openai-stargate-lordstown"
+    },
+    {
+      "epoch_name": "OpenAI Stargate New Mexico",
+      "epoch_slug": "openai-stargate-new-mexico",
+      "project_id": "openai-stargate-new-mexico"
+    },
+    {
+      "epoch_name": "OpenAI Stargate Wisconsin",
+      "epoch_slug": "openai-stargate-wisconsin",
+      "project_id": "openai-stargate-wisconsin"
+    },
+    {
+      "epoch_name": "OpenAI Stargate Michigan",
+      "epoch_slug": "openai-stargate-michigan",
+      "project_id": "openai-stargate-michigan"
+    },
+    {
+      "epoch_name": "OpenAI Stargate Milam",
+      "epoch_slug": "openai-stargate-milam",
+      "project_id": "openai-stargate-milam"
+    },
+    {
+      "epoch_name": "CoreWeave Muskogee OK",
+      "epoch_slug": "coreweave-muskogee-ok",
+      "project_id": "coreweave-muskogee-ok"
+    },
+    {
+      "epoch_name": "QTS Eagle Mountain",
+      "epoch_slug": "qts-eagle-mountain",
+      "project_id": "qts-eagle-mountain"
+    },
+    {
+      "epoch_name": "CoreWeave Lancaster Greenfield site",
+      "epoch_slug": "coreweave-lancaster-greenfield-site",
+      "project_id": "216-greenfield-road-lancaster-city-pa",
+      "note": "Judgment call: Epoch's 'Lancaster Greenfield site' read as the 216 Greenfield Road campus (Lancaster AI Hub East), Phase 1 page."
+    },
+    {
+      "epoch_name": "Anthropic River Bend",
+      "epoch_slug": "anthropic-river-bend",
+      "project_id": "hut8-google-west-feliciana-la",
+      "note": "Judgment call: Epoch's 'River Bend' site in St. Francisville is Hut 8's River Bend campus in West Feliciana Parish, which this page tracks."
+    }
+  ]
+}

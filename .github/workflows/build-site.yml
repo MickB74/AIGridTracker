@@ -85,6 +85,17 @@ jobs:
           python scripts/fetch_pa_dep_projects.py --report data/pa_dep_sync.md \
             >> "$GITHUB_STEP_SUMMARY"
 
+      # Epoch AI's "AI data centers" dataset: per-site estimates of IT power,
+      # compute and capital cost, plus a dated construction timeline, shown in
+      # an "Epoch AI estimate" box on matched project pages (CC BY 4.0, credit
+      # Epoch AI). Vendored like PA DEP so the build stays offline; files and
+      # epoch_meta.json only change when Epoch's content does. It never edits
+      # projects.json: matching is human-reviewed in data/epoch_ai_matches.json.
+      - name: Refresh Epoch AI data center estimates
+        continue-on-error: true
+        run: |
+          python scripts/fetch_epoch_data_centers.py >> "$GITHUB_STEP_SUMMARY"
+
       - name: Build site
         # NEWS_REFRESH=1 bypasses the 6h news/YouTube cache TTL so every CI
         # build ships current headlines regardless of the committed cache age.
@@ -157,13 +168,13 @@ jobs:
           # the last *local* build and re-dated each changed page to "today",
           # every day (256 pages by 2026-12-04), and the IndexNow step below
           # pinged all of them again.
-          if git diff --quiet -- web/ data/news_cache.json data/youtube_cache.json data/story_candidates.json data/locality_candidates.json data/moratorium_candidates.json data/study_candidates.json data/projects.json data/pa_dep_sync.md data/external/pa_dep_projects.csv data/external/pa_dep_permits.csv data/sitemap_hashes.json; then
+          if git diff --quiet -- web/ data/news_cache.json data/youtube_cache.json data/story_candidates.json data/locality_candidates.json data/moratorium_candidates.json data/study_candidates.json data/projects.json data/pa_dep_sync.md data/external/pa_dep_projects.csv data/external/pa_dep_permits.csv data/external/epoch_data_centers.csv data/external/epoch_data_center_timelines.csv data/external/epoch_meta.json data/sitemap_hashes.json; then
             echo "Nothing to commit."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add web/ data/news_cache.json data/youtube_cache.json data/story_candidates.json data/locality_candidates.json data/moratorium_candidates.json data/study_candidates.json data/projects.json data/pa_dep_sync.md data/external/pa_dep_projects.csv data/external/pa_dep_permits.csv data/sitemap_hashes.json
+          git add web/ data/news_cache.json data/youtube_cache.json data/story_candidates.json data/locality_candidates.json data/moratorium_candidates.json data/study_candidates.json data/projects.json data/pa_dep_sync.md data/external/pa_dep_projects.csv data/external/pa_dep_permits.csv data/external/epoch_data_centers.csv data/external/epoch_data_center_timelines.csv data/external/epoch_meta.json data/sitemap_hashes.json
           git commit -m "chore: rebuild static site [skip ci]"
           git push
 

@@ -52,3 +52,27 @@ which is the whole reason promotion is otherwise a human step. Synced rows
 carry `origin: "pa-dep"` in `data/projects.json`, hand-researched rows are
 never overwritten, and DEP's "DEP Review Complete" is recorded as a permit
 milestone — never as a local land-use approval.
+
+## Epoch AI, AI data centers (`epoch_*`)
+
+Epoch AI, *AI data centers*, https://epoch.ai/data/ai-data-centers.
+
+- Files: `epoch_data_centers.csv` (one row per site: current IT power, H100
+  equivalents, capital cost, owner, users, address) and
+  `epoch_data_center_timelines.csv` (dated construction status and estimates
+  per site, including future-dated projections), copied from
+  `https://epoch.ai/data/data_centers/`. `epoch_meta.json` records when the
+  copy last changed and its hash.
+- Data licence: **CC BY 4.0**. Credit Epoch AI wherever the figures appear;
+  the project-page box does this with a link to the site's Epoch page and to
+  the dataset.
+- Refreshed by `python3 scripts/fetch_epoch_data_centers.py` in the daily CI
+  build. Files are rewritten only when Epoch's content changes, so an
+  unchanged dataset leaves web/ alone.
+
+Shown, not merged: the figures render in their own "Epoch AI estimate" box on
+the project pages listed in `data/epoch_ai_matches.json` and never overwrite a
+project's own `size_mw`, `note` or `source`. Epoch's numbers are modelled
+estimates (satellite imagery, permits, company statements), not filings. The
+fetch script's report lists Epoch sites without a project page and pages whose
+`size_mw` disagrees with Epoch, for a human to follow up.

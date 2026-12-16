@@ -76,6 +76,7 @@ from src.constants import (
 from src.pdf_pack import build_health_pdf
 from src.us_map_data import US_MAP_PATHS, US_MAP_LABELS, US_MAP_VIEWBOX
 from src import company_complaints, story_tracker
+from src import epoch_estimates
 
 # The live domain. Canonical tags and the sitemap are built from this, so it
 # must be the domain users actually reach — pointing them at the *.vercel.app
@@ -9598,6 +9599,64 @@ def _site_view_html(p, events):
 """
 
 
+
+# Epoch AI's per-site estimates, keyed by project id. Loaded once; empty when
+# the vendored copy is absent, in which case no page shows the box.
+EPOCH_ESTIMATES = epoch_estimates.load_estimates(
+    _build_dt.date.fromisoformat(BUILD_DATE))
+
+
+def _epoch_estimate_html(pid):
+    """Epoch AI's estimate for this campus, credited and kept apart from our
+    own sourced fields. Epoch's figures are modelled estimates, so the box
+    says so and links to Epoch's own page for the method."""
+    e = EPOCH_ESTIMATES.get(pid)
+    if not e:
+        return ""
+    fe = epoch_estimates
+    rows = []
+    now = [x for x in (fe.fmt_mw(e.get("it_mw")) and f"{fe.fmt_mw(e['it_mw'])} of IT power",
+                       fe.fmt_h100e(e.get("h100e")),
+                       fe.fmt_bn(e.get("capex_bn")) and f"{fe.fmt_bn(e['capex_bn'])} capital cost")
+           if x]
+    if now and (e.get("it_mw") or 0) > 0:
+        rows.append(("Today", esc(" · ".join(now))))
+    else:
+        rows.append(("Today", "No capacity online yet in Epoch's estimate"))
+    pj = e.get("projected")
+    if pj:
+        bits = [x for x in (fe.fmt_mw(pj.get("it_mw")) and f"{fe.fmt_mw(pj['it_mw'])} of IT power",
+                            fe.fmt_h100e(pj.get("h100e")),
+                            fe.fmt_bn(pj.get("capex_bn")) and f"{fe.fmt_bn(pj['capex_bn'])} capital cost")
+                if x]
+        if bits:
+            rows.append((f"Projected by {esc(pj['date'])}", esc(" · ".join(bits))))
+    st = e.get("status")
+    if st and st.get("text"):
+        b = st.get("buildings")
+        lead = (f"{int(b)} building{'s' if int(b) != 1 else ''} operational. "
+                if b is not None and b >= 1 else "")
+        rows.append((f"Latest status ({esc(st['date'])})",
+                     esc(lead) + "“" + esc(st["text"]) + "”"))
+    dl = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
+    got = (f" Copy retrieved {esc(e['retrieved'])}." if e.get("retrieved") else "")
+    return f"""
+<section id="epoch-estimate">
+  <h2>Epoch AI estimate</h2>
+  <div class="note info">
+  <dl class="facts" style="display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 10px">{dl}</dl>
+  <p class="muted" style="margin:0">These are Epoch AI's estimates for
+  “{esc(e['epoch_name'])}”, modelled from satellite imagery, permits and
+  company statements, not figures the developer has filed. H100e counts
+  compute in Nvidia H100 equivalents. Other numbers on this page may come
+  from an earlier Epoch release or from filings.
+  <a href="{esc(e['url'])}" rel="noopener" target="_blank">Epoch's page for this site</a>
+  · Source: <a href="{fe.HUB_URL}" rel="noopener" target="_blank">{esc(fe.CITATION)}</a>,
+  CC BY 4.0.{got}</p>
+  </div>
+</section>"""
+
+
 def build_project_page(p, news_group=None):
     """One crawlable page per tracked project — web/projects/<id>.html.
 
@@ -9713,7 +9772,7 @@ def build_project_page(p, news_group=None):
   <h2>Key facts</h2>
   <dl class="facts" style="display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 12px">{facts_html}</dl>
   <p>{_project_source_cell(p)}</p>
-</section>
+</section>{_epoch_estimate_html(pid)}
 {site_html}
 <section>
   <h2>What to do next</h2>
