@@ -1202,5 +1202,47 @@
     "locality": "Milford, UT",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "cumberland-county-nc",
+    "locality": "Cumberland County, NC",
+    "kind": "status_changed",
+    "detail": "Expired \u2192 Enacted"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "oklahoma-city-ok",
+    "locality": "Oklahoma City, OK",
+    "kind": "extended",
+    "detail": "Now runs to 2027-12-31"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "tulsa-ok",
+    "locality": "Tulsa, OK",
+    "kind": "extended",
+    "detail": "Now runs to 2027-03-31"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "broken-arrow-ok",
+    "locality": "Broken Arrow, OK",
+    "kind": "extended",
+    "detail": "Now runs to 2027-06-30"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "edmond-ok",
+    "locality": "Edmond, OK",
+    "kind": "extended",
+    "detail": "Now runs to 2027-06-30"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "frederick-county-md",
+    "locality": "Frederick County, MD",
+    "kind": "extended",
+    "detail": "Now runs to 2027-07-01"
   }
 ]

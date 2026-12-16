@@ -1375,11 +1375,23 @@ MORATORIUMS = [
      "source": "https://jocoreport.com/harnett-county-imposes-moratorium-on-data-centers/"},
     {"locality": "Cumberland County", "state": "NC", "level": "Local",
      "status": "Enacted", "when": "Jun 16, 2026",
-     "note": "6-month pause, 7-0; unincorporated areas only. Staff developing "
-             "a data center ordinance with town halls in Aug and draft in Sep. "
-             "Does not reach proposals seeking annexation into Fayetteville",
-     "lat": 35.05, "lon": -78.83, "expires": "2026-12-15", "as_of": "2026-08-13",
-     "source": "https://www.cityviewnc.com/stories/cumberland-county-enacts-6-month-data-center-moratorium/"},
+     "note": "6-month pause adopted 7-0 on Jun 16, 2026; covers development "
+             "permits for data centers, data processing facilities, "
+             "cryptocurrency mining and similar uses within the county's "
+             "zoning jurisdiction (not the municipalities). Extended "
+             "unanimously at a Dec 14, 2026 special meeting for six more "
+             "months, through Jun 15, 2027, while staff drafts an ordinance; "
+             "per CityView the board may end it sooner if regulations are "
+             "adopted. Does not reach proposals seeking annexation into "
+             "Fayetteville, which passed its own pause in Dec 2026",
+     "lat": 35.05, "lon": -78.83, "expires": "2027-06-15", "as_of": "2026-12-16",
+     "source": "https://www.cumberlandcountync.gov/departments/public-information-group/public-information/news-releases/news-release-full-story/2026/12/15/cumberland-county-commissioners-dec.-14-special-meeting-wrap-up",
+     "events": [
+         {"date": "2026-06-16", "kind": "enacted", "label": "Enacted",
+          "source": "https://www.cityviewnc.com/stories/cumberland-county-enacts-6-month-data-center-moratorium/"},
+         {"date": "2026-12-14", "kind": "extended", "label": "Extended to Jun 15, 2027",
+          "source": "https://www.cumberlandcountync.gov/departments/public-information-group/public-information/news-releases/news-release-full-story/2026/12/15/cumberland-county-commissioners-dec.-14-special-meeting-wrap-up"},
+     ]},
     {"locality": "Fayetteville", "state": "NC", "level": "Local",
      "status": "Rejected", "when": "Aug 10, 2026",
      "note": "Moratorium motion failed 5-5 on Aug 10; council voted 7-3 to "
@@ -2161,11 +2173,23 @@ MORATORIUMS = [
     # ── Batch 2 — additional promotions, 2026-08-13 ───────────────────────
     {"locality": "Oklahoma City", "state": "OK", "level": "Local",
      "status": "Enacted", "when": "Apr 22, 2026",
-     "note": "Emergency moratorium through end of 2026 on zoning and development "
-             "applications for data centers, unanimous. Exempts 75 MW and below "
-             "after a later amendment, plus two pending rezonings",
-     "lat": 35.47, "lon": -97.52, "expires": "2026-12-31", "as_of": "2026-08-13",
-     "source": "https://www.okc.gov/News-articles/Oklahoma-City-Council-approves-moratorium-on-new-data-centers"},
+     "note": "Emergency moratorium on zoning and development applications "
+             "for data centers, unanimous, originally through end of 2026. "
+             "Exempts 75 MW and below after a later amendment, plus two "
+             "pending rezonings. On Nov 10, 2026 the council unanimously "
+             "extended it through Dec 31, 2027, effective immediately: it "
+             "suspends new applications, rezoning requests and permits for "
+             "construction or expansion of data centers with electrical "
+             "loads over 75 MW. May be lifted earlier if the council adopts "
+             "zoning-code amendments for data centers",
+     "lat": 35.47, "lon": -97.52, "expires": "2027-12-31", "as_of": "2026-12-16",
+     "source": "https://www.okc.gov/News-articles/Oklahoma-City-Council-extends-moratorium-on-new-data-centers",
+     "events": [
+         {"date": "2026-04-22", "kind": "enacted", "label": "Enacted",
+          "source": "https://www.okc.gov/News-articles/Oklahoma-City-Council-approves-moratorium-on-new-data-centers"},
+         {"date": "2026-11-10", "kind": "extended", "label": "Extended to Dec 31, 2027",
+          "source": "https://www.okc.gov/News-articles/Oklahoma-City-Council-extends-moratorium-on-new-data-centers"},
+     ]},
     # Area Plan Commission recommended 6-0 on 2026-05-06 and reaffirmed 6-0 on
     # 2026-06-03; Board of Commissioners adopted it unanimously as Ordinance
     # 2026-08 on 2026-06-15. APC executive director Nicole Schell told
@@ -4784,29 +4808,60 @@ MORATORIUMS = [
     {"locality": "Tulsa", "state": "OK", "level": "Local",
      "status": "Enacted", "when": "Mar 25, 2026",
      "note": "9-month pause on processing and approving building permits for "
-             "data centers within city limits, unanimous, through Dec 31, "
-             "2026 or earlier if zoning is updated. Phases one and two of "
-             "Project Anthem exempt. Sponsor had sought a year and cut it to "
-             "nine months in committee",
-     "lat": 36.15, "lon": -95.99, "expires": "2026-12-31", "as_of": "2026-09-05",
-     "source": "https://ktul.com/news/local/tulsa-city-council-oks-temporary-halt-on-new-data-center-construction-through-2026"},
+             "data centers within city limits, unanimous, originally through "
+             "Dec 31, 2026. Phases one and two of Project Anthem exempt. "
+             "Sponsor had sought a year and cut it to nine months in "
+             "committee. On Dec 2, 2026 the council voted unanimously (one "
+             "councilor absent) to extend it through Mar 31, 2027, or until "
+             "new data center zoning rules take effect if sooner; the "
+             "planning department's October recommendations were headed to "
+             "the Planning Commission and council, with a second reading "
+             "expected no earlier than January",
+     "lat": 36.15, "lon": -95.99, "expires": "2027-03-31", "as_of": "2026-12-16",
+     "source": "https://www.newson6.com/tulsa-oklahoma-news/tulsa-data-center-moratorium-retail-pet-sale-ban",
+     "events": [
+         {"date": "2026-03-25", "kind": "enacted", "label": "Enacted",
+          "source": "https://ktul.com/news/local/tulsa-city-council-oks-temporary-halt-on-new-data-center-construction-through-2026"},
+         {"date": "2026-12-02", "kind": "extended", "label": "Extended to Mar 31, 2027",
+          "source": "https://tulsaflyer.org/2026/12/02/government/post/tulsa-data-center-moratorium-likely-extension-through-2027/"},
+     ]},
     {"locality": "Broken Arrow", "state": "OK", "level": "Local",
      "status": "Enacted", "when": "Jun 15, 2026",
      "note": "6-month moratorium on accepting land use development "
-             "applications for data centers, unanimous, to Dec 31, 2026 with "
-             "an option to extend six more months; includes an appeal route "
-             "to the Board of Adjustment. City studying power, water, noise, "
-             "traffic and state tax exemptions",
-     "lat": 36.06, "lon": -95.80, "expires": "2026-12-31", "as_of": "2026-09-05",
-     "source": "https://basentinel.com/broken-arrow-approves-6-month-data-center-moratorium/"},
+             "applications for data centers, unanimous, originally to Dec 31, "
+             "2026 with an option to extend six more months; includes an "
+             "appeal route to the Board of Adjustment. City studying power, "
+             "water, noise, traffic and state tax exemptions. Councilors "
+             "voted unanimously in mid-November 2026 to extend it through "
+             "Jun 30, 2027, and approved a one-year, $190,000 contract with "
+             "Westwood Professional Services to help write data center "
+             "zoning",
+     "lat": 36.06, "lon": -95.80, "expires": "2027-06-30", "as_of": "2026-12-16",
+     "source": "https://www.publicradiotulsa.org/local-regional/2026-11-17/moratorium-banning-data-center-construction-in-broken-arrow-extended-another-six-months",
+     "events": [
+         {"date": "2026-06-15", "kind": "enacted", "label": "Enacted",
+          "source": "https://basentinel.com/broken-arrow-approves-6-month-data-center-moratorium/"},
+         {"date": "2026-11-16", "kind": "extended", "label": "Extended to Jun 30, 2027",
+          "source": "https://www.publicradiotulsa.org/local-regional/2026-11-17/moratorium-banning-data-center-construction-in-broken-arrow-extended-another-six-months"},
+     ]},
     {"locality": "Edmond", "state": "OK", "level": "Local",
      "status": "Enacted", "when": "Jun 8, 2026",
      "note": "Moratorium on applications for land or building permits for "
-             "data centers through Dec 31, 2026, unanimous, with an emergency "
-             "clause so it took effect immediately. No applications were "
-             "pending",
-     "lat": 35.65, "lon": -97.48, "expires": "2026-12-31", "as_of": "2026-09-05",
-     "source": "https://okcfox.com/news/local/edmond-city-council-approves-data-center-permit-moratorium-through-december"},
+             "data centers, originally through Dec 31, 2026, unanimous, with "
+             "an emergency clause so it took effect immediately. No "
+             "applications were pending. On Nov 9, 2026 the council voted "
+             "5-0 to extend it through Jun 30, 2027; it pauses acceptance of "
+             "rezoning and building permit applications for the "
+             "construction, expansion or operation of data centers in city "
+             "limits while the city evaluates regulations",
+     "lat": 35.65, "lon": -97.48, "expires": "2027-06-30", "as_of": "2026-12-16",
+     "source": "https://okcfox.com/news/local/edmond-city-council-extends-moratorium-on-new-data-centers-through-june",
+     "events": [
+         {"date": "2026-06-08", "kind": "enacted", "label": "Enacted",
+          "source": "https://okcfox.com/news/local/edmond-city-council-approves-data-center-permit-moratorium-through-december"},
+         {"date": "2026-11-09", "kind": "extended", "label": "Extended to Jun 30, 2027",
+          "source": "https://www.news9.com/data-centers-in-oklahoma/edmond-city-council-extends-data-center-moratorium"},
+     ]},
     {"locality": "Norman", "state": "OK", "level": "Local",
      "status": "Enacted", "when": "Jun 23, 2026",
      "note": "One-year moratorium on approving permits for data centers within "
@@ -5313,7 +5368,13 @@ MORATORIUMS = [
     {"locality": "Miami Lakes", "state": "FL", "level": "Town", "status": "Proposed", "when": "September 2026", "note": "Town Council member introduced item to develop ordinance defining and prohibiting data centers as principal use.", "lat": 25.91, "lon": -80.32, "expires": None, "as_of": "2026-09-11", "source": "https://floridapolitics.com/archives/819294-miami-lakes-to-consider-data-center-ban/"},
     {"locality": "Tallahassee", "state": "FL", "level": "City", "status": "Rejected", "when": "August 27, 2026", "note": "City Commission rejected data center moratorium/ban 3-2; city manager said existing zoning codes already prevent data centers.", "lat": 30.44, "lon": -84.28, "expires": None, "as_of": "2026-09-11", "source": "https://www.wtxl.com/downtown-tallahassee/leon-county-moves-to-pause-large-scale-data-centers-city-commission-rejects-similar-motion"},
     {"locality": "Indiantown", "state": "FL", "level": "Village", "status": "Rejected", "when": "September 1, 2026", "note": "Village Council voted 4-1 against resolution to temporarily pause large-scale data center applications.", "lat": 27.03, "lon": -80.49, "expires": None, "as_of": "2026-09-11", "source": "https://cbs12.com/news/local/data-center-debate-ends-with-village-managers-termination-in-indiantown"},
-    {"locality": "Frederick County", "state": "MD", "level": "County", "status": "Enacted", "when": "July 1, 2026", "note": "County Executive signed executive order pausing new data center permitting through end of 2026, after Maryland Supreme Court rejected a 20,000-signature referendum petition.", "lat": 39.41, "lon": -77.41, "expires": "2026-12-31", "as_of": "2026-09-11", "source": "https://www.frederickcountymd.gov/CivicAlerts.aspx?AID=5845"},
+    {"locality": "Frederick County", "state": "MD", "level": "County", "status": "Enacted", "when": "July 1, 2026", "note": "County Executive signed executive order pausing new data center applications through end of 2026, after Maryland Supreme Court rejected a 20,000-signature referendum petition. On Sep 14, 2026 County Executive Jessica Fitzwater extended the pause to Jul 1, 2027, the same day she rejected a proposed development rights and responsibilities agreement with Catellus. In October, Catellus-managed Quantum Maryland LLC sued the county, Fitzwater and the Planning Commission in circuit court, arguing zoning authority belongs to the County Council; no ruling found as of the read date.", "lat": 39.41, "lon": -77.41, "expires": "2027-07-01", "as_of": "2026-12-16", "source": "https://www.yahoo.com/news/politics/articles/updated-data-center-developer-sues-035900545.html",
+     "events": [
+         {"date": "2026-07-01", "kind": "enacted", "label": "Enacted",
+          "source": "https://www.frederickcountymd.gov/CivicAlerts.aspx?AID=5845"},
+         {"date": "2026-09-14", "kind": "extended", "label": "Extended to Jul 1, 2027",
+          "source": "https://www.yahoo.com/news/politics/articles/updated-data-center-developer-sues-035900545.html"},
+     ]},
     {"locality": "Worcester County", "state": "MD", "level": "County", "status": "Enacted", "when": "July 21, 2026", "note": "Resolution No. 26-18 placing a 12-month moratorium on permits for data centers and cable landing stations.", "lat": 38.34, "lon": -75.29, "expires": "2027-07-21", "as_of": "2026-09-11", "source": "https://worcestermd.gov/news/worcester-county-enacts-moratorium-data-centers-and-cable-landing-stations-while-new"},
     {"locality": "Wicomico County", "state": "MD", "level": "County", "status": "Enacted", "when": "August 6, 2026", "note": "County Council unanimously imposed a 1-year moratorium on construction of data centers.", "lat": 38.37, "lon": -75.63, "expires": "2027-08-06", "as_of": "2026-09-11", "source": "https://www.baltimoresun.com/2026/08/06/wicomico-federalsburg-data-center-moratoriums/"},
     {"locality": "Federalsburg", "state": "MD", "level": "City", "status": "Enacted", "when": "August 4, 2026", "note": "Town Council unanimously passed a 3-year moratorium on data center development (5-0); also introduced ordinance to ban data centers entirely.", "lat": 38.69, "lon": -75.77, "expires": "2029-08-04", "as_of": "2026-09-11", "source": "http://www.stardem.com/news/caroline/federalsburg-approves-3-year-moratorium-on-data-centers/article_4a7def84-f11b-4da0-b5c5-c3743796beec.html"},

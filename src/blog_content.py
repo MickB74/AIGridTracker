@@ -93,8 +93,10 @@ December 2026.
 
 We picked five of those places and checked what had actually happened. Four
 had extended their pause. One let it lapse. Three of the four extensions
-passed weeks or months ago, and our tracker still showed the old December
-end date for all four.
+passed weeks or months ago, and when we started checking, our tracker still
+showed the old December end date for all four. We have since corrected
+those entries, along with Edmond and Broken Arrow, Oklahoma, which had also
+extended.
 
 That is the point of this post. If your town's moratorium is about to run
 out, the end date you have read on a tracker, in a news story from June, or
@@ -183,8 +185,9 @@ moratorium and award damages. Fitzwater called the suit "rife with factual
 errors and outright lies" and said the county would fight it. We have not
 found a ruling.
 
-Anyone reading a December 2026 end date for Frederick County, on our tracker
-or elsewhere, is reading a date that was superseded three months ago.
+Anyone reading a December 2026 end date for Frederick County, as our
+tracker showed until this week, is reading a date that was superseded three
+months ago.
 
 ## Nashville: lapsed Dec. 1, not renewed
 
@@ -232,9 +235,9 @@ does not close it.
   them.
 - **Tell us when we're wrong.** Our entries for Oklahoma City, Tulsa,
   Frederick County and Cumberland County still showed December end dates
-  when we started this post. Each entry links to its source and the date we
-  read it; if your locality's has moved on, the newer document is what we
-  need.
+  when we started this post; they are corrected now. Each entry links to its
+  source and the date we read it; if your locality's has moved on, the newer
+  document is what we need.
 
 **See also:** [Moratorium tracker](/moratoriums.html) ·
 [Cumberland County, NC](/communities/cumberland-county-nc.html) ·

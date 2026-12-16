@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AI GridWatch (https://aigridwatch.com)",
-  "count": 163,
+  "count": 157,
   "alerts": [
     {
       "id": "mora-MI-caledonia-township-2026-10-17",
@@ -384,19 +384,6 @@
       "verified": true
     },
     {
-      "id": "mora-NC-cumberland-county-2026-12-15",
-      "kind": "moratorium-expiry",
-      "severity": "expired",
-      "locality": "Cumberland County",
-      "state": "NC",
-      "expires": "2026-12-15",
-      "days_left": -1,
-      "title": "Cumberland County, NC: data center moratorium has lapsed",
-      "body": "The moratorium's documented term ran to 2026-12-15 (1 days ago). Unless it was extended, new applications can be filed again. Confirm the current status with the clerk before relying on either reading.",
-      "source": "https://www.cityviewnc.com/stories/cumberland-county-enacts-6-month-data-center-moratorium/",
-      "verified": true
-    },
-    {
       "id": "mora-IN-starke-county-2026-12-15",
       "kind": "moratorium-expiry",
       "severity": "expired",
@@ -670,19 +657,6 @@
       "verified": true
     },
     {
-      "id": "mora-OK-oklahoma-city-2026-12-31",
-      "kind": "moratorium-expiry",
-      "severity": "urgent",
-      "locality": "Oklahoma City",
-      "state": "OK",
-      "expires": "2026-12-31",
-      "days_left": 15,
-      "title": "Oklahoma City, OK: data center moratorium expires in 15 days",
-      "body": "The documented term ends 2026-12-31. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
-      "source": "https://www.okc.gov/News-articles/Oklahoma-City-Council-approves-moratorium-on-new-data-centers",
-      "verified": true
-    },
-    {
       "id": "mora-MI-saginaw-2026-12-31",
       "kind": "moratorium-expiry",
       "severity": "urgent",
@@ -735,45 +709,6 @@
       "verified": true
     },
     {
-      "id": "mora-OK-tulsa-2026-12-31",
-      "kind": "moratorium-expiry",
-      "severity": "urgent",
-      "locality": "Tulsa",
-      "state": "OK",
-      "expires": "2026-12-31",
-      "days_left": 15,
-      "title": "Tulsa, OK: data center moratorium expires in 15 days",
-      "body": "The documented term ends 2026-12-31. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
-      "source": "https://ktul.com/news/local/tulsa-city-council-oks-temporary-halt-on-new-data-center-construction-through-2026",
-      "verified": true
-    },
-    {
-      "id": "mora-OK-broken-arrow-2026-12-31",
-      "kind": "moratorium-expiry",
-      "severity": "urgent",
-      "locality": "Broken Arrow",
-      "state": "OK",
-      "expires": "2026-12-31",
-      "days_left": 15,
-      "title": "Broken Arrow, OK: data center moratorium expires in 15 days",
-      "body": "The documented term ends 2026-12-31. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
-      "source": "https://basentinel.com/broken-arrow-approves-6-month-data-center-moratorium/",
-      "verified": true
-    },
-    {
-      "id": "mora-OK-edmond-2026-12-31",
-      "kind": "moratorium-expiry",
-      "severity": "urgent",
-      "locality": "Edmond",
-      "state": "OK",
-      "expires": "2026-12-31",
-      "days_left": 15,
-      "title": "Edmond, OK: data center moratorium expires in 15 days",
-      "body": "The documented term ends 2026-12-31. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
-      "source": "https://okcfox.com/news/local/edmond-city-council-approves-data-center-permit-moratorium-through-december",
-      "verified": true
-    },
-    {
       "id": "mora-GA-bulloch-county-2026-12-31",
       "kind": "moratorium-expiry",
       "severity": "urgent",
@@ -823,19 +758,6 @@
       "title": "Mitchell County, IA: data center moratorium expires in 15 days",
       "body": "The documented term ends 2026-12-31. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
       "source": "https://mitchellcounty.iowa.gov/wp-content/uploads/Board-Proceedings-11-25-25-2.pdf",
-      "verified": true
-    },
-    {
-      "id": "mora-MD-frederick-county-2026-12-31",
-      "kind": "moratorium-expiry",
-      "severity": "urgent",
-      "locality": "Frederick County",
-      "state": "MD",
-      "expires": "2026-12-31",
-      "days_left": 15,
-      "title": "Frederick County, MD: data center moratorium expires in 15 days",
-      "body": "The documented term ends 2026-12-31. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
-      "source": "https://www.frederickcountymd.gov/CivicAlerts.aspx?AID=5845",
       "verified": true
     },
     {
