@@ -87,33 +87,33 @@
 
 <section id="site-view">
   <h2>Site view</h2>
-  <div class="note warn"><p><strong>Approximate location.</strong> We have not yet recorded this project's exact site, so the map is centred on the town or county, not the parcel. Distances, rings and nearby schools appear once a sourced site point is added.</p></div>
+  
   <div class="sv-controls" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 8px">
     <label>Compare with imagery from <select id="sv-then"><option value="3692">Nov 2026</option><option value="13192">Dec 2025</option><option value="16453">Dec 2024</option><option value="56102">Dec 2023</option><option value="45134">Dec 2022</option><option value="26120">Dec 2021</option><option value="29260" selected>Dec 2020</option><option value="4756">Dec 2019</option><option value="23448">Dec 2018</option><option value="25521">Nov 2017</option><option value="18966">Dec 2016</option><option value="28163">Dec 2015</option><option value="5844">Dec 2014</option></select></label>
     <label>Then <input type="range" id="sv-fade" min="0" max="100" value="100" aria-label="Fade between then and now"> Now</label>
   </div>
   <div id="sv-map" style="height:460px;border-radius:8px;background:#0f172a" role="img" aria-label="Satellite map of the site"></div>
   <noscript><p class="muted">The map needs JavaScript; the site points and school list below do not.</p></noscript>
-  
+  <p class="muted"><span style="color:#38bdf8">&#9679;</span> data center · <span style="color:#facc15">&#9679;</span> public school · dashed rings at ½, 1 and 2 miles</p>
   <p class="muted"><strong>How to read this:</strong> drag the slider toward
   <em>Then</em> to see the same ground in an older Esri imagery release — cleared
   land, new roofs and turbine pads show up as the difference. Release dates are
   when Esri published the mosaic; the photo itself may be older.</p>
-  
-  
+  <h3>Site points</h3><ul><li><strong>Google Columbus</strong> — 5076 S High St, Columbus, OH 43207 · <a href="https://epoch.ai/data/ai-data-centers" rel="nofollow">source</a> <span class="muted">(OpenStreetMap Nominatim address match (© OpenStreetMap contributors, ODbL), from the street address in Epoch AI&#x27;s &#x27;AI data centers&#x27; dataset (CC BY 4.0))</span></li></ul>
+  <h3>Public schools within 2 miles (6)</h3><div class="table-scroll"><table><thead><tr><th>School</th><th>Address</th><th>Miles</th><th>Nearest site point</th></tr></thead><tbody><tr><td>Hamilton Middle School</td><td>755 Rathmell Rd, Columbus, OH</td><td style="text-align:right">0.92</td><td>Google Columbus</td></tr><tr><td>Hamilton Elementary School</td><td>745 Rathmell Rd, Columbus, OH</td><td style="text-align:right">0.93</td><td>Google Columbus</td></tr><tr><td>Hamilton Intermediate School</td><td>765 Rathmell Rd, Columbus, OH</td><td style="text-align:right">1.07</td><td>Google Columbus</td></tr><tr><td>Hamilton Local Preschool</td><td>775 Rathmell Rd, Columbus, OH</td><td style="text-align:right">1.10</td><td>Google Columbus</td></tr><tr><td>A+ Children&#x27;s Academy</td><td>114 Obetz Rd, Columbus, OH</td><td style="text-align:right">1.49</td><td>Google Columbus</td></tr><tr><td>Hamilton Township High School</td><td>1105 Rathmell Rd, Columbus, OH</td><td style="text-align:right">1.66</td><td>Google Columbus</td></tr></tbody></table></div><p class="muted">Straight-line distance from the nearest site point. Source: <a href="https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0" rel="nofollow">NCES EDGE public school locations, 2024-25</a>, read 2026-12-16. Public schools only — private schools, day cares and hospitals are not included.</p>
   <h3>Watch it yourself</h3>
   <ul>
-    <li><a href="https://worldview.earthdata.nasa.gov/?v=-83.330,39.550,-82.630,40.250&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
+    <li><a href="https://worldview.earthdata.nasa.gov/?v=-83.354,39.511,-82.654,40.211&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
     <span class="muted">(a viewer, not a measurement: hourly satellite readings
     you can step through by date; clouds and wind matter).</span></li>
-    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-82.98000%2C39.90000%2C16" rel="nofollow">Esri World Imagery Wayback</a>
+    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-83.00400%2C39.86145%2C16" rel="nofollow">Esri World Imagery Wayback</a>
     <span class="muted">— every archived imagery release, side by side.</span></li>
-    <li><a href="https://www.openstreetmap.org/#map=16/39.90000/-82.98000" rel="nofollow">OpenStreetMap</a>
+    <li><a href="https://www.openstreetmap.org/#map=16/39.86145/-83.00400" rel="nofollow">OpenStreetMap</a>
     <span class="muted">— street map, building footprints, addresses.</span></li>
   </ul>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script type="application/json" id="sv-data">{"center": [39.9, -82.98], "precise": false, "rings": [0.5, 1, 2], "sites": [{"label": "Columbus (approximate)", "kind": "other", "address": "", "lat": 39.9, "lon": -82.98}], "schools": []}</script>
+  <script type="application/json" id="sv-data">{"center": [39.86145, -83.004], "precise": true, "rings": [0.5, 1, 2], "sites": [{"label": "Google Columbus", "kind": "data_center", "address": "5076 S High St, Columbus, OH 43207", "lat": 39.861452, "lon": -83.004}], "schools": [{"name": "Hamilton Middle School", "lat": 39.85738, "lon": -82.9874, "miles": 0.92}, {"name": "Hamilton Elementary School", "lat": 39.8593, "lon": -82.98667, "miles": 0.93}, {"name": "Hamilton Intermediate School", "lat": 39.85699, "lon": -82.98465, "miles": 1.07}, {"name": "Hamilton Local Preschool", "lat": 39.86031, "lon": -82.98328, "miles": 1.1}, {"name": "A+ Children's Academy", "lat": 39.88238, "lon": -82.99698, "miles": 1.49}, {"name": "Hamilton Township High School", "lat": 39.86063, "lon": -82.97275, "miles": 1.66}]}</script>
   <script>
 (function(){
   var box=document.getElementById('sv-map'), raw=document.getElementById('sv-data');

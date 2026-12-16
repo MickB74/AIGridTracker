@@ -73,33 +73,33 @@
 
 <section id="site-view">
   <h2>Site view</h2>
-  <div class="note warn"><p><strong>Approximate location.</strong> We have not yet recorded this project's exact site, so the map is centred on the town or county, not the parcel. Distances, rings and nearby schools appear once a sourced site point is added.</p></div>
+  
   <div class="sv-controls" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 8px">
     <label>Compare with imagery from <select id="sv-then"><option value="3692">Nov 2026</option><option value="13192" selected>Dec 2025</option><option value="16453">Dec 2024</option><option value="56102">Dec 2023</option><option value="45134">Dec 2022</option><option value="26120">Dec 2021</option><option value="29260">Dec 2020</option><option value="4756">Dec 2019</option><option value="23448">Dec 2018</option><option value="25521">Nov 2017</option><option value="18966">Dec 2016</option><option value="28163">Dec 2015</option><option value="5844">Dec 2014</option></select></label>
     <label>Then <input type="range" id="sv-fade" min="0" max="100" value="100" aria-label="Fade between then and now"> Now</label>
   </div>
   <div id="sv-map" style="height:460px;border-radius:8px;background:#0f172a" role="img" aria-label="Satellite map of the site"></div>
   <noscript><p class="muted">The map needs JavaScript; the site points and school list below do not.</p></noscript>
-  
+  <p class="muted"><span style="color:#38bdf8">&#9679;</span> data center · <span style="color:#facc15">&#9679;</span> public school · dashed rings at ½, 1 and 2 miles</p>
   <p class="muted"><strong>How to read this:</strong> drag the slider toward
   <em>Then</em> to see the same ground in an older Esri imagery release — cleared
   land, new roofs and turbine pads show up as the difference. Release dates are
   when Esri published the mosaic; the photo itself may be older.</p>
-  
-  
+  <h3>Site points</h3><ul><li><strong>Deep Green downtown Lansing site (city parking lot)</strong> — S Cedar Street &amp; E Kalamazoo Street, Lansing, MI · <a href="https://michiganadvance.com/2026/02/23/demystifying-deep-greens-proposed-data-center-near-downtown-lansing/" rel="nofollow">source</a> <span class="muted">(Junction of S Cedar Street and E Kalamazoo Street in OpenStreetMap road data (© OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it)</span></li></ul>
+  <h3>Public schools within 2 miles (7)</h3><div class="table-scroll"><table><thead><tr><th>School</th><th>Address</th><th>Miles</th><th>Nearest site point</th></tr></thead><tbody><tr><td>Eastern High School</td><td>626 MARSHALL ST, LANSING, MI</td><td style="text-align:right">1.27</td><td>Deep Green downtown Lansing site (city parking lot)</td></tr><tr><td>Willow School</td><td>221 HURON ST, LANSING, MI</td><td style="text-align:right">1.28</td><td>Deep Green downtown Lansing site (city parking lot)</td></tr><tr><td>MidMichigan Leadership Academy</td><td>730 W MAPLE ST, LANSING, MI</td><td style="text-align:right">1.43</td><td>Deep Green downtown Lansing site (city parking lot)</td></tr><tr><td>Pattengill School</td><td>815 N FAIRVIEW AVE, LANSING, MI</td><td style="text-align:right">1.49</td><td>Deep Green downtown Lansing site (city parking lot)</td></tr><tr><td>SAIL  Lansing</td><td>200 N FOSTER AVE, LANSING, MI</td><td style="text-align:right">1.49</td><td>Deep Green downtown Lansing site (city parking lot)</td></tr><tr><td>JW Sexton High School</td><td>102 MCPHERSON AVE, LANSING, MI</td><td style="text-align:right">1.54</td><td>Deep Green downtown Lansing site (city parking lot)</td></tr><tr><td>Lyons School</td><td>2901 LYONS AVE, LANSING, MI</td><td style="text-align:right">1.89</td><td>Deep Green downtown Lansing site (city parking lot)</td></tr></tbody></table></div><p class="muted">Straight-line distance from the nearest site point. Source: <a href="https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0" rel="nofollow">NCES EDGE public school locations, 2024-25</a>, read 2026-12-16. Public schools only — private schools, day cares and hospitals are not included.</p>
   <h3>Watch it yourself</h3>
   <ul>
-    <li><a href="https://worldview.earthdata.nasa.gov/?v=-84.900,42.380,-84.200,43.080&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
+    <li><a href="https://worldview.earthdata.nasa.gov/?v=-84.896,42.380,-84.196,43.080&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
     <span class="muted">(a viewer, not a measurement: hourly satellite readings
     you can step through by date; clouds and wind matter).</span></li>
-    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-84.55000%2C42.73000%2C16" rel="nofollow">Esri World Imagery Wayback</a>
+    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-84.54580%2C42.72991%2C16" rel="nofollow">Esri World Imagery Wayback</a>
     <span class="muted">— every archived imagery release, side by side.</span></li>
-    <li><a href="https://www.openstreetmap.org/#map=16/42.73000/-84.55000" rel="nofollow">OpenStreetMap</a>
+    <li><a href="https://www.openstreetmap.org/#map=16/42.72991/-84.54580" rel="nofollow">OpenStreetMap</a>
     <span class="muted">— street map, building footprints, addresses.</span></li>
   </ul>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script type="application/json" id="sv-data">{"center": [42.73, -84.55], "precise": false, "rings": [0.5, 1, 2], "sites": [{"label": "Lansing (Ingham County) (approximate)", "kind": "other", "address": "", "lat": 42.73, "lon": -84.55}], "schools": []}</script>
+  <script type="application/json" id="sv-data">{"center": [42.72991, -84.5458], "precise": true, "rings": [0.5, 1, 2], "sites": [{"label": "Deep Green downtown Lansing site (city parking lot)", "kind": "data_center", "address": "S Cedar Street & E Kalamazoo Street, Lansing, MI", "lat": 42.729907, "lon": -84.545797}], "schools": [{"name": "Eastern High School", "lat": 42.73962, "lon": -84.52456, "miles": 1.27}, {"name": "Willow School", "lat": 42.73184, "lon": -84.57096, "miles": 1.28}, {"name": "MidMichigan Leadership Academy", "lat": 42.7464, "lon": -84.56294, "miles": 1.43}, {"name": "Pattengill School", "lat": 42.74227, "lon": -84.52173, "miles": 1.49}, {"name": "SAIL  Lansing", "lat": 42.73485, "lon": -84.51718, "miles": 1.49}, {"name": "JW Sexton High School", "lat": 42.7329, "lon": -84.5759, "miles": 1.54}, {"name": "Lyons School", "lat": 42.7027, "lon": -84.5414, "miles": 1.89}]}</script>
   <script>
 (function(){
   var box=document.getElementById('sv-map'), raw=document.getElementById('sv-data');

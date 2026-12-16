@@ -1,0 +1,160 @@
+# Site point geocoding report
+
+Leads in data/site_point_leads.json: **143**
+- Pinned this run: **10** (10 projects)
+- Already on the project: **88**
+- Not placed: **45**
+
+## Not placed
+
+These stay *Approximate location* until a better address or a published coordinate turns up.
+
+- `hexa-monroe-township-nj` Hexa Builders site (3043 Black Horse Pike): 3043 Black Horse Pike, Monroe Township, NJ (no geocoder match)
+- `t5-palmetto-ga` T5@ATL IV (Gullatt Rd near I-85): Gullatt Rd & I-85, Fairburn, GA (no geocoder match)
+- `vantage-va4-fredericksburg-va` Vantage VA4 (225 Centreport Pkwy): 225 Centreport Pkwy, Fredericksburg, VA 22406 (no geocoder match)
+- `southeast-raleigh-nc` Southeast Raleigh data center (3101 Jones Sausage Rd): 3101 Jones Sausage Rd, Raleigh, NC (no geocoder match)
+- `douglas-county-i20-ga` I-20 / Liberty Rd data center site (denied): Liberty Rd & I-20, Douglas County, GA (no geocoder match)
+- `microsoft-catawba-county-nc` Microsoft Hickory site (US 321 / Hickory Lincolnton Hwy): US 321 & Hickory Lincolnton Hwy, Hickory, NC (no geocoder match)
+- `digital-realty-astra-desoto-ks` Digital Realty Astra campus (Astra Enterprise Park): W 103rd St & Lexington Ave, De Soto, KS (no geocoder match)
+- `monticello-tech-monticello-mn` Monticello Tech campus (S of 85th St NE, E of Hwy 25): 85th Street NE & Highway 25, Monticello, MN (no geocoder match)
+- `amazon-fort-stockton-pecos` Amazon Fort Stockton campus (Bldgs A-C): 6000 TX-18, Fort Stockton, TX (no geocoder match)
+- `ntt-gainesville-va` NTT VA11 (Gainesville campus): 7251 Grove Hill Blvd, Gainesville, VA (no geocoder match)
+- `microsoft-central-ohio` Microsoft Heath campus (Thornwood Dr): Thornwood Drive & Hallie Lane, Heath, OH (no geocoder match)
+- `cyrusone-bosque-county-tx` CyrusOne DFW17 (Bosque County, near Thad Hill Energy Center): FM 56 & CR 3610A, Clifton, TX 76632 (no geocoder match)
+- `linea-energy-manchester-township-in` Linea Energy proposed solar farm (Manchester Twp): Benning Road & Weisberg Road, Manchester, IN (no geocoder match)
+- `atlas-bloomfield-ct` 132 Griffin Road North (former tobacco field): 132 Griffin Road North, Bloomfield, CT (no geocoder match)
+- `terawulf-justified-hawesville-ky` Justified Data Campus (former Century Aluminum Hawesville smelter): 1627 State Route 3543, Hawesville, KY 42348 (no geocoder match)
+- `sentinel-south-brunswick-nj` Sentinel PN-DC1 (former Princeton Nurseries): 4405 Route 1, South Brunswick, NJ (no geocoder match)
+- `cloudburst-san-marcos-tx` CloudBurst San Marcos site: 2955 Francis Harris Lane, New Braunfels, TX (no geocoder match)
+- `google-haskell-county-tx` Google Haskell North (Journey) site: 1362 Red Creek Road, Haskell, TX (no geocoder match)
+- `google-haskell-county-tx` Google Haskell South (Thelma) site: 10357 Loop Road, Haskell, TX 79521 (no geocoder match)
+- `google-haskell-county-tx` Google Armstrong County (Project Llano / Goodnight) site: 10001 Lima Rd, Claude, TX 79019 (no geocoder match)
+- `vantage-frontier-shackelford-tx` Vantage Frontier campus: 246 PR 1604, Abilene, TX 79601 (no geocoder match)
+- `yerington-monarch-data-center` Monarch site access (Sierra Way at US 95A): Sierra Way & US Highway 95A, Yerington, NV (no geocoder match)
+- `vantage-nv1-storey-county-nv` Vantage NV1 (TRIC): USA Parkway & Electric Avenue, McCarran, NV (no geocoder match)
+- `imperial-valley-ca` Imperial Valley Computer Manufacturing site: Aten Rd & Clark Rd, Imperial, CA (no geocoder match)
+- `wildwood-ranch-joplin-mo` Wildwood Ranch data center tract: Central City Rd & W 20th St, Joplin, MO (no geocoder match)
+- `stargate-abilene-tx` OpenAI Stargate Abilene: 5502 Spinks Rd, Abilene, TX 79601 (no geocoder match)
+- `meta-prometheus` Meta Prometheus: 1 Community Cir, New Albany, OH 43054 (no geocoder match)
+- `google-mesa` Google Mesa: East Elliot Road & S Sossaman Rd, Arizona 85212 (no geocoder match)
+- `coreweave-denton-tx` CoreWeave Denton TX: 8171 Jim Christal Rd, Denton, TX 76207 (no geocoder match)
+- `amazon-madison-mega-site` Amazon Madison Mega Site: Nissan Parkway and Highway 22, Canton, MS (Madison Mega Site) (no geocoder match)
+- `google-lincoln` Google Lincoln: 5475 Cloud Ct, Lincoln, NE 68514 (no geocoder match)
+- `google-the-dalles` Google The Dalles: 3500 River Rd, The Dalles, OR (no geocoder match)
+- `meta-huntsville` Meta Huntsville: 5400 Prosperity Dr NW, Toney, AL (no geocoder match)
+- `microsoft-project-osmium` Microsoft Project Osmium: 5855 SW Kerry St, Cumming, IA 50061 (no geocoder match)
+- `meta-eagle-mountain` Meta Eagle Mountain: 1275 N Community Cir, Eagle Mountain, UT 84005 (no geocoder match)
+- `meta-aiken` Meta Aiken: 7601 State Hwy 105, Trenton, SC 29847, USA (no geocoder match)
+- `google-midlothian` Google Midlothian: 3250 Railport Parkway, Midlothian, TX 76065 (no geocoder match)
+- `google-arcola` Google Arcola: 42575 Arcola Blvd, Sterling, VA 20166 (no geocoder match)
+- `google-papillion` Google Papillion: 14651-15249 Gold Coast Rd 68138 Papillion Nebraska, USA (no geocoder match)
+- `meta-gallatin` Meta Gallatin: 1 Meta Lp, Gallatin, TN 37066 (no geocoder match)
+- `microsoft-sat40` Microsoft SAT40: 15000 Lambda Drive, San Antonio, TX 78245 (no geocoder match)
+- `goodnight` Goodnight: 10001 Lima Rd, Claude, TX 79019 (no geocoder match)
+- `openai-stargate-shackelford` OpenAI Stargate Shackelford: 175 Private Road 1604, Abilene, TX 79601, Shackelford County (no geocoder match)
+- `crusoe-abilene-expansion` Crusoe Abilene Expansion: 5502 Spinks Rd, Abilene, TX 79601 (no geocoder match)
+- `qts-eagle-mountain` QTS Eagle Mountain: 652 E Hyperscale Way, Eagle Mountain, UT 84013 (no geocoder match)
+
+## Pinned
+
+- `muncy-twp-fishlips` Muncy Twp data center site (John Brady Dr near Yetter Rd): 41.228854, -76.807226 (Junction of John Brady Dr and Yetter Rd in OpenStreetMap road data (© OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it)
+- `microsoft-catawba-county-nc` Microsoft Maiden site (W Maiden Rd / Zeb Haynes Rd): 35.585546, -81.231521 (Junction of W Maiden Rd and Zeb Haynes Rd in OpenStreetMap road data (© OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it)
+- `google-hermantown-mn` Google Hermantown AUAR study area: 46.780132, -92.280153 (Junction of Morris Thomas Road and Midway Road in OpenStreetMap road data (© OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it)
+- `project-nova-caledonia-wi` Microsoft Caledonia site (withdrawn): 42.842436, -87.852962 (Junction of Douglas Avenue and County Line Road in OpenStreetMap road data (© OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it)
+- `drox-rural-hall-nc` Drox Group Rural Hall site (across from Town Hall): 36.239449, -80.296883 (Junction of Glade Street and Bethania-Rural Hall Road in OpenStreetMap road data (© OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it)
+- `nebius-independence-mo` Nebius campus, EastGate Commerce Center: 39.093662, -94.316601 (Junction of Little Blue Parkway and MO-78 in OpenStreetMap road data (© OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it)
+- `aws-caddo-parish-la` Amazon campus on State Line Rd (Blanchard area): 32.604477, -94.043046 (Junction of State Line Rd and Blanchard Latex Rd in OpenStreetMap road data (© OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it)
+- `accokeek-center-stafford-va` Accokeek Center data campus: 38.395714, -77.429618 (Junction of Richmond Hwy (US-1) and Eskimo Hill Rd in OpenStreetMap road data (© OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it)
+- `qts-richmond-2` QTS Richmond 2: 37.488173, -77.240062 (OpenStreetMap Nominatim address match (© OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0))
+- `qts-richmond-3` QTS Richmond 3: 37.480504, -77.251622 (OpenStreetMap Nominatim address match (© OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0))
+
+## Placed in an earlier run
+
+- `aws-salem-township-pa` Salem Township Data Center Development (Amazon Web Services) - Phase 1
+- `aws-falls-township-pa` Falls Township Data Center Development (Amazon Web Services) - Phase 1
+- `pa-data-center-partners-cumberland-pa` Pennsylvania Digital 1 (PAX-1) (Pennsylvania Data Center Partners)
+- `aligned-shippingport-pa` Aligned Data Center - Phase 1
+- `hanover-township-starpointe-pa` Starpointe Data Center (Prime Data Centers)
+- `smithfield-gateway-data-center` Smithfield Gateway Project (DEPG Moiser Assoc. LP / DEPG of Shawnee II Assoc. LP)
+- `plymouth-township-conshohocken-road-pa` 900 Conshohocken Rd. Data Center (MLP Ventures)
+- `king-of-prussia-mlp-pa` 600 River Rd. Data Center (MLP Ventures)
+- `king-of-prussia-mlp-pa` 2100 Renaissance Blvd. Data Center (MLP Ventures)
+- `king-of-prussia-mlp-pa` 2201, 2301, 2501, 2701, & 2901 Renaissance Blvd. Data Center (MLP Ventures)
+- `king-of-prussia-mlp-pa` 3200 Horizon Dr. Data Center (MLP Ventures)
+- `king-of-prussia-mlp-pa` 411 Swedeland Rd. Data Center (MLP Ventures)
+- `east-vincent-pennhurst` 1205 Commonwealth Dr. Data Center (former Pennhurst Asylum)
+- `aligned-pataskala-oh` Aligned Pataskala site (6770 Mink St)
+- `dickerson-atmosphere-montgomery-md` Dickerson Data Center Campus (former Dickerson Generating Station)
+- `andover-twp-stickles-pond` Andover HPC site (248 Stickles Pond Rd)
+- `databank-cartersville-ga` DataBank Project Indo (218 Industrial Park Rd)
+- `goodman-san-jose-ca` Goodman Innovation Centre San Jose
+- `aligned-hale-county-tx` Aligned Abernathy campus (Hale County)
+- `plaza-500-lincolnia-va` Plaza 500 data center site
+- `project-taurus-colorado-springs-co` Project Taurus (former Intel plant)
+- `stamp-double-reed-alabama-ny` Stream Project Double Reed (STAMP, Crosby Rd)
+- `rockingham-old-cheraw-data-center` Terra Nexus campus (316 Old Cheraw Hwy)
+- `cave-city-doyle-avenue-data-center` Kentucky Industrial Alliance site (2001 Doyle Ave)
+- `urbana-oh-thor-equities` Urbana Technology Hub (SR 55 & US 68)
+- `coresite-de3-denver-co` CoreSite DE3 (5050 N Race St)
+- `inver-grove-heights-mn` QLevr data center (former Travel Tags site)
+- `microsoft-central-ohio` Microsoft Hebron campus (N High St)
+- `project-iron-spur-rural-hall-nc` Project Iron Spur site (across from Rural Hall Town Hall)
+- `aws-calvert-technology-center-md` AWS Calvert Technology Center (Constellation parcels)
+- `deep-green-lansing-mi` Deep Green downtown Lansing site (city parking lot)
+- `powder-mill-works-lawrence-pa` Powder Mills site (former dynamite plant)
+- `amazon-floydada-floyd` Amazon Floydada (Horizon Junction) site
+- `marietta-powers-ferry-data-center` 1155 Powers Ferry Place (Prime Storage)
+- `hoffman-estates-karis-plum-farms` Plum Farms (NW corner Route 59 & Higgins Road)
+- `black-mountain-fort-worth-tx` Black Mountain Energy campus (Lon Stephenson Road)
+- `pseg-100-jersey-ave-nj` 100 Jersey Avenue
+- `red-ace-keyser-road-culpeper-va` Red Ace / Keyser Road Data Center
+- `burkhalter-road-statesboro-ga` 4AM Development data center (Burkhalter Rd)
+- `xai-colossus-memphis-tn` xAI Colossus 1
+- `project-red-project-yellow-hood-county-tx` Project Yellow (Mitchell Bend Hwy)
+- `lovejoy-panhandle-road-data-center` Stillwater campus (Panhandle Rd)
+- `bradenton-crossings-fl` Bradenton Crossings
+- `cloudhq-mount-prospect-il` CloudHQ ORD campus
+- `tract-mountain-road-hanover-va` Tract Mountain Road Technology Park
+- `project-tango-loxahatchee-fl` Project Tango site
+- `amazon-warrenton-blackwell-road-va` Amazon Warrenton data center
+- `erwin-street-tyler-tx` Barrio Resources W. Erwin St site
+- `nordson-campus-amherst-oh` Former Nordson campus (Cervenka)
+- `terawulf-cayuga-lansing-ny` Former Cayuga Power Plant (TeraWulf Lake Hawkeye)
+- `compass-wakarusa-ks` Compass Wakarusa campus
+- `amazon-bridgefield-ashburn-va` Bridgefield Tech Center (GWU VSTC campus)
+- `microsoft-fairwater-atlanta` Microsoft Fairwater Atlanta
+- `google-pryor-north` Google Pryor (North)
+- `microsoft-fairwater-wisconsin` Microsoft Fairwater Wisconsin
+- `google-columbus` Google Columbus
+- `google-new-albany` Google New Albany
+- `anthropic-lake-mariner` Anthropic Lake Mariner
+- `google-red-oak` Google Red Oak
+- `google-council-bluffs-east` Google Council Bluffs (East)
+- `qts-richmond-1` QTS Richmond 1
+- `meta-rosemount` Meta Rosemount
+- `google-bristow` Google Bristow
+- `microsoft-goodyear` Microsoft Goodyear
+- `meta-temple` Meta Temple
+- `google-omaha` Google Omaha
+- `meta-kuna` Meta Kuna
+- `amazon-ridgeland` Amazon Ridgeland
+- `coreweave-helios` Coreweave Helios
+- `meta-los-lunas` Meta Los Lunas
+- `google-lancaster` Google Lancaster
+- `meta-qts-hillsboro-2` Meta-QTS Hillsboro 2
+- `coreweave-ellendale-nd` CoreWeave Ellendale ND
+- `meta-sarpy` Meta Sarpy
+- `coreweave-chester-va` CoreWeave Chester VA
+- `aws-berwick` AWS Berwick
+- `coreweave-marble-nc` CoreWeave Marble NC
+- `stack-infrastructure-nva02` STACK Infrastructure NVA02
+- `stream-phoenix` Stream Phoenix
+- `microsoft-sat14` Microsoft SAT14
+- `vantage-tx1` Vantage TX1
+- `coreweave-dalton-1-2` CoreWeave Dalton 1 & 2
+- `xai-qts-atlanta` xAI QTS Atlanta
+- `google-cedar-rapids` Google Cedar Rapids
+- `qts-cedar-rapids-ia` QTS Cedar Rapids
+- `openai-stargate-lordstown` OpenAI Stargate Lordstown
+- `coreweave-muskogee-ok` CoreWeave Muskogee OK
+- `216-greenfield-road-lancaster-city-pa` CoreWeave Lancaster Greenfield site

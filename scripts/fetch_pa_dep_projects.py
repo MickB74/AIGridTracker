@@ -241,6 +241,29 @@ def permit_events(permits):
     return events
 
 
+def dep_sites(row, today):
+    """DEP's own lat/lon for the project as an exact Site View point.
+
+    The tracker publishes one coordinate per project, set by DEP's regional
+    office from the permit files, so it is a sourced site point rather than a
+    town centroid. Without it the dossier map shows "Approximate location".
+    """
+    lat, lon = _f(row.get("Latitude")), _f(row.get("Longitude"))
+    if lat is None or lon is None:
+        return []
+    return [{
+        "label": _clean(row.get("ProjectName")) or "Project site",
+        "kind": "data_center",
+        "address": locality_of(row),
+        "lat": lat,
+        "lon": lon,
+        "source": TRACKER_URL,
+        "coords": ("Latitude/longitude PA DEP publishes for project "
+                   f"{_clean(row.get('ProjectID'))} in its Data Center Permit Tracker"),
+        "as_of": today,
+    }]
+
+
 def to_record(row, permits, today, existing_id=None):
     name, operator, llc = split_name(row["ProjectName"])
     events = permit_events(permits)
@@ -276,6 +299,7 @@ def to_record(row, permits, today, existing_id=None):
         "pa_dep_county": _clean(row.get("County")),
         "pa_dep_status": _clean(row.get("ProjectStatus")),
         "events": events,
+        "sites": dep_sites(row, today),
     }
 
 
@@ -387,6 +411,16 @@ def merge(payload, dep_rows, permit_rows, today):
         # are unioned so a hand-added hearing or vote survives the sync.
         fresh = to_record(row, permits, today, existing_id=prior["id"])
         fresh["events"] = merge_events(prior.get("events", []), fresh["events"])
+        # A site point a human added (any source other than DEP) wins over
+        # DEP's coordinate; DEP's own point is refreshed but keeps its as_of
+        # unless the coordinate moved, so a no-op sync doesn't churn the file.
+        old_sites = prior.get("sites") or []
+        if any(s.get("source") != TRACKER_URL for s in old_sites):
+            fresh["sites"] = old_sites
+        elif old_sites and fresh["sites"] and all(
+                (a.get("lat"), a.get("lon")) == (b.get("lat"), b.get("lon"))
+                for a, b in zip(old_sites, fresh["sites"])):
+            fresh["sites"] = old_sites
         changed = any(prior.get(k) != fresh.get(k)
                       for k in fresh if k not in ("as_of", "events"))
         changed = changed or len(fresh["events"]) != len(prior.get("events", []))

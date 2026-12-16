@@ -7,7 +7,7 @@
   },
   "projects": {
     "colossus-2": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": [
         {
           "name": "J. P. Freeman Elementary/Middle",
@@ -166,27 +166,27 @@
       ]
     },
     "posey-county-boberg-hoenert-in": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": []
     },
     "aws-new-carlisle-in": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": []
     },
     "anthropic-amazon-new-carlisle": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": []
     },
     "colossus-1": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": []
     },
     "meta-jeffersonville": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": []
     },
     "microsoft-nebius-new-jersey": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": [
         {
           "name": "Vineland Public Charter School",
@@ -279,7 +279,7 @@
       ]
     },
     "google-fort-wayne": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": [
         {
           "name": "Prince Chapman Academy",
@@ -328,7 +328,7 @@
       ]
     },
     "sabey-decatur-township-in": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": [
         {
           "name": "West Newton Elementary School",
@@ -355,7 +355,7 @@
       ]
     },
     "microsoft-la-porte-in": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": [
         {
           "name": "Kesling Intermediate School",
@@ -404,7 +404,7 @@
       ]
     },
     "dc-blox-warren-township-in": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": [
         {
           "name": "Irvington Community Elementary School",
@@ -497,7 +497,7 @@
       ]
     },
     "metrobloks-martindale-brightwood-in": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": [
         {
           "name": "James Russell Lowell School 51 - a Montessori School",
@@ -667,11 +667,11 @@
       ]
     },
     "meta-leap-lebanon-in": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": []
     },
     "blue-ladder-wolcott-data-center-in": {
-      "as_of": "2026-12-12",
+      "as_of": "2026-12-16",
       "schools": [
         {
           "name": "Tri-County Intermediate School",
@@ -683,6 +683,6050 @@
           "lon": -87.0436,
           "miles": 1.92,
           "nearest_site": "Wolcott Data Center site, Mid-America Commerce Park (US 24 & CR 1100 W intersection)"
+        }
+      ]
+    },
+    "plaza-500-lincolnia-va": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Bren Mar Park Elementary",
+          "street": "6344 Beryl Rd",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126000073",
+          "lat": 38.8022,
+          "lon": -77.15734,
+          "miles": 0.67,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Northern Virginia Juvenile Detention Home",
+          "street": "200 S. Whiting St.",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510004202376",
+          "lat": 38.81221,
+          "lon": -77.13556,
+          "miles": 0.78,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Samuel W. Tucker Elementary",
+          "street": "435 Ferdinand Day Dr",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510012002549",
+          "lat": 38.8056,
+          "lon": -77.1264,
+          "miles": 1.01,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Holmes Middle",
+          "street": "6525 Montrose St",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126000500",
+          "lat": 38.81503,
+          "lon": -77.1633,
+          "miles": 1.26,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "ALC at Montrose",
+          "street": "6525 Montrose St",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126002790",
+          "lat": 38.81503,
+          "lon": -77.1633,
+          "miles": 1.26,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Bush Hill Elementary",
+          "street": "5927 Westchester St",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126000438",
+          "lat": 38.79032,
+          "lon": -77.12399,
+          "miles": 1.46,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Franconia Elementary",
+          "street": "6301 Beulah St",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126000476",
+          "lat": 38.7814,
+          "lon": -77.1452,
+          "miles": 1.54,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Weyanoke Elementary",
+          "street": "6520 Braddock Rd",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126000590",
+          "lat": 38.81962,
+          "lon": -77.16569,
+          "miles": 1.57,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Edison High",
+          "street": "5801 Franconia Rd",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126000461",
+          "lat": 38.78232,
+          "lon": -77.13398,
+          "miles": 1.59,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Edison High School Academy",
+          "street": "5801 Franconia Rd",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126002951",
+          "lat": 38.78232,
+          "lon": -77.13398,
+          "miles": 1.59,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Thomas Jefferson High for Science and Technology",
+          "street": "6560 Braddock Rd",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126002034",
+          "lat": 38.81843,
+          "lon": -77.16881,
+          "miles": 1.64,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Springfield Estates Elementary",
+          "street": "6200 Charles Goff Dr",
+          "city": "Springfield",
+          "state": "VA",
+          "ncessch": "510126000568",
+          "lat": 38.7841,
+          "lon": -77.1642,
+          "miles": 1.7,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "William Ramsay Elementary",
+          "street": "5700 Sanger Ave",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510012000055",
+          "lat": 38.82792,
+          "lon": -77.13142,
+          "miles": 1.83,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Key Center",
+          "street": "6404 Franconia Rd",
+          "city": "Springfield",
+          "state": "VA",
+          "ncessch": "510126000510",
+          "lat": 38.78002,
+          "lon": -77.16079,
+          "miles": 1.84,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Key Middle",
+          "street": "6402 Franconia Rd",
+          "city": "Springfield",
+          "state": "VA",
+          "ncessch": "510126000511",
+          "lat": 38.78014,
+          "lon": -77.1618,
+          "miles": 1.86,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Twain Middle",
+          "street": "4700 Franconia Rd",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126000576",
+          "lat": 38.79029,
+          "lon": -77.11404,
+          "miles": 1.9,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Clermont Elementary",
+          "street": "5720 Clermont Dr",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510126000450",
+          "lat": 38.79498,
+          "lon": -77.11105,
+          "miles": 1.92,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Fairfax County Adult High",
+          "street": "6815 Edsall Rd",
+          "city": "Springfield",
+          "state": "VA",
+          "ncessch": "510126000422",
+          "lat": 38.80604,
+          "lon": -77.18159,
+          "miles": 1.98,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "Plum Center For Lifelong Learning",
+          "street": "6815 Edsall Rd.",
+          "city": "Springfield",
+          "state": "VA",
+          "ncessch": "510126002827",
+          "lat": 38.80604,
+          "lon": -77.18159,
+          "miles": 1.98,
+          "nearest_site": "Plaza 500 data center site"
+        },
+        {
+          "name": "James K. Polk Elementary",
+          "street": "5000 Polk Ave",
+          "city": "Alexandria",
+          "state": "VA",
+          "ncessch": "510012000043",
+          "lat": 38.82154,
+          "lon": -77.11596,
+          "miles": 1.99,
+          "nearest_site": "Plaza 500 data center site"
+        }
+      ]
+    },
+    "project-iron-spur-rural-hall-nc": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Rural Hall Elementary",
+          "street": "275 College Street",
+          "city": "Rural Hall",
+          "state": "NC",
+          "ncessch": "370150000635",
+          "lat": 36.24131,
+          "lon": -80.29059,
+          "miles": 0.37,
+          "nearest_site": "Project Iron Spur site (across from Rural Hall Town Hall)"
+        }
+      ]
+    },
+    "burkhalter-road-statesboro-ga": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Sallie Zetterower Elementary School",
+          "street": "1200 Cawana Rd",
+          "city": "Statesboro",
+          "state": "GA",
+          "ncessch": "130063000288",
+          "lat": 32.41952,
+          "lon": -81.75301,
+          "miles": 1.34,
+          "nearest_site": "4AM Development data center (Burkhalter Rd)"
+        }
+      ]
+    },
+    "erwin-street-tyler-tx": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "CALDWELL ARTS ACADEMY",
+          "street": "331 S COLLEGE",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347004935",
+          "lat": 32.34752,
+          "lon": -95.30201,
+          "miles": 0.65,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "PEETE EL",
+          "street": "1511 BELLWOOD DR",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347004944",
+          "lat": 32.34193,
+          "lon": -95.31717,
+          "miles": 0.67,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "PREMIER H S OF TYLER",
+          "street": "1106 N GLENWOOD BLVD",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "480020708357",
+          "lat": 32.36097,
+          "lon": -95.31982,
+          "miles": 0.83,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "TEXASWORKS - TYLER",
+          "street": "1106 N GLENWOOD BLVD",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "489913623159",
+          "lat": 32.36097,
+          "lon": -95.31982,
+          "miles": 0.83,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "RAMEY EL",
+          "street": "2000 N FOREST",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347004945",
+          "lat": 32.3609,
+          "lon": -95.32311,
+          "miles": 0.94,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "T J AUSTIN EL",
+          "street": "1105 W FRANKLIN",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347004949",
+          "lat": 32.36699,
+          "lon": -95.31182,
+          "miles": 1.12,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "BONNER EL",
+          "street": "235 S SAUNDERS",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347004929",
+          "lat": 32.3482,
+          "lon": -95.29046,
+          "miles": 1.3,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "ALVIN V ANDERSON RISE ACADEMY",
+          "street": "2800 W SHAW ST",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347013616",
+          "lat": 32.33578,
+          "lon": -95.3307,
+          "miles": 1.48,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "DOUGLAS EL",
+          "street": "1525 N CARLYLE",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347004934",
+          "lat": 32.36639,
+          "lon": -95.29456,
+          "miles": 1.5,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "JONES EL",
+          "street": "3450 CHANDLER HWY",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347004940",
+          "lat": 32.34481,
+          "lon": -95.33823,
+          "miles": 1.56,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "BIRDWELL SCHOOL",
+          "street": "2010 TALLEY AVE",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347004928",
+          "lat": 32.32807,
+          "lon": -95.3099,
+          "miles": 1.57,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "BOULTER MIDDLE",
+          "street": "2926 GARDEN VALLEY RD",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347004930",
+          "lat": 32.36391,
+          "lon": -95.33775,
+          "miles": 1.73,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "GRIFFIN EL",
+          "street": "2650 N BROADWAY AVE",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347004936",
+          "lat": 32.37594,
+          "lon": -95.30378,
+          "miles": 1.81,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        },
+        {
+          "name": "TYLER ISD EARLY COLLEGE H S",
+          "street": "3011 EARL CAMPBELL PKWY",
+          "city": "TYLER",
+          "state": "TX",
+          "ncessch": "484347013613",
+          "lat": 32.32894,
+          "lon": -95.33354,
+          "miles": 1.95,
+          "nearest_site": "Barrio Resources W. Erwin St site"
+        }
+      ]
+    },
+    "aligned-pataskala-oh": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Broad Peak Elementary",
+          "street": "6623 Summit Rd SW",
+          "city": "Pataskala",
+          "state": "OH",
+          "ncessch": "390480003076",
+          "lat": 39.99301,
+          "lon": -82.75122,
+          "miles": 1.15,
+          "nearest_site": "Aligned Pataskala site (6770 Mink St)"
+        },
+        {
+          "name": "Summit Station Intermediate",
+          "street": "6565 Summit Rd SW",
+          "city": "Pataskala",
+          "state": "OH",
+          "ncessch": "390480005322",
+          "lat": 39.99452,
+          "lon": -82.75111,
+          "miles": 1.15,
+          "nearest_site": "Aligned Pataskala site (6770 Mink St)"
+        },
+        {
+          "name": "Pathfinders Preschool",
+          "street": "6507 Summit Rd SW",
+          "city": "Pataskala",
+          "state": "OH",
+          "ncessch": "390480006056",
+          "lat": 39.99609,
+          "lon": -82.75111,
+          "miles": 1.17,
+          "nearest_site": "Aligned Pataskala site (6770 Mink St)"
+        }
+      ]
+    },
+    "king-of-prussia-mlp-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Gulph EL Sch",
+          "street": "650 S Henderson Rd",
+          "city": "King of Prussia",
+          "state": "PA",
+          "ncessch": "422448007659",
+          "lat": 40.07877,
+          "lon": -75.35176,
+          "miles": 0.79,
+          "nearest_site": "2201, 2301, 2501, 2701, & 2901 Renaissance Blvd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Bridgeport El Sch",
+          "street": "900 Bush and School Lane",
+          "city": "Bridgeport",
+          "state": "PA",
+          "ncessch": "422448006468",
+          "lat": 40.1,
+          "lon": -75.3469,
+          "miles": 0.99,
+          "nearest_site": "3200 Horizon Dr. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Ray S. Musselman Learning Center",
+          "street": "1020 Sandy Street",
+          "city": "Norristown",
+          "state": "PA",
+          "ncessch": "421698007528",
+          "lat": 40.11317,
+          "lon": -75.32304,
+          "miles": 1.33,
+          "nearest_site": "600 River Rd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Conshohocken El Sch",
+          "street": "3rd Avenue & Harry Street",
+          "city": "Conshohocken",
+          "state": "PA",
+          "ncessch": "421947003261",
+          "lat": 40.0748,
+          "lon": -75.3029,
+          "miles": 1.63,
+          "nearest_site": "411 Swedeland Rd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Davenport El Sch",
+          "street": "1 E Oak St",
+          "city": "Norristown",
+          "state": "PA",
+          "ncessch": "421698005080",
+          "lat": 40.11919,
+          "lon": -75.34116,
+          "miles": 1.88,
+          "nearest_site": "600 River Rd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Black Rock MS",
+          "street": "1860 W Montgomery Ave",
+          "city": "Villanova",
+          "state": "PA",
+          "ncessch": "421416010025",
+          "lat": 40.0489,
+          "lon": -75.33993,
+          "miles": 1.9,
+          "nearest_site": "411 Swedeland Rd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Hancock El Sch",
+          "street": "Arch & Summit Streets",
+          "city": "Norristown",
+          "state": "PA",
+          "ncessch": "421698003318",
+          "lat": 40.12267,
+          "lon": -75.32858,
+          "miles": 1.97,
+          "nearest_site": "600 River Rd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Ridge Park El Sch",
+          "street": "200 Karrs Lane",
+          "city": "Conshohocken",
+          "state": "PA",
+          "ncessch": "421947003332",
+          "lat": 40.0976,
+          "lon": -75.2902,
+          "miles": 1.97,
+          "nearest_site": "600 River Rd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Candlebrook El Sch",
+          "street": "310 Prince Frederick St",
+          "city": "King of Prussia",
+          "state": "PA",
+          "ncessch": "422448003389",
+          "lat": 40.0979,
+          "lon": -75.3734,
+          "miles": 1.98,
+          "nearest_site": "3200 Horizon Dr. Data Center (MLP Ventures)"
+        }
+      ]
+    },
+    "aws-calvert-technology-center-md": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Southern Middle",
+          "street": "9615 H G Trueman Rd",
+          "city": "Lusby",
+          "state": "MD",
+          "ncessch": "240015001392",
+          "lat": 38.4067,
+          "lon": -76.446,
+          "miles": 1.9,
+          "nearest_site": "AWS Calvert Technology Center (Constellation parcels)"
+        }
+      ]
+    },
+    "xai-colossus-memphis-tn": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "nordson-campus-amherst-oh": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Marion L Steele High School",
+          "street": "450 Washington St",
+          "city": "Amherst",
+          "state": "OH",
+          "ncessch": "390451902116",
+          "lat": 41.4047,
+          "lon": -82.2224,
+          "miles": 0.96,
+          "nearest_site": "Former Nordson campus (Cervenka)"
+        },
+        {
+          "name": "Walter G. Nord Middle School",
+          "street": "501 Lincoln St",
+          "city": "Amherst",
+          "state": "OH",
+          "ncessch": "390451902118",
+          "lat": 41.4065,
+          "lon": -82.2246,
+          "miles": 1.12,
+          "nearest_site": "Former Nordson campus (Cervenka)"
+        },
+        {
+          "name": "Amherst Junior High School",
+          "street": "548 Milan Ave",
+          "city": "Amherst",
+          "state": "OH",
+          "ncessch": "390451902119",
+          "lat": 41.3954,
+          "lon": -82.2361,
+          "miles": 1.19,
+          "nearest_site": "Former Nordson campus (Cervenka)"
+        },
+        {
+          "name": "Powers Elementary School",
+          "street": "393 S Lake St",
+          "city": "Amherst",
+          "state": "OH",
+          "ncessch": "390451902117",
+          "lat": 41.39405,
+          "lon": -82.23776,
+          "miles": 1.26,
+          "nearest_site": "Former Nordson campus (Cervenka)"
+        }
+      ]
+    },
+    "project-taurus-colorado-springs-co": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Chipeta Elementary School",
+          "street": "2340 RAMSGATE TERRACE",
+          "city": "COLORADO SPRINGS",
+          "state": "CO",
+          "ncessch": "080306001435",
+          "lat": 38.9071,
+          "lon": -104.8712,
+          "miles": 0.97,
+          "nearest_site": "Project Taurus (former Intel plant)"
+        },
+        {
+          "name": "Jackson Elementary School",
+          "street": "4340 EDWINSTOWE AVENUE",
+          "city": "COLORADO SPRINGS",
+          "state": "CO",
+          "ncessch": "080306000245",
+          "lat": 38.8923,
+          "lon": -104.8395,
+          "miles": 1.11,
+          "nearest_site": "Project Taurus (former Intel plant)"
+        },
+        {
+          "name": "Colorado Early Colleges Colorado Springs",
+          "street": "4405 NORTH CHESTNUT ST SUITE D",
+          "city": "COLORADO SPRINGS",
+          "state": "CO",
+          "ncessch": "080002006310",
+          "lat": 38.89319,
+          "lon": -104.83283,
+          "miles": 1.45,
+          "nearest_site": "Project Taurus (former Intel plant)"
+        },
+        {
+          "name": "Trailblazer Elementary School",
+          "street": "2015 WICKES ROAD",
+          "city": "COLORADO SPRINGS",
+          "state": "CO",
+          "ncessch": "080306001642",
+          "lat": 38.91944,
+          "lon": -104.86517,
+          "miles": 1.62,
+          "nearest_site": "Project Taurus (former Intel plant)"
+        },
+        {
+          "name": "Spark Online Academy",
+          "street": "2015 WICKES RD",
+          "city": "COLORADO SPRINGS",
+          "state": "CO",
+          "ncessch": "080306006840",
+          "lat": 38.91944,
+          "lon": -104.86517,
+          "miles": 1.62,
+          "nearest_site": "Project Taurus (former Intel plant)"
+        },
+        {
+          "name": "Coronado High School",
+          "street": "1590 WEST FILLMORE STREET",
+          "city": "COLORADO SPRINGS",
+          "state": "CO",
+          "ncessch": "080306000228",
+          "lat": 38.8725,
+          "lon": -104.8588,
+          "miles": 1.65,
+          "nearest_site": "Project Taurus (former Intel plant)"
+        },
+        {
+          "name": "CIVA Charter Academy",
+          "street": "4635 NORTHPARK DRIVE",
+          "city": "COLORADO SPRINGS",
+          "state": "CO",
+          "ncessch": "080306001589",
+          "lat": 38.8991,
+          "lon": -104.8263,
+          "miles": 1.79,
+          "nearest_site": "Project Taurus (former Intel plant)"
+        },
+        {
+          "name": "Eagleview Middle School",
+          "street": "1325 VINDICATOR DRIVE",
+          "city": "COLORADO SPRINGS",
+          "state": "CO",
+          "ncessch": "080192001402",
+          "lat": 38.92287,
+          "lon": -104.85113,
+          "miles": 1.88,
+          "nearest_site": "Project Taurus (former Intel plant)"
+        },
+        {
+          "name": "Holmes Middle School",
+          "street": "2455 MESA ROAD",
+          "city": "COLORADO SPRINGS",
+          "state": "CO",
+          "ncessch": "080306000241",
+          "lat": 38.8677,
+          "lon": -104.8569,
+          "miles": 1.99,
+          "nearest_site": "Project Taurus (former Intel plant)"
+        }
+      ]
+    },
+    "deep-green-lansing-mi": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Eastern High School",
+          "street": "626 MARSHALL ST",
+          "city": "LANSING",
+          "state": "MI",
+          "ncessch": "262115005792",
+          "lat": 42.73962,
+          "lon": -84.52456,
+          "miles": 1.27,
+          "nearest_site": "Deep Green downtown Lansing site (city parking lot)"
+        },
+        {
+          "name": "Willow School",
+          "street": "221 HURON ST",
+          "city": "LANSING",
+          "state": "MI",
+          "ncessch": "262115005820",
+          "lat": 42.73184,
+          "lon": -84.57096,
+          "miles": 1.28,
+          "nearest_site": "Deep Green downtown Lansing site (city parking lot)"
+        },
+        {
+          "name": "MidMichigan Leadership Academy",
+          "street": "730 W MAPLE ST",
+          "city": "LANSING",
+          "state": "MI",
+          "ncessch": "260008200546",
+          "lat": 42.7464,
+          "lon": -84.56294,
+          "miles": 1.43,
+          "nearest_site": "Deep Green downtown Lansing site (city parking lot)"
+        },
+        {
+          "name": "Pattengill School",
+          "street": "815 N FAIRVIEW AVE",
+          "city": "LANSING",
+          "state": "MI",
+          "ncessch": "262115008414",
+          "lat": 42.74227,
+          "lon": -84.52173,
+          "miles": 1.49,
+          "nearest_site": "Deep Green downtown Lansing site (city parking lot)"
+        },
+        {
+          "name": "SAIL  Lansing",
+          "street": "200 N FOSTER AVE",
+          "city": "LANSING",
+          "state": "MI",
+          "ncessch": "268052009099",
+          "lat": 42.73485,
+          "lon": -84.51718,
+          "miles": 1.49,
+          "nearest_site": "Deep Green downtown Lansing site (city parking lot)"
+        },
+        {
+          "name": "JW Sexton High School",
+          "street": "102 MCPHERSON AVE",
+          "city": "LANSING",
+          "state": "MI",
+          "ncessch": "262115005803",
+          "lat": 42.7329,
+          "lon": -84.5759,
+          "miles": 1.54,
+          "nearest_site": "Deep Green downtown Lansing site (city parking lot)"
+        },
+        {
+          "name": "Lyons School",
+          "street": "2901 LYONS AVE",
+          "city": "LANSING",
+          "state": "MI",
+          "ncessch": "262115005806",
+          "lat": 42.7027,
+          "lon": -84.5414,
+          "miles": 1.89,
+          "nearest_site": "Deep Green downtown Lansing site (city parking lot)"
+        }
+      ]
+    },
+    "terawulf-cayuga-lansing-ny": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "dickerson-atmosphere-montgomery-md": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "stamp-double-reed-alabama-ny": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "powder-mill-works-lawrence-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Mohawk El Sch",
+          "street": "351 Mohawk School Road",
+          "city": "New Castle",
+          "state": "PA",
+          "ncessch": "421554007129",
+          "lat": 40.97902,
+          "lon": -80.45021,
+          "miles": 1.25,
+          "nearest_site": "Powder Mills site (former dynamite plant)"
+        },
+        {
+          "name": "Mohawk SHS",
+          "street": "385 Mohawk School Road",
+          "city": "New Castle",
+          "state": "PA",
+          "ncessch": "421554002686",
+          "lat": 40.97963,
+          "lon": -80.45283,
+          "miles": 1.35,
+          "nearest_site": "Powder Mills site (former dynamite plant)"
+        },
+        {
+          "name": "Mohawk JHS",
+          "street": "385 Mohawk School Rd",
+          "city": "New Castle",
+          "state": "PA",
+          "ncessch": "421554007605",
+          "lat": 40.97963,
+          "lon": -80.45283,
+          "miles": 1.35,
+          "nearest_site": "Powder Mills site (former dynamite plant)"
+        }
+      ]
+    },
+    "hanover-township-starpointe-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "plymouth-township-conshohocken-road-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Conshohocken El Sch",
+          "street": "3rd Avenue & Harry Street",
+          "city": "Conshohocken",
+          "state": "PA",
+          "ncessch": "421947003261",
+          "lat": 40.0748,
+          "lon": -75.3029,
+          "miles": 1.2,
+          "nearest_site": "900 Conshohocken Rd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Ridge Park El Sch",
+          "street": "200 Karrs Lane",
+          "city": "Conshohocken",
+          "state": "PA",
+          "ncessch": "421947003332",
+          "lat": 40.0976,
+          "lon": -75.2902,
+          "miles": 1.66,
+          "nearest_site": "900 Conshohocken Rd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Bridgeport El Sch",
+          "street": "900 Bush and School Lane",
+          "city": "Bridgeport",
+          "state": "PA",
+          "ncessch": "422448006468",
+          "lat": 40.1,
+          "lon": -75.3469,
+          "miles": 1.73,
+          "nearest_site": "900 Conshohocken Rd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Ray S. Musselman Learning Center",
+          "street": "1020 Sandy Street",
+          "city": "Norristown",
+          "state": "PA",
+          "ncessch": "421698007528",
+          "lat": 40.11317,
+          "lon": -75.32304,
+          "miles": 1.8,
+          "nearest_site": "900 Conshohocken Rd. Data Center (MLP Ventures)"
+        },
+        {
+          "name": "Gulph EL Sch",
+          "street": "650 S Henderson Rd",
+          "city": "King of Prussia",
+          "state": "PA",
+          "ncessch": "422448007659",
+          "lat": 40.07877,
+          "lon": -75.35176,
+          "miles": 1.85,
+          "nearest_site": "900 Conshohocken Rd. Data Center (MLP Ventures)"
+        }
+      ]
+    },
+    "aws-salem-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "aws-falls-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "JUVENILE MEDIUM SECURE FACILITY SOUTH",
+          "street": "W BURLINGTON STREET",
+          "city": "BORDENTOWN",
+          "state": "NJ",
+          "ncessch": "340008900661",
+          "lat": 40.13737,
+          "lon": -74.72197,
+          "miles": 1.7,
+          "nearest_site": "Falls Township Data Center Development (Amazon Web Services) - Phase 1"
+        },
+        {
+          "name": "JUVENILE FEMALE SECURE UNIT",
+          "street": "W   BURLINGTON STREET",
+          "city": "BORDENTOWN",
+          "state": "NJ",
+          "ncessch": "340008900657",
+          "lat": 40.13706,
+          "lon": -74.72171,
+          "miles": 1.72,
+          "nearest_site": "Falls Township Data Center Development (Amazon Web Services) - Phase 1"
+        },
+        {
+          "name": "JUVENILE MEDIUM SECURE FACILITY",
+          "street": "W  BURLINGTON STREET",
+          "city": "BORDENTOWN",
+          "state": "NJ",
+          "ncessch": "340008900659",
+          "lat": 40.13706,
+          "lon": -74.72171,
+          "miles": 1.72,
+          "nearest_site": "Falls Township Data Center Development (Amazon Web Services) - Phase 1"
+        }
+      ]
+    },
+    "project-red-project-yellow-hood-county-tx": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "qts-cedar-rapids-ia": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "amazon-floydada-floyd": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "rockingham-old-cheraw-data-center": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Ashley Chapel Educational Center",
+          "street": "377 Mizpah Road",
+          "city": "Rockingham",
+          "state": "NC",
+          "ncessch": "370387000788",
+          "lat": 34.89705,
+          "lon": -79.78423,
+          "miles": 1.39,
+          "nearest_site": "Terra Nexus campus (316 Old Cheraw Hwy)"
+        },
+        {
+          "name": "Cordova Middle",
+          "street": "194 Church St",
+          "city": "Cordova",
+          "state": "NC",
+          "ncessch": "370387001559",
+          "lat": 34.91231,
+          "lon": -79.81938,
+          "miles": 1.41,
+          "nearest_site": "Terra Nexus campus (316 Old Cheraw Hwy)"
+        }
+      ]
+    },
+    "marietta-powers-ferry-data-center": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Cobb Horizon High School",
+          "street": "1765 The Exchange SE",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130129004303",
+          "lat": 33.91018,
+          "lon": -84.48201,
+          "miles": 1.12,
+          "nearest_site": "1155 Powers Ferry Place (Prime Storage)"
+        },
+        {
+          "name": "Destinations Career Academy of Georgia (Virtual)",
+          "street": "1700 Water PL SE",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130585304460",
+          "lat": 33.90912,
+          "lon": -84.48523,
+          "miles": 1.18,
+          "nearest_site": "1155 Powers Ferry Place (Prime Storage)"
+        },
+        {
+          "name": "Powers Ferry Elementary School",
+          "street": "403 Powers Ferry Rd SE",
+          "city": "Marietta",
+          "state": "GA",
+          "ncessch": "130129000531",
+          "lat": 33.9429,
+          "lon": -84.4942,
+          "miles": 1.26,
+          "nearest_site": "1155 Powers Ferry Place (Prime Storage)"
+        },
+        {
+          "name": "Sedalia Park Elementary School",
+          "street": "2230 Lower Roswell Rd",
+          "city": "Marietta",
+          "state": "GA",
+          "ncessch": "130129000548",
+          "lat": 33.946,
+          "lon": -84.4874,
+          "miles": 1.38,
+          "nearest_site": "1155 Powers Ferry Place (Prime Storage)"
+        },
+        {
+          "name": "East Cobb Middle School",
+          "street": "825 Terrell Mill Rd SE",
+          "city": "Marietta",
+          "state": "GA",
+          "ncessch": "130129000536",
+          "lat": 33.93076,
+          "lon": -84.4586,
+          "miles": 1.59,
+          "nearest_site": "1155 Powers Ferry Place (Prime Storage)"
+        },
+        {
+          "name": "Brumby Elementary School",
+          "street": "815 Terrell Mill Rd SE",
+          "city": "Marietta",
+          "state": "GA",
+          "ncessch": "130129000555",
+          "lat": 33.93263,
+          "lon": -84.45833,
+          "miles": 1.63,
+          "nearest_site": "1155 Powers Ferry Place (Prime Storage)"
+        },
+        {
+          "name": "Sope Creek Elementary School",
+          "street": "3320 Paper Mill Rd SE",
+          "city": "Marietta",
+          "state": "GA",
+          "ncessch": "130129000540",
+          "lat": 33.9359,
+          "lon": -84.4532,
+          "miles": 1.98,
+          "nearest_site": "1155 Powers Ferry Place (Prime Storage)"
+        }
+      ]
+    },
+    "lovejoy-panhandle-road-data-center": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Michelle Obama STEM Elementary Academy",
+          "street": "11808 Panhandle Rd",
+          "city": "Hampton",
+          "state": "GA",
+          "ncessch": "130123004309",
+          "lat": 33.43018,
+          "lon": -84.36008,
+          "miles": 0.19,
+          "nearest_site": "Stillwater campus (Panhandle Rd)"
+        },
+        {
+          "name": "Eddie White Middle School",
+          "street": "11808 Panhandle Rd",
+          "city": "Hampton",
+          "state": "GA",
+          "ncessch": "130123004022",
+          "lat": 33.43017,
+          "lon": -84.36014,
+          "miles": 0.2,
+          "nearest_site": "Stillwater campus (Panhandle Rd)"
+        },
+        {
+          "name": "Kemp Primary",
+          "street": "1090 McDonough Rd",
+          "city": "Hampton",
+          "state": "GA",
+          "ncessch": "130123003318",
+          "lat": 33.45373,
+          "lon": -84.35712,
+          "miles": 1.44,
+          "nearest_site": "Stillwater campus (Panhandle Rd)"
+        },
+        {
+          "name": "Lovejoy High School",
+          "street": "1587 McDonough Rd",
+          "city": "Hampton",
+          "state": "GA",
+          "ncessch": "130123002067",
+          "lat": 33.4467,
+          "lon": -84.3403,
+          "miles": 1.45,
+          "nearest_site": "Stillwater campus (Panhandle Rd)"
+        },
+        {
+          "name": "Kemp Elementary School",
+          "street": "10990 Folsom Rd",
+          "city": "Hampton",
+          "state": "GA",
+          "ncessch": "130123001925",
+          "lat": 33.4556,
+          "lon": -84.3572,
+          "miles": 1.57,
+          "nearest_site": "Stillwater campus (Panhandle Rd)"
+        },
+        {
+          "name": "River's Edge Elementary School",
+          "street": "205 Northbridge Rd",
+          "city": "Fayetteville",
+          "state": "GA",
+          "ncessch": "130123000811",
+          "lat": 33.4204,
+          "lon": -84.3896,
+          "miles": 1.95,
+          "nearest_site": "Stillwater campus (Panhandle Rd)"
+        }
+      ]
+    },
+    "cave-city-doyle-avenue-data-center": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "smithfield-gateway-data-center": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Smithfield El Sch",
+          "street": "245 River Rd",
+          "city": "East Stroudsburg",
+          "state": "PA",
+          "ncessch": "420867003202",
+          "lat": 41.00086,
+          "lon": -75.13325,
+          "miles": 0.9,
+          "nearest_site": "Smithfield Gateway Project (DEPG Moiser Assoc. LP / DEPG of Shawnee II Assoc. LP)"
+        },
+        {
+          "name": "East Stroudsburg El Sch",
+          "street": "93 Independence Rd",
+          "city": "East Stroudsburg",
+          "state": "PA",
+          "ncessch": "420867006798",
+          "lat": 41.01528,
+          "lon": -75.16758,
+          "miles": 1.16,
+          "nearest_site": "Smithfield Gateway Project (DEPG Moiser Assoc. LP / DEPG of Shawnee II Assoc. LP)"
+        },
+        {
+          "name": "J M Hill El Sch",
+          "street": "151 E Broad St",
+          "city": "East Stroudsburg",
+          "state": "PA",
+          "ncessch": "420867003204",
+          "lat": 41.0044,
+          "lon": -75.1779,
+          "miles": 1.52,
+          "nearest_site": "Smithfield Gateway Project (DEPG Moiser Assoc. LP / DEPG of Shawnee II Assoc. LP)"
+        },
+        {
+          "name": "J T Lambert Intermediate Sch",
+          "street": "2000 Milford Rd",
+          "city": "East Stroudsburg",
+          "state": "PA",
+          "ncessch": "420867000051",
+          "lat": 41.021,
+          "lon": -75.1719,
+          "miles": 1.57,
+          "nearest_site": "Smithfield Gateway Project (DEPG Moiser Assoc. LP / DEPG of Shawnee II Assoc. LP)"
+        },
+        {
+          "name": "East Stroudsburg SHS South",
+          "street": "279 N Courtland St",
+          "city": "East Stroudsburg",
+          "state": "PA",
+          "ncessch": "420867006935",
+          "lat": 41.00548,
+          "lon": -75.18497,
+          "miles": 1.89,
+          "nearest_site": "Smithfield Gateway Project (DEPG Moiser Assoc. LP / DEPG of Shawnee II Assoc. LP)"
+        }
+      ]
+    },
+    "andover-twp-stickles-pond": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Merriam Avenue School",
+          "street": "81 MERRIAM AVENUE",
+          "city": "NEWTON",
+          "state": "NJ",
+          "ncessch": "341140005388",
+          "lat": 41.0448,
+          "lon": -74.7537,
+          "miles": 1.32,
+          "nearest_site": "Andover HPC site (248 Stickles Pond Rd)"
+        },
+        {
+          "name": "Newton High School",
+          "street": "44 RYERSON AVENUE",
+          "city": "NEWTON",
+          "state": "NJ",
+          "ncessch": "341140005384",
+          "lat": 41.0506,
+          "lon": -74.7597,
+          "miles": 1.74,
+          "nearest_site": "Andover HPC site (248 Stickles Pond Rd)"
+        },
+        {
+          "name": "Halsted Middle School",
+          "street": "59 HALSTED STREET",
+          "city": "NEWTON",
+          "state": "NJ",
+          "ncessch": "341140005386",
+          "lat": 41.0537,
+          "lon": -74.7503,
+          "miles": 1.95,
+          "nearest_site": "Andover HPC site (248 Stickles Pond Rd)"
+        }
+      ]
+    },
+    "east-vincent-pennhurst": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Brooke El Sch",
+          "street": "339 N Lewis Rd",
+          "city": "Royersford",
+          "state": "PA",
+          "ncessch": "422256010007",
+          "lat": 40.1964,
+          "lon": -75.537,
+          "miles": 1.29,
+          "nearest_site": "1205 Commonwealth Dr. Data Center (former Pennhurst Asylum)"
+        },
+        {
+          "name": "Royersford El Sch",
+          "street": "450 Spring St",
+          "city": "Royersford",
+          "state": "PA",
+          "ncessch": "422256003364",
+          "lat": 40.1842,
+          "lon": -75.5349,
+          "miles": 1.56,
+          "nearest_site": "1205 Commonwealth Dr. Data Center (former Pennhurst Asylum)"
+        },
+        {
+          "name": "Spring-Ford MS 8th Grade Ctr",
+          "street": "700 Washington Street",
+          "city": "Royersford",
+          "state": "PA",
+          "ncessch": "422256000836",
+          "lat": 40.1871,
+          "lon": -75.5317,
+          "miles": 1.64,
+          "nearest_site": "1205 Commonwealth Dr. Data Center (former Pennhurst Asylum)"
+        },
+        {
+          "name": "Spring City El Sch",
+          "street": "190 Wall Street",
+          "city": "Spring City",
+          "state": "PA",
+          "ncessch": "422256000233",
+          "lat": 40.1715,
+          "lon": -75.5497,
+          "miles": 1.69,
+          "nearest_site": "1205 Commonwealth Dr. Data Center (former Pennhurst Asylum)"
+        },
+        {
+          "name": "Spring-Ford SHS 9-12 Ctr",
+          "street": "350 S Lewis Rd",
+          "city": "Royersford",
+          "state": "PA",
+          "ncessch": "422256003367",
+          "lat": 40.19014,
+          "lon": -75.52602,
+          "miles": 1.88,
+          "nearest_site": "1205 Commonwealth Dr. Data Center (former Pennhurst Asylum)"
+        }
+      ]
+    },
+    "hoffman-estates-karis-plum-farms": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Barbara B Rose Elem School",
+          "street": "61 W Penny Rd",
+          "city": "South Barrington",
+          "state": "IL",
+          "ncessch": "170505002987",
+          "lat": 42.09491,
+          "lon": -88.17787,
+          "miles": 1.54,
+          "nearest_site": "Plum Farms (NW corner Route 59 & Higgins Road)"
+        },
+        {
+          "name": "Timber Trails Elementary School",
+          "street": "1675 McDonough Rd",
+          "city": "Hoffman Estates",
+          "state": "IL",
+          "ncessch": "171371005615",
+          "lat": 42.05501,
+          "lon": -88.21627,
+          "miles": 1.91,
+          "nearest_site": "Plum Farms (NW corner Route 59 & Higgins Road)"
+        }
+      ]
+    },
+    "urbana-oh-thor-equities": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Urbana Elementary School",
+          "street": "1673 S Us Highway 68",
+          "city": "Urbana",
+          "state": "OH",
+          "ncessch": "390449401869",
+          "lat": 40.08628,
+          "lon": -83.75583,
+          "miles": 0.48,
+          "nearest_site": "Urbana Technology Hub (SR 55 & US 68)"
+        },
+        {
+          "name": "Urbana Junior High School",
+          "street": "1673 S Us Highway 68",
+          "city": "Urbana",
+          "state": "OH",
+          "ncessch": "390449401873",
+          "lat": 40.08628,
+          "lon": -83.75583,
+          "miles": 0.48,
+          "nearest_site": "Urbana Technology Hub (SR 55 & US 68)"
+        },
+        {
+          "name": "Urbana High School",
+          "street": "500 Washington Ave",
+          "city": "Urbana",
+          "state": "OH",
+          "ncessch": "390449401874",
+          "lat": 40.1123,
+          "lon": -83.7426,
+          "miles": 1.46,
+          "nearest_site": "Urbana Technology Hub (SR 55 & US 68)"
+        }
+      ]
+    },
+    "microsoft-fairwater-atlanta": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Cleveland Elementary School",
+          "street": "190 Lester Rd",
+          "city": "Fayetteville",
+          "state": "GA",
+          "ncessch": "130213002554",
+          "lat": 33.444,
+          "lon": -84.5128,
+          "miles": 0.74,
+          "nearest_site": "Microsoft Fairwater Atlanta"
+        },
+        {
+          "name": "Bennett's Mill Middle School",
+          "street": "210 Lester Rd",
+          "city": "Fayetteville",
+          "state": "GA",
+          "ncessch": "130213003638",
+          "lat": 33.443,
+          "lon": -84.511,
+          "miles": 0.85,
+          "nearest_site": "Microsoft Fairwater Atlanta"
+        },
+        {
+          "name": "Utopian Academy for the Arts Trilith",
+          "street": "255 Veterans Parkway",
+          "city": "Fayetteville",
+          "state": "GA",
+          "ncessch": "130585404662",
+          "lat": 33.4565,
+          "lon": -84.51155,
+          "miles": 1.11,
+          "nearest_site": "Microsoft Fairwater Atlanta"
+        }
+      ]
+    },
+    "microsoft-fairwater-wisconsin": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Schulte School",
+          "street": "8515 Westminster Dr",
+          "city": "Sturtevant",
+          "state": "WI",
+          "ncessch": "551236001638",
+          "lat": 42.6933,
+          "lon": -87.8896,
+          "miles": 1.3,
+          "nearest_site": "Microsoft Fairwater Wisconsin"
+        }
+      ]
+    },
+    "google-columbus": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Hamilton Middle School",
+          "street": "755 Rathmell Rd",
+          "city": "Columbus",
+          "state": "OH",
+          "ncessch": "390469502712",
+          "lat": 39.85738,
+          "lon": -82.9874,
+          "miles": 0.92,
+          "nearest_site": "Google Columbus"
+        },
+        {
+          "name": "Hamilton Elementary School",
+          "street": "745 Rathmell Rd",
+          "city": "Columbus",
+          "state": "OH",
+          "ncessch": "390469502711",
+          "lat": 39.8593,
+          "lon": -82.98667,
+          "miles": 0.93,
+          "nearest_site": "Google Columbus"
+        },
+        {
+          "name": "Hamilton Intermediate School",
+          "street": "765 Rathmell Rd",
+          "city": "Columbus",
+          "state": "OH",
+          "ncessch": "390469504607",
+          "lat": 39.85699,
+          "lon": -82.98465,
+          "miles": 1.07,
+          "nearest_site": "Google Columbus"
+        },
+        {
+          "name": "Hamilton Local Preschool",
+          "street": "775 Rathmell Rd",
+          "city": "Columbus",
+          "state": "OH",
+          "ncessch": "390469505898",
+          "lat": 39.86031,
+          "lon": -82.98328,
+          "miles": 1.1,
+          "nearest_site": "Google Columbus"
+        },
+        {
+          "name": "A+ Children's Academy",
+          "street": "114 Obetz Rd",
+          "city": "Columbus",
+          "state": "OH",
+          "ncessch": "390148005718",
+          "lat": 39.88238,
+          "lon": -82.99698,
+          "miles": 1.49,
+          "nearest_site": "Google Columbus"
+        },
+        {
+          "name": "Hamilton Township High School",
+          "street": "1105 Rathmell Rd",
+          "city": "Columbus",
+          "state": "OH",
+          "ncessch": "390469502710",
+          "lat": 39.86063,
+          "lon": -82.97275,
+          "miles": 1.66,
+          "nearest_site": "Google Columbus"
+        }
+      ]
+    },
+    "google-new-albany": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "google-council-bluffs-east": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "google-bristow": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Chris Yung Elementary",
+          "street": "12612 Fog Light Way",
+          "city": "Bristow",
+          "state": "VA",
+          "ncessch": "510313003021",
+          "lat": 38.77513,
+          "lon": -77.57146,
+          "miles": 0.68,
+          "nearest_site": "Google Bristow"
+        },
+        {
+          "name": "Gainesville High",
+          "street": "13150 University Boulevard",
+          "city": "Gainesville",
+          "state": "VA",
+          "ncessch": "510313003083",
+          "lat": 38.78394,
+          "lon": -77.59247,
+          "miles": 0.69,
+          "nearest_site": "Google Bristow"
+        },
+        {
+          "name": "Piney Branch Elementary",
+          "street": "8301 Linton Hall Road",
+          "city": "Bristow",
+          "state": "VA",
+          "ncessch": "510313002851",
+          "lat": 38.77469,
+          "lon": -77.5942,
+          "miles": 0.95,
+          "nearest_site": "Google Bristow"
+        },
+        {
+          "name": "Gainesville Middle",
+          "street": "8001 Limestone Dr",
+          "city": "Gainesville",
+          "state": "VA",
+          "ncessch": "510313002753",
+          "lat": 38.78281,
+          "lon": -77.59752,
+          "miles": 0.96,
+          "nearest_site": "Google Bristow"
+        },
+        {
+          "name": "Bristow Run Elementary",
+          "street": "8990 Worthington Dr",
+          "city": "Bristow",
+          "state": "VA",
+          "ncessch": "510313001867",
+          "lat": 38.76183,
+          "lon": -77.58936,
+          "miles": 1.52,
+          "nearest_site": "Google Bristow"
+        }
+      ]
+    },
+    "google-omaha": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "ALFONZA W DAVIS MIDDLE SCHOOL",
+          "street": "8050 N 129TH AVENUE",
+          "city": "OMAHA",
+          "state": "NE",
+          "ncessch": "317482002278",
+          "lat": 41.33362,
+          "lon": -96.11746,
+          "miles": 1.51,
+          "nearest_site": "Google Omaha"
+        },
+        {
+          "name": "PRAIRIE WIND ELEMENTARY SCHOOL",
+          "street": "10908 ELLISON AVE",
+          "city": "OMAHA",
+          "state": "NE",
+          "ncessch": "317482000288",
+          "lat": 41.31166,
+          "lon": -96.08313,
+          "miles": 1.69,
+          "nearest_site": "Google Omaha"
+        }
+      ]
+    },
+    "qts-richmond-1": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Elko Middle",
+          "street": "5901 Elko Road",
+          "city": "Sandston",
+          "state": "VA",
+          "ncessch": "510189002757",
+          "lat": 37.50359,
+          "lon": -77.23234,
+          "miles": 1.32,
+          "nearest_site": "QTS Richmond 1"
+        }
+      ]
+    },
+    "meta-rosemount": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "917 TESA",
+          "street": "1300 145TH ST E",
+          "city": "ROSEMOUNT",
+          "state": "MN",
+          "ncessch": "270002602111",
+          "lat": 44.73725,
+          "lon": -93.07806,
+          "miles": 1.04,
+          "nearest_site": "Meta Rosemount"
+        },
+        {
+          "name": "917 PACES",
+          "street": "1300 145TH ST",
+          "city": "ROSEMOUNT",
+          "state": "MN",
+          "ncessch": "270002602125",
+          "lat": 44.73725,
+          "lon": -93.07806,
+          "miles": 1.04,
+          "nearest_site": "Meta Rosemount"
+        },
+        {
+          "name": "917 DCALS Main",
+          "street": "1300 E 145TH ST",
+          "city": "ROSEMOUNT",
+          "state": "MN",
+          "ncessch": "270002602155",
+          "lat": 44.73725,
+          "lon": -93.07806,
+          "miles": 1.04,
+          "nearest_site": "Meta Rosemount"
+        },
+        {
+          "name": "917 DASH",
+          "street": "1300 145TH ST",
+          "city": "ROSEMOUNT",
+          "state": "MN",
+          "ncessch": "270002603897",
+          "lat": 44.73725,
+          "lon": -93.07806,
+          "miles": 1.04,
+          "nearest_site": "Meta Rosemount"
+        },
+        {
+          "name": "917 DCALS Main Extended Day EDOP",
+          "street": "1300 145TH ST E",
+          "city": "ROSEMOUNT",
+          "state": "MN",
+          "ncessch": "270002604253",
+          "lat": 44.73725,
+          "lon": -93.07806,
+          "miles": 1.04,
+          "nearest_site": "Meta Rosemount"
+        },
+        {
+          "name": "To Be Determined",
+          "street": "13600 ARDROE AVE",
+          "city": "ROSEMOUNT",
+          "state": "MN",
+          "ncessch": "273239012886",
+          "lat": 44.75251,
+          "lon": -93.08799,
+          "miles": 1.79,
+          "nearest_site": "Meta Rosemount"
+        }
+      ]
+    },
+    "microsoft-goodyear": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Michael Anderson",
+          "street": "45 S 3RD AVE",
+          "city": "AVONDALE",
+          "state": "AZ",
+          "ncessch": "040096000049",
+          "lat": 33.4336,
+          "lon": -112.3518,
+          "miles": 1.86,
+          "nearest_site": "Microsoft Goodyear"
+        }
+      ]
+    },
+    "meta-kuna": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "meta-temple": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "KENNEDY-POWELL EL",
+          "street": "3707 W NUGENT AVE",
+          "city": "TEMPLE",
+          "state": "TX",
+          "ncessch": "484233007788",
+          "lat": 31.119,
+          "lon": -97.3763,
+          "miles": 1.08,
+          "nearest_site": "Meta Temple"
+        },
+        {
+          "name": "JEFFERSON EL",
+          "street": "2616 N 3RD ST",
+          "city": "TEMPLE",
+          "state": "TX",
+          "ncessch": "484233004821",
+          "lat": 31.1214,
+          "lon": -97.3374,
+          "miles": 1.37,
+          "nearest_site": "Meta Temple"
+        },
+        {
+          "name": "TEMPLE H S",
+          "street": "415 N 31ST ST",
+          "city": "TEMPLE",
+          "state": "TX",
+          "ncessch": "484233004827",
+          "lat": 31.1069,
+          "lon": -97.3536,
+          "miles": 1.37,
+          "nearest_site": "Meta Temple"
+        },
+        {
+          "name": "LAMAR MIDDLE",
+          "street": "2011 N THIRD ST",
+          "city": "TEMPLE",
+          "state": "TX",
+          "ncessch": "484233004822",
+          "lat": 31.11645,
+          "lon": -97.3358,
+          "miles": 1.58,
+          "nearest_site": "Meta Temple"
+        },
+        {
+          "name": "FRED W EDWARDS ACADEMY AEC",
+          "street": "300 S 27TH ST",
+          "city": "TEMPLE",
+          "state": "TX",
+          "ncessch": "484233012581",
+          "lat": 31.09717,
+          "lon": -97.35705,
+          "miles": 2.0,
+          "nearest_site": "Meta Temple"
+        }
+      ]
+    },
+    "amazon-ridgeland": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "North Jackson Elementary School",
+          "street": "650 James M. Davis Drive",
+          "city": "Jackson",
+          "state": "MS",
+          "ncessch": "280219001054",
+          "lat": 32.3821,
+          "lon": -90.17426,
+          "miles": 1.82,
+          "nearest_site": "Amazon Ridgeland"
+        },
+        {
+          "name": "Callaway High School",
+          "street": "601 Beasley Road",
+          "city": "Jackson",
+          "state": "MS",
+          "ncessch": "280219000377",
+          "lat": 32.38484,
+          "lon": -90.17142,
+          "miles": 1.83,
+          "nearest_site": "Amazon Ridgeland"
+        },
+        {
+          "name": "Madison County Preschool",
+          "street": "476 Highland Colony Parkway",
+          "city": "Ridgeland",
+          "state": "MS",
+          "ncessch": "280279001318",
+          "lat": 32.41563,
+          "lon": -90.16985,
+          "miles": 1.92,
+          "nearest_site": "Amazon Ridgeland"
+        }
+      ]
+    },
+    "coreweave-helios": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "google-lancaster": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "meta-qts-hillsboro-2": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "West Union Elementary School",
+          "street": "23870 NW West Union Rd",
+          "city": "Hillsboro",
+          "state": "OR",
+          "ncessch": "410002301168",
+          "lat": 45.577,
+          "lon": -122.924,
+          "miles": 1.28,
+          "nearest_site": "Meta-QTS Hillsboro 2"
+        },
+        {
+          "name": "Liberty High School",
+          "street": "7445 NE Wagon Dr",
+          "city": "Hillsboro",
+          "state": "OR",
+          "ncessch": "410002301585",
+          "lat": 45.5625,
+          "lon": -122.90257,
+          "miles": 1.33,
+          "nearest_site": "Meta-QTS Hillsboro 2"
+        },
+        {
+          "name": "Lenox Elementary School",
+          "street": "21200 NW Rock Creek Blvd",
+          "city": "Portland",
+          "state": "OR",
+          "ncessch": "410002301300",
+          "lat": 45.558,
+          "lon": -122.894,
+          "miles": 1.72,
+          "nearest_site": "Meta-QTS Hillsboro 2"
+        },
+        {
+          "name": "Oregon Virtual Education (ORVED)",
+          "street": "5825 NE Ray Cir",
+          "city": "Hillsboro",
+          "state": "OR",
+          "ncessch": "410002201893",
+          "lat": 45.53256,
+          "lon": -122.9229,
+          "miles": 1.85,
+          "nearest_site": "Meta-QTS Hillsboro 2"
+        }
+      ]
+    },
+    "google-red-oak": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "EASTRIDGE EL",
+          "street": "725 E OVILLA RD",
+          "city": "RED OAK",
+          "state": "TX",
+          "ncessch": "483666003774",
+          "lat": 32.53007,
+          "lon": -96.77734,
+          "miles": 1.24,
+          "nearest_site": "Google Red Oak"
+        },
+        {
+          "name": "RED OAK EL",
+          "street": "200 VALLEY RIDGE DR",
+          "city": "RED OAK",
+          "state": "TX",
+          "ncessch": "483666004105",
+          "lat": 32.51901,
+          "lon": -96.79568,
+          "miles": 1.29,
+          "nearest_site": "Google Red Oak"
+        },
+        {
+          "name": "RED OAK H S",
+          "street": "220 S STATE HWY 342",
+          "city": "RED OAK",
+          "state": "TX",
+          "ncessch": "483666004106",
+          "lat": 32.50984,
+          "lon": -96.79996,
+          "miles": 1.93,
+          "nearest_site": "Google Red Oak"
+        }
+      ]
+    },
+    "meta-los-lunas": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "SUNDANCE ELEMENTARY",
+          "street": "3701 SUNDANCE SW",
+          "city": "LOS LUNAS",
+          "state": "NM",
+          "ncessch": "350168001029",
+          "lat": 34.81494,
+          "lon": -106.78458,
+          "miles": 1.05,
+          "nearest_site": "Meta Los Lunas"
+        },
+        {
+          "name": "LOS LUNAS HIGH",
+          "street": "1776 EMILIO LOPEZ RD",
+          "city": "LOS LUNAS",
+          "state": "NM",
+          "ncessch": "350168000439",
+          "lat": 34.81846,
+          "lon": -106.75528,
+          "miles": 1.81,
+          "nearest_site": "Meta Los Lunas"
+        }
+      ]
+    },
+    "coreweave-ellendale-nd": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "meta-sarpy": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "SPRINGFIELD ELEMENTARY SCHOOL",
+          "street": "940 MAIN ST",
+          "city": "SPRINGFIELD",
+          "state": "NE",
+          "ncessch": "317563001516",
+          "lat": 41.08255,
+          "lon": -96.12283,
+          "miles": 1.95,
+          "nearest_site": "Meta Sarpy"
+        }
+      ]
+    },
+    "coreweave-chester-va": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Elizabeth Scott Elementary",
+          "street": "813 Beginners Trail Loop",
+          "city": "Chester",
+          "state": "VA",
+          "ncessch": "510084002779",
+          "lat": 37.3397,
+          "lon": -77.34002,
+          "miles": 1.73,
+          "nearest_site": "CoreWeave Chester VA"
+        }
+      ]
+    },
+    "aws-berwick": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "coreweave-marble-nc": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "stack-infrastructure-nva02": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Victory Elementary",
+          "street": "12001 Tygart Lake Drive",
+          "city": "Bristow",
+          "state": "VA",
+          "ncessch": "510313002586",
+          "lat": 38.75415,
+          "lon": -77.55398,
+          "miles": 1.07,
+          "nearest_site": "STACK Infrastructure NVA02"
+        },
+        {
+          "name": "The Governor's School @ Innovation Park",
+          "street": "10900 University Boulevard",
+          "city": "Manassas",
+          "state": "VA",
+          "ncessch": "510025202848",
+          "lat": 38.75661,
+          "lon": -77.52143,
+          "miles": 1.09,
+          "nearest_site": "STACK Infrastructure NVA02"
+        }
+      ]
+    },
+    "anthropic-lake-mariner": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "stream-phoenix": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Michael Anderson",
+          "street": "45 S 3RD AVE",
+          "city": "AVONDALE",
+          "state": "AZ",
+          "ncessch": "040096000049",
+          "lat": 33.4336,
+          "lon": -112.3518,
+          "miles": 1.08,
+          "nearest_site": "Stream Phoenix"
+        },
+        {
+          "name": "Estrella High School",
+          "street": "510 N CENTRAL AVE",
+          "city": "AVONDALE",
+          "state": "AZ",
+          "ncessch": "040035201898",
+          "lat": 33.44035,
+          "lon": -112.35008,
+          "miles": 1.55,
+          "nearest_site": "Stream Phoenix"
+        },
+        {
+          "name": "Agua Fria High School",
+          "street": "530 E RILEY DR",
+          "city": "AVONDALE",
+          "state": "AZ",
+          "ncessch": "040045000001",
+          "lat": 33.44011,
+          "lon": -112.34324,
+          "miles": 1.72,
+          "nearest_site": "Stream Phoenix"
+        },
+        {
+          "name": "West-MEC - Agua Fria High School",
+          "street": "530 E RILEY DR",
+          "city": "AVONDALE",
+          "state": "AZ",
+          "ncessch": "040061503152",
+          "lat": 33.44011,
+          "lon": -112.34324,
+          "miles": 1.72,
+          "nearest_site": "Stream Phoenix"
+        },
+        {
+          "name": "Coldwater Academy",
+          "street": "530 E RILEY DR",
+          "city": "AVONDALE",
+          "state": "AZ",
+          "ncessch": "040045003778",
+          "lat": 33.43954,
+          "lon": -112.34149,
+          "miles": 1.75,
+          "nearest_site": "Stream Phoenix"
+        },
+        {
+          "name": "Eliseo C. Felix School",
+          "street": "540 E LA PASADA BLVD",
+          "city": "GOODYEAR",
+          "state": "AZ",
+          "ncessch": "040096001154",
+          "lat": 33.44481,
+          "lon": -112.35039,
+          "miles": 1.84,
+          "nearest_site": "Stream Phoenix"
+        },
+        {
+          "name": "Lattie Coor",
+          "street": "220 W LA CANADA BLVD",
+          "city": "AVONDALE",
+          "state": "AZ",
+          "ncessch": "040096000051",
+          "lat": 33.4468,
+          "lon": -112.35297,
+          "miles": 1.93,
+          "nearest_site": "Stream Phoenix"
+        }
+      ]
+    },
+    "microsoft-sat14": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "RABA EL",
+          "street": "9740 MISTY ROCK",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312008708",
+          "lat": 29.46948,
+          "lon": -98.66854,
+          "miles": 0.82,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "WARREN H S",
+          "street": "9411 MILITARY DR W",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312009134",
+          "lat": 29.46382,
+          "lon": -98.66989,
+          "miles": 0.95,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "IDEA HIDDEN MEADOW ACADEMY",
+          "street": "10138 CULEBRA RD",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "480021114036",
+          "lat": 29.48972,
+          "lon": -98.68724,
+          "miles": 1.19,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "IDEA HIDDEN MEADOW COLLEGE PREPARATORY",
+          "street": "10138 CULEBRA RD",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "480021114052",
+          "lat": 29.48972,
+          "lon": -98.68724,
+          "miles": 1.19,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "ZACHRY MIDDLE",
+          "street": "9410 TIMBER PATH",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312006150",
+          "lat": 29.49282,
+          "lon": -98.68222,
+          "miles": 1.36,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "JORDAN MIDDLE",
+          "street": "1725 RICHLAND HILLS DR",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312002953",
+          "lat": 29.45758,
+          "lon": -98.66727,
+          "miles": 1.38,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "KNOWLTON EL",
+          "street": "9500 TIMBER PATH",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312006151",
+          "lat": 29.49287,
+          "lon": -98.68673,
+          "miles": 1.39,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "BASIS SAN ANTONIO - JACK LEWIS JR CAMPUS",
+          "street": "3303 N ELLISON DR",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "480143814165",
+          "lat": 29.46546,
+          "lon": -98.70302,
+          "miles": 1.4,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "BASIS SAN ANTONIO PRI - JACK LEWIS JR CAMPUS",
+          "street": "3303 N ELLISON DR",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "480143814168",
+          "lat": 29.46546,
+          "lon": -98.70302,
+          "miles": 1.4,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "VALE MIDDLE",
+          "street": "2120 N ELLISON DR",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312011794",
+          "lat": 29.45575,
+          "lon": -98.69383,
+          "miles": 1.42,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "EVERS EL",
+          "street": "1715 RICHLAND HILLS DR",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312000353",
+          "lat": 29.45533,
+          "lon": -98.66616,
+          "miles": 1.54,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "TIMBERWILDE EL",
+          "street": "8838 TIMBERWILDE",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312005565",
+          "lat": 29.48519,
+          "lon": -98.65914,
+          "miles": 1.58,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "MYERS EL",
+          "street": "3031 VILLAGE PKWY",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312007523",
+          "lat": 29.47193,
+          "lon": -98.65447,
+          "miles": 1.63,
+          "nearest_site": "Microsoft SAT14"
+        },
+        {
+          "name": "CARLOS COON EL",
+          "street": "3110 TIMBER VIEW",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312003690",
+          "lat": 29.46489,
+          "lon": -98.6515,
+          "miles": 1.89,
+          "nearest_site": "Microsoft SAT14"
+        }
+      ]
+    },
+    "vantage-tx1": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "LANGLEY EL",
+          "street": "14185 BELLA VISTA PLACE",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312012182",
+          "lat": 29.42652,
+          "lon": -98.77629,
+          "miles": 1.07,
+          "nearest_site": "Vantage TX1"
+        },
+        {
+          "name": "LADERA EL",
+          "street": "14750 W GROSENBACHER",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483006014060",
+          "lat": 29.39998,
+          "lon": -98.78662,
+          "miles": 1.19,
+          "nearest_site": "Vantage TX1"
+        },
+        {
+          "name": "BERNAL MIDDLE",
+          "street": "14045 SAN ANTONIO",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312012944",
+          "lat": 29.42689,
+          "lon": -98.77213,
+          "miles": 1.29,
+          "nearest_site": "Vantage TX1"
+        },
+        {
+          "name": "BOLDT EL",
+          "street": "310 HOLLIMON PKWY",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312012989",
+          "lat": 29.43504,
+          "lon": -98.79504,
+          "miles": 1.29,
+          "nearest_site": "Vantage TX1"
+        },
+        {
+          "name": "CREEK VIEW H S",
+          "street": "308 CR 381",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483006023216",
+          "lat": 29.42308,
+          "lon": -98.81464,
+          "miles": 1.53,
+          "nearest_site": "Vantage TX1"
+        },
+        {
+          "name": "MEDINA VALLEY LOMA ALTA MIDDLE",
+          "street": "266 CR 381",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483006013652",
+          "lat": 29.42657,
+          "lon": -98.81412,
+          "miles": 1.59,
+          "nearest_site": "Vantage TX1"
+        },
+        {
+          "name": "POTRANCO EL",
+          "street": "190 CR 381 S",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483006010960",
+          "lat": 29.42884,
+          "lon": -98.81387,
+          "miles": 1.65,
+          "nearest_site": "Vantage TX1"
+        },
+        {
+          "name": "WERNLI EL",
+          "street": "1881 ARCADIA PATH",
+          "city": "SAN ANTONIO",
+          "state": "TX",
+          "ncessch": "483312013791",
+          "lat": 29.41197,
+          "lon": -98.7609,
+          "miles": 1.79,
+          "nearest_site": "Vantage TX1"
+        }
+      ]
+    },
+    "coreweave-dalton-1-2": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Southeast Whitfield County High School",
+          "street": "1954 Riverbend Rd",
+          "city": "Dalton",
+          "state": "GA",
+          "ncessch": "130570001818",
+          "lat": 34.7341,
+          "lon": -84.9393,
+          "miles": 1.6,
+          "nearest_site": "CoreWeave Dalton 1 & 2"
+        }
+      ]
+    },
+    "google-pryor-north": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "xai-qts-atlanta": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "KIPP WAYS Academy Charter School",
+          "street": "350 Temple St NW",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130012003031",
+          "lat": 33.76452,
+          "lon": -84.42272,
+          "miles": 0.89,
+          "nearest_site": "xAI QTS Atlanta"
+        },
+        {
+          "name": "Kipp WAYS Primary Charter School",
+          "street": "350 Temple St NW",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130012004155",
+          "lat": 33.76452,
+          "lon": -84.42272,
+          "miles": 0.89,
+          "nearest_site": "xAI QTS Atlanta"
+        },
+        {
+          "name": "Woodson Park Academy School",
+          "street": "1605 Donald Lee Hollowell Pkwy",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130012004224",
+          "lat": 33.77304,
+          "lon": -84.43937,
+          "miles": 1.17,
+          "nearest_site": "xAI QTS Atlanta"
+        },
+        {
+          "name": "Michael R. Hollis Innovation Academy",
+          "street": "225 James P. Brawley Drive NW",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130012004237",
+          "lat": 33.76076,
+          "lon": -84.41205,
+          "miles": 1.21,
+          "nearest_site": "xAI QTS Atlanta"
+        },
+        {
+          "name": "Centennial Place Academy (Charter)",
+          "street": "531 Luckie St NW",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130012002290",
+          "lat": 33.7697,
+          "lon": -84.3954,
+          "miles": 1.48,
+          "nearest_site": "xAI QTS Atlanta"
+        },
+        {
+          "name": "Booker T. Washington High School",
+          "street": "45 Whitehouse Dr SW",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130012004174",
+          "lat": 33.75364,
+          "lon": -84.4209,
+          "miles": 1.63,
+          "nearest_site": "xAI QTS Atlanta"
+        },
+        {
+          "name": "John Lewis Invictus Academy",
+          "street": "1890 Donald Lee Hollowell Pkwy",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130012004276",
+          "lat": 33.77462,
+          "lon": -84.44793,
+          "miles": 1.64,
+          "nearest_site": "xAI QTS Atlanta"
+        },
+        {
+          "name": "William M.Boyd Elementary School",
+          "street": "1891 Johnson Rd NW",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130012000022",
+          "lat": 33.7858,
+          "lon": -84.4493,
+          "miles": 1.81,
+          "nearest_site": "xAI QTS Atlanta"
+        },
+        {
+          "name": "M. A. Jones Elementary School",
+          "street": "1040 Fair St SW",
+          "city": "Atlanta",
+          "state": "GA",
+          "ncessch": "130012000085",
+          "lat": 33.7485,
+          "lon": -84.4218,
+          "miles": 1.99,
+          "nearest_site": "xAI QTS Atlanta"
+        }
+      ]
+    },
+    "coreweave-muskogee-ok": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "HILLDALE HS",
+          "street": "300 East Smith Ferry Road",
+          "city": "Muskogee",
+          "state": "OK",
+          "ncessch": "401452001898",
+          "lat": 35.6977,
+          "lon": -95.37,
+          "miles": 0.78,
+          "nearest_site": "CoreWeave Muskogee OK"
+        },
+        {
+          "name": "HILLDALE MS",
+          "street": "400 East Smith Ferry Road",
+          "city": "Muskogee",
+          "state": "OK",
+          "ncessch": "401452000683",
+          "lat": 35.6974,
+          "lon": -95.3678,
+          "miles": 0.9,
+          "nearest_site": "CoreWeave Muskogee OK"
+        },
+        {
+          "name": "HILLDALE LOWER ES",
+          "street": "315 E Peak Boulevard",
+          "city": "Muskogee",
+          "state": "OK",
+          "ncessch": "401452000682",
+          "lat": 35.71038,
+          "lon": -95.37095,
+          "miles": 1.18,
+          "nearest_site": "CoreWeave Muskogee OK"
+        }
+      ]
+    },
+    "google-cedar-rapids": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "openai-stargate-lordstown": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Lordstown High School",
+          "street": "1824 Salt Springs Rd",
+          "city": "Warren",
+          "state": "OH",
+          "ncessch": "390502003875",
+          "lat": 41.1671,
+          "lon": -80.8634,
+          "miles": 1.92,
+          "nearest_site": "OpenAI Stargate Lordstown"
+        }
+      ]
+    },
+    "black-mountain-fort-worth-tx": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "UPLIFT ASCEND PREP PS",
+          "street": "3301 TURF PARADISE PKWY",
+          "city": "FORT WORTH",
+          "state": "TX",
+          "ncessch": "480003013809",
+          "lat": 32.63603,
+          "lon": -97.27123,
+          "miles": 0.7,
+          "nearest_site": "Black Mountain Energy campus (Lon Stephenson Road)"
+        },
+        {
+          "name": "UPLIFT ASCEND PREP MIDDLE",
+          "street": "3301 TURF PARADISE PKWY",
+          "city": "FORT WORTH",
+          "state": "TX",
+          "ncessch": "480003014125",
+          "lat": 32.63603,
+          "lon": -97.27123,
+          "miles": 0.7,
+          "nearest_site": "Black Mountain Energy campus (Lon Stephenson Road)"
+        },
+        {
+          "name": "UPLIFT ASCEND PREP H S",
+          "street": "3301 TURF PARADISE PKWY",
+          "city": "FORT WORTH",
+          "state": "TX",
+          "ncessch": "480003022963",
+          "lat": 32.63603,
+          "lon": -97.27123,
+          "miles": 0.7,
+          "nearest_site": "Black Mountain Energy campus (Lon Stephenson Road)"
+        },
+        {
+          "name": "SOUDER EL",
+          "street": "201 FOREST HILL DR",
+          "city": "EVERMAN",
+          "state": "TX",
+          "ncessch": "481881001761",
+          "lat": 32.63364,
+          "lon": -97.27061,
+          "miles": 0.83,
+          "nearest_site": "Black Mountain Energy campus (Lon Stephenson Road)"
+        },
+        {
+          "name": "HOMMEL EL",
+          "street": "308 W ENON AVE",
+          "city": "EVERMAN",
+          "state": "TX",
+          "ncessch": "481881001759",
+          "lat": 32.63152,
+          "lon": -97.28558,
+          "miles": 1.49,
+          "nearest_site": "Black Mountain Energy campus (Lon Stephenson Road)"
+        },
+        {
+          "name": "DAVID K SELLARS EL",
+          "street": "4200 DORSEY ST",
+          "city": "FORT WORTH",
+          "state": "TX",
+          "ncessch": "481970001908",
+          "lat": 32.66689,
+          "lon": -97.26269,
+          "miles": 1.53,
+          "nearest_site": "Black Mountain Energy campus (Lon Stephenson Road)"
+        },
+        {
+          "name": "CHARLES BAXTER J H",
+          "street": "3038 SHELBY RD",
+          "city": "EVERMAN",
+          "state": "TX",
+          "ncessch": "481881001758",
+          "lat": 32.6228,
+          "lon": -97.27335,
+          "miles": 1.59,
+          "nearest_site": "Black Mountain Energy campus (Lon Stephenson Road)"
+        },
+        {
+          "name": "EVERMAN ACADEMY H S",
+          "street": "300 SHELBY RD",
+          "city": "EVERMAN",
+          "state": "TX",
+          "ncessch": "481881012891",
+          "lat": 32.62475,
+          "lon": -97.28111,
+          "miles": 1.66,
+          "nearest_site": "Black Mountain Energy campus (Lon Stephenson Road)"
+        },
+        {
+          "name": "BISHOP EL",
+          "street": "501 VAUGHN ST",
+          "city": "EVERMAN",
+          "state": "TX",
+          "ncessch": "481881001756",
+          "lat": 32.6286,
+          "lon": -97.288,
+          "miles": 1.73,
+          "nearest_site": "Black Mountain Energy campus (Lon Stephenson Road)"
+        }
+      ]
+    },
+    "coresite-de3-denver-co": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Swansea Elementary School",
+          "street": "4650 COLUMBINE STREET",
+          "city": "DENVER",
+          "state": "CO",
+          "ncessch": "080336000414",
+          "lat": 39.7813,
+          "lon": -104.9567,
+          "miles": 0.56,
+          "nearest_site": "CoreSite DE3 (5050 N Race St)"
+        },
+        {
+          "name": "Colorado High School Charter - GES",
+          "street": "3093 E 42ND AVE",
+          "city": "DENVER",
+          "state": "CO",
+          "ncessch": "080336006735",
+          "lat": 39.77542,
+          "lon": -104.95121,
+          "miles": 1.06,
+          "nearest_site": "CoreSite DE3 (5050 N Race St)"
+        },
+        {
+          "name": "Bruce Randolph School",
+          "street": "3955 STEELE STREET",
+          "city": "DENVER",
+          "state": "CO",
+          "ncessch": "080336001869",
+          "lat": 39.7721,
+          "lon": -104.9513,
+          "miles": 1.24,
+          "nearest_site": "CoreSite DE3 (5050 N Race St)"
+        },
+        {
+          "name": "International Academy of Denver at Harrington",
+          "street": "2401 EAST 37TH AVENUE",
+          "city": "DENVER",
+          "state": "CO",
+          "ncessch": "080336000362",
+          "lat": 39.7687,
+          "lon": -104.9586,
+          "miles": 1.32,
+          "nearest_site": "CoreSite DE3 (5050 N Race St)"
+        },
+        {
+          "name": "Wyatt Academy",
+          "street": "3620 FRANKLIN STREET",
+          "city": "DENVER",
+          "state": "CO",
+          "ncessch": "080336001637",
+          "lat": 39.76728,
+          "lon": -104.96773,
+          "miles": 1.41,
+          "nearest_site": "CoreSite DE3 (5050 N Race St)"
+        },
+        {
+          "name": "Garden Place Academy",
+          "street": "4425 LINCOLN STREET",
+          "city": "DENVER",
+          "state": "CO",
+          "ncessch": "080336000351",
+          "lat": 39.7768,
+          "lon": -104.9865,
+          "miles": 1.43,
+          "nearest_site": "CoreSite DE3 (5050 N Race St)"
+        },
+        {
+          "name": "University Prep - Steele St.",
+          "street": "3230 EAST 38TH AVENUE",
+          "city": "DENVER",
+          "state": "CO",
+          "ncessch": "080336001576",
+          "lat": 39.7689,
+          "lon": -104.9494,
+          "miles": 1.48,
+          "nearest_site": "CoreSite DE3 (5050 N Race St)"
+        },
+        {
+          "name": "DSST: Cole Middle School",
+          "street": "3240 HUMBOLDT STREET",
+          "city": "DENVER",
+          "state": "CO",
+          "ncessch": "080336006523",
+          "lat": 39.76261,
+          "lon": -104.96897,
+          "miles": 1.74,
+          "nearest_site": "CoreSite DE3 (5050 N Race St)"
+        },
+        {
+          "name": "DSST: Cole High School",
+          "street": "3240 HUMBOLDT STREET",
+          "city": "DENVER",
+          "state": "CO",
+          "ncessch": "080336006636",
+          "lat": 39.76261,
+          "lon": -104.96897,
+          "miles": 1.74,
+          "nearest_site": "CoreSite DE3 (5050 N Race St)"
+        },
+        {
+          "name": "Cole Arts and Science Academy",
+          "street": "1350 E 33RD AVE",
+          "city": "DENVER",
+          "state": "CO",
+          "ncessch": "080336006364",
+          "lat": 39.76258,
+          "lon": -104.97176,
+          "miles": 1.78,
+          "nearest_site": "CoreSite DE3 (5050 N Race St)"
+        }
+      ]
+    },
+    "bradenton-crossings-fl": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "TEAM SUCCESS A SCHOOL OF EXCELLENCE",
+          "street": "202 13TH AVE E",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123003200",
+          "lat": 27.48734,
+          "lon": -82.56111,
+          "miles": 0.05,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "G D ROGERS GARDEN- BULLOCK ELEMENTARY",
+          "street": "515 13TH AVE W",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123001228",
+          "lat": 27.4872,
+          "lon": -82.56783,
+          "miles": 0.39,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "JUVENILE DETENTION CENTER",
+          "street": "1803 5TH ST W",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123002084",
+          "lat": 27.48298,
+          "lon": -82.56591,
+          "miles": 0.44,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "MANATEE COMMUNITY ACTION AGENCY-HEAD START",
+          "street": "302 MANATEE AVE E",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123004381",
+          "lat": 27.49465,
+          "lon": -82.56005,
+          "miles": 0.47,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "BRADENTON BAY HIGH SCHOOL",
+          "street": "817 MANATEE AVE W",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123010871",
+          "lat": 27.49515,
+          "lon": -82.57089,
+          "miles": 0.76,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "ROWLETT MIDDLE ACADEMY",
+          "street": "400 30TH AVE W",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123008608",
+          "lat": 27.47445,
+          "lon": -82.56587,
+          "miles": 0.97,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "MANATEE ELEMENTARY SCHOOL",
+          "street": "1609 6TH AVE E",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123001222",
+          "lat": 27.49517,
+          "lon": -82.54504,
+          "miles": 1.13,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "BALLARD ELEMENTARY SCHOOL",
+          "street": "912 18TH ST W",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123001218",
+          "lat": 27.49119,
+          "lon": -82.58018,
+          "miles": 1.16,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "WILLIAM MONROE ROWLETT ACADEMY FOR ARTS AND COMMUNICATION",
+          "street": "3500 9TH ST E",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123004375",
+          "lat": 27.46914,
+          "lon": -82.55639,
+          "miles": 1.34,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "JUST FOR GIRLS ELEMENTARY SCHOOL",
+          "street": "3809 59TH ST W",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123008533",
+          "lat": 27.48999,
+          "lon": -82.5379,
+          "miles": 1.46,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "SOUTHEAST HIGH SCHOOL",
+          "street": "1200 37TH AVE E",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123001236",
+          "lat": 27.46797,
+          "lon": -82.55135,
+          "miles": 1.52,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "LOUISE R JOHNSON K-8 SCHOOL OF INTERNATIONAL STUDIES",
+          "street": "2121 26TH AVE E",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123002585",
+          "lat": 27.47779,
+          "lon": -82.53733,
+          "miles": 1.64,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "SAMOSET ELEMENTARY SCHOOL",
+          "street": "3300 19TH ST E",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123001235",
+          "lat": 27.47011,
+          "lon": -82.54222,
+          "miles": 1.71,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "PALMSHORES BEHAVIOR HEALTH CENTER",
+          "street": "1324 37TH AVE E",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123002716",
+          "lat": 27.46545,
+          "lon": -82.54972,
+          "miles": 1.72,
+          "nearest_site": "Bradenton Crossings"
+        },
+        {
+          "name": "HORIZONS ACADEMY",
+          "street": "1910 27TH ST E",
+          "city": "BRADENTON",
+          "state": "FL",
+          "ncessch": "120123003610",
+          "lat": 27.48253,
+          "lon": -82.53401,
+          "miles": 1.73,
+          "nearest_site": "Bradenton Crossings"
+        }
+      ]
+    },
+    "compass-wakarusa-ks": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Pauline South Intermediate",
+          "street": "7035 SW Morrill Rd",
+          "city": "Wakarusa",
+          "state": "KS",
+          "ncessch": "200320001070",
+          "lat": 38.9403,
+          "lon": -95.7068,
+          "miles": 1.11,
+          "nearest_site": "Compass Wakarusa campus"
+        },
+        {
+          "name": "Pauline Central Primary",
+          "street": "6625 SW Westview",
+          "city": "Topeka",
+          "state": "KS",
+          "ncessch": "200320001069",
+          "lat": 38.9471,
+          "lon": -95.6976,
+          "miles": 1.79,
+          "nearest_site": "Compass Wakarusa campus"
+        }
+      ]
+    },
+    "databank-cartersville-ga": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "aligned-shippingport-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Lincoln Park Performing Arts CS",
+          "street": "One Lincoln Park",
+          "city": "Midland",
+          "state": "PA",
+          "ncessch": "420014300906",
+          "lat": 40.6356,
+          "lon": -80.4496,
+          "miles": 1.66,
+          "nearest_site": "Aligned Data Center - Phase 1"
+        },
+        {
+          "name": "Midland Innovation & Technology CS",
+          "street": "7 South 12th Street",
+          "city": "Midland",
+          "state": "PA",
+          "ncessch": "428939610031",
+          "lat": 40.62848,
+          "lon": -80.44907,
+          "miles": 1.66,
+          "nearest_site": "Aligned Data Center - Phase 1"
+        },
+        {
+          "name": "Midland El/MS",
+          "street": "173 7th St",
+          "city": "Midland",
+          "state": "PA",
+          "ncessch": "421527006566",
+          "lat": 40.6404,
+          "lon": -80.4521,
+          "miles": 1.85,
+          "nearest_site": "Aligned Data Center - Phase 1"
+        },
+        {
+          "name": "Pennsylvania Cyber CS",
+          "street": "652 Midland Ave",
+          "city": "Midland",
+          "state": "PA",
+          "ncessch": "420007100534",
+          "lat": 40.63772,
+          "lon": -80.45457,
+          "miles": 1.94,
+          "nearest_site": "Aligned Data Center - Phase 1"
+        }
+      ]
+    },
+    "cloudhq-mount-prospect-il": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Robert Frost Elem School",
+          "street": "1308 S Cypress Dr",
+          "city": "Mount Prospect",
+          "state": "IL",
+          "ncessch": "171377001717",
+          "lat": 42.04238,
+          "lon": -87.95377,
+          "miles": 0.58,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "John Jay Elem School",
+          "street": "1835 W Pheasant Trl",
+          "city": "Mount Prospect",
+          "state": "IL",
+          "ncessch": "171377001727",
+          "lat": 42.04108,
+          "lon": -87.96847,
+          "miles": 0.8,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Friendship Jr High School",
+          "street": "550 Elizabeth Ln",
+          "city": "Des Plaines",
+          "state": "IL",
+          "ncessch": "171377001730",
+          "lat": 42.02746,
+          "lon": -87.93493,
+          "miles": 1.17,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Young Adult Program",
+          "street": "2121 S Goebbert Rd",
+          "city": "Arlington Heights",
+          "state": "IL",
+          "ncessch": "170417000036",
+          "lat": 42.0465,
+          "lon": -87.97365,
+          "miles": 1.25,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "The Academy at Forest View",
+          "street": "2121 S Goebbert Rd",
+          "city": "Arlington Heights",
+          "state": "IL",
+          "ncessch": "170417000116",
+          "lat": 42.0465,
+          "lon": -87.97365,
+          "miles": 1.25,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Vanguard School",
+          "street": "2121 S Goebbert Rd",
+          "city": "Arlington Heights",
+          "state": "IL",
+          "ncessch": "170417001965",
+          "lat": 42.0465,
+          "lon": -87.97365,
+          "miles": 1.25,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Newcomer Center",
+          "street": "2121 S Goebbert Rd",
+          "city": "Arlington Heights",
+          "state": "IL",
+          "ncessch": "170417004679",
+          "lat": 42.0465,
+          "lon": -87.97365,
+          "miles": 1.25,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "The Early Learning Center",
+          "street": "1900 W Lonnquist Blvd",
+          "city": "Mt Prospect",
+          "state": "IL",
+          "ncessch": "171377006786",
+          "lat": 42.05244,
+          "lon": -87.96664,
+          "miles": 1.38,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Holmes Jr High School",
+          "street": "1900 W Lonnquist Blvd",
+          "city": "Mount Prospect",
+          "state": "IL",
+          "ncessch": "171377001719",
+          "lat": 42.05233,
+          "lon": -87.96805,
+          "miles": 1.4,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Forest View Elem School",
+          "street": "1901 W Estates Dr",
+          "city": "Mount Prospect",
+          "state": "IL",
+          "ncessch": "171377001716",
+          "lat": 42.05424,
+          "lon": -87.96692,
+          "miles": 1.5,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Devonshire School",
+          "street": "1401 Pennsylvania Ave",
+          "city": "Des Plaines",
+          "state": "IL",
+          "ncessch": "171377001714",
+          "lat": 42.02738,
+          "lon": -87.92584,
+          "miles": 1.61,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Brentwood Elem School",
+          "street": "260 Dulles Rd",
+          "city": "Des Plaines",
+          "state": "IL",
+          "ncessch": "171377001718",
+          "lat": 42.04554,
+          "lon": -87.92752,
+          "miles": 1.66,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Rupley Elem School",
+          "street": "305 Oakton St",
+          "city": "Elk Grove Village",
+          "state": "IL",
+          "ncessch": "171377001723",
+          "lat": 42.02166,
+          "lon": -87.98544,
+          "miles": 1.74,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Lincoln Middle School",
+          "street": "700 W Lincoln St",
+          "city": "Mt Prospect",
+          "state": "IL",
+          "ncessch": "172721002885",
+          "lat": 42.06001,
+          "lon": -87.94748,
+          "miles": 1.84,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Lions Park Elem School",
+          "street": "300 E Council Trl",
+          "city": "Mt Prospect",
+          "state": "IL",
+          "ncessch": "172721001596",
+          "lat": 42.05633,
+          "lon": -87.93163,
+          "miles": 1.98,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Terrace School-D/HH EC Program",
+          "street": "735 S Westgate Rd",
+          "city": "Des Plaines",
+          "state": "IL",
+          "ncessch": "170003206204",
+          "lat": 42.03919,
+          "lon": -87.91785,
+          "miles": 1.99,
+          "nearest_site": "CloudHQ ORD campus"
+        },
+        {
+          "name": "Terrace Elem School",
+          "street": "735 S Westgate Rd",
+          "city": "Des Plaines",
+          "state": "IL",
+          "ncessch": "171212001470",
+          "lat": 42.03919,
+          "lon": -87.91785,
+          "miles": 1.99,
+          "nearest_site": "CloudHQ ORD campus"
+        }
+      ]
+    },
+    "goodman-san-jose-ca": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Montague Elementary",
+          "street": "750 Laurie Ave.",
+          "city": "Santa Clara",
+          "state": "CA",
+          "ncessch": "063543006045",
+          "lat": 37.3886,
+          "lon": -121.9467,
+          "miles": 0.9,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        },
+        {
+          "name": "Don Callejon",
+          "street": "4176 Lick Mill Blvd.",
+          "city": "Santa Clara",
+          "state": "CA",
+          "ncessch": "063543011797",
+          "lat": 37.3985,
+          "lon": -121.9475,
+          "miles": 1.45,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        },
+        {
+          "name": "Walter L. Bachrodt Elementary",
+          "street": "102 Sonora Ave.",
+          "city": "San Jose",
+          "state": "CA",
+          "ncessch": "063459005700",
+          "lat": 37.36259,
+          "lon": -121.91296,
+          "miles": 1.69,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        },
+        {
+          "name": "Abram Agnew Elementary",
+          "street": "3534 Zanker Rd.",
+          "city": "San Jose",
+          "state": "CA",
+          "ncessch": "063543014546",
+          "lat": 37.4064,
+          "lon": -121.93099,
+          "miles": 1.79,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        },
+        {
+          "name": "Dolores Huerta Middle",
+          "street": "3556 Zanker Rd.",
+          "city": "San Jose",
+          "state": "CA",
+          "ncessch": "063543014549",
+          "lat": 37.40652,
+          "lon": -121.93381,
+          "miles": 1.79,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        },
+        {
+          "name": "Santa Clara County Community",
+          "street": "1290 Ridder Park Dr. MC213",
+          "city": "San Jose",
+          "state": "CA",
+          "ncessch": "069103507782",
+          "lat": 37.38364,
+          "lon": -121.90049,
+          "miles": 1.84,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        },
+        {
+          "name": "Santa Clara County Court",
+          "street": "1290 Ridder Park Dr. MC213",
+          "city": "San Jose",
+          "state": "CA",
+          "ncessch": "069103509045",
+          "lat": 37.38364,
+          "lon": -121.90049,
+          "miles": 1.84,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        },
+        {
+          "name": "Santa Clara County Special Education",
+          "street": "1290 Ridder Park Dr. MC273",
+          "city": "San Jose",
+          "state": "CA",
+          "ncessch": "069103509250",
+          "lat": 37.38364,
+          "lon": -121.90049,
+          "miles": 1.84,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        },
+        {
+          "name": "Opportunity Youth Academy",
+          "street": "1290 Ridder Park Dr.",
+          "city": "San Jose",
+          "state": "CA",
+          "ncessch": "069103514054",
+          "lat": 37.38364,
+          "lon": -121.90049,
+          "miles": 1.84,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        },
+        {
+          "name": "Orchard Elementary",
+          "street": "921 Fox Ln.",
+          "city": "San Jose",
+          "state": "CA",
+          "ncessch": "062868004460",
+          "lat": 37.38855,
+          "lon": -121.90156,
+          "miles": 1.85,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        },
+        {
+          "name": "Kathleen MacDonald High",
+          "street": "3588 Zanker Rd.",
+          "city": "San Jose",
+          "state": "CA",
+          "ncessch": "063543014618",
+          "lat": 37.40809,
+          "lon": -121.93365,
+          "miles": 1.9,
+          "nearest_site": "Goodman Innovation Centre San Jose"
+        }
+      ]
+    },
+    "tract-mountain-road-hanover-va": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Glen Allen Elementary",
+          "street": "11101 Mill Rd",
+          "city": "Glen Allen",
+          "state": "VA",
+          "ncessch": "510189000801",
+          "lat": 37.67836,
+          "lon": -77.5233,
+          "miles": 1.31,
+          "nearest_site": "Tract Mountain Road Technology Park"
+        },
+        {
+          "name": "Echo Lake Elementary",
+          "street": "5200 Francistown Rd",
+          "city": "Glen Allen",
+          "state": "VA",
+          "ncessch": "510189001912",
+          "lat": 37.66804,
+          "lon": -77.54444,
+          "miles": 1.51,
+          "nearest_site": "Tract Mountain Road Technology Park"
+        },
+        {
+          "name": "Glen Allen High",
+          "street": "10700 Staples Mill Road",
+          "city": "Glen Allen",
+          "state": "VA",
+          "ncessch": "510189002837",
+          "lat": 37.66606,
+          "lon": -77.53425,
+          "miles": 1.7,
+          "nearest_site": "Tract Mountain Road Technology Park"
+        }
+      ]
+    },
+    "pseg-100-jersey-ave-nj": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Blanquita B. Valenti Community School",
+          "street": "50 Jersey Ave",
+          "city": "New Brunswick",
+          "state": "NJ",
+          "ncessch": "341122003379",
+          "lat": 40.48929,
+          "lon": -74.45546,
+          "miles": 0.13,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "New Brunswick Adult High School",
+          "street": "268 Baldwin street",
+          "city": "New Brunswick",
+          "state": "NJ",
+          "ncessch": "341122003523",
+          "lat": 40.48934,
+          "lon": -74.45315,
+          "miles": 0.25,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "A Chester Redshaw School",
+          "street": "216 Livingston Avenue",
+          "city": "NEW BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341122003456",
+          "lat": 40.48602,
+          "lon": -74.4505,
+          "miles": 0.41,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Livingston Elementary School",
+          "street": "206 DELAVAN STREET",
+          "city": "NEW BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341122003462",
+          "lat": 40.4852,
+          "lon": -74.451,
+          "miles": 0.42,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Roosevelt Elementary School",
+          "street": "83 LIVINGSTON AVE",
+          "city": "NEW BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341122003472",
+          "lat": 40.491,
+          "lon": -74.4471,
+          "miles": 0.58,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Greater Brunswick Charter School",
+          "street": "429 JOYCE KILMER AVENUE",
+          "city": "NEW BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "340004700330",
+          "lat": 40.4799,
+          "lon": -74.4621,
+          "miles": 0.63,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Mckinley Community School",
+          "street": "15 VAN DYKE AVE",
+          "city": "NEW BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341122003466",
+          "lat": 40.4826,
+          "lon": -74.4702,
+          "miles": 0.77,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Paul Robeson Community School for the Arts",
+          "street": "199 Paul Robeson Blvd",
+          "city": "NEW BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341122005940",
+          "lat": 40.48354,
+          "lon": -74.44457,
+          "miles": 0.77,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Lincoln Elementary School",
+          "street": "66 BARTLETT STREET",
+          "city": "NEW BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341122003460",
+          "lat": 40.5003,
+          "lon": -74.4537,
+          "miles": 0.85,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Pathways Middle School",
+          "street": "40 VAN DYKE AVENUE",
+          "city": "New Brunswick",
+          "state": "NJ",
+          "ncessch": "341122006177",
+          "lat": 40.47987,
+          "lon": -74.46952,
+          "miles": 0.86,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Lord Stirling Community School",
+          "street": "101 REDMOND STREET",
+          "city": "NEW BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341122003464",
+          "lat": 40.4896,
+          "lon": -74.4402,
+          "miles": 0.92,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Pine Grove Manor School",
+          "street": "130 Highland Avenue",
+          "city": "Somerset",
+          "state": "NJ",
+          "ncessch": "340549005210",
+          "lat": 40.49842,
+          "lon": -74.47195,
+          "miles": 1.02,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Parsons",
+          "street": "116 HOLLYWOOD STREET",
+          "city": "NORTH BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341149003490",
+          "lat": 40.47318,
+          "lon": -74.4557,
+          "miles": 1.06,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "New Brunswick Middle School",
+          "street": "1125 Livingston Avenue",
+          "city": "NEW BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341122002936",
+          "lat": 40.4726,
+          "lon": -74.4677,
+          "miles": 1.21,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Linwood School",
+          "street": "25 LINWOOD PLACE",
+          "city": "NORTH BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341149003486",
+          "lat": 40.46889,
+          "lon": -74.45999,
+          "miles": 1.35,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "North Brunswick Twp Early Childhood Center",
+          "street": "25 Linwood Place",
+          "city": "North Brunswick",
+          "state": "NJ",
+          "ncessch": "341149003537",
+          "lat": 40.46889,
+          "lon": -74.45999,
+          "miles": 1.35,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "New Brunswick High School",
+          "street": "1000 Somerset St",
+          "city": "NEW BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341122003454",
+          "lat": 40.48094,
+          "lon": -74.48183,
+          "miles": 1.37,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Hillcrest School",
+          "street": "500 Franklin Blvd",
+          "city": "Somerset",
+          "state": "NJ",
+          "ncessch": "340549005202",
+          "lat": 40.49275,
+          "lon": -74.48322,
+          "miles": 1.38,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Franklin Middle School at Hamilton Street Campus",
+          "street": "415 Francis Street",
+          "city": "Somerset",
+          "state": "NJ",
+          "ncessch": "340549005212",
+          "lat": 40.4896,
+          "lon": -74.48713,
+          "miles": 1.55,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Livingston Park",
+          "street": "1128 LIVINGSTON AVENUE",
+          "city": "NORTH BRUNSWICK",
+          "state": "NJ",
+          "ncessch": "341149003488",
+          "lat": 40.4655,
+          "lon": -74.47276,
+          "miles": 1.77,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Bartle Elementary School",
+          "street": "435 MANSFIELD STREET",
+          "city": "HIGHLAND PARK",
+          "state": "NJ",
+          "ncessch": "340717003380",
+          "lat": 40.4962,
+          "lon": -74.4231,
+          "miles": 1.89,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Highland Park High School",
+          "street": "102 NORTH FIFTH AVENUE",
+          "city": "HIGHLAND PARK",
+          "state": "NJ",
+          "ncessch": "340717003372",
+          "lat": 40.5025,
+          "lon": -74.4255,
+          "miles": 1.95,
+          "nearest_site": "100 Jersey Avenue"
+        },
+        {
+          "name": "Highland Park Middle School",
+          "street": "330 WAYNE STREET",
+          "city": "HIGHLAND PARK",
+          "state": "NJ",
+          "ncessch": "340717006118",
+          "lat": 40.5025,
+          "lon": -74.4255,
+          "miles": 1.95,
+          "nearest_site": "100 Jersey Avenue"
+        }
+      ]
+    },
+    "inver-grove-heights-mn": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Kaposia Education Center Elementary",
+          "street": "1225 1ST AVE S",
+          "city": "SOUTH SAINT PAUL",
+          "state": "MN",
+          "ncessch": "273327001457",
+          "lat": 44.87004,
+          "lon": -93.03378,
+          "miles": 0.57,
+          "nearest_site": "QLevr data center (former Travel Tags site)"
+        },
+        {
+          "name": "IGH EARLY CHILDHOOD PROGRAM",
+          "street": "2990 80TH ST E",
+          "city": "INVER GROVE HEIGHTS",
+          "state": "MN",
+          "ncessch": "271503000556",
+          "lat": 44.8527,
+          "lon": -93.04192,
+          "miles": 0.72,
+          "nearest_site": "QLevr data center (former Travel Tags site)"
+        },
+        {
+          "name": "HILLTOP ELEMENTARY",
+          "street": "3201 68TH ST E",
+          "city": "INVER GROVE HEIGHTS",
+          "state": "MN",
+          "ncessch": "271503000763",
+          "lat": 44.85215,
+          "lon": -93.04113,
+          "miles": 0.75,
+          "nearest_site": "QLevr data center (former Travel Tags site)"
+        },
+        {
+          "name": "Discovery Charter Elementary School",
+          "street": "4100 66TH ST E",
+          "city": "INVER GROVE HEIGHTS",
+          "state": "MN",
+          "ncessch": "270039104764",
+          "lat": 44.85303,
+          "lon": -93.02183,
+          "miles": 1.12,
+          "nearest_site": "QLevr data center (former Travel Tags site)"
+        },
+        {
+          "name": "STEAM Academy Charter School",
+          "street": "4100 66TH ST E",
+          "city": "INVER GROVE HEIGHTS",
+          "state": "MN",
+          "ncessch": "270045305171",
+          "lat": 44.85304,
+          "lon": -93.02182,
+          "miles": 1.12,
+          "nearest_site": "QLevr data center (former Travel Tags site)"
+        },
+        {
+          "name": "SALEM HILLS ELEMENTARY",
+          "street": "5899 BABCOCK TR E",
+          "city": "INVER GROVE HEIGHTS",
+          "state": "MN",
+          "ncessch": "271503000766",
+          "lat": 44.86402,
+          "lon": -93.06942,
+          "miles": 1.45,
+          "nearest_site": "QLevr data center (former Travel Tags site)"
+        },
+        {
+          "name": "ATHENEUM ELEMENTARY",
+          "street": "5899 BABCOCK TR E",
+          "city": "INVER GROVE HEIGHTS",
+          "state": "MN",
+          "ncessch": "271503003184",
+          "lat": 44.86402,
+          "lon": -93.06942,
+          "miles": 1.45,
+          "nearest_site": "QLevr data center (former Travel Tags site)"
+        },
+        {
+          "name": "NEWPORT ELEMENTARY",
+          "street": "851 6TH AVE",
+          "city": "NEWPORT",
+          "state": "MN",
+          "ncessch": "273381001541",
+          "lat": 44.86328,
+          "lon": -93.00163,
+          "miles": 1.87,
+          "nearest_site": "QLevr data center (former Travel Tags site)"
+        },
+        {
+          "name": "Early Childhood Special Ed Program",
+          "street": "104 5TH AVE S",
+          "city": "SOUTH SAINT PAUL",
+          "state": "MN",
+          "ncessch": "273327004234",
+          "lat": 44.89029,
+          "lon": -93.04051,
+          "miles": 1.89,
+          "nearest_site": "QLevr data center (former Travel Tags site)"
+        }
+      ]
+    },
+    "project-tango-loxahatchee-fl": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "SADDLE VIEW ELEMENTARY SCHOOL",
+          "street": "19830 CANE FIELD TRAIL",
+          "city": "LOXAHATCHEE",
+          "state": "FL",
+          "ncessch": "120150010883",
+          "lat": 26.68773,
+          "lon": -80.36131,
+          "miles": 0.43,
+          "nearest_site": "Project Tango site"
+        }
+      ]
+    },
+    "aligned-hale-county-tx": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "microsoft-central-ohio": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "pa-data-center-partners-cumberland-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Middlesex El Sch",
+          "street": "250 N Middlesex Rd",
+          "city": "Carlisle",
+          "state": "PA",
+          "ncessch": "420711001697",
+          "lat": 40.2559,
+          "lon": -77.1427,
+          "miles": 1.26,
+          "nearest_site": "Pennsylvania Digital 1 (PAX-1) (Pennsylvania Data Center Partners)"
+        }
+      ]
+    },
+    "project-hazelnut-hazle-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "West Hazleton El/MS",
+          "street": "325 North St",
+          "city": "West Hazleton",
+          "state": "PA",
+          "ncessch": "421170000370",
+          "lat": 40.9605,
+          "lon": -76.0,
+          "miles": 1.84,
+          "nearest_site": "Project Hazelnut (NorthPoint Development)"
+        }
+      ]
+    },
+    "project-gravity-archbald-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Valley View Intrmd Sch",
+          "street": "3 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465000298",
+          "lat": 41.50481,
+          "lon": -75.56185,
+          "miles": 1.39,
+          "nearest_site": "Project Gravity (Archbald 25 Developer LLC)"
+        },
+        {
+          "name": "Valley View HS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465006775",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.8,
+          "nearest_site": "Project Gravity (Archbald 25 Developer LLC)"
+        },
+        {
+          "name": "Valley View MS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465009969",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.8,
+          "nearest_site": "Project Gravity (Archbald 25 Developer LLC)"
+        },
+        {
+          "name": "Lakeland El Sch - Mayfield Campus",
+          "street": "501 Linden St",
+          "city": "Mayfield",
+          "state": "PA",
+          "ncessch": "421305007171",
+          "lat": 41.5435,
+          "lon": -75.5331,
+          "miles": 1.99,
+          "nearest_site": "Project Gravity (Archbald 25 Developer LLC)"
+        }
+      ]
+    },
+    "kline-township-data-center-development-kline-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "McAdoo-Kelayres El/MS",
+          "street": "15 Kelayres Rd",
+          "city": "McAdoo",
+          "state": "PA",
+          "ncessch": "421170007456",
+          "lat": 40.896,
+          "lon": -75.9998,
+          "miles": 1.33,
+          "nearest_site": "Kline Township Data Center Development (Amazon Web Services)"
+        }
+      ]
+    },
+    "project-boson-highway-auto-data-center-archbald-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Valley View Intrmd Sch",
+          "street": "3 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465000298",
+          "lat": 41.50481,
+          "lon": -75.56185,
+          "miles": 0.54,
+          "nearest_site": "Project Boson (Archbald Energy & Data Center, LLC)"
+        },
+        {
+          "name": "Valley View HS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465006775",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 0.89,
+          "nearest_site": "Project Boson (Archbald Energy & Data Center, LLC)"
+        },
+        {
+          "name": "Valley View MS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465009969",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 0.89,
+          "nearest_site": "Project Boson (Archbald Energy & Data Center, LLC)"
+        }
+      ]
+    },
+    "project-atlas-south-whitehall-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Parkland HS",
+          "street": "2700 N Cedar Crest Blvd",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "421851002829",
+          "lat": 40.6382,
+          "lon": -75.5469,
+          "miles": 0.63,
+          "nearest_site": "Project Atlas (Edged US / CDE Acquisitions)"
+        },
+        {
+          "name": "Whitehall HS",
+          "street": "3800 Mechanicsville Rd",
+          "city": "Whitehall",
+          "state": "PA",
+          "ncessch": "422625002848",
+          "lat": 40.6483,
+          "lon": -75.5042,
+          "miles": 1.76,
+          "nearest_site": "Project Atlas (Edged US / CDE Acquisitions)"
+        },
+        {
+          "name": "Zephyr El Sch",
+          "street": "2934 Zephyr Blvd",
+          "city": "Whitehall",
+          "state": "PA",
+          "ncessch": "422625006938",
+          "lat": 40.64668,
+          "lon": -75.50344,
+          "miles": 1.78,
+          "nearest_site": "Project Atlas (Edged US / CDE Acquisitions)"
+        },
+        {
+          "name": "Whitehall-Coplay MS",
+          "street": "2930 Zephyr Blvd",
+          "city": "Whitehall",
+          "state": "PA",
+          "ncessch": "422625005241",
+          "lat": 40.6464,
+          "lon": -75.5017,
+          "miles": 1.87,
+          "nearest_site": "Project Atlas (Edged US / CDE Acquisitions)"
+        },
+        {
+          "name": "Kratzer Sch",
+          "street": "2200 Huckleberry Rd",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "421851002827",
+          "lat": 40.6213,
+          "lon": -75.5161,
+          "miles": 1.89,
+          "nearest_site": "Project Atlas (Edged US / CDE Acquisitions)"
+        },
+        {
+          "name": "Clarence M Gockley El Sch",
+          "street": "2940 MacArthur Road",
+          "city": "Whitehall",
+          "state": "PA",
+          "ncessch": "422625006983",
+          "lat": 40.64868,
+          "lon": -75.50098,
+          "miles": 1.93,
+          "nearest_site": "Project Atlas (Edged US / CDE Acquisitions)"
+        }
+      ]
+    },
+    "carbon-node-east-panther-creek-nesquehoning-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Panther Valley JSHS",
+          "street": "912 Coal Region Way",
+          "city": "Lansford",
+          "state": "PA",
+          "ncessch": "421845007560",
+          "lat": 40.84219,
+          "lon": -75.85041,
+          "miles": 1.68,
+          "nearest_site": "Carbon Node East / Panther Creek (Keel Infrastructure)"
+        },
+        {
+          "name": "Panther Valley Intermediate Sch",
+          "street": "678 Panther Pride Drive",
+          "city": "Lansford",
+          "state": "PA",
+          "ncessch": "421845007567",
+          "lat": 40.84319,
+          "lon": -75.84964,
+          "miles": 1.68,
+          "nearest_site": "Carbon Node East / Panther Creek (Keel Infrastructure)"
+        }
+      ]
+    },
+    "qts-salem-salem-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "project-forge-data-center-east-whiteland-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Great Valley HS",
+          "street": "225 North Phoenixville Pike",
+          "city": "Malvern",
+          "state": "PA",
+          "ncessch": "421087001424",
+          "lat": 40.0564,
+          "lon": -75.5674,
+          "miles": 1.57,
+          "nearest_site": "Project Forge Data Center (Sentinel Green Fig LLC)"
+        },
+        {
+          "name": "Great Valley 5/6 Center",
+          "street": "360 Swedesford Rd",
+          "city": "Malvern",
+          "state": "PA",
+          "ncessch": "421087010059",
+          "lat": 40.04273,
+          "lon": -75.55731,
+          "miles": 1.59,
+          "nearest_site": "Project Forge Data Center (Sentinel Green Fig LLC)"
+        },
+        {
+          "name": "Kathryn D. Markley El Sch",
+          "street": "354 Swedesford Rd",
+          "city": "Malvern",
+          "state": "PA",
+          "ncessch": "421087006479",
+          "lat": 40.0436,
+          "lon": -75.5567,
+          "miles": 1.63,
+          "nearest_site": "Project Forge Data Center (Sentinel Green Fig LLC)"
+        },
+        {
+          "name": "Great Valley MS",
+          "street": "255 North Phoenixville Pike",
+          "city": "Malvern",
+          "state": "PA",
+          "ncessch": "421087001422",
+          "lat": 40.0591,
+          "lon": -75.5646,
+          "miles": 1.81,
+          "nearest_site": "Project Forge Data Center (Sentinel Green Fig LLC)"
+        }
+      ]
+    },
+    "216-greenfield-road-lancaster-city-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Burrowes El Sch",
+          "street": "1001 E Orange St",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002598",
+          "lat": 40.0423,
+          "lon": -76.2831,
+          "miles": 1.34,
+          "nearest_site": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1"
+        },
+        {
+          "name": "Lincoln MS",
+          "street": "1001 Lehigh Ave",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002595",
+          "lat": 40.04687,
+          "lon": -76.2853,
+          "miles": 1.39,
+          "nearest_site": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1"
+        },
+        {
+          "name": "Wickersham El Sch",
+          "street": "401 N Reservoir St",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002591",
+          "lat": 40.04652,
+          "lon": -76.29006,
+          "miles": 1.64,
+          "nearest_site": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1"
+        },
+        {
+          "name": "McCaskey Campus",
+          "street": "445 N Reservoir St",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002596",
+          "lat": 40.04808,
+          "lon": -76.29047,
+          "miles": 1.65,
+          "nearest_site": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1"
+        },
+        {
+          "name": "Schaeffer Sch",
+          "street": "875 Pleasure Rd",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421458000624",
+          "lat": 40.0594,
+          "lon": -76.2908,
+          "miles": 1.83,
+          "nearest_site": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1"
+        },
+        {
+          "name": "Conestoga Valley SHS",
+          "street": "2110 Horseshoe Rd",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "420648002532",
+          "lat": 40.0503,
+          "lon": -76.2208,
+          "miles": 1.85,
+          "nearest_site": "CoreWeave Lancaster Greenfield site"
+        },
+        {
+          "name": "Gerald G Huesken MS",
+          "street": "2114 Horseshoe Rd",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "420648002531",
+          "lat": 40.04727,
+          "lon": -76.21784,
+          "miles": 1.99,
+          "nearest_site": "CoreWeave Lancaster Greenfield site"
+        }
+      ]
+    },
+    "highridge-data-center-butler-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "wyalusing-energy-center-wyalusing-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Wyalusing Valley El Sch",
+          "street": "11450 Wyalusing-New Albany Rd",
+          "city": "Wyalusing",
+          "state": "PA",
+          "ncessch": "422670007377",
+          "lat": 41.65655,
+          "lon": -76.25312,
+          "miles": 0.96,
+          "nearest_site": "Wyalusing Energy Center (Klondike Digital Infrastructure)"
+        },
+        {
+          "name": "Wyalusing Valley JSHS",
+          "street": "11364 Wyalusing New Albany Road",
+          "city": "Wyalusing",
+          "state": "PA",
+          "ncessch": "422670001005",
+          "lat": 41.65864,
+          "lon": -76.25601,
+          "miles": 1.14,
+          "nearest_site": "Wyalusing Energy Center (Klondike Digital Infrastructure)"
+        }
+      ]
+    },
+    "project-hummingbird-monongahela-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Masontown El Sch",
+          "street": "201 Spring St",
+          "city": "Masontown",
+          "state": "PA",
+          "ncessch": "420210006002",
+          "lat": 39.8482,
+          "lon": -79.9029,
+          "miles": 1.86,
+          "nearest_site": "Project Hummingbird (International Electric Power)"
+        }
+      ]
+    },
+    "pittsburgh-international-race-complex-data-center-big-beaver-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "springdale-data-center-springdale-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Springdale JSHS",
+          "street": "501 Butler Rd",
+          "city": "Springdale",
+          "state": "PA",
+          "ncessch": "420219000029",
+          "lat": 40.5477,
+          "lon": -79.7823,
+          "miles": 0.76,
+          "nearest_site": "Springdale Data Center (Allegheny DC Property Co. LLC)"
+        },
+        {
+          "name": "Acmetonia El Sch",
+          "street": "300 Pearl Street",
+          "city": "Cheswick",
+          "state": "PA",
+          "ncessch": "420219005296",
+          "lat": 40.5454,
+          "lon": -79.81697,
+          "miles": 1.51,
+          "nearest_site": "Springdale Data Center (Allegheny DC Property Co. LLC)"
+        }
+      ]
+    },
+    "keystone-connect-upper-burrell-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "sharon-data-center-project-city-of-sharon-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "West Hill El Sch",
+          "street": "301 Ellsworth St",
+          "city": "Sharon",
+          "state": "PA",
+          "ncessch": "422133003171",
+          "lat": 41.2352,
+          "lon": -80.5149,
+          "miles": 0.83,
+          "nearest_site": "Sharon Data Center Project (Keel Infrastructure / Mercer Node)"
+        },
+        {
+          "name": "Case Avenue El Sch",
+          "street": "36 Case Avenue",
+          "city": "Sharon",
+          "state": "PA",
+          "ncessch": "422133003173",
+          "lat": 41.2339,
+          "lon": -80.4898,
+          "miles": 1.04,
+          "nearest_site": "Sharon Data Center Project (Keel Infrastructure / Mercer Node)"
+        },
+        {
+          "name": "Sharon HS",
+          "street": "1129 E State St",
+          "city": "Sharon",
+          "state": "PA",
+          "ncessch": "422133007321",
+          "lat": 41.2343,
+          "lon": -80.4886,
+          "miles": 1.06,
+          "nearest_site": "Sharon Data Center Project (Keel Infrastructure / Mercer Node)"
+        },
+        {
+          "name": "Sharon MS",
+          "street": "1129 E State St",
+          "city": "Sharon",
+          "state": "PA",
+          "ncessch": "422133007318",
+          "lat": 41.2342,
+          "lon": -80.4885,
+          "miles": 1.07,
+          "nearest_site": "Sharon Data Center Project (Keel Infrastructure / Mercer Node)"
+        },
+        {
+          "name": "Musser El Sch",
+          "street": "500 Cedar Ave",
+          "city": "Sharon",
+          "state": "PA",
+          "ncessch": "422133003170",
+          "lat": 41.2256,
+          "lon": -80.4978,
+          "miles": 1.33,
+          "nearest_site": "Sharon Data Center Project (Keel Infrastructure / Mercer Node)"
+        },
+        {
+          "name": "Sharpsville Area El Sch",
+          "street": "100 Hittle Drive",
+          "city": "Sharpsville",
+          "state": "PA",
+          "ncessch": "422142000618",
+          "lat": 41.2561,
+          "lon": -80.4773,
+          "miles": 1.63,
+          "nearest_site": "Sharon Data Center Project (Keel Infrastructure / Mercer Node)"
+        },
+        {
+          "name": "Sharpsville Area SHS",
+          "street": "301 Blue Devil Way",
+          "city": "Sharpsville",
+          "state": "PA",
+          "ncessch": "422142003124",
+          "lat": 41.2548,
+          "lon": -80.4763,
+          "miles": 1.63,
+          "nearest_site": "Sharon Data Center Project (Keel Infrastructure / Mercer Node)"
+        },
+        {
+          "name": "Sharpsville Area MS",
+          "street": "303 Blue Devil Way",
+          "city": "Sharpsville",
+          "state": "PA",
+          "ncessch": "422142000084",
+          "lat": 41.2552,
+          "lon": -80.4756,
+          "miles": 1.67,
+          "nearest_site": "Sharon Data Center Project (Keel Infrastructure / Mercer Node)"
+        }
+      ]
+    },
+    "spring-mountain-quakake-tunnel-spring-mountain-packer-banks-townships-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "linde-corporation-unnamed-data-center-clinton-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Forest City Regional HS",
+          "street": "100 Susquehanna St",
+          "city": "Forest City",
+          "state": "PA",
+          "ncessch": "420993006419",
+          "lat": 41.6438,
+          "lon": -75.47409,
+          "miles": 1.19,
+          "nearest_site": "Linde Data Center / Forest City Energy Center LLC"
+        },
+        {
+          "name": "Forest City Regional El Sch",
+          "street": "100 Susquehanna Street",
+          "city": "Forest City",
+          "state": "PA",
+          "ncessch": "420993006420",
+          "lat": 41.6438,
+          "lon": -75.47409,
+          "miles": 1.19,
+          "nearest_site": "Linde Data Center / Forest City Energy Center LLC"
+        }
+      ]
+    },
+    "nescopeck-valley-view-wood-data-center-nescopeck-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "archbald-i-llc-archbald-ii-llc-unnamed-data-centers-archbald-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Valley View Intrmd Sch",
+          "street": "3 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465000298",
+          "lat": 41.50481,
+          "lon": -75.56185,
+          "miles": 1.43,
+          "nearest_site": "Unnamed Data Centers (Archbald I LLC / Archbald II LLC)"
+        },
+        {
+          "name": "Lakeland El Sch - Mayfield Campus",
+          "street": "501 Linden St",
+          "city": "Mayfield",
+          "state": "PA",
+          "ncessch": "421305007171",
+          "lat": 41.5435,
+          "lon": -75.5331,
+          "miles": 1.69,
+          "nearest_site": "Unnamed Data Centers (Archbald I LLC / Archbald II LLC)"
+        },
+        {
+          "name": "Valley View HS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465006775",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.77,
+          "nearest_site": "Unnamed Data Centers (Archbald I LLC / Archbald II LLC)"
+        },
+        {
+          "name": "Valley View MS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465009969",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.77,
+          "nearest_site": "Unnamed Data Centers (Archbald I LLC / Archbald II LLC)"
+        }
+      ]
+    },
+    "wildcat-ridge-archbald-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Valley View Intrmd Sch",
+          "street": "3 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465000298",
+          "lat": 41.50481,
+          "lon": -75.56185,
+          "miles": 1.35,
+          "nearest_site": "Wildcat Ridge (Pine Line Inc)"
+        },
+        {
+          "name": "Valley View El Ctr",
+          "street": "901 Main Street",
+          "city": "Peckville",
+          "state": "PA",
+          "ncessch": "422465006776",
+          "lat": 41.4784,
+          "lon": -75.585,
+          "miles": 1.52,
+          "nearest_site": "Wildcat Ridge (Pine Line Inc)"
+        },
+        {
+          "name": "Valley View HS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465006775",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.54,
+          "nearest_site": "Wildcat Ridge (Pine Line Inc)"
+        },
+        {
+          "name": "Valley View MS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465009969",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.54,
+          "nearest_site": "Wildcat Ridge (Pine Line Inc)"
+        }
+      ]
+    },
+    "patrinely-provident-real-estate-data-center-archbald-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Valley View Intrmd Sch",
+          "street": "3 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465000298",
+          "lat": 41.50481,
+          "lon": -75.56185,
+          "miles": 0.83,
+          "nearest_site": "Project Scott (Patrinely-Provident Real Estate)"
+        },
+        {
+          "name": "Valley View HS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465006775",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.26,
+          "nearest_site": "Project Scott (Patrinely-Provident Real Estate)"
+        },
+        {
+          "name": "Valley View MS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465009969",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.26,
+          "nearest_site": "Project Scott (Patrinely-Provident Real Estate)"
+        }
+      ]
+    },
+    "lower-mount-bethel-technology-center-lower-mount-bethel-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "river-pointe-data-center-upper-mount-bethel-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "gouldsboro-data-center-project-project-gold-clifton-covington-townships-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "newport-ridge-data-energy-center-newport-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "project-green-mountain-archbald-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Valley View HS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465006775",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.85,
+          "nearest_site": "Project Green Mountain (Green Mountain 6 LLC)"
+        },
+        {
+          "name": "Valley View MS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465009969",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.85,
+          "nearest_site": "Project Green Mountain (Green Mountain 6 LLC)"
+        },
+        {
+          "name": "Valley View Intrmd Sch",
+          "street": "3 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465000298",
+          "lat": 41.50481,
+          "lon": -75.56185,
+          "miles": 1.99,
+          "nearest_site": "Project Green Mountain (Green Mountain 6 LLC)"
+        }
+      ]
+    },
+    "verdantas-prologis-unnamed-data-center-allen-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Northampton Area HS",
+          "street": "1619 Laubach Ave",
+          "city": "Northampton",
+          "state": "PA",
+          "ncessch": "421737003505",
+          "lat": 40.688,
+          "lon": -75.4902,
+          "miles": 1.05,
+          "nearest_site": "Unnamed Data Center (Verdantas / Prologis)"
+        },
+        {
+          "name": "Northampton Area MS",
+          "street": "1617 Laubach Ave",
+          "city": "Northampton",
+          "state": "PA",
+          "ncessch": "421737005258",
+          "lat": 40.68613,
+          "lon": -75.48832,
+          "miles": 1.11,
+          "nearest_site": "Unnamed Data Center (Verdantas / Prologis)"
+        },
+        {
+          "name": "Colonel John Siegfried El Sch",
+          "street": "1677 Lincoln Ave",
+          "city": "Northampton",
+          "state": "PA",
+          "ncessch": "421737000166",
+          "lat": 40.6868,
+          "lon": -75.494,
+          "miles": 1.23,
+          "nearest_site": "Unnamed Data Center (Verdantas / Prologis)"
+        },
+        {
+          "name": "Catasauqua SHS",
+          "street": "2500 W Bullshead Rd",
+          "city": "Northampton",
+          "state": "PA",
+          "ncessch": "420516002798",
+          "lat": 40.6786,
+          "lon": -75.4674,
+          "miles": 1.63,
+          "nearest_site": "Unnamed Data Center (Verdantas / Prologis)"
+        }
+      ]
+    },
+    "lbt-investment-group-llc-unnamed-data-center-sugarloaf-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Valley El/MS",
+          "street": "100 Rock Glen Rd",
+          "city": "Sugarloaf",
+          "state": "PA",
+          "ncessch": "421170009996",
+          "lat": 40.9887,
+          "lon": -76.0753,
+          "miles": 1.23,
+          "nearest_site": "Unnamed Data Center (LBT Investment Group LLC)"
+        }
+      ]
+    },
+    "emaus-ave-warehouse-city-of-allentown-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Lehigh Parkway El Sch",
+          "street": "1708 Coronado St",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "420228002775",
+          "lat": 40.5766,
+          "lon": -75.4845,
+          "miles": 0.82,
+          "nearest_site": "Keel Emaus Ave Warehouse (Quantm LLC)"
+        },
+        {
+          "name": "South Mountain MS",
+          "street": "709 W Emaus Ave",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "420228002793",
+          "lat": 40.5759,
+          "lon": -75.461,
+          "miles": 0.92,
+          "nearest_site": "Keel Emaus Ave Warehouse (Quantm LLC)"
+        },
+        {
+          "name": "Hiram W Dodd El Sch",
+          "street": "1944 S Church St",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "420228002768",
+          "lat": 40.579,
+          "lon": -75.4617,
+          "miles": 1.05,
+          "nearest_site": "Keel Emaus Ave Warehouse (Quantm LLC)"
+        },
+        {
+          "name": "Salisbury MS",
+          "street": "3301 Devonshire Rd",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "422073005365",
+          "lat": 40.56,
+          "lon": -75.503,
+          "miles": 1.58,
+          "nearest_site": "Keel Emaus Ave Warehouse (Quantm LLC)"
+        },
+        {
+          "name": "Jefferson El Sch",
+          "street": "750 Saint John St",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "420228002774",
+          "lat": 40.5911,
+          "lon": -75.4683,
+          "miles": 1.67,
+          "nearest_site": "Keel Emaus Ave Warehouse (Quantm LLC)"
+        },
+        {
+          "name": "Roosevelt El Sch",
+          "street": "210 W Susquehanna St",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "420228002782",
+          "lat": 40.5897,
+          "lon": -75.4563,
+          "miles": 1.81,
+          "nearest_site": "Keel Emaus Ave Warehouse (Quantm LLC)"
+        }
+      ]
+    },
+    "brewster-land-company-llc-unnamed-data-center-dorrance-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "breaker-street-data-center-jessup-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Valley View HS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465006775",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.73,
+          "nearest_site": "Breaker Street Data Center (Breaker Street Associates LLC)"
+        },
+        {
+          "name": "Valley View MS",
+          "street": "1 Columbus Dr",
+          "city": "Archbald",
+          "state": "PA",
+          "ncessch": "422465009969",
+          "lat": 41.49913,
+          "lon": -75.55746,
+          "miles": 1.73,
+          "nearest_site": "Breaker Street Data Center (Breaker Street Associates LLC)"
+        },
+        {
+          "name": "Valley View El Ctr",
+          "street": "901 Main Street",
+          "city": "Peckville",
+          "state": "PA",
+          "ncessch": "422465006776",
+          "lat": 41.4784,
+          "lon": -75.585,
+          "miles": 1.79,
+          "nearest_site": "Breaker Street Data Center (Breaker Street Associates LLC)"
+        }
+      ]
+    },
+    "sunnyside-road-data-center-jessup-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Valley View El Ctr",
+          "street": "901 Main Street",
+          "city": "Peckville",
+          "state": "PA",
+          "ncessch": "422465006776",
+          "lat": 41.4784,
+          "lon": -75.585,
+          "miles": 1.91,
+          "nearest_site": "Sunnyside Road Data Center (Sunnyside Road Associates LLC)"
+        }
+      ]
+    },
+    "pocono-manor-investors-unnamed-data-center-tobyhanna-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "west-hazelton-data-center-west-hazelton-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "West Hazleton El/MS",
+          "street": "325 North St",
+          "city": "West Hazleton",
+          "state": "PA",
+          "ncessch": "421170000370",
+          "lat": 40.9605,
+          "lon": -76.0,
+          "miles": 0.77,
+          "nearest_site": "West Hazelton Data Center (One Trinity Real Estate)"
+        },
+        {
+          "name": "Maple Manor El/MS",
+          "street": "1700 W 22nd Street",
+          "city": "Hazle Township",
+          "state": "PA",
+          "ncessch": "421170007527",
+          "lat": 40.96958,
+          "lon": -75.9957,
+          "miles": 0.97,
+          "nearest_site": "West Hazelton Data Center (One Trinity Real Estate)"
+        },
+        {
+          "name": "Hazleton Area HS",
+          "street": "1601 W 23rd St",
+          "city": "Hazle Township",
+          "state": "PA",
+          "ncessch": "421170000026",
+          "lat": 40.972,
+          "lon": -75.9958,
+          "miles": 1.03,
+          "nearest_site": "West Hazelton Data Center (One Trinity Real Estate)"
+        },
+        {
+          "name": "Hazleton Area Career Center",
+          "street": "1451 W 23rd St",
+          "city": "Hazle Twp",
+          "state": "PA",
+          "ncessch": "428057007100",
+          "lat": 40.97134,
+          "lon": -75.99221,
+          "miles": 1.18,
+          "nearest_site": "West Hazelton Data Center (One Trinity Real Estate)"
+        },
+        {
+          "name": "Hazle Township Early Learning Center",
+          "street": "1400 W 23rd Street",
+          "city": "Hazle Township",
+          "state": "PA",
+          "ncessch": "421170007542",
+          "lat": 40.97291,
+          "lon": -75.99275,
+          "miles": 1.2,
+          "nearest_site": "West Hazelton Data Center (One Trinity Real Estate)"
+        }
+      ]
+    },
+    "scranton-materials-data-center-ransom-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Isaac Tripp El Sch",
+          "street": "1000 North Everett Avenue",
+          "city": "Scranton",
+          "state": "PA",
+          "ncessch": "422109002481",
+          "lat": 41.43105,
+          "lon": -75.6795,
+          "miles": 1.44,
+          "nearest_site": "Scranton Materials Data Center"
+        }
+      ]
+    },
+    "dickson-city-data-center-dickson-city-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Career Technology Center of Lackawanna County",
+          "street": "3201 Rockwell Avenue",
+          "city": "Scranton",
+          "state": "PA",
+          "ncessch": "428026009930",
+          "lat": 41.4536,
+          "lon": -75.6523,
+          "miles": 1.17,
+          "nearest_site": "Dickson City Data Center (Dickson City Development LLC)"
+        }
+      ]
+    },
+    "tekpark-data-center-expansion-upper-macungie-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Veterans Memorial El Sch",
+          "street": "250 Twin Ponds Rd",
+          "city": "Breinigsville",
+          "state": "PA",
+          "ncessch": "421851007691",
+          "lat": 40.55581,
+          "lon": -75.63913,
+          "miles": 1.15,
+          "nearest_site": "TekPark Data Center Expansion (TierPoint)"
+        }
+      ]
+    },
+    "ksr-unnamed-data-center-plains-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Wilkes-Barre Area Career & Technical Center",
+          "street": "Jumper Road Plains Township",
+          "city": "Wilkes-Barre",
+          "state": "PA",
+          "ncessch": "428030007077",
+          "lat": 41.26205,
+          "lon": -75.81037,
+          "miles": 0.56,
+          "nearest_site": "Unnamed Data Center (KSR)"
+        }
+      ]
+    },
+    "avison-young-unnamed-data-center-city-of-wilkes-barre-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Heights/Murray El Sch",
+          "street": "1 S Sherman St",
+          "city": "Wilkes Barre",
+          "state": "PA",
+          "ncessch": "422630006923",
+          "lat": 41.2389,
+          "lon": -75.8749,
+          "miles": 0.56,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        },
+        {
+          "name": "G A R MS",
+          "street": "250 South Grant Street",
+          "city": "Wilkes-Barre",
+          "state": "PA",
+          "ncessch": "422630003008",
+          "lat": 41.23407,
+          "lon": -75.88266,
+          "miles": 0.77,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        },
+        {
+          "name": "Third Avenue El Sch",
+          "street": "131 Rear Third Ave & Davis St",
+          "city": "Kingston",
+          "state": "PA",
+          "ncessch": "422595002918",
+          "lat": 41.2568,
+          "lon": -75.88714,
+          "miles": 0.85,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        },
+        {
+          "name": "Dodson El Sch",
+          "street": "13 Hillard St",
+          "city": "Wilkes Barre",
+          "state": "PA",
+          "ncessch": "422630002995",
+          "lat": 41.24586,
+          "lon": -75.86471,
+          "miles": 0.88,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        },
+        {
+          "name": "Daniel J Flood El Sch",
+          "street": "565 N Washington St",
+          "city": "Wilkes Barre",
+          "state": "PA",
+          "ncessch": "422630005152",
+          "lat": 41.2536,
+          "lon": -75.8652,
+          "miles": 1.03,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        },
+        {
+          "name": "Wolfpack Early Learning Academy",
+          "street": "80 Jones St",
+          "city": "Wilkes-Barre",
+          "state": "PA",
+          "ncessch": "422630010024",
+          "lat": 41.23156,
+          "lon": -75.8947,
+          "miles": 1.16,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        },
+        {
+          "name": "Wyoming Valley West MS",
+          "street": "201 Chester Street",
+          "city": "Kingston",
+          "state": "PA",
+          "ncessch": "422595006986",
+          "lat": 41.26155,
+          "lon": -75.89126,
+          "miles": 1.24,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        },
+        {
+          "name": "Chester Street El Sch",
+          "street": "110 East Chester Street",
+          "city": "Kingston",
+          "state": "PA",
+          "ncessch": "422595006392",
+          "lat": 41.26247,
+          "lon": -75.89078,
+          "miles": 1.29,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        },
+        {
+          "name": "Dr David W Kistler El Sch",
+          "street": "301 Old River Rd",
+          "city": "Wilkes Barre",
+          "state": "PA",
+          "ncessch": "422630006924",
+          "lat": 41.24047,
+          "lon": -75.91085,
+          "miles": 1.55,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        },
+        {
+          "name": "Wilkes-Barre Area SD STEM Academy",
+          "street": "2021 Wolfpack Way",
+          "city": "Plains",
+          "state": "PA",
+          "ncessch": "422630007650",
+          "lat": 41.26599,
+          "lon": -75.85868,
+          "miles": 1.87,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        },
+        {
+          "name": "Wilkes-Barre Area HS",
+          "street": "2021 Wolfpack Way",
+          "city": "Plains",
+          "state": "PA",
+          "ncessch": "422630007700",
+          "lat": 41.26599,
+          "lon": -75.85868,
+          "miles": 1.87,
+          "nearest_site": "Unnamed Data Center (Avison Young)"
+        }
+      ]
+    },
+    "4-3-salem-township-data-center-salem-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "East Berwick El Sch",
+          "street": "810 East Tenth Street",
+          "city": "Berwick",
+          "state": "PA",
+          "ncessch": "420348001597",
+          "lat": 41.06543,
+          "lon": -76.22515,
+          "miles": 1.83,
+          "nearest_site": "4-3 Salem Township Data Center (4-3 Glen Brook Group)"
+        },
+        {
+          "name": "Berwick Area MS",
+          "street": "1100 Evergreen Drive",
+          "city": "Berwick",
+          "state": "PA",
+          "ncessch": "420348006808",
+          "lat": 41.06711,
+          "lon": -76.22736,
+          "miles": 1.86,
+          "nearest_site": "4-3 Salem Township Data Center (4-3 Glen Brook Group)"
+        },
+        {
+          "name": "Berwick Area HS",
+          "street": "1100 Fowler Ave",
+          "city": "Berwick",
+          "state": "PA",
+          "ncessch": "420348001605",
+          "lat": 41.0674,
+          "lon": -76.2291,
+          "miles": 1.93,
+          "nearest_site": "4-3 Salem Township Data Center (4-3 Glen Brook Group)"
+        }
+      ]
+    },
+    "hunlock-data-center-hunlock-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Northwest Area Intermediate Sch",
+          "street": "21 Sunset Lake Rd",
+          "city": "Shickshinny",
+          "state": "PA",
+          "ncessch": "421779002955",
+          "lat": 41.22124,
+          "lon": -76.11328,
+          "miles": 0.94,
+          "nearest_site": "Hunlock Data Center (Castleton Commodities)"
+        }
+      ]
+    },
+    "frackville-data-new-caste-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Schuylkill Technology Centers-North Campus",
+          "street": "101 Technology Drive",
+          "city": "Frackville",
+          "state": "PA",
+          "ncessch": "428062007103",
+          "lat": 40.77566,
+          "lon": -76.22986,
+          "miles": 0.42,
+          "nearest_site": "Frackville Data (KRNL Data Centers)"
+        }
+      ]
+    },
+    "hendricks-unnamed-data-center-penn-forest-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "amazon-web-services-unnamed-data-center-center-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "State Street El Sch",
+          "street": "600 Harmony Road",
+          "city": "Baden",
+          "state": "PA",
+          "ncessch": "420244000632",
+          "lat": 40.6301,
+          "lon": -80.2246,
+          "miles": 0.62,
+          "nearest_site": "Unnamed Data Center (Fezzik Energy)"
+        },
+        {
+          "name": "Baden Academy CS",
+          "street": "1016 State Street",
+          "city": "Baden",
+          "state": "PA",
+          "ncessch": "420086107428",
+          "lat": 40.64971,
+          "lon": -80.23246,
+          "miles": 1.28,
+          "nearest_site": "Unnamed Data Center (Fezzik Energy)"
+        },
+        {
+          "name": "Provident CS - West",
+          "street": "200 Quigley Drive",
+          "city": "Baden",
+          "state": "PA",
+          "ncessch": "428939910044",
+          "lat": 40.65386,
+          "lon": -80.22451,
+          "miles": 1.67,
+          "nearest_site": "Unnamed Data Center (Fezzik Energy)"
+        },
+        {
+          "name": "Aliquippa JSHS",
+          "street": "100 Harding Avenue",
+          "city": "Aliquippa",
+          "state": "PA",
+          "ncessch": "420213007336",
+          "lat": 40.61066,
+          "lon": -80.25861,
+          "miles": 1.85,
+          "nearest_site": "Unnamed Data Center (Fezzik Energy)"
+        }
+      ]
+    },
+    "fezzik-energy-unnamed-data-center-midland-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Londonderry El Sch",
+          "street": "260 Schoolhouse Rd",
+          "city": "Middletown",
+          "state": "PA",
+          "ncessch": "421410001775",
+          "lat": 40.19153,
+          "lon": -76.67847,
+          "miles": 1.05,
+          "nearest_site": "Londonderry Data Center"
+        }
+      ]
+    },
+    "londonderry-data-center-londonderry-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Kunkel El Sch",
+          "street": "2401 Fulling Mill Rd",
+          "city": "Middletown",
+          "state": "PA",
+          "ncessch": "421524001788",
+          "lat": 40.2258,
+          "lon": -76.7787,
+          "miles": 0.87,
+          "nearest_site": "Highlands East Data Center (Corscale)"
+        },
+        {
+          "name": "Swatara MS",
+          "street": "1101 Highland St",
+          "city": "Steelton",
+          "state": "PA",
+          "ncessch": "420540001742",
+          "lat": 40.2396,
+          "lon": -76.8179,
+          "miles": 1.41,
+          "nearest_site": "Highlands East Data Center (Corscale)"
+        },
+        {
+          "name": "Tri-Community El Sch",
+          "street": "255 Cypress St",
+          "city": "Steelton",
+          "state": "PA",
+          "ncessch": "420540005320",
+          "lat": 40.2338,
+          "lon": -76.8204,
+          "miles": 1.42,
+          "nearest_site": "Highlands East Data Center (Corscale)"
+        },
+        {
+          "name": "Chambers Hill El Sch",
+          "street": "6450 Chambers Hill Rd",
+          "city": "Harrisburg",
+          "state": "PA",
+          "ncessch": "420540001812",
+          "lat": 40.2555,
+          "lon": -76.7776,
+          "miles": 1.93,
+          "nearest_site": "Highlands East Data Center (Corscale)"
+        }
+      ]
+    },
+    "highlands-east-data-center-lower-swatara-swatara-townships-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Kunkel El Sch",
+          "street": "2401 Fulling Mill Rd",
+          "city": "Middletown",
+          "state": "PA",
+          "ncessch": "421524001788",
+          "lat": 40.2258,
+          "lon": -76.7787,
+          "miles": 0.87,
+          "nearest_site": "Highlands West Data Center (Corscale)"
+        },
+        {
+          "name": "Swatara MS",
+          "street": "1101 Highland St",
+          "city": "Steelton",
+          "state": "PA",
+          "ncessch": "420540001742",
+          "lat": 40.2396,
+          "lon": -76.8179,
+          "miles": 1.41,
+          "nearest_site": "Highlands West Data Center (Corscale)"
+        },
+        {
+          "name": "Tri-Community El Sch",
+          "street": "255 Cypress St",
+          "city": "Steelton",
+          "state": "PA",
+          "ncessch": "420540005320",
+          "lat": 40.2338,
+          "lon": -76.8204,
+          "miles": 1.42,
+          "nearest_site": "Highlands West Data Center (Corscale)"
+        },
+        {
+          "name": "Chambers Hill El Sch",
+          "street": "6450 Chambers Hill Rd",
+          "city": "Harrisburg",
+          "state": "PA",
+          "ncessch": "420540001812",
+          "lat": 40.2555,
+          "lon": -76.7776,
+          "miles": 1.93,
+          "nearest_site": "Highlands West Data Center (Corscale)"
+        }
+      ]
+    },
+    "highlands-west-data-center-lower-swatara-swatara-townships-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "zediker-station-data-center-south-strabane-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "East Coventry El Sch",
+          "street": "2461 East Cedarville Road",
+          "city": "Pottstown",
+          "state": "PA",
+          "ncessch": "421827010011",
+          "lat": 40.20967,
+          "lon": -75.60973,
+          "miles": 1.7,
+          "nearest_site": "PECO - Limerick Distribution Project (67 MW)"
+        },
+        {
+          "name": "Rupert El Sch",
+          "street": "1230 South St",
+          "city": "Pottstown",
+          "state": "PA",
+          "ncessch": "421968003342",
+          "lat": 40.2412,
+          "lon": -75.6223,
+          "miles": 1.7,
+          "nearest_site": "PECO - Limerick Distribution Project (67 MW)"
+        }
+      ]
+    },
+    "amazon-web-services-unnamed-data-center-center-township-pa-52": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "amazon-bridgefield-ashburn-va": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Steuart W. Weller Elementary",
+          "street": "20700 Marblehead Drive",
+          "city": "Ashburn",
+          "state": "VA",
+          "ncessch": "510225002776",
+          "lat": 39.04246,
+          "lon": -77.45465,
+          "miles": 1.18,
+          "nearest_site": "Bridgefield Tech Center (GWU VSTC campus)"
+        },
+        {
+          "name": "Ashburn Elementary",
+          "street": "44062 Fincastle Dr",
+          "city": "Ashburn",
+          "state": "VA",
+          "ncessch": "510225000134",
+          "lat": 39.05216,
+          "lon": -77.47708,
+          "miles": 1.81,
+          "nearest_site": "Bridgefield Tech Center (GWU VSTC campus)"
+        },
+        {
+          "name": "Algonkian Elementary",
+          "street": "20196 Carter Court",
+          "city": "Sterling",
+          "state": "VA",
+          "ncessch": "510225002153",
+          "lat": 39.05683,
+          "lon": -77.40996,
+          "miles": 1.82,
+          "nearest_site": "Bridgefield Tech Center (GWU VSTC campus)"
+        },
+        {
+          "name": "Countryside Elementary",
+          "street": "20624 Countryside Blvd.",
+          "city": "Sterling",
+          "state": "VA",
+          "ncessch": "510225002413",
+          "lat": 39.04336,
+          "lon": -77.41411,
+          "miles": 1.87,
+          "nearest_site": "Bridgefield Tech Center (GWU VSTC campus)"
+        }
+      ]
+    },
+    "red-ace-keyser-road-culpeper-va": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Sycamore Park Elementary",
+          "street": "451 Radio Ln",
+          "city": "Culpeper",
+          "state": "VA",
+          "ncessch": "510105000382",
+          "lat": 38.4852,
+          "lon": -77.99073,
+          "miles": 1.37,
+          "nearest_site": "Red Ace / Keyser Road Data Center"
+        },
+        {
+          "name": "Eastern View High",
+          "street": "16332 Cyclone Way",
+          "city": "Culpeper",
+          "state": "VA",
+          "ncessch": "510105002758",
+          "lat": 38.47704,
+          "lon": -77.9463,
+          "miles": 1.4,
+          "nearest_site": "Red Ace / Keyser Road Data Center"
+        },
+        {
+          "name": "Galbreath-Marshall Building",
+          "street": "1401 Old Fredericksburg Rd.",
+          "city": "Culpeper",
+          "state": "VA",
+          "ncessch": "510105001959",
+          "lat": 38.4638,
+          "lon": -77.996,
+          "miles": 1.46,
+          "nearest_site": "Red Ace / Keyser Road Data Center"
+        },
+        {
+          "name": "Floyd T. Binns Middle",
+          "street": "205 Grandview Ave.",
+          "city": "Culpeper",
+          "state": "VA",
+          "ncessch": "510105001958",
+          "lat": 38.48682,
+          "lon": -77.99187,
+          "miles": 1.49,
+          "nearest_site": "Red Ace / Keyser Road Data Center"
+        },
+        {
+          "name": "Culpeper Middle",
+          "street": "14300 Achievement Dr",
+          "city": "Culpeper",
+          "state": "VA",
+          "ncessch": "510105000377",
+          "lat": 38.49385,
+          "lon": -77.98516,
+          "miles": 1.65,
+          "nearest_site": "Red Ace / Keyser Road Data Center"
+        },
+        {
+          "name": "Culpeper County High",
+          "street": "14240 Achievement Drive",
+          "city": "Culpeper",
+          "state": "VA",
+          "ncessch": "510105000376",
+          "lat": 38.49455,
+          "lon": -77.98765,
+          "miles": 1.76,
+          "nearest_site": "Red Ace / Keyser Road Data Center"
+        }
+      ]
+    },
+    "amazon-warrenton-blackwell-road-va": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "C.M. Bradley Elementary",
+          "street": "674 Hastings Ln",
+          "city": "Warrenton",
+          "state": "VA",
+          "ncessch": "510132000604",
+          "lat": 38.73474,
+          "lon": -77.79973,
+          "miles": 0.68,
+          "nearest_site": "Amazon Warrenton data center"
+        },
+        {
+          "name": "W.C. Taylor Middle",
+          "street": "244 Waterloo St",
+          "city": "Warrenton",
+          "state": "VA",
+          "ncessch": "510132000614",
+          "lat": 38.71619,
+          "lon": -77.8033,
+          "miles": 1.05,
+          "nearest_site": "Amazon Warrenton data center"
+        },
+        {
+          "name": "Fauquier High",
+          "street": "705 Waterloo Rd",
+          "city": "Warrenton",
+          "state": "VA",
+          "ncessch": "510132000607",
+          "lat": 38.72035,
+          "lon": -77.81469,
+          "miles": 1.39,
+          "nearest_site": "Amazon Warrenton data center"
+        },
+        {
+          "name": "P.B. Smith Elementary",
+          "street": "6176 Dumfries Rd",
+          "city": "Warrenton",
+          "state": "VA",
+          "ncessch": "510132000611",
+          "lat": 38.73685,
+          "lon": -77.76135,
+          "miles": 1.71,
+          "nearest_site": "Amazon Warrenton data center"
+        },
+        {
+          "name": "James G. Brumfield Elementary",
+          "street": "550 Alwington Blvd",
+          "city": "Warrenton",
+          "state": "VA",
+          "ncessch": "510132002533",
+          "lat": 38.70057,
+          "lon": -77.79421,
+          "miles": 1.89,
+          "nearest_site": "Amazon Warrenton data center"
+        }
+      ]
+    },
+    "triboro-industrial-park-data-center-jessup-olyphant-throop-boroughs-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Mid Valley Secondary Center",
+          "street": "52 Underwood Rd",
+          "city": "Throop",
+          "state": "PA",
+          "ncessch": "421517007518",
+          "lat": 41.4487,
+          "lon": -75.6016,
+          "miles": 1.33,
+          "nearest_site": "Triboro Commerce Park Data Center"
+        },
+        {
+          "name": "Mid Valley El Ctr",
+          "street": "50 Underwood Rd",
+          "city": "Throop",
+          "state": "PA",
+          "ncessch": "421517002423",
+          "lat": 41.4472,
+          "lon": -75.6036,
+          "miles": 1.44,
+          "nearest_site": "Triboro Commerce Park Data Center"
+        }
+      ]
+    },
+    "mount-carmel-township-data-center-mount-carmel-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Mount Carmel Area El Sch",
+          "street": "630 W 5th St",
+          "city": "Mount Carmel",
+          "state": "PA",
+          "ncessch": "421599000292",
+          "lat": 40.7912,
+          "lon": -76.4256,
+          "miles": 1.64,
+          "nearest_site": "Mount Carmel Township Data Center"
+        },
+        {
+          "name": "Mount Carmel Area HS",
+          "street": "600 W 5th St",
+          "city": "Mount Carmel",
+          "state": "PA",
+          "ncessch": "421599006936",
+          "lat": 40.7914,
+          "lon": -76.422,
+          "miles": 1.77,
+          "nearest_site": "Mount Carmel Township Data Center"
+        },
+        {
+          "name": "Mount Carmel Area JHS",
+          "street": "600 W 5th St",
+          "city": "Mount Carmel",
+          "state": "PA",
+          "ncessch": "421599007369",
+          "lat": 40.7914,
+          "lon": -76.422,
+          "miles": 1.77,
+          "nearest_site": "Mount Carmel Township Data Center"
+        }
+      ]
+    },
+    "outrigger-data-center-mifflin-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "lancaster-ai-hub-west-harrisburg-place-owner-llc-chirisa-technology-parks-city-of-lancaster-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Wharton El Sch",
+          "street": "705 N Mary St",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002590",
+          "lat": 40.0483,
+          "lon": -76.31581,
+          "miles": 1.09,
+          "nearest_site": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]"
+        },
+        {
+          "name": "Brecht Sch",
+          "street": "1250 Lititz Pike",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421458000505",
+          "lat": 40.0589,
+          "lon": -76.3071,
+          "miles": 1.25,
+          "nearest_site": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]"
+        },
+        {
+          "name": "Ross El Sch",
+          "street": "840 N Queen St",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002587",
+          "lat": 40.05146,
+          "lon": -76.30871,
+          "miles": 1.29,
+          "nearest_site": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]"
+        },
+        {
+          "name": "Reynolds MS",
+          "street": "605 W Walnut St",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002594",
+          "lat": 40.04197,
+          "lon": -76.31875,
+          "miles": 1.35,
+          "nearest_site": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]"
+        },
+        {
+          "name": "Bucher Sch",
+          "street": "450 Candlewyck Rd",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421458006733",
+          "lat": 40.0835,
+          "lon": -76.3318,
+          "miles": 1.68,
+          "nearest_site": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]"
+        },
+        {
+          "name": "Fulton El Sch",
+          "street": "225 W Orange St",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002581",
+          "lat": 40.03958,
+          "lon": -76.31029,
+          "miles": 1.74,
+          "nearest_site": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]"
+        },
+        {
+          "name": "Price El Sch",
+          "street": "340 S. West End Avenue",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314006762",
+          "lat": 40.03394,
+          "lon": -76.32527,
+          "miles": 1.77,
+          "nearest_site": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]"
+        },
+        {
+          "name": "Wheatland MS",
+          "street": "919 Hamilton Park Dr",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002600",
+          "lat": 40.03189,
+          "lon": -76.32751,
+          "miles": 1.9,
+          "nearest_site": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]"
+        },
+        {
+          "name": "Rohrerstown El Sch",
+          "street": "2200 Noll Drive",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421179002575",
+          "lat": 40.04889,
+          "lon": -76.36439,
+          "miles": 1.92,
+          "nearest_site": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]"
+        },
+        {
+          "name": "Smith-Wade-El El Sch",
+          "street": "910 Hamilton Park Drive",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002597",
+          "lat": 40.03055,
+          "lon": -76.32653,
+          "miles": 2.0,
+          "nearest_site": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]"
+        }
+      ]
+    },
+    "lancaster-ai-hub-east-formerly-referred-to-as-216-greenfield-road-chirisa-technology-parks-phase-2-city-of-lancaster-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Burrowes El Sch",
+          "street": "1001 E Orange St",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002598",
+          "lat": 40.0423,
+          "lon": -76.2831,
+          "miles": 1.34,
+          "nearest_site": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 2"
+        },
+        {
+          "name": "Lincoln MS",
+          "street": "1001 Lehigh Ave",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002595",
+          "lat": 40.04687,
+          "lon": -76.2853,
+          "miles": 1.39,
+          "nearest_site": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 2"
+        },
+        {
+          "name": "Wickersham El Sch",
+          "street": "401 N Reservoir St",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002591",
+          "lat": 40.04652,
+          "lon": -76.29006,
+          "miles": 1.64,
+          "nearest_site": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 2"
+        },
+        {
+          "name": "McCaskey Campus",
+          "street": "445 N Reservoir St",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421314002596",
+          "lat": 40.04808,
+          "lon": -76.29047,
+          "miles": 1.65,
+          "nearest_site": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 2"
+        },
+        {
+          "name": "Schaeffer Sch",
+          "street": "875 Pleasure Rd",
+          "city": "Lancaster",
+          "state": "PA",
+          "ncessch": "421458000624",
+          "lat": 40.0594,
+          "lon": -76.2908,
+          "miles": 1.83,
+          "nearest_site": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 2"
+        }
+      ]
+    },
+    "sei-allegheny-findlay-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "trienergy-inc-stanton-farm-llc-south-huntingdon-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Yough Intrmd/MS Sch",
+          "street": "171 Route 31",
+          "city": "Ruffsdale",
+          "state": "PA",
+          "ncessch": "422115004508",
+          "lat": 40.1788,
+          "lon": -79.6714,
+          "miles": 1.24,
+          "nearest_site": "TriEnergy Inc. / Stanton Farm LLC"
+        },
+        {
+          "name": "Mendon El Sch",
+          "street": "164 Route 31",
+          "city": "Ruffsdale",
+          "state": "PA",
+          "ncessch": "422115004507",
+          "lat": 40.1772,
+          "lon": -79.6713,
+          "miles": 1.31,
+          "nearest_site": "TriEnergy Inc. / Stanton Farm LLC"
+        }
+      ]
+    },
+    "newport-township-data-center-newport-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "mudiita-group-data-technology-energy-campus-plains-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Wilkes-Barre Area Career & Technical Center",
+          "street": "Jumper Road Plains Township",
+          "city": "Wilkes-Barre",
+          "state": "PA",
+          "ncessch": "428030007077",
+          "lat": 41.26205,
+          "lon": -75.81037,
+          "miles": 1.67,
+          "nearest_site": "Mudiita Group Data Technology & Energy Campus"
+        }
+      ]
+    },
+    "great-stream-commons-data-center-gregg-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "shaw-island-taylor-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "hut-8-ventures-hydril-data-center-rochester-township-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Rochester High School",
+          "street": "540 Reno Street",
+          "city": "Rochester",
+          "state": "PA",
+          "ncessch": "422046000712",
+          "lat": 40.70796,
+          "lon": -80.27869,
+          "miles": 0.58,
+          "nearest_site": "Hut 8 Ventures Hydril Data Center"
+        },
+        {
+          "name": "Rochester MS",
+          "street": "540 Reno Street",
+          "city": "Rochester",
+          "state": "PA",
+          "ncessch": "422046007516",
+          "lat": 40.70796,
+          "lon": -80.27869,
+          "miles": 0.58,
+          "nearest_site": "Hut 8 Ventures Hydril Data Center"
+        },
+        {
+          "name": "Rochester Area Elementary School",
+          "street": "540 Reno Street",
+          "city": "Rochester",
+          "state": "PA",
+          "ncessch": "422046010017",
+          "lat": 40.70796,
+          "lon": -80.27869,
+          "miles": 0.58,
+          "nearest_site": "Hut 8 Ventures Hydril Data Center"
+        }
+      ]
+    },
+    "pnk-valley-view-industrial-park-data-center-archbald-borough-pa": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "2184-industrial-drive-lvip-i-city-of-bethlehem-pa": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Lehigh Valley Academy Regional CS",
+          "street": "2040 Avenue C",
+          "city": "Bethlehem",
+          "state": "PA",
+          "ncessch": "420009800635",
+          "lat": 40.65754,
+          "lon": -75.42016,
+          "miles": 0.7,
+          "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
+        },
+        {
+          "name": "Clearview El Sch",
+          "street": "2121 Abington Rd",
+          "city": "Bethlehem",
+          "state": "PA",
+          "ncessch": "420357003453",
+          "lat": 40.6375,
+          "lon": -75.4183,
+          "miles": 0.73,
+          "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
+        },
+        {
+          "name": "Asa Packer El Sch",
+          "street": "1650 Kenwood Dr",
+          "city": "Bethlehem",
+          "state": "PA",
+          "ncessch": "420357005063",
+          "lat": 40.6567,
+          "lon": -75.4112,
+          "miles": 0.86,
+          "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
+        },
+        {
+          "name": "James Buchanan El Sch",
+          "street": "1621 Catasauqua Road",
+          "city": "Bethlehem",
+          "state": "PA",
+          "ncessch": "420357003442",
+          "lat": 40.6379,
+          "lon": -75.4068,
+          "miles": 1.05,
+          "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
+        },
+        {
+          "name": "Sonia Sotomayor Dual Lang Immersion Academy",
+          "street": "2020 E Pennsylvania St",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "420228010055",
+          "lat": 40.62941,
+          "lon": -75.42625,
+          "miles": 1.27,
+          "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
+        },
+        {
+          "name": "Hanover El Sch",
+          "street": "3890 Jacksonville Rd",
+          "city": "Bethlehem",
+          "state": "PA",
+          "ncessch": "420357003459",
+          "lat": 40.6682,
+          "lon": -75.4021,
+          "miles": 1.78,
+          "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
+        },
+        {
+          "name": "Lincoln Leadership Academy CS",
+          "street": "1414 E. Cedar St.",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "420081906955",
+          "lat": 40.6227,
+          "lon": -75.4343,
+          "miles": 1.83,
+          "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
+        },
+        {
+          "name": "Ritter El Sch",
+          "street": "790 N Plymouth Street",
+          "city": "Allentown",
+          "state": "PA",
+          "ncessch": "420228002781",
+          "lat": 40.6211,
+          "lon": -75.4325,
+          "miles": 1.9,
+          "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
+        },
+        {
+          "name": "Nitschmann MS",
+          "street": "1002 W. Union Blvd",
+          "city": "Bethlehem",
+          "state": "PA",
+          "ncessch": "420357003463",
+          "lat": 40.62671,
+          "lon": -75.39771,
+          "miles": 1.93,
+          "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
+        },
+        {
+          "name": "Francis H Sheckler El Sch",
+          "street": "251 N 14th St",
+          "city": "Catasauqua",
+          "state": "PA",
+          "ncessch": "420516006593",
+          "lat": 40.656,
+          "lon": -75.4578,
+          "miles": 1.95,
+          "nearest_site": "2184 Industrial Drive - LVIP I (Paxos)"
+        }
+      ]
+    },
+    "muncy-twp-fishlips": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "qts-richmond-2": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Elko Middle",
+          "street": "5901 Elko Road",
+          "city": "Sandston",
+          "state": "VA",
+          "ncessch": "510189002757",
+          "lat": 37.50359,
+          "lon": -77.23234,
+          "miles": 1.15,
+          "nearest_site": "QTS Richmond 2"
+        }
+      ]
+    },
+    "qts-richmond-3": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Elko Middle",
+          "street": "5901 Elko Road",
+          "city": "Sandston",
+          "state": "VA",
+          "ncessch": "510189002757",
+          "lat": 37.50359,
+          "lon": -77.23234,
+          "miles": 1.91,
+          "nearest_site": "QTS Richmond 3"
+        }
+      ]
+    },
+    "drox-rural-hall-nc": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Rural Hall Elementary",
+          "street": "275 College Street",
+          "city": "Rural Hall",
+          "state": "NC",
+          "ncessch": "370150000635",
+          "lat": 36.24131,
+          "lon": -80.29059,
+          "miles": 0.37,
+          "nearest_site": "Drox Group Rural Hall site (across from Town Hall)"
+        }
+      ]
+    },
+    "google-hermantown-mn": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "aws-caddo-parish-la": {
+      "as_of": "2026-12-16",
+      "schools": []
+    },
+    "microsoft-catawba-county-nc": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Maiden High",
+          "street": "600 West Main Street",
+          "city": "Maiden",
+          "state": "NC",
+          "ncessch": "370069000285",
+          "lat": 35.57969,
+          "lon": -81.22415,
+          "miles": 0.58,
+          "nearest_site": "Microsoft Maiden site (W Maiden Rd / Zeb Haynes Rd)"
+        },
+        {
+          "name": "Maiden Middle School",
+          "street": "518 North C Avenue",
+          "city": "Maiden",
+          "state": "NC",
+          "ncessch": "370069002884",
+          "lat": 35.5811,
+          "lon": -81.2176,
+          "miles": 0.84,
+          "nearest_site": "Microsoft Maiden site (W Maiden Rd / Zeb Haynes Rd)"
+        },
+        {
+          "name": "Maiden Elementary",
+          "street": "245 Bob Smyre Ave",
+          "city": "Maiden",
+          "state": "NC",
+          "ncessch": "370069000284",
+          "lat": 35.57941,
+          "lon": -81.20939,
+          "miles": 1.31,
+          "nearest_site": "Microsoft Maiden site (W Maiden Rd / Zeb Haynes Rd)"
+        }
+      ]
+    },
+    "nebius-independence-mo": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "SPRING BRANCH ELEM.",
+          "street": "20404 E TRUMAN RD",
+          "city": "INDEPENDENCE",
+          "state": "MO",
+          "ncessch": "291548000720",
+          "lat": 39.09191,
+          "lon": -94.33769,
+          "miles": 1.14,
+          "nearest_site": "Nebius campus, EastGate Commerce Center"
+        },
+        {
+          "name": "LITTLE BLUE ELEMENTARY",
+          "street": "2020 QUAIL DRIVE",
+          "city": "INDEPENDENCE",
+          "state": "MO",
+          "ncessch": "291548003213",
+          "lat": 39.08033,
+          "lon": -94.34073,
+          "miles": 1.59,
+          "nearest_site": "Nebius campus, EastGate Commerce Center"
+        }
+      ]
+    },
+    "project-nova-caledonia-wi": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Deerfield Elementary",
+          "street": "3871 E Bluestem Dr",
+          "city": "Oak Creek",
+          "state": "WI",
+          "ncessch": "551083002618",
+          "lat": 42.8537,
+          "lon": -87.856,
+          "miles": 0.79,
+          "nearest_site": "Microsoft Caledonia site (withdrawn)"
+        }
+      ]
+    },
+    "accokeek-center-stafford-va": {
+      "as_of": "2026-12-16",
+      "schools": [
+        {
+          "name": "Rappahannock Juvenile Detention Home",
+          "street": "275 Wyche Rd.",
+          "city": "Stafford",
+          "state": "VA",
+          "ncessch": "510004202397",
+          "lat": 38.40971,
+          "lon": -77.42162,
+          "miles": 1.06,
+          "nearest_site": "Accokeek Center data campus"
+        },
+        {
+          "name": "Brooke Point High",
+          "street": "1700 Courthouse Rd",
+          "city": "Stafford",
+          "state": "VA",
+          "ncessch": "510366000591",
+          "lat": 38.40676,
+          "lon": -77.39592,
+          "miles": 1.98,
+          "nearest_site": "Accokeek Center data campus"
+        },
+        {
+          "name": "Elementary 19",
+          "street": "80 Black Hawk Drive",
+          "city": "Stafford",
+          "state": "VA",
+          "ncessch": "510366003150",
+          "lat": 38.40676,
+          "lon": -77.39592,
+          "miles": 1.98,
+          "nearest_site": "Accokeek Center data campus"
         }
       ]
     }

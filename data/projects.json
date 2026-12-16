@@ -295,6 +295,18 @@
           "summary": "Fairfax County Planning Commission Public Facilities (2232) review of the Edsall Road substation, 7 p.m. - the decisive vote residents can weigh in on.",
           "source": "https://www.ffxnow.com/2026/08/04/pressure-grows-on-fairfax-county-to-deny-substation-for-data-center-in-lincolnia/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Plaza 500 data center site",
+          "kind": "data_center",
+          "address": "6299 Edsall Road, Alexandria, VA",
+          "lat": 38.803627,
+          "lon": -77.144963,
+          "source": "https://www.ffxnow.com/2026/08/04/pressure-grows-on-fairfax-county-to-deny-substation-for-data-center-in-lincolnia/",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"6299 EDSALL RD, ALEXANDRIA, VA, 22312\"",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -360,6 +372,18 @@
           "kind": "vote",
           "summary": "The Forsyth County Board of Commissioners voted 5-2 to deny the rezoning request for Project Iron Spur, with only Don Martin and Gloria Whisenhunt voting in support, following six months of review, over 400 emails, and dozens of public speakers.",
           "source": "https://www.wfdd.org/politics-government/2026-07-30/forsyth-commission-votes-down-rural-hall-data-center-proposal"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Project Iron Spur site (across from Rural Hall Town Hall)",
+          "kind": "data_center",
+          "address": "Glade Street & Bethania-Rural Hall Road, Rural Hall, NC",
+          "lat": 36.239449,
+          "lon": -80.296883,
+          "source": "https://www.aol.com/articles/proposal-large-data-center-forsyth-232548916.html",
+          "coords": "Junction of Glade Street and Bethania-Rural Hall Road in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -553,6 +577,18 @@
           "summary": "Statesboro City Council scheduled to consider the rezoning request - the decisive vote.",
           "source": "https://www.statesboroherald.com/local/statesboro-city-planning-board-recommends-zoning-change-for-burkhalter-rd-data-center/"
         }
+      ],
+      "sites": [
+        {
+          "label": "4AM Development data center (Burkhalter Rd)",
+          "kind": "data_center",
+          "address": "6539 Burkhalter Road, Statesboro, GA",
+          "lat": 32.400113,
+          "lon": -81.75277,
+          "source": "https://www.wtoc.com/2026/08/04/statesboro-planning-commission-backs-proposed-data-center-rezoning-5-1-vote/",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"6539 BURKHALTER RD, STATESBORO, GA, 30461\"",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -624,6 +660,18 @@
           "kind": "coverage",
           "summary": "The Cooldown reported on the denial, quoting resident Hannah Morris: 'We were told that it's a close-knit system, but water doesn't magically appear'; noted residents anticipate the developer will appeal.",
           "source": "https://www.thecooldown.com/green-tech/tyler-texas-commissioners-reject-bitcoin-mine/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Barrio Resources W. Erwin St site",
+          "kind": "data_center",
+          "address": "1101 W Erwin St, Tyler, TX",
+          "lat": 32.350759,
+          "lon": -95.312486,
+          "source": "https://www.datacenterdynamics.com/en/news/tyler-texas-rejects-bitcoin-mining-data-center/",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -715,6 +763,18 @@
           "summary": "Pataskala City Council public hearing on the site plan, 5:30 p.m., council chambers - the decisive vote.",
           "source": "https://abc6onyourside.com/news/local/pataskala-residents-rally-at-city-hall-to-fight-aligned-data-center-seek-petition-drive-ohio"
         }
+      ],
+      "sites": [
+        {
+          "label": "Aligned Pataskala site (6770 Mink St)",
+          "kind": "data_center",
+          "address": "6770 Mink St, Pataskala, OH",
+          "lat": 39.993043,
+          "lon": -82.729408,
+          "source": "https://datacenterdynamics.com/en/news/aligned-acquires-land-outside-columbus-ohio",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -769,6 +829,58 @@
           "summary": "Board of Supervisors denied. 20,000-signature petition. Developer lawsuit dismissed by judge.",
           "source": "https://6abc.com/post/judge-lifts-injunction-ahead-upper-merion-board-supervisors-vote-data-center-proposals/19674865/"
         }
+      ],
+      "sites": [
+        {
+          "label": "600 River Rd. Data Center (MLP Ventures)",
+          "kind": "data_center",
+          "address": "Upper Merion Township, Montgomery County, PA",
+          "lat": 40.094182,
+          "lon": -75.327152,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000060 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        },
+        {
+          "label": "2100 Renaissance Blvd. Data Center (MLP Ventures)",
+          "kind": "data_center",
+          "address": "Upper Merion Township, Montgomery County, PA",
+          "lat": 40.084261,
+          "lon": -75.335954,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000061 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        },
+        {
+          "label": "2201, 2301, 2501, 2701, & 2901 Renaissance Blvd. Data Center (MLP Ventures)",
+          "kind": "data_center",
+          "address": "Upper Merion Township, Montgomery County, PA",
+          "lat": 40.082889,
+          "lon": -75.337809,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000062 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        },
+        {
+          "label": "3200 Horizon Dr. Data Center (MLP Ventures)",
+          "kind": "data_center",
+          "address": "Upper Merion Township, Montgomery County, PA",
+          "lat": 40.08714,
+          "lon": -75.338712,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000063 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        },
+        {
+          "label": "411 Swedeland Rd. Data Center (MLP Ventures)",
+          "kind": "data_center",
+          "address": "Upper Merion Township, Montgomery County, PA",
+          "lat": 40.076056,
+          "lon": -75.333721,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000064 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -810,6 +922,18 @@
           "kind": "filing",
           "summary": "AWS formally withdrew the Calvert Technology Center concept site plan application, per the county's project page, without resubmitting a revised plan.",
           "source": "https://www.calvertcountymd.gov/4059/Amazon-Web-Services"
+        }
+      ],
+      "sites": [
+        {
+          "label": "AWS Calvert Technology Center (Constellation parcels)",
+          "kind": "data_center",
+          "address": "1650 Calvert Cliffs Parkway, Lusby, MD",
+          "lat": 38.434235,
+          "lon": -76.446515,
+          "source": "https://smnewsnet.com/archives/560730/amazon-web-services-file-concept-site-plan-for-proposed-calvert-technology-center-data-center-project-in-lusby/",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -901,6 +1025,18 @@
           "summary": "The U.S. Department of Justice moved to intervene in the NAACP's Clean Air Act suit and urged the court to dismiss it, arguing that shutting off xAI's Southaven turbines would harm national, economic and energy security because the Grok AI model supports Department of War military operations, including recent strikes involving Iran.",
           "source": "https://techcrunch.com/2026/06/16/doj-claims-xais-unpermitted-gas-turbines-are-a-matter-of-national-economic-and-energy-security/"
         }
+      ],
+      "sites": [
+        {
+          "label": "xAI Colossus 1",
+          "kind": "data_center",
+          "address": "3231 Paul R. Lowry Road, Memphis, TN",
+          "lat": 35.060039,
+          "lon": -90.152025,
+          "source": "https://www.commercialsearch.com/news/spacex-pays-185m-in-memphis-for-first-xai-data-center/",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -948,6 +1084,18 @@
           "kind": "vote",
           "summary": "Amherst Board of Zoning Appeals denied the use variance, releasing its decision less than 24 hours after a packed hearing (100+ residents, capacity limits pushed the crowd outside).",
           "source": "https://www.news5cleveland.com/news/local-news/amherst-zoning-board-rejects-variance-for-data-center-project-on-longtime-nordson-campus"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Former Nordson campus (Cervenka)",
+          "kind": "data_center",
+          "address": "200 Nordson Dr, Amherst, OH",
+          "lat": 41.392602,
+          "lon": -82.213451,
+          "source": "https://amherstohio.org/wp-content/uploads/ZBA_260729_Agenda.pdf",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -1231,6 +1379,18 @@
           "summary": "KRDO reported the Colorado Springs City Council announced its special meeting to hear the Project Taurus appeal would be held September 17, 2026, at 9 a.m. at the Pikes Peak Center for the Performing Arts, with up to 120 speakers allowed two minutes each.",
           "source": "https://krdo.com/news/2026/08/11/city-council-announces-special-meeting-to-hear-project-taurus-appeal/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Project Taurus (former Intel plant)",
+          "kind": "data_center",
+          "address": "1615 Garden of the Gods Road, Colorado Springs, CO",
+          "lat": 38.896419,
+          "lon": -104.859466,
+          "source": "https://coloradospringschamberedc.com/wp-content/uploads/Project_Taurus_OnePager-final.pdf",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"1615 W GARDEN OF THE GODS RD, COLORADO SPRINGS, CO, 80907\"",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -1266,6 +1426,18 @@
           "kind": "filing",
           "summary": "Deep Green withdrew its rezoning application, axing the downtown proposal before City Council voted.",
           "source": "https://michiganadvance.com/2026/04/06/deep-green-pulls-request-to-rezone-downtown-lansing-parcel-axing-data-center-proposal/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Deep Green downtown Lansing site (city parking lot)",
+          "kind": "data_center",
+          "address": "S Cedar Street & E Kalamazoo Street, Lansing, MI",
+          "lat": 42.729907,
+          "lon": -84.545797,
+          "source": "https://michiganadvance.com/2026/02/23/demystifying-deep-greens-proposed-data-center-near-downtown-lansing/",
+          "coords": "Junction of S Cedar Street and E Kalamazoo Street in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -2395,6 +2567,18 @@
           "summary": "As reported July 14, 2026, Gov. Kathy Hochul signed Executive Order No. 62 establishing a statewide moratorium halting state permitting for data centers of 50+ MW pending a Department of Public Service environmental review; the order exempts local-government permits, and TeraWulf said it does not change its Lansing plans.",
           "source": "https://ithacavoice.org/2026/07/terawulf-data-center-hochul-executive-order/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Former Cayuga Power Plant (TeraWulf Lake Hawkeye)",
+          "kind": "data_center",
+          "address": "Cayuga Power Plant, Lansing, NY",
+          "lat": 42.602544,
+          "lon": -76.635978,
+          "source": "https://www.gem.wiki/Cayuga_power_station_(New_York)",
+          "coords": "Coordinates the source gives for the former Cayuga power station; TeraWulf's lease is part of that site",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -2490,6 +2674,18 @@
           "kind": "hearing",
           "summary": "The Office of Zoning and Administrative Hearings lists the hearing on case CU 24-13(a)(A) (Atmosphere Dickerson Property Owner, LLC; conditional use holder Terra Energy, LLC) as scheduled for Thursday and Friday, November 12 and 13, 2026, at 9:30 a.m.",
           "source": "https://www.montgomerycountymd.gov/office-zoning-administrative-hearings/hearings/cu-24-13aa-atmosphere-dickerson-property-owner-llc-conditional-use-holder-terra-energy-llc-amendment-major-modification"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Dickerson Data Center Campus (former Dickerson Generating Station)",
+          "kind": "data_center",
+          "address": "Martinsburg Rd & Darnestown Rd, Dickerson, MD 20842",
+          "lat": 39.206283,
+          "lon": -77.43547,
+          "source": "https://montgomerycountymd.gov/OZAH/Resources/Files/pdf/2024/Hearings/CU2413/Exhibit%2028_%20Staff%20Report%20Final%20-%202.pdf",
+          "coords": "Junction of Martinsburg Rd and Darnestown Rd in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -2593,6 +2789,18 @@
           "summary": "On July 29, 2026 Governor Hochul held a roundtable in Henrietta defending the one-year data center moratorium she signed July 14, saying New York does not need to be first but wants to be the first to get it right and that developers should bear infrastructure costs; coverage tied the pause to Stream's proposed $19.5 billion STAMP campus in the Town of Alabama.",
           "source": "https://rbj.net/2026/07/29/hochul-data-center-moratorium-power-concerns-henrietta/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Stream Project Double Reed (STAMP, Crosby Rd)",
+          "kind": "data_center",
+          "address": "6840 Crosby Road, Alabama, NY",
+          "lat": 43.082152,
+          "lon": -78.404141,
+          "source": "https://townofalabamany.gov/wp-content/uploads/2026/05/NMZ-4DRAFT-AlabamaPB-Findings-Form-STREAM-05272026.pdf",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -2689,6 +2897,18 @@
           "summary": "Second zoning hearing (Mahoning Township) on whether Stonebridge's application was filed correctly and on time; the filing had been rejected over a missing $3,000 county escrow fee, and the board deferred its decision, indicating a ruling within 45 days.",
           "source": "https://www.aol.com/articles/zoning-hearing-addresses-data-center-022942000.html"
         }
+      ],
+      "sites": [
+        {
+          "label": "Powder Mills site (former dynamite plant)",
+          "kind": "data_center",
+          "address": "3478 Howard Drive, North Beaver Township, Lawrence County, PA",
+          "lat": 40.988166,
+          "lon": -80.42955,
+          "source": "https://www.datacenterdynamics.com/en/news/data-center-campus-proposed-at-former-dynamite-factory-site-in-lawrence-county-pennsylvania/",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -2742,6 +2962,18 @@
           "kind": "hearing",
           "summary": "Continued conditional-use hearing scheduled for 6 p.m. at the Hanover VFD Firehall.",
           "source": "https://www.observer-reporter.com/news/local-news/2026/aug/07/hanover-township-continues-starpointe-data-center-meeting/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Starpointe Data Center (Prime Data Centers)",
+          "kind": "data_center",
+          "address": "Hanover Township, Washington County, PA",
+          "lat": 40.429087,
+          "lon": -80.410839,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000022 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -2826,6 +3058,18 @@
           "kind": "hearing",
           "summary": "Hearing continued to Aug. 17 for procedural matters only, with no witness testimony; further testimony to be scheduled.",
           "source": "https://morethanthecurve.com/almost-full-house-for-conshohocken-data-center-hearing-before-plymouth-townships-zoning-hearing-board/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "900 Conshohocken Rd. Data Center (MLP Ventures)",
+          "kind": "data_center",
+          "address": "Plymouth Township, Montgomery County, PA",
+          "lat": 40.087383,
+          "lon": -75.318547,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000059 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -2935,6 +3179,18 @@
           "summary": "QTS (owned by Blackstone) completed acquisition of approximately 1,700 acres from 96 Salem Township landowners for over $500 million, planning a 12-to-17 building data center campus adjacent to the AWS site using water-free cooling technology.",
           "source": "https://pennsnortheast.com/news/article/qts-plans-580m-sustainable-data-center-in-salem-township"
         }
+      ],
+      "sites": [
+        {
+          "label": "Salem Township Data Center Development (Amazon Web Services) - Phase 1",
+          "kind": "data_center",
+          "address": "Salem Township, Luzerne County, PA",
+          "lat": 41.109278,
+          "lon": -76.143611,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000002 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -2970,6 +3226,18 @@
           "kind": "vote",
           "summary": "In March 2025, Falls Township supervisors approved revised preliminary and final land development plans converting the planned Building 6 distribution center at 1 Ben Fairless Drive to data center use.",
           "source": "https://www.fallstwp.com/resources/news/article/?id=10070"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Falls Township Data Center Development (Amazon Web Services) - Phase 1",
+          "kind": "data_center",
+          "address": "Falls Township, Bucks County, PA",
+          "lat": 40.154944,
+          "lon": -74.744417,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000009 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -3084,6 +3352,18 @@
           "kind": "ruling",
           "summary": "District Judge Bryan Bufkin of the 355th Judicial District Court granted Hood County's plea to the jurisdiction and dismissed with prejudice the lawsuit by National CRE Holdings LLC and Greenland Capital LLC, ruling their concept plan submissions did not meet the statutory definition of 'development plans' that would trigger automatic approval under the 30-day deadline.",
           "source": "https://www.keranews.org/energy-environment/2026-07-20/hood-county-judge-dismisses-lawsuit-seeking-automatic-approval-of-proposed-data-centers"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Project Yellow (Mitchell Bend Hwy)",
+          "kind": "data_center",
+          "address": "1015 Mitchell Bend Hwy, Granbury, TX",
+          "lat": 32.338369,
+          "lon": -97.742393,
+          "source": "https://baxtel.com/data-center/starwood-project-yellow-granbury",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"1015 MITCHELL BEND HWY, GRANBURY, TX, 76048\"",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -3625,6 +3905,18 @@
           "summary": "QTS announced the Cedar Rapids campus as a $10 billion, seven-building development with water-free cooling and carbon-free energy sourcing in partnership with Alliant Energy.",
           "source": "https://q.com/news/qts-announces-new-world-class-data-center-campus-in-cedar-rapids/"
         }
+      ],
+      "sites": [
+        {
+          "label": "QTS Cedar Rapids",
+          "kind": "data_center",
+          "address": "6200 76th Ave SW, Fairfax, IA 52228",
+          "lat": 41.90562,
+          "lon": -91.751077,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -4003,6 +4295,18 @@
           "summary": "Amazon Data Services' TDLR filings for three 189,060 sq ft, ~$300M data center buildings near Floydada were reported, with construction planned August 2026-April 2027.",
           "source": "https://usdatacenterprojects.com/texas/amazon-files-plans-for-new-data-center-buildings-in-texas-across-three-sites"
         }
+      ],
+      "sites": [
+        {
+          "label": "Amazon Floydada (Horizon Junction) site",
+          "kind": "data_center",
+          "address": "1782 County Road 241, Floydada, TX",
+          "lat": 34.068549,
+          "lon": -101.185541,
+          "source": "https://usdatacenterprojects.com/texas/amazon-files-plans-for-new-data-center-buildings-in-texas-across-three-sites",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"1782 CO RD 241, FLOYDADA, TX, 79235\"",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -4219,6 +4523,18 @@
           "summary": "The Richmond County Daily Journal reported that the Rockingham City Council will schedule a public hearing on the Terra Nexus conditional rezoning request; city council cannot vote until after the hearing is held.",
           "source": "https://www.yourdailyjournal.com/news/265529/rockingham-council-to-hold-public-hearing-on-data-center-rezoning"
         }
+      ],
+      "sites": [
+        {
+          "label": "Terra Nexus campus (316 Old Cheraw Hwy)",
+          "kind": "data_center",
+          "address": "316 Old Cheraw Highway, Rockingham, NC",
+          "lat": 34.915145,
+          "lon": -79.794759,
+          "source": "https://www.yourdailyjournal.com/news/265529/rockingham-council-to-hold-public-hearing-on-data-center-rezoning",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -4297,6 +4613,18 @@
           "summary": "During the Marietta City Council meeting some protesters were escorted out by police, and residents raised concerns about noise and environmental pollution, especially to the nearby Rottenwood Creek.",
           "source": "https://www.atlantanewsfirst.com/2026/08/13/marietta-city-council-approves-zoning-second-data-center-heated-meeting/"
         }
+      ],
+      "sites": [
+        {
+          "label": "1155 Powers Ferry Place (Prime Storage)",
+          "kind": "data_center",
+          "address": "1155 Powers Ferry Place, Marietta, GA",
+          "lat": 33.926145,
+          "lon": -84.485738,
+          "source": "https://eastcobbnews.com/wp-content/uploads/2026/08/Z2026-12-1155-Powers-Ferry-Place-data-center.pdf",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -4332,6 +4660,18 @@
           "kind": "vote",
           "summary": "Lovejoy's mayor and council voted unanimously to proceed with rescinding the project's permit; Mayor Fluellyn said a withdrawal from the DRI process would follow the next day.",
           "source": "https://www.news-daily.com/news/lovejoy-city-council-votes-no-on-panhandle-road-data-center/article_0255fdbc-1aee-4eb8-80f0-5110031c4733.html"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Stillwater campus (Panhandle Rd)",
+          "kind": "data_center",
+          "address": "11760 Panhandle Road, Hampton, GA 30228",
+          "lat": 33.432928,
+          "lon": -84.35936,
+          "source": "https://www.atlantanewsfirst.com/2026/08/07/proposal-clayton-county-data-center-withdrawn/",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"11760 PANHANDLE RD, HAMPTON, GA, 30228\"",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -4518,6 +4858,18 @@
           "kind": "hearing",
           "summary": "A community town hall on the proposed data center was scheduled for July 21 at Austin Tracy Elementary School.",
           "source": "https://spectrumnews1.com/ky/louisville/news/2026/07/18/cave-city-residents-push-back-on-proposed-data-center-near-mammoth-cave"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Kentucky Industrial Alliance site (2001 Doyle Ave)",
+          "kind": "data_center",
+          "address": "2001 Doyle Avenue, Cave City, KY",
+          "lat": 37.134626,
+          "lon": -85.974758,
+          "source": "https://glasgownews1.com/2026/06/11/development-application-raises-new-questions-in-cave-city-data-center-debate/",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"2001 DOYLE AVE, CAVE CITY, KY, 42127\"",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -4741,6 +5093,18 @@
           "summary": "Township newsletter announces the Board of Supervisors will open the conditional use hearing on the proposed data center on Wednesday, September 9 at 6:00 p.m. at J.T. Lambert Intermediate School, where party status requests are due.",
           "source": "https://smithfieldtownship.com/news/august-2026-newsletter/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Smithfield Gateway Project (DEPG Moiser Assoc. LP / DEPG of Shawnee II Assoc. LP)",
+          "kind": "data_center",
+          "address": "Smithfield Township, Monroe County, PA",
+          "lat": 41.006366,
+          "lon": -75.148804,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000041 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -4927,6 +5291,18 @@
           "summary": "Insider NJ reported Mayor Walsh stated the township has funding in place to defend the ordinance; Sussex County Republican chair Joseph LaBarbera denied Democratic allegations that the GOP was lobbying for data centers, calling the claim a deliberate lie.",
           "source": "https://www.insidernj.com/ai-data-center-sparks-sussex-collision/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Andover HPC site (248 Stickles Pond Rd)",
+          "kind": "data_center",
+          "address": "248 Stickles Pond Rd, Andover Township, NJ",
+          "lat": 41.025692,
+          "lon": -74.754741,
+          "source": "https://wrnjradio.com/developer-files-lawsuit-challenging-andover-township-data-center-ordinance/",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -4969,6 +5345,18 @@
           "summary": "Penn Hurst Holdings files appeal to Chester County Court of Common Pleas.",
           "source": "https://vista.today/2026/07/pennhurst-data-center-appeal-east-vincent/"
         }
+      ],
+      "sites": [
+        {
+          "label": "1205 Commonwealth Dr. Data Center (former Pennhurst Asylum)",
+          "kind": "data_center",
+          "address": "East Vincent Township, Chester County, PA",
+          "lat": 40.194295,
+          "lon": -75.561253,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000065 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -5004,6 +5392,18 @@
           "kind": "withdrawal",
           "summary": "Karis Critical withdraws rezoning request after community opposition.",
           "source": "https://news.wttw.com/2026/07/01/developer-withdraws-rezoning-request-controversial-data-center-hoffman-estates"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Plum Farms (NW corner Route 59 & Higgins Road)",
+          "kind": "data_center",
+          "address": "Route 59 & Higgins Road, Hoffman Estates, IL",
+          "lat": 42.074376,
+          "lon": -88.189592,
+          "source": "https://news.wttw.com/2026/07/01/developer-withdraws-rezoning-request-controversial-data-center-hoffman-estates",
+          "coords": "Junction of Route 59 and Higgins Road in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -5172,6 +5572,18 @@
           "kind": "filing",
           "summary": "Developer publishes legal notice claiming deemed approval due to township's failure to hold hearing within 60 days.",
           "source": "https://www.sungazette.com/news/top-news/2026/07/legal-notice-claims-deemed-approval-for-muncy-township-data-center/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Muncy Twp data center site (John Brady Dr near Yetter Rd)",
+          "kind": "data_center",
+          "address": "John Brady Dr & Yetter Rd, Muncy Township, PA",
+          "lat": 41.228854,
+          "lon": -76.807226,
+          "source": "https://www.sungazette.com/news/top-news/2026/06/site-plan-offers-details-on-data-center-proposal/",
+          "coords": "Junction of John Brady Dr and Yetter Rd in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -5376,6 +5788,18 @@
           "kind": "ruling",
           "summary": "The Champaign County Board of Elections forwarded the charter-amendment petition to the Ohio Secretary of State after finding a typographical error referencing Article VII instead of Article VIII, leaving its ballot status uncertain.",
           "source": "https://www.urbanacitizen.com/2026/08/07/charter-amendment-petition-contains-error/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Urbana Technology Hub (SR 55 & US 68)",
+          "kind": "data_center",
+          "address": "State Route 55 & U.S. Route 68, Urbana, OH",
+          "lat": 40.093229,
+          "lon": -83.754634,
+          "source": "https://www.springfieldnewssun.com/news/urbana-neighbors-cedar-bog-advocates-push-back-against-data-center/CB6J5G4YLBFL3C6AQS3K2YCDEM",
+          "coords": "Junction of State Route 55 and U.S. Route 68 in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -5795,6 +6219,18 @@
           "summary": "QTS Fayetteville I DC1-2, LLC began sounding out investors for $5.4 billion in new debt ($4.9 billion secured bond plus $500 million term loan) to finance expansion of the Fayetteville campus leased to Microsoft, under an updated green bond framework with a PUE threshold tightened from 1.5 to 1.4.",
           "source": "https://anthropocenefii.org/bond-spotlight/qts-fayetteville-microsoft-tied-data-centre-green-bond"
         }
+      ],
+      "sites": [
+        {
+          "label": "Microsoft Fairwater Atlanta",
+          "kind": "data_center",
+          "address": "1435 Hwy 54 W, Fayetteville, GA 30214",
+          "lat": 33.445354,
+          "lon": -84.525482,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -6155,6 +6591,18 @@
           "summary": "Three Sturtevant residents filed a class-action lawsuit against Microsoft in U.S. District Court for the Eastern District of Wisconsin, alleging significant noise pollution from diesel generators and HVAC systems at the Fairwater data center, seeking to represent over 1,000 households within 1.5 miles.",
           "source": "https://www.wpr.org/news/microsoft-sued-noise-complaints-at-new-mount-pleasant-data-center"
         }
+      ],
+      "sites": [
+        {
+          "label": "Microsoft Fairwater Wisconsin",
+          "kind": "data_center",
+          "address": "4800 90th St, Mount Pleasant, WI 53403",
+          "lat": 42.67487,
+          "lon": -87.894888,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -6244,6 +6692,18 @@
           "kind": "coverage",
           "summary": "The Columbus Free Press reported that Google's Far South Side facility used 177 million gallons of water in 2024, documented visible steam emissions near residential areas, and quoted former Far South Side area commissioner Bruce Miller saying hundreds of resident voices were ignored during the approval process.",
           "source": "https://freepress.org/article/google-s-columbus-data-center-secrets-exposed"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Google Columbus",
+          "kind": "data_center",
+          "address": "5076 S High St, Columbus, OH 43207",
+          "lat": 39.861452,
+          "lon": -83.004,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -6347,6 +6807,18 @@
           "summary": "On April 2, 2026, the Ohio Ballot Board unanimously approved a petition drive for a constitutional amendment to ban new data centers consuming over 25 MW monthly, requiring 400,000+ signatures by July 2026; the campaign cited New Albany-area data center impacts including rising electric rates and farmland loss.",
           "source": "https://abc6onyourside.com/news/local/ohio-ballot-board-unanimously-approves-petition-drive-data-center-ban-constitutional-amendment-new-albany-dublin-hilliard-columbus"
         }
+      ],
+      "sites": [
+        {
+          "label": "Google New Albany",
+          "kind": "data_center",
+          "address": "1101 Beech Rd SW, New Albany, OH 43054",
+          "lat": 40.070051,
+          "lon": -82.754042,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -6436,6 +6908,18 @@
           "kind": "construction",
           "summary": "A construction apprentice was trapped under an elevator at Google Southlands in Council Bluffs and airlifted to a hospital after the Council Bluffs Fire Department extracted him; the incident occurred at approximately 5 p.m. during ongoing construction work.",
           "source": "https://www.wowt.com/2026/08/04/one-hospitalized-after-being-entrapped-elevator-google-data-center-council-bluffs/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Google Council Bluffs (East)",
+          "kind": "data_center",
+          "address": "10410 Bunge Ave, Council Bluffs, IA 51503",
+          "lat": 41.16665,
+          "lon": -95.797741,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -6556,6 +7040,18 @@
           "kind": "coverage",
           "summary": "The Prince William Times reported that Google's Mango Farm data center complex at 13001 Rollins Ford Road in Bristow, next to Gainesville High School, occupies 250 acres with one operational data center of about 290,000 square feet, is valued at $1.2 billion by Prince William County, and has plans filed for at least two more data centers on the site.",
           "source": "https://www.fauquier.com/news/data-centers-near-gainesville-high-part-of-googles-9b-spend-in-virginia/article_3c08e482-9803-55ee-b3d3-1cfa98ecb2c7.html"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Google Bristow",
+          "kind": "data_center",
+          "address": "13001 Rollins Ford Road, Bristow, VA 20136",
+          "lat": 38.782544,
+          "lon": -77.579717,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"13001 ROLLINS FORD RD, BRISTOW, VA, 20136\", from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -6764,6 +7260,18 @@
           "kind": "incentive",
           "summary": "Governor Pillen signed an executive order suspending taxpayer-funded tax incentives for data centers and establishing a task force to identify safeguards protecting Nebraska's natural resources from data center operations.",
           "source": "https://www.klkntv.com/data-centers-executive-order-signed-by-gov-pillen-today/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Google Omaha",
+          "kind": "data_center",
+          "address": "11110 State St, Omaha, NE 68142",
+          "lat": 41.335728,
+          "lon": -96.088471,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"11110 STATE ST, OMAHA, NE, 68142\", from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -7041,6 +7549,18 @@
           "summary": "The Henrico County Board of Supervisors approved new data center regulations including 500-foot tree buffers from residential areas, generator testing limits, mandatory equipment screening, and closed-loop cooling requirements; rules apply retroactively to rezoned projects without final site plan approval.",
           "source": "https://www.datacenterfrontier.com/hyperscale/article/55296394/henrico-county-virginia-moves-to-slow-data-center-growth"
         }
+      ],
+      "sites": [
+        {
+          "label": "QTS Richmond 1",
+          "kind": "data_center",
+          "address": "6000 Technology Blvd, Sandston, VA 23150",
+          "lat": 37.488827,
+          "lon": -77.24749,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -7130,6 +7650,18 @@
           "kind": "construction",
           "summary": "InForum reported that Minnesota's first hyperscale data center is nearing completion in Rosemount.",
           "source": "https://www.inforum.com/business/minnesota-first-hyperscale-data-center-nearing-completion-in-rosemount"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Meta Rosemount",
+          "kind": "data_center",
+          "address": "1772-2396 145th St, Rosemount, MN 55068, USA",
+          "lat": 44.73882,
+          "lon": -93.057005,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"2396 145TH ST E, ROSEMOUNT, MN, 55068\", from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -7268,6 +7800,18 @@
           "kind": "financing",
           "summary": "Microsoft paid $130 million for an additional 100-acre development site in Goodyear, about 27 miles west of Phoenix.",
           "source": "https://crenews.com/2026/06/09/microsoft-pays-130mln-for-100-acre-development-site-in-goodyear-ariz/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Microsoft Goodyear",
+          "kind": "data_center",
+          "address": "14250 W Broadway Rd, Goodyear, AZ 85338",
+          "lat": 33.408991,
+          "lon": -112.3648,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -7581,6 +8125,18 @@
           "summary": "QTS Richmond 2 DC6 (50 MW capacity, 253,752 square feet) became operational in 2026 in Henrico County, Virginia.",
           "source": "https://cleanview.co/data-centers/virginia/2956/qts-richmond-ric2-dc6"
         }
+      ],
+      "sites": [
+        {
+          "label": "QTS Richmond 2",
+          "kind": "data_center",
+          "address": "6030\u20136070 Technology Blvd, Sandston, VA 23150",
+          "lat": 37.488173,
+          "lon": -77.240062,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -7640,6 +8196,18 @@
           "kind": "coverage",
           "summary": "Richmond BizSense reported QTS is progressing on a 1,100-acre expansion adding 17 buildings across two new campuses (RIC4 and RIC5), totaling nearly 8 million square feet, with development plans approved by Henrico County; QTS already operates 12 buildings spanning over 3 million square feet at the site.",
           "source": "https://richmondbizsense.com/2026/05/18/data-center-giant-qts-preparing-1100-acre-expansion-that-would-add-17-buildings-to-its-henrico-hub/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "QTS Richmond 3",
+          "kind": "data_center",
+          "address": "3525\u20133543 Portugee Rd, Sandston, VA 23150",
+          "lat": 37.480504,
+          "lon": -77.251622,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -7791,6 +8359,18 @@
           "summary": "Gem State Chronicle reported the Kuna facility's assessed valuation crossed $1 billion in 2025, triggering Idaho's $400 million taxable-value cap for qualifying data centers, and that Meta had separately paid the city an $8.2 million one-time mitigation payment.",
           "source": "https://gemstatechronicle.com/2026/08/micron-meta-data-center-property-tax/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Meta Kuna",
+          "kind": "data_center",
+          "address": "601 Kuna Mora Rd, Kuna ID 83634",
+          "lat": 43.459207,
+          "lon": -116.421111,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -7880,6 +8460,18 @@
           "kind": "coverage",
           "summary": "Texas Scorecard reports Meta declined to specify exact water and power requirements for the Temple facility; community opposition voiced on Meta's Facebook page with commenters stating they do not want the data center.",
           "source": "https://texasscorecard.com/local/1-2b-meta-data-center-opens-in-temple/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Meta Temple",
+          "kind": "data_center",
+          "address": "2310 Eberhardt Rd, Temple, TX 76504",
+          "lat": 31.126016,
+          "lon": -97.36,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -8030,6 +8622,18 @@
           "kind": "utility",
           "summary": "AWS is investing about $37 million directly in Ridgeland water and sewer system improvements (new wells, a one-million-gallon storage tank, sewer expansion) tied to its $10.5 billion Ridgeland-area construction, plus an additional $26.4 million in state-loan-funded public projects to be repaid from AWS property tax revenue.",
           "source": "https://www.wlbt.com/2026/05/07/63m-water-sewer-upgrades-tap-ridgeland-thanks-aws-investment/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Amazon Ridgeland",
+          "kind": "data_center",
+          "address": "1626 County Line Road Ridgeland, Mississippi",
+          "lat": 32.400033,
+          "lon": -90.197171,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -8252,6 +8856,18 @@
           "kind": "coverage",
           "summary": "The Texas Spur reported on the Galaxy-CoreWeave deal at the Helios facility in northern Dickens County, noting Galaxy is building out Phase II and that CoreWeave's largest customer is Microsoft.",
           "source": "https://www.thetexasspur.com/news/galaxy-inks-major-deal-dickens-helios-host-services-coreweave"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Coreweave Helios",
+          "kind": "data_center",
+          "address": "984 County Road 112, Afton, TX 79220",
+          "lat": 33.780639,
+          "lon": -100.867099,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"984 CO RD 112, AFTON, TX, 79220\", from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -8661,6 +9277,18 @@
           "summary": "Google signed a 15-year power purchase agreement with TotalEnergies for 1.5 TWh of renewable electricity from TotalEnergies' 49 MW Montpelier solar farm in Ohio, connected to the PJM grid to support Google's Ohio data center operations including Lancaster.",
           "source": "https://www.solarpowerworldonline.com/2025/11/google-inks-ppa-for-49-mw-solar-project-to-power-ohio-data-center-operations/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Google Lancaster",
+          "kind": "data_center",
+          "address": "105 Whiley Rd, Lancaster, OH 43130",
+          "lat": 39.727041,
+          "lon": -82.683143,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -8859,6 +9487,18 @@
           "summary": "The Hillsboro City Council unanimously voted to impose a 120-day moratorium on new data center and battery energy storage system applications, including expansions, effective until at least November 24, 2026.",
           "source": "https://forestgrovenewstimes.com/2026/07/27/hillsboro-puts-4-month-pause-on-building-expanding-data-centers-in-the-city/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Meta-QTS Hillsboro 2",
+          "kind": "data_center",
+          "address": "4755 NE Huffman St, Hillsboro, OR 97124",
+          "lat": 45.558876,
+          "lon": -122.929605,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -8918,6 +9558,18 @@
           "kind": "operational",
           "summary": "As part of a $40 billion Texas investment announcement through 2027, Google disclosed that the first building of its Red Oak campus in Ellis County is now operational; the broader plan includes new campuses in Armstrong, Haskell, and Wilbarger counties plus over 6,200 MW of new energy generation.",
           "source": "https://dallasinnovates.com/google-bets-40-billion-on-texas-buildout-of-u-s-ai-infrastructure/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Google Red Oak",
+          "kind": "data_center",
+          "address": "330 Austin Blvd, Red Oak, TX 75154",
+          "lat": 32.537627,
+          "lon": -96.796675,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -9117,6 +9769,18 @@
           "summary": "Meta acquired a 474-acre parcel adjacent to its existing Los Lunas data center campus at $128,500 per acre, brokered by CBRE, within the Huning Business and Tech Park for next-generation data center facilities.",
           "source": "https://carnm.realtor/meta-acquires-474-acre-parcel-adjacent-to-los-lunas-data-center/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Meta Los Lunas",
+          "kind": "data_center",
+          "address": "4250 Messenger Lp, Los Lunas, NM 87031",
+          "lat": 34.830165,
+          "lon": -106.783827,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -9243,6 +9907,18 @@
           "summary": "Applied Digital delivered Building 2 Phase 1 at Polaris Forge 1 in Ellendale, adding 75 MW and bringing total live campus capacity to 175 MW (100 MW from Building 1 plus 75 MW from Building 2), on schedule toward the 400 MW contracted total.",
           "source": "https://ir.applieddigital.com/news-events/press-releases/detail/157/applied-digital-delivers-second-building-at-polaris-forge-1"
         }
+      ],
+      "sites": [
+        {
+          "label": "CoreWeave Ellendale ND",
+          "kind": "data_center",
+          "address": "9685 87th Ave SE, Ellendale, ND 58436",
+          "lat": 46.021419,
+          "lon": -98.568533,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -9290,6 +9966,18 @@
           "kind": "construction",
           "summary": "Construction was halted at the Meta data center in Sarpy County after racist graffiti was found on site for a recurring time, with contractor Turner Construction stopping work at the $1.5 billion project.",
           "source": "https://fox42kptm.com/news/local/meta-growing-data-center-in-springfield"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Meta Sarpy",
+          "kind": "data_center",
+          "address": "14436-14998 Fairview Rd, Springfield, NE 68059, USA",
+          "lat": 41.103572,
+          "lon": -96.147913,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"14998 FAIRVIEW RD, SPRINGFIELD, NE, 68059\", from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -9386,6 +10074,18 @@
           "kind": "construction",
           "summary": "Chirisa and American Real Estate Partners plan two new 100 MW data center buildings (380,000 sq ft total) at 1600 Digital Drive on the former Cartograf site in Chesterfield County, acquired for $16.5 million; CoreWeave will operate inside the data halls, with the first building targeted for late 2027.",
           "source": "https://w.media/chirisa-plans-two-new-data-centers-in-virginia/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "CoreWeave Chester VA",
+          "kind": "data_center",
+          "address": "1401 Meadowville Technology Parkway, Chester, VA",
+          "lat": 37.361745,
+          "lon": -77.325259,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"1401 MEADOWVILLE TECHNOLOGY PKWY, CHESTER, VA, 23836\", from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -9518,6 +10218,18 @@
           "kind": "environmental",
           "summary": "PA DEP published notice inviting public comments (deadline September 14, 2026) on an air quality permit for 84 backup diesel generators, 2 auxiliary emergency generators, and fuel storage tanks for an expansion of the existing Amazon data center in Salem Township.",
           "source": "http://paenvironmentdaily.blogspot.com/2026/08/dep-invites-comments-on-air-quality.html"
+        }
+      ],
+      "sites": [
+        {
+          "label": "AWS Berwick",
+          "kind": "data_center",
+          "address": "1125 Electron Ave, Berwick, PA 18603",
+          "lat": 41.083849,
+          "lon": -76.143533,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -9657,6 +10369,18 @@
           "summary": "Grist reported on the conversion of the former American Thread plant in Marble from crypto mining to an AI data center consuming as much power as a medium-sized town, noting the site plan included more than 170 diesel generators and that the Core Scientific\u2013CoreWeave merger had fallen through the prior October.",
           "source": "https://grist.org/politics/first-crypto-now-data-centers-how-tech-is-reshaping-this-north-carolina-community/"
         }
+      ],
+      "sites": [
+        {
+          "label": "CoreWeave Marble NC",
+          "kind": "data_center",
+          "address": "155 Palmer Ln, Marble, NC 28905",
+          "lat": 35.184988,
+          "lon": -83.914123,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -9753,6 +10477,18 @@
           "summary": "ConnectCRE reported STACK Infrastructure broke ground on a 40-acre, nearly 100 MW data center campus in Prince William County, its seventh Northern Virginia campus, with the first 36 MW building targeting delivery by Q1 2024; power supplied by Northern Virginia Electric Cooperative (NOVEC) with a 300 MW substation planned.",
           "source": "https://www.connectcre.com/stories/stack-infrastructure-breaks-ground-on-100mw-data-center-campus-in-nova/"
         }
+      ],
+      "sites": [
+        {
+          "label": "STACK Infrastructure NVA02",
+          "kind": "data_center",
+          "address": "9590 Hornbaker Rd, Manassas, VA 20109",
+          "lat": 38.74637,
+          "lon": -77.536868,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -9818,6 +10554,18 @@
           "kind": "operational",
           "summary": "TeraWulf Q2 2026 results report 102 MW of revenue-generating critical IT capacity online at Lake Mariner as of early July 2026, with CB-3 completed and CB-4 entering commissioning; CB-5 targeted for early 2027.",
           "source": "https://investors.terawulf.com/news-events/press-releases/detail/144/terawulf-reports-second-quarter-2026-results"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Anthropic Lake Mariner",
+          "kind": "data_center",
+          "address": "7725 Lake Rd, Barker, NY 14012",
+          "lat": 43.358655,
+          "lon": -78.604128,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -10095,6 +10843,18 @@
           "summary": "Apollo-managed funds completed the acquisition of a majority interest in Stream Data Centers, with Principal Asset Management taking a minority stake; Stream's 4+ GW pipeline across U.S. markets including Phoenix transferred to the new ownership structure.",
           "source": "https://www.streamdatacenters.com/news/apollo-funds-complete-acquisition-of-stream-data-centers/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Stream Phoenix",
+          "kind": "data_center",
+          "address": "2950 S. Litchfield Road",
+          "lat": 33.419491,
+          "lon": -112.359988,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -10148,6 +10908,18 @@
           "kind": "filing",
           "summary": "Microsoft sent a letter to Governor Greg Abbott stating it has operated datacenters in Texas since 2016, hosts over 635 employees at its own facilities with 1,600-plus on-site contractors, and described its Community-First Infrastructure initiative and a behind-the-meter natural gas project in West Texas with Chevron.",
           "source": "https://local.microsoft.com/wp-content/uploads/2026/08/TX_AbbottAug2026.pdf"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Microsoft SAT14",
+          "kind": "data_center",
+          "address": "3545 Wiseman Boulevard, San Antonio, TX 78251",
+          "lat": 29.473207,
+          "lon": -98.681459,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -10221,6 +10993,18 @@
           "summary": "WOAI/News4SA reported that Vantage obtained minor pollution source permits (typically for dry cleaners and gas stations) for its two San Antonio data center complexes, allowing it to bypass major-source pollution controls and community notification requirements.",
           "source": "https://news4sanantonio.com/news/local/texas-accused-of-allowing-data-centers-to-use-loophole-in-pollution-regulations"
         }
+      ],
+      "sites": [
+        {
+          "label": "Vantage TX1",
+          "kind": "data_center",
+          "address": "14720 Omicron Dr, San Antonio, TX 78245",
+          "lat": 29.416857,
+          "lon": -98.790188,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -10268,6 +11052,18 @@
           "kind": "permit",
           "summary": "Georgia EPD opened a public comment period on Application No. 29946, an air permit for Core Scientific's Dalton 01 facility at 2205 Industrial South Road covering 8 standby diesel generators with a combined maximum output of 21.6 MW.",
           "source": "https://daltoncitizen.com/2026/05/30/two-air-permits-in-process-for-local-core-scientific-data-center-sites/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "CoreWeave Dalton 1 & 2",
+          "kind": "data_center",
+          "address": "2205 Industrial South Rd, Dalton, GA, 30721",
+          "lat": 34.713443,
+          "lon": -84.952151,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -10347,6 +11143,18 @@
           "summary": "Google announced a $9 billion investment in Oklahoma cloud and AI infrastructure over two years, including expansion of the existing Pryor facility and a new data center campus in Stillwater, bringing total Oklahoma investment to $15 billion since 2007.",
           "source": "https://blog.google/inside-google/company-announcements/google-american-innovation-oklahoma/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Google Pryor (North)",
+          "kind": "data_center",
+          "address": "4581 Webb St, Pryor, OK 74361",
+          "lat": 36.241172,
+          "lon": -95.330047,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -10388,6 +11196,18 @@
           "kind": "public-comment",
           "summary": "Howell Station Neighborhood Association president Arthur Toal submitted to the DAFC board a Georgia Tech AI PhD candidate's analysis arguing X Corp.'s $700M equipment refit would not deliver the claimed economic benefits because the investment involves no new construction.",
           "source": "https://www.developfultoncounty.com/uploads/meetings-and-minutes_248_4126310232.pdf"
+        }
+      ],
+      "sites": [
+        {
+          "label": "xAI QTS Atlanta",
+          "kind": "data_center",
+          "address": "1025 Jefferson Street NW, Atlanta, GA 30318",
+          "lat": 33.777189,
+          "lon": -84.41955,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -10448,6 +11268,18 @@
           "kind": "operational",
           "summary": "Core Scientific completes acquisition of Polaris DS LLC for approximately $444 million in cash, securing roughly 440 MW of grid-connected power capacity under existing Oklahoma Gas & Electric service agreements to advance the planned 1.5 GW Muskogee campus expansion; next 82 MW building expected to reach customers in the second half of 2027.",
           "source": "https://investors.corescientific.com/news-events/press-releases/detail/142/core-scientific-completes-acquisition-of-polaris-ds-advancing-planned-muskogee-expansion-to-1-5-gw-of-gross-power"
+        }
+      ],
+      "sites": [
+        {
+          "label": "CoreWeave Muskogee OK",
+          "kind": "data_center",
+          "address": "1525 W 43rd St S, Muskogee, OK 74401, USA",
+          "lat": 35.696922,
+          "lon": -95.383856,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -10718,6 +11550,18 @@
           "kind": "coverage",
           "summary": "Cedar Rapids Mayor Tiffany O'Donnell denied allegations that council members received kickbacks tied to the Google and QTS data center projects; reporting found the city manager and utilities business manager had signed NDAs with Google and QTS early in the projects' development.",
           "source": "https://www.kcrg.com/2026/07/24/cedar-rapids-mayor-defends-data-center-projects-amid-kickback-claims-nda-questions/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Google Cedar Rapids",
+          "kind": "data_center",
+          "address": "5800 EDGEWOOD RD SW CEDAR RAPIDS, IA 52404",
+          "lat": 41.922282,
+          "lon": -91.715669,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -10994,6 +11838,18 @@
           "kind": "moratorium",
           "summary": "Lordstown Village Council approved by emergency reading a 180-day extension of the data center moratorium, effective July 5, 2026 through January 2, 2027, to allow continued development of zoning standards for setbacks, noise, water usage, and other data center impacts.",
           "source": "https://www.tribtoday.com/news/local-news/2026/06/lordstown-extends-data-center-moratorium/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "OpenAI Stargate Lordstown",
+          "kind": "data_center",
+          "address": "2300 Hallock Young Rd, Warren, OH 44481",
+          "lat": 41.143721,
+          "lon": -80.883293,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"2300 HALLOCK YOUNG RD, WARREN, OH, 44481\", from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -11678,6 +12534,18 @@
           "summary": "Fort Worth City Council is scheduled to vote on the Black Mountain 187-acre site plan, its third scheduled date after two prior postponements.",
           "source": "https://www.aol.com/news/fort-worth-pushes-vote-10b-175207457.html"
         }
+      ],
+      "sites": [
+        {
+          "label": "Black Mountain Energy campus (Lon Stephenson Road)",
+          "kind": "data_center",
+          "address": "3760 Lon Stephenson Road, Fort Worth, TX",
+          "lat": 32.644858,
+          "lon": -97.265377,
+          "source": "https://www.keranews.org/news/2026-04-15/data-center-moves-forward-after-fort-worth-zoning-commission-vote",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -12219,6 +13087,18 @@
           "summary": "CoreSite's data center generators/construction were drawing noise complaints from Elyria-Swansea residents as the facility neared completion.",
           "source": "https://denverite.com/2026/07/21/denver-data-center-noise-coresite/"
         }
+      ],
+      "sites": [
+        {
+          "label": "CoreSite DE3 (5050 N Race St)",
+          "kind": "data_center",
+          "address": "5050 N Race St, Denver, CO",
+          "lat": 39.787485,
+          "lon": -104.963426,
+          "source": "https://coloradosun.com/2026/02/24/denver-data-center-moratorium-state-legislature-opposition/",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"5050 RACE ST, DENVER, CO, 80216\"",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -12385,6 +13265,18 @@
           "summary": "WUSF reported that residents cited severe drought conditions in West Manatee and insufficient water supply as reasons to pause data center development, noting such facilities can use up to 5 million gallons of water daily.",
           "source": "https://www.wusf.org/politics-issues/2026-08-04/manatee-county-pumps-brakes-data-centers-joining-hernando-pasco"
         }
+      ],
+      "sites": [
+        {
+          "label": "Bradenton Crossings",
+          "kind": "data_center",
+          "address": "202 13th Ave E, Bradenton, FL",
+          "lat": 27.487969,
+          "lon": -82.561546,
+          "source": "https://www.businessobserverfl.com/news/2026/jul/29/manatee-county-data-center-moratorium/",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -12486,6 +13378,18 @@
           "summary": "Topeka Planning Commission discussed a proposed text amendment creating specific zoning standards for data centers (including hyperscale facilities), prompted by the Compass proposal.",
           "source": "https://ransonfinancial.com/2026/08/20/topeka-planning-commission-discuss-zoning-changes-for-data-center-development/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Compass Wakarusa campus",
+          "kind": "data_center",
+          "address": "3303 SW 77th St, Wakarusa, KS",
+          "lat": 38.927907,
+          "lon": -95.719995,
+          "source": "https://www.hppr.org/hppr-news/2026-08-27/kansans-fear-impacts-of-data-centers-despite-promise-of-economic-benefits",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"3303 SW 77TH ST, WAKARUSA, KS, 66546\"",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -12526,6 +13430,18 @@
           "kind": "hearing",
           "summary": "Cartersville Planning Commission scheduled hearing on DataBank's rezoning request (HI to Technology district) for the Project Indo data center campus at 218 Industrial Park Road.",
           "source": "https://www.daily-tribune.com/news/data-center-eyes-cartersville-industrial-site/article_effaa5c3-3a8b-56dd-bbb3-53d11fb7a072.html"
+        }
+      ],
+      "sites": [
+        {
+          "label": "DataBank Project Indo (218 Industrial Park Rd)",
+          "kind": "data_center",
+          "address": "218 Industrial Park Rd, Cartersville, GA",
+          "lat": 34.233222,
+          "lon": -84.795947,
+          "source": "https://inforcapital.com/news/databank-files-for-200mw-data-center-campus-outside-atlanta-georgia/",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -12645,6 +13561,18 @@
           "kind": "financing",
           "summary": "Aligned Data Centers closed its purchase of 650.89 acres in Shippingport from Frontier Group for $223,150,865 to build its nearly 2-million-square-foot data center campus.",
           "source": "https://beavercountyradio.com/news/align-data-centers-llc-closes-deal-to-build-data-center-campus-near-former-bruce-mansfield-power-plant-for-just-over-223-million/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Aligned Data Center - Phase 1",
+          "kind": "data_center",
+          "address": "Shippingport Borough, Beaver County, PA",
+          "lat": 40.633333,
+          "lon": -80.418083,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000014 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -13148,6 +14076,18 @@
           "kind": "permit",
           "summary": "Mount Prospect hired outside firm HR Green at up to $22,500 to handle three CloudHQ permit reviews, citing roughly 3,700 sheets of construction drawings and 1,500+ pages of structural calculations.",
           "source": "https://www.dailyherald.com/20260716/news/mount-prospect-hires-outside-firm-to-handle-data-center-permitting/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "CloudHQ ORD campus",
+          "kind": "data_center",
+          "address": "1200 E Algonquin Road, Mount Prospect, IL",
+          "lat": 42.034083,
+          "lon": -87.955973,
+          "source": "https://datacenterdynamics.com/en/news/united-airlines-to-sell-mount-prospect-campus-to-cloudhq-plans-elk-grove-mega-campus",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -14349,6 +15289,18 @@
           "summary": "KQED reported that a proposed data center on West Trimble Road in San Jose would remove 224 trees to build a facility with 21 backup generators and a private electrical substation, cited amid broader resident concerns over water, power-grid strain, and health impacts.",
           "source": "https://www.kqed.org/news/12095008/san-jose-weighs-data-center-benefits-as-residents-raise-environmental-concerns"
         }
+      ],
+      "sites": [
+        {
+          "label": "Goodman Innovation Centre San Jose",
+          "kind": "data_center",
+          "address": "350 W Trimble Rd, San Jose, CA",
+          "lat": 37.380618,
+          "lon": -121.933774,
+          "source": "https://us.goodman.com/about-goodman/media-center/latest-news/2025/goodman-acquires-prime-silicon-valley-site-for-data-center-redevelopment",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -14521,6 +15473,18 @@
           "summary": "The Forsyth County Board of Commissioners voted 5-2 to deny the rezoning application for the Drox Group data center.",
           "source": "https://www.journalnow.com/news/local/forsyth-county-denies-data-center/article_example.html"
         }
+      ],
+      "sites": [
+        {
+          "label": "Drox Group Rural Hall site (across from Town Hall)",
+          "kind": "data_center",
+          "address": "Glade Street & Bethania-Rural Hall Road, Rural Hall, NC",
+          "lat": 36.239449,
+          "lon": -80.296883,
+          "source": "https://www.aol.com/articles/proposal-large-data-center-forsyth-232548916.html",
+          "coords": "Junction of Glade Street and Bethania-Rural Hall Road in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -14556,6 +15520,18 @@
           "kind": "vote",
           "summary": "Board of Supervisors denied rezoning, height exception, and substation permit 4-3.",
           "source": "https://richmondbizsense.com/2026/05/28/hanover-supervisors-reject-data-center-project-on-mountain-road/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Tract Mountain Road Technology Park",
+          "kind": "data_center",
+          "address": "13074 Mountain Road, Hanover County, VA",
+          "lat": 37.689851,
+          "lon": -77.542332,
+          "source": "https://richmondbizsense.com/2026/05/28/hanover-supervisors-reject-data-center-project-on-mountain-road/",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -14671,6 +15647,18 @@
           "summary": "Second public comment period opened on revised Draft AUAR and Mitigation Plan after community pushback forced a redo of the environmental review. Comment period closed July 16.",
           "source": "https://hermantownmn.com/community/community-highlights/second-comment-period-opens-for-google-data-center/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Google Hermantown AUAR study area",
+          "kind": "data_center",
+          "address": "Morris Thomas Road & Midway Road, Hermantown, MN",
+          "lat": 46.780132,
+          "lon": -92.280153,
+          "source": "https://hermantownmn.com/wp-content/uploads/2026/08/2026-08-04-Hermantown-Industrial-Final-AUAR-1.pdf",
+          "coords": "Junction of Morris Thomas Road and Midway Road in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -14700,6 +15688,18 @@
           "kind": "vote",
           "summary": "City Council voted to cancel the data center. Hundreds attended with 'No data center!' signs. NAACP president Bruce Morgan cited neighborhood opposition. Site to be redeveloped as 600 apartments, warehouses, and a public park.",
           "source": "https://patch.com/new-jersey/newbrunswick/new-brunswick-city-council-kills-proposal-build-ai-data-center-100-jersey"
+        }
+      ],
+      "sites": [
+        {
+          "label": "100 Jersey Avenue",
+          "kind": "data_center",
+          "address": "100 Jersey Avenue, New Brunswick, NJ",
+          "lat": 40.488418,
+          "lon": -74.457681,
+          "source": "https://patch.com/new-jersey/newbrunswick/new-brunswick-city-council-kills-proposal-build-ai-data-center-100-jersey",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -14971,6 +15971,18 @@
           "summary": "Council voted 3-2 for 1-year moratorium. Developer threatened $150M+ suit.",
           "source": "https://www.fox9.com/news/inver-grove-heights-data-center-moratorium-june-26-2026"
         }
+      ],
+      "sites": [
+        {
+          "label": "QLevr data center (former Travel Tags site)",
+          "kind": "data_center",
+          "address": "5842 Carmen Ave, Inver Grove Heights, MN",
+          "lat": 44.862957,
+          "lon": -93.039837,
+          "source": "https://weststpaulreader.com/2026/06/26/proposed-data-center-for-inver-grove-heights/",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -15030,6 +16042,18 @@
           "kind": "vote",
           "summary": "Palm Beach County commissioners voted 5-1 to deny after 12+ hours of testimony.",
           "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/more-than-75-data-center-build-outs-worth-usd130-billion-have-been-successfully-blocked-in-the-first-four-months-of-2026-bipartisan-opposition-mounts-nationwide-over-fears-of-soaring-power-and-water-costs"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Project Tango site",
+          "kind": "data_center",
+          "address": "20125 Southern Boulevard, Loxahatchee, FL",
+          "lat": 26.685464,
+          "lon": -80.367756,
+          "source": "https://www.wlrn.org/government-politics/2026-07-16/project-tango-ai-data-center-palm-beach-rejected",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"20125 SOUTHERN BLVD, LOXAHATCHEE, FL, 33470\"",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -15689,6 +16713,18 @@
           "summary": "Shreveport civic and business leaders characterized the additional $6 billion Amazon investment as a milestone for the region.",
           "source": "https://www.ksla.com/2026/08/18/shreveport-leaders-call-6-billion-amazon-investment-milestone/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Amazon campus on State Line Rd (Blanchard area)",
+          "kind": "data_center",
+          "address": "State Line Rd & Blanchard Latex Rd, Blanchard, LA",
+          "lat": 32.604477,
+          "lon": -94.043046,
+          "source": "https://www.wafb.com/2026/02/24/campuses-newly-announced-amazon-data-center-spanning-bossier-caddo-parishes-confirmed/",
+          "coords": "Junction of State Line Rd and Blanchard Latex Rd in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -15765,6 +16801,18 @@
           "kind": "report",
           "summary": "Follow-up reporting found Texas data center audit still lacked specifics on scope and methodology; ERCOT indicated the audit would begin shortly after August 20 and last several months.",
           "source": "https://www.texastribune.org/2026/08/14/data-center-texas-audit-moratorium/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Aligned Abernathy campus (Hale County)",
+          "kind": "data_center",
+          "address": "1498 County Road 315, Abernathy, TX 79311",
+          "lat": 33.861688,
+          "lon": -101.836042,
+          "source": "https://aligneddc.com/abernathy-tx-data-center/",
+          "coords": "US Census Bureau geocoder, interpolated along the address range for \"1498 CO RD 315, ABERNATHY, TX, 79311\"",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -15890,6 +16938,18 @@
           "kind": "filing",
           "summary": "Ohio state Sen. Brian Chavez introduces sweeping data-center legislation on tax breaks, NDAs, water use/testing, and utility billing, drawing on Select Committee testimony.",
           "source": "https://ohiocapitaljournal.com/2026/06/10/ohio-lawmakers-introduce-sweeping-new-data-center-legislation/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Microsoft Hebron campus (N High St)",
+          "kind": "data_center",
+          "address": "323 North High Street, Hebron, OH",
+          "lat": 39.973278,
+          "lon": -82.488802,
+          "source": "https://datacenterdynamics.com/en/news/microsoft-gets-approval-for-data-center-campus-in-licking-county-ohio",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -16354,6 +17414,18 @@
           "kind": "hearing",
           "summary": "Rescheduled Middlesex Township supervisors meeting on PAX-1 building approval postponed a second time (moved to September 2) after a township official suffers a medical episode during the meeting.",
           "source": "https://local21news.com/news/local/middlesex-township-postpones-data-center-vote-again-after-official-has-medical-episode-pax-1-pa-pennsylvania-artificial-intelligence-ai"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Pennsylvania Digital 1 (PAX-1) (Pennsylvania Data Center Partners)",
+          "kind": "data_center",
+          "address": "Middlesex Township, Cumberland County, PA",
+          "lat": 40.255656,
+          "lon": -77.118747,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000011 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -17520,6 +18592,18 @@
           "summary": "Microsoft reported its Catawba County data centers will use far less water than originally estimated, citing a 75-80% cut in projected peak water demand and 85-90% cut in wastewater demand since 2022, attributing this to closed-loop liquid cooling.",
           "source": "https://whky.com/microsoft-says-new-cooling-technology-will-dramatically-cut-water-use-at-catawba-county-data-centers/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Microsoft Maiden site (W Maiden Rd / Zeb Haynes Rd)",
+          "kind": "data_center",
+          "address": "W Maiden Rd & Zeb Haynes Rd, Maiden, NC",
+          "lat": 35.585546,
+          "lon": -81.231521,
+          "source": "https://hickorync.gov/node/942",
+          "coords": "Junction of W Maiden Rd and Zeb Haynes Rd in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -17739,6 +18823,18 @@
           "summary": "WQM Sewer Extensions application submitted to PA DEP under WPC State Water Pollution Control (4026402 / eFACTS auth 1564521) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Project Hazelnut (NorthPoint Development)",
+          "kind": "data_center",
+          "address": "Hazle Township (Luzerne County)",
+          "lat": 40.956861,
+          "lon": -76.035028,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000001 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -17778,6 +18874,18 @@
           "kind": "permit",
           "summary": "Chapter 102 General NPDES Permit (PAG-02) application submitted to PA DEP under WPC Erosion & Sediment Control (PAC350210) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Project Gravity (Archbald 25 Developer LLC)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.524918,
+          "lon": -75.562403,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000003 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -17873,6 +18981,18 @@
           "summary": "Chapter 102 Individual NPDES Permit application submitted to PA DEP under WPC Erosion & Sediment Control (PAD540025 / eFACTS auth 1586913) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Kline Township Data Center Development (Amazon Web Services)",
+          "kind": "data_center",
+          "address": "Kline Township (Schuylkill County)",
+          "lat": 40.880089,
+          "lon": -76.013999,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000004 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -17924,6 +19044,18 @@
           "kind": "permit",
           "summary": "Chapter 102 Individual NPDES Permit application submitted to PA DEP under WPC Erosion & Sediment Control (PAD350071 / eFACTS auth 1575507) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Project Boson (Archbald Energy & Data Center, LLC)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.512042,
+          "lon": -75.558133,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000005 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -17989,6 +19121,18 @@
           "summary": "Chapter 102 Individual NPDES Permit application submitted to PA DEP under WPC Erosion & Sediment Control (PAD390390 / eFACTS auth 1578878) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Project Atlas (Edged US / CDE Acquisitions)",
+          "kind": "data_center",
+          "address": "South Whitehall Township (Lehigh County)",
+          "lat": 40.643472,
+          "lon": -75.537083,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000006 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18040,6 +19184,18 @@
           "kind": "permit",
           "summary": "New Land Development Plan App Component 3-Commercial application submitted to PA DEP under WPC Act 537 Municipal Sewage Planning (2-13917022-3 / eFACTS auth 1575562) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Carbon Node East / Panther Creek (Keel Infrastructure)",
+          "kind": "data_center",
+          "address": "Nesquehoning Borough (Carbon County)",
+          "lat": 40.856052,
+          "lon": -75.876873,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000007 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -18105,6 +19261,18 @@
           "summary": "Minor Facility Plan Approval New Source Performance Std application submitted to PA DEP under Air Quality (40-00162A / eFACTS auth 1578397) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "QTS Salem (QTS Data Centers)",
+          "kind": "data_center",
+          "address": "Salem Township (Luzerne County)",
+          "lat": 41.069512,
+          "lon": -76.170543,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000008 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18151,6 +19319,18 @@
           "summary": "Act 537 Waiver application submitted to PA DEP under WPC Act 537 Municipal Sewage Planning (1-15925-426-E) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Project Forge Data Center (Sentinel Green Fig LLC)",
+          "kind": "data_center",
+          "address": "East Whiteland Township (Chester County)",
+          "lat": 40.039418,
+          "lon": -75.587083,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000010 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18190,6 +19370,28 @@
           "kind": "permit",
           "summary": "Minor Facility Plan Approval New Source Performance Std application submitted to PA DEP under Air Quality (36-05169B / eFACTS auth 1575120) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1",
+          "kind": "data_center",
+          "address": "City of Lancaster (Lancaster County)",
+          "lat": 40.04868,
+          "lon": -76.259216,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000012 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        },
+        {
+          "label": "CoreWeave Lancaster Greenfield site",
+          "kind": "data_center",
+          "address": "216 Greenfield Rd, Lancaster, PA",
+          "lat": 40.04722,
+          "lon": -76.255531,
+          "source": "https://epoch.ai/data/ai-data-centers",
+          "coords": "OpenStreetMap Nominatim address match (\u00a9 OpenStreetMap contributors, ODbL), from the street address in Epoch AI's 'AI data centers' dataset (CC BY 4.0)",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -18270,6 +19472,18 @@
           "summary": "Chapter 102 Individual NPDES Permit application submitted to PA DEP under WPC Erosion & Sediment Control (PAD540030 A-1) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Project Nebius Highridge East Data Center (NorthPoint Development)",
+          "kind": "data_center",
+          "address": "Butler Township (Schuylkill County)",
+          "lat": 40.739419,
+          "lon": -76.30971,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000015 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18304,6 +19518,18 @@
           "summary": "Minor Facility Plan Approval New Source Performance Std application submitted to PA DEP under Air Quality (08-0006A / eFACTS auth 1511828) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Wyalusing Energy Center (Klondike Digital Infrastructure)",
+          "kind": "data_center",
+          "address": "Wyalusing Township (Bradford County)",
+          "lat": 41.653734,
+          "lon": -76.234913,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000016 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18331,7 +19557,19 @@
       "pa_dep_id": "10000017",
       "pa_dep_county": "Greene",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Project Hummingbird (International Electric Power)",
+          "kind": "data_center",
+          "address": "Monongahela Township (Greene County)",
+          "lat": 39.836695,
+          "lon": -79.934643,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000017 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "pittsburgh-international-race-complex-data-center-big-beaver-borough-pa",
@@ -18364,6 +19602,18 @@
           "kind": "permit",
           "summary": "Chapter 102 General NPDES Permit (PAG-02) application submitted to PA DEP under WPC Erosion & Sediment Control (PAC040210) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Pittsburgh International Race Complex Data Center (Wampum I LLC)",
+          "kind": "data_center",
+          "address": "Big Beaver Borough (Beaver County)",
+          "lat": 40.849164,
+          "lon": -80.345682,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000018 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -18422,6 +19672,18 @@
           "kind": "permit",
           "summary": "RIR and Cleanup Plan (Act 2) application submitted to PA DEP under Environmental Cleanup & Brownfields (LRP- 5-2-841-19308) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Springdale Data Center (Allegheny DC Property Co. LLC)",
+          "kind": "data_center",
+          "address": "Springdale Borough (Allegheny County)",
+          "lat": 40.538293,
+          "lon": -79.789708,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000019 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -18487,6 +19749,18 @@
           "summary": "Minor Source Operating Permit application submitted to PA DEP under Air Quality (65-01147 / eFACTS auth 1540303) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Keystone Connect (TECfusions)",
+          "kind": "data_center",
+          "address": "Upper Burrell Township (Westmoreland County)",
+          "lat": 40.548872,
+          "lon": -79.646673,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000020 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18545,6 +19819,18 @@
           "summary": "Planning Mailer Application/Exemption Request application submitted to PA DEP under WPC Act 537 Municipal Sewage Planning (M6-26-091 / eFACTS auth 1584408) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Sharon Data Center Project (Keel Infrastructure / Mercer Node)",
+          "kind": "data_center",
+          "address": "City of Sharon (Mercer County)",
+          "lat": 41.244194,
+          "lon": -80.504278,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000021 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -18572,7 +19858,19 @@
       "pa_dep_id": "10000023",
       "pa_dep_county": "Carbon",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Spring Mountain Quakake Tunnel (NorthPoint Development)",
+          "kind": "data_center",
+          "address": "Spring Mountain / Packer / Banks Townships (Carbon County)",
+          "lat": 40.919672,
+          "lon": -75.919695,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000023 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "linde-corporation-unnamed-data-center-clinton-township-pa",
@@ -18599,7 +19897,19 @@
       "pa_dep_id": "10000024",
       "pa_dep_county": "Wayne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Linde Data Center / Forest City Energy Center LLC",
+          "kind": "data_center",
+          "address": "Clinton Township (Wayne County)",
+          "lat": 41.645475,
+          "lon": -75.451135,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000024 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "nescopeck-valley-view-wood-data-center-nescopeck-township-pa",
@@ -18626,7 +19936,19 @@
       "pa_dep_id": "10000025",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Nescopeck / Valley View Wood Data Center",
+          "kind": "data_center",
+          "address": "Nescopeck Township (Luzerne County)",
+          "lat": 41.038306,
+          "lon": -76.169701,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000025 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "archbald-i-llc-archbald-ii-llc-unnamed-data-centers-archbald-borough-pa",
@@ -18653,7 +19975,19 @@
       "pa_dep_id": "10000026",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Centers (Archbald I LLC / Archbald II LLC)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.52458,
+          "lon": -75.553656,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000026 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "wildcat-ridge-archbald-borough-pa",
@@ -18680,7 +20014,19 @@
       "pa_dep_id": "10000027",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Wildcat Ridge (Pine Line Inc)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.500385,
+          "lon": -75.587248,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000027 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "patrinely-provident-real-estate-data-center-archbald-borough-pa",
@@ -18707,7 +20053,19 @@
       "pa_dep_id": "10000028",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Project Scott (Patrinely-Provident Real Estate)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.516635,
+          "lon": -75.564383,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000028 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "lower-mount-bethel-technology-center-lower-mount-bethel-township-pa",
@@ -18734,7 +20092,19 @@
       "pa_dep_id": "10000029",
       "pa_dep_county": "Northampton",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Lower Mount Bethel Technology Center (Peron Development)",
+          "kind": "data_center",
+          "address": "Lower Mount Bethel Township (Northampton County)",
+          "lat": 40.803772,
+          "lon": -75.109743,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000029 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "river-pointe-data-center-upper-mount-bethel-township-pa",
@@ -18761,7 +20131,19 @@
       "pa_dep_id": "10000030",
       "pa_dep_county": "Northampton",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "River Pointe Data Center",
+          "kind": "data_center",
+          "address": "Upper Mount Bethel Township (Northampton County)",
+          "lat": 40.91249,
+          "lon": -75.099765,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000030 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "gouldsboro-data-center-project-project-gold-clifton-covington-townships-pa",
@@ -18788,7 +20170,19 @@
       "pa_dep_id": "10000031",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Gouldsboro Data Center Project / Project Gold (Quantm Group LLC / 1778 Rich Pike LLC)",
+          "kind": "data_center",
+          "address": "Clifton / Covington Townships (Lackawanna County)",
+          "lat": 41.24927,
+          "lon": -75.514587,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000031 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "newport-ridge-data-energy-center-newport-township-pa",
@@ -18815,7 +20209,19 @@
       "pa_dep_id": "10000032",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Newport Ridge Data Center (Northpoint / Invenergy)",
+          "kind": "data_center",
+          "address": "Newport Township (Luzerne County)",
+          "lat": 41.180821,
+          "lon": -76.052982,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000032 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "project-green-mountain-archbald-borough-pa",
@@ -18842,7 +20248,19 @@
       "pa_dep_id": "10000033",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Project Green Mountain (Green Mountain 6 LLC)",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.507665,
+          "lon": -75.523531,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000033 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "verdantas-prologis-unnamed-data-center-allen-township-pa",
@@ -18869,7 +20287,19 @@
       "pa_dep_id": "10000034",
       "pa_dep_county": "Northampton",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Verdantas / Prologis)",
+          "kind": "data_center",
+          "address": "Allen Township (Northampton County)",
+          "lat": 40.700509,
+          "lon": -75.478886,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000034 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "lbt-investment-group-llc-unnamed-data-center-sugarloaf-township-pa",
@@ -18896,7 +20326,19 @@
       "pa_dep_id": "10000035",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (LBT Investment Group LLC)",
+          "kind": "data_center",
+          "address": "Sugarloaf Township (Luzerne County)",
+          "lat": 40.970932,
+          "lon": -76.07323,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000035 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "emaus-ave-warehouse-city-of-allentown-pa",
@@ -18923,7 +20365,19 @@
       "pa_dep_id": "10000036",
       "pa_dep_county": "Lehigh",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Keel Emaus Ave Warehouse (Quantm LLC)",
+          "kind": "data_center",
+          "address": "City of Allentown (Lehigh County)",
+          "lat": 40.567406,
+          "lon": -75.474544,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000036 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "brewster-land-company-llc-unnamed-data-center-dorrance-township-pa",
@@ -18950,7 +20404,19 @@
       "pa_dep_id": "10000037",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Brewster Land Company LLC)",
+          "kind": "data_center",
+          "address": "Dorrance Township (Luzerne County)",
+          "lat": 41.095141,
+          "lon": -75.997345,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000037 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "breaker-street-data-center-jessup-borough-pa",
@@ -18977,7 +20443,19 @@
       "pa_dep_id": "10000038",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Breaker Street Data Center (Breaker Street Associates LLC)",
+          "kind": "data_center",
+          "address": "Jessup Borough (Lackawanna County)",
+          "lat": 41.474623,
+          "lon": -75.550695,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000038 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "sunnyside-road-data-center-jessup-borough-pa",
@@ -19004,7 +20482,19 @@
       "pa_dep_id": "10000039",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Sunnyside Road Data Center (Sunnyside Road Associates LLC)",
+          "kind": "data_center",
+          "address": "Jessup Borough (Lackawanna County)",
+          "lat": 41.468192,
+          "lon": -75.550657,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000039 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "pocono-manor-investors-unnamed-data-center-tobyhanna-township-pa",
@@ -19031,7 +20521,19 @@
       "pa_dep_id": "10000040",
       "pa_dep_county": "Monroe",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Pocono Manor Investors)",
+          "kind": "data_center",
+          "address": "Tobyhanna Township (Monroe County)",
+          "lat": 41.120538,
+          "lon": -75.517713,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000040 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "west-hazelton-data-center-west-hazelton-borough-pa",
@@ -19058,7 +20560,19 @@
       "pa_dep_id": "10000042",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "West Hazelton Data Center (One Trinity Real Estate)",
+          "kind": "data_center",
+          "address": "West Hazelton Borough (Luzerne County)",
+          "lat": 40.965302,
+          "lon": -76.013331,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000042 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "scranton-materials-data-center-ransom-township-pa",
@@ -19085,7 +20599,19 @@
       "pa_dep_id": "10000043",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Scranton Materials Data Center",
+          "kind": "data_center",
+          "address": "Ransom Township (Lackawanna County)",
+          "lat": 41.443052,
+          "lon": -75.702123,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000043 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "dickson-city-data-center-dickson-city-borough-pa",
@@ -19112,7 +20638,19 @@
       "pa_dep_id": "10000044",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Dickson City Data Center (Dickson City Development LLC)",
+          "kind": "data_center",
+          "address": "Dickson City Borough (Lackawanna County)",
+          "lat": 41.468988,
+          "lon": -75.642736,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000044 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "tekpark-data-center-expansion-upper-macungie-township-pa",
@@ -19139,7 +20677,19 @@
       "pa_dep_id": "10000045",
       "pa_dep_county": "Lehigh",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "TekPark Data Center Expansion (TierPoint)",
+          "kind": "data_center",
+          "address": "Upper Macungie Township (Lehigh County)",
+          "lat": 40.545066,
+          "lon": -75.655952,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000045 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "ksr-unnamed-data-center-plains-township-pa",
@@ -19166,7 +20716,19 @@
       "pa_dep_id": "10000046",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (KSR)",
+          "kind": "data_center",
+          "address": "Plains Township (Luzerne County)",
+          "lat": 41.270147,
+          "lon": -75.810385,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000046 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "avison-young-unnamed-data-center-city-of-wilkes-barre-pa",
@@ -19193,7 +20755,19 @@
       "pa_dep_id": "10000047",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Avison Young)",
+          "kind": "data_center",
+          "address": "City of Wilkes-Barre (Luzerne County)",
+          "lat": 41.245179,
+          "lon": -75.881659,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000047 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "4-3-salem-township-data-center-salem-township-pa",
@@ -19220,7 +20794,19 @@
       "pa_dep_id": "10000048",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "4-3 Salem Township Data Center (4-3 Glen Brook Group)",
+          "kind": "data_center",
+          "address": "Salem Township (Luzerne County)",
+          "lat": 41.081402,
+          "lon": -76.197027,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000048 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "hunlock-data-center-hunlock-township-pa",
@@ -19247,7 +20833,19 @@
       "pa_dep_id": "10000049",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Hunlock Data Center (Castleton Commodities)",
+          "kind": "data_center",
+          "address": "Hunlock Township (Luzerne County)",
+          "lat": 41.23021,
+          "lon": -76.099584,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000049 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "frackville-data-new-caste-township-pa",
@@ -19274,7 +20872,19 @@
       "pa_dep_id": "10000050",
       "pa_dep_county": "Schuylkill",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Frackville Data (KRNL Data Centers)",
+          "kind": "data_center",
+          "address": "New Caste Township (Schuylkill County)",
+          "lat": 40.774345,
+          "lon": -76.237631,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000050 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "hendricks-unnamed-data-center-penn-forest-township-pa",
@@ -19301,7 +20911,19 @@
       "pa_dep_id": "10000051",
       "pa_dep_county": "Carbon",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Hendricks)",
+          "kind": "data_center",
+          "address": "Penn Forest Township (Carbon County)",
+          "lat": 40.963987,
+          "lon": -75.619176,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000051 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "amazon-web-services-unnamed-data-center-center-township-pa",
@@ -19328,7 +20950,19 @@
       "pa_dep_id": "10000053",
       "pa_dep_county": "Beaver",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Unnamed Data Center (Fezzik Energy)",
+          "kind": "data_center",
+          "address": "Midland Borough (Beaver County)",
+          "lat": 40.631349,
+          "lon": -80.236332,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000053 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "fezzik-energy-unnamed-data-center-midland-borough-pa",
@@ -19362,6 +20996,18 @@
           "summary": "Construction Stormwater NPDES Permitting (Chapter 102) application submitted to PA DEP under WPC Erosion & Sediment Control (PAD220027) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Londonderry Data Center",
+          "kind": "data_center",
+          "address": "Londonderry Township (Dauphin County)",
+          "lat": 40.177728,
+          "lon": -76.669959,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000054 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -19389,7 +21035,19 @@
       "pa_dep_id": "10000055",
       "pa_dep_county": "Dauphin",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Highlands East Data Center (Corscale)",
+          "kind": "data_center",
+          "address": "Lower Swatara / Swatara Townships (Dauphin County)",
+          "lat": 40.230539,
+          "lon": -76.793893,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000055 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "highlands-east-data-center-lower-swatara-swatara-townships-pa",
@@ -19416,7 +21074,19 @@
       "pa_dep_id": "10000056",
       "pa_dep_county": "Dauphin",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Highlands West Data Center (Corscale)",
+          "kind": "data_center",
+          "address": "Swatara Township (Dauphin County)",
+          "lat": 40.230539,
+          "lon": -76.793893,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000056 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "highlands-west-data-center-lower-swatara-swatara-townships-pa",
@@ -19443,7 +21113,19 @@
       "pa_dep_id": "10000057",
       "pa_dep_county": "Washington",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Zediker Station Data Center (CNX)",
+          "kind": "data_center",
+          "address": "South Strabane Township (Washington County)",
+          "lat": 40.158686,
+          "lon": -80.176944,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000057 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "zediker-station-data-center-south-strabane-township-pa",
@@ -19488,6 +21170,18 @@
           "kind": "permit",
           "summary": "Chapter 102 General NPDES Permit (PAG-02) application submitted to PA DEP under WPC Erosion & Sediment Control (PAC461072) \u2014 DEP status: Issued.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "PECO - Limerick Distribution Project (67 MW)",
+          "kind": "data_center",
+          "address": "East Coventry / Lower Pottsgrove / Limerick Townships (Chester / Montgomery County)",
+          "lat": 40.230703,
+          "lon": -75.593175,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000058 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -19639,6 +21333,18 @@
           "summary": "The city set out a power structure under which Independence Power Partners builds a privately financed generating facility at the retired Blue Valley Power Plant, delivering an initial 200 MW and 600 MW more at full operation plus 300 MW reserve, with the city taking on no debt.",
           "source": "https://www.independencemo.gov/data-center-faqs"
         }
+      ],
+      "sites": [
+        {
+          "label": "Nebius campus, EastGate Commerce Center",
+          "kind": "data_center",
+          "address": "Little Blue Parkway & MO-78, Independence, MO",
+          "lat": 39.093662,
+          "lon": -94.316601,
+          "source": "https://www.independencemo.gov/data-center-faqs",
+          "coords": "Junction of Little Blue Parkway and MO-78 in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -19770,6 +21476,18 @@
           "kind": "announcement",
           "summary": "Microsoft said it remains committed to building in southeastern Wisconsin and is working with the village and county to find an alternate site in Caledonia or elsewhere in Racine County.",
           "source": "https://www.wpr.org/news/microsoft-caledonia-data-center-site-ozaukee-county"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Microsoft Caledonia site (withdrawn)",
+          "kind": "data_center",
+          "address": "Douglas Avenue & County Line Road, Caledonia, WI",
+          "lat": 42.842436,
+          "lon": -87.852962,
+          "source": "https://biztimes.com/microsoft-exploring-data-center-project-in-caledonia/",
+          "coords": "Junction of Douglas Avenue and County Line Road in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -20392,7 +22110,19 @@
       "pa_dep_id": "10000052",
       "pa_dep_county": "Indiana",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Homer City Site Data Center (Amazon Web Services)",
+          "kind": "data_center",
+          "address": "Center Township (Indiana County)",
+          "lat": 40.511609,
+          "lon": -79.198647,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000052 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "amazon-bridgefield-ashburn-va",
@@ -20433,6 +22163,18 @@
           "kind": "meeting",
           "summary": "Amazon presented the 'Bridgefield Tech Center' plan (about 800,000 sq ft in four buildings) to residents. The application relies on 1972 zoning to proceed as a site plan with no Planning Commission review, public hearing or Board vote. Briskman called it too close to homes, Bles Park and the Potomac; residents described the area as becoming \"a concrete jungle.\"",
           "source": "https://wtop.com/loudoun-county/2026/08/concrete-jungle-as-amazon-details-plans-for-new-ashburn-data-centers-some-residents-are-fed-up/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Bridgefield Tech Center (GWU VSTC campus)",
+          "kind": "data_center",
+          "address": "George Washington Blvd & University Dr, Ashburn, VA",
+          "lat": 39.057391,
+          "lon": -77.443962,
+          "source": "https://northernvirginiamag.com/news/2026/07/31/amazon-plans-4-data-centers-on-george-washington-universitys-loudoun-campus/",
+          "coords": "Junction of George Washington Blvd and University Dr in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -20578,6 +22320,18 @@
           "summary": "Board of Supervisors approved the rezoning 4-3 (Deal, Durr, Gugino, Underwood for; Bates, Lee, Rosenberger against) for 69.19 acres from Rural to Light Industrial for a two-building, 1.16M sq ft campus with an electrical substation.",
           "source": "https://www.datacenterdynamics.com/en/news/data-center-campus-in-virginias-culpeper-county-gets-approval/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Red Ace / Keyser Road Data Center",
+          "kind": "data_center",
+          "address": "Nalles Mill Road & Keyser Road, Culpeper County, VA",
+          "lat": 38.47244,
+          "lon": -77.971449,
+          "source": "https://datacenterdynamics.com/en/news/data-center-campus-in-virginias-culpeper-county-gets-approval",
+          "coords": "Junction of Nalles Mill Road and Keyser Road in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -20620,6 +22374,18 @@
           "summary": "Town staff approved the site development plan for the 220,000 sq ft campus on the 42-acre plot after a fourth review, with 27 conditions and requirements (April 2024).",
           "source": "https://www.fauquiernow.com/news/warrenton-town-staff-approves-site-plan-for-220-000-square-foot-amazon-data-center-project/article_13b53e3e-fe67-11ee-81ce-b361084ba5ae.html"
         }
+      ],
+      "sites": [
+        {
+          "label": "Amazon Warrenton data center",
+          "kind": "data_center",
+          "address": "Blackwell Road & Lee Highway, Warrenton, VA",
+          "lat": 38.727787,
+          "lon": -77.790803,
+          "source": "https://www.fauquiernow.com/news/business/warrenton-town-council-approves-amazon-data-center-proposal/article_3913e82e-ad0a-11ed-83f3-538a8a5bb411.html",
+          "coords": "Junction of Blackwell Road and Lee Highway in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -20655,6 +22421,18 @@
           "kind": "meeting",
           "summary": "The Board of Supervisors took no vote on Accokeek; it directed staff to draft letters to Gov. Spanberger asking for a special session on data center rules and, failing that, a temporary pause on new large-scale approvals. Supervisor Vanuch: 'I don't want us to be in a situation where we approve now and regulate later.'",
           "source": "https://www.potomaclocal.com/2026/09/04/stafford-supervisors-seek-state-and-federal-data-center-limits/"
+        }
+      ],
+      "sites": [
+        {
+          "label": "Accokeek Center data campus",
+          "kind": "data_center",
+          "address": "Richmond Hwy (US-1) & Eskimo Hill Rd, Stafford, VA",
+          "lat": 38.395714,
+          "lon": -77.429618,
+          "source": "https://www.potomaclocal.com/2026/09/01/stafford-planning-commission-recommends-accokeek-center-data-campus-4-3/",
+          "coords": "Junction of Richmond Hwy (US-1) and Eskimo Hill Rd in OpenStreetMap road data (\u00a9 OpenStreetMap contributors, ODbL), the intersection the source names; the site adjoins it",
+          "as_of": "2026-12-16"
         }
       ]
     },
@@ -20726,6 +22504,18 @@
           "summary": "Water Obstruction & Encroachment Pmt application submitted to PA DEP under WRM Water Obstructions & Encroachments (E3502221-006) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Triboro Commerce Park Data Center",
+          "kind": "data_center",
+          "address": "Jessup / Olyphant / Throop Boroughs (Lackawanna County)",
+          "lat": 41.449316,
+          "lon": -75.576001,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000069 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -20753,7 +22543,19 @@
       "pa_dep_id": "10000070",
       "pa_dep_county": "Northumberland",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Mount Carmel Township Data Center",
+          "kind": "data_center",
+          "address": "Mount Carmel Township (Northumberland County)",
+          "lat": 40.808411,
+          "lon": -76.447227,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000070 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "outrigger-data-center-mifflin-township-pa",
@@ -20780,7 +22582,19 @@
       "pa_dep_id": "10000071",
       "pa_dep_county": "Columbia",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Outrigger Data Center",
+          "kind": "data_center",
+          "address": "Mifflin Township (Columbia County)",
+          "lat": 41.014499,
+          "lon": -76.304823,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000071 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "pacifico-glass-mountains-brewster",
@@ -20862,6 +22676,18 @@
           "summary": "Water Obstruction & Encroachment Pmt application submitted to PA DEP under WRM Water Obstructions & Encroachments (E3603226-013 / eFACTS auth 1586119) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "Lancaster AI Hub West [Harrisburg  Place Owner LLC (Chirisa Technology Parks)]",
+          "kind": "data_center",
+          "address": "City of Lancaster (Lancaster County)",
+          "lat": 40.059245,
+          "lon": -76.330783,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000072 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -20889,7 +22715,19 @@
       "pa_dep_id": "10000073",
       "pa_dep_county": "Lancaster",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 2",
+          "kind": "data_center",
+          "address": "City of Lancaster (Lancaster County)",
+          "lat": 40.04868,
+          "lon": -76.259216,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000073 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "sei-allegheny-findlay-township-pa",
@@ -20916,7 +22754,19 @@
       "pa_dep_id": "10000074",
       "pa_dep_county": "Allegheny",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "SEI Allegheny",
+          "kind": "data_center",
+          "address": "Findlay Township (Allegheny County)",
+          "lat": 40.477553,
+          "lon": -80.283389,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000074 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "trienergy-inc-stanton-farm-llc-south-huntingdon-township-pa",
@@ -20950,6 +22800,18 @@
           "summary": "Water Obstruction & Enchroachment Pmt application submitted to PA DEP under WRM Water Obstructions & Encroachments (E6505225-014 / eFACTS auth 1551946) \u2014 DEP status: Pending.",
           "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/"
         }
+      ],
+      "sites": [
+        {
+          "label": "TriEnergy Inc. / Stanton Farm LLC",
+          "kind": "data_center",
+          "address": "South Huntingdon Township (Westmoreland County)",
+          "lat": 40.188556,
+          "lon": -79.691129,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000075 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
       ]
     },
     {
@@ -20977,7 +22839,19 @@
       "pa_dep_id": "10000076",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Newport Township Data Center (Fit Energy)",
+          "kind": "data_center",
+          "address": "Newport Township (Luzerne County)",
+          "lat": 41.15946,
+          "lon": -76.082825,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000076 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "mudiita-group-data-technology-energy-campus-plains-township-pa",
@@ -21004,7 +22878,19 @@
       "pa_dep_id": "10000077",
       "pa_dep_county": "Luzerne",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Mudiita Group Data Technology & Energy Campus",
+          "kind": "data_center",
+          "address": "Plains Township (Luzerne County)",
+          "lat": 41.265269,
+          "lon": -75.778586,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000077 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "great-stream-commons-data-center-gregg-township-pa",
@@ -21031,7 +22917,19 @@
       "pa_dep_id": "10000078",
       "pa_dep_county": "Union",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Great Stream Commons Data Center (PNK Group)",
+          "kind": "data_center",
+          "address": "Gregg Township (Union County)",
+          "lat": 41.116123,
+          "lon": -76.900747,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000078 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "shaw-island-taylor-township-pa",
@@ -21058,7 +22956,19 @@
       "pa_dep_id": "10000079",
       "pa_dep_county": "Lawrence",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Shaw Island",
+          "kind": "data_center",
+          "address": "Taylor Township (Lawrence County)",
+          "lat": 40.948888,
+          "lon": -80.374296,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000079 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "sentinel-south-brunswick-nj",
@@ -21199,7 +23109,19 @@
       "pa_dep_id": "10000080",
       "pa_dep_county": "Beaver",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "Hut 8 Ventures Hydril Data Center",
+          "kind": "data_center",
+          "address": "Rochester Township (Beaver County)",
+          "lat": 40.713119,
+          "lon": -80.270007,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000080 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "pnk-valley-view-industrial-park-data-center-archbald-borough-pa",
@@ -21226,7 +23148,19 @@
       "pa_dep_id": "10000081",
       "pa_dep_county": "Lackawanna",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "PNK Valley View Industrial Park Data Center",
+          "kind": "data_center",
+          "address": "Archbald Borough (Lackawanna County)",
+          "lat": 41.477047,
+          "lon": -75.523588,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000081 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     },
     {
       "id": "2184-industrial-drive-lvip-i-city-of-bethlehem-pa",
@@ -21253,7 +23187,19 @@
       "pa_dep_id": "10000082",
       "pa_dep_county": "Lehigh",
       "pa_dep_status": "Proposed (No Applications Received)",
-      "events": []
+      "events": [],
+      "sites": [
+        {
+          "label": "2184 Industrial Drive - LVIP I (Paxos)",
+          "kind": "data_center",
+          "address": "City of Bethlehem (Lehigh County)",
+          "lat": 40.647523,
+          "lon": -75.4224,
+          "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/",
+          "coords": "Latitude/longitude PA DEP publishes for project 10000082 in its Data Center Permit Tracker",
+          "as_of": "2026-12-16"
+        }
+      ]
     }
   ]
 }
