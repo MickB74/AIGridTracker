@@ -1,11 +1,11 @@
 {
   "name": "AI GridWatch moratorium tracker \u2014 summary",
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
   "count": 904,
   "states": 49,
-  "enacted": 702,
+  "enacted": 698,
   "proposed": 88,
   "official_sourced": 71,
   "by_state": {
@@ -86,7 +86,7 @@
     },
     "NC": {
       "total": 47,
-      "enacted": 39,
+      "enacted": 38,
       "proposed": 2
     },
     "FL": {
@@ -111,7 +111,7 @@
     },
     "WA": {
       "total": 19,
-      "enacted": 19,
+      "enacted": 18,
       "proposed": 0
     },
     "NM": {
@@ -131,7 +131,7 @@
     },
     "IN": {
       "total": 24,
-      "enacted": 20,
+      "enacted": 19,
       "proposed": 2
     },
     "AR": {
@@ -181,7 +181,7 @@
     },
     "PA": {
       "total": 19,
-      "enacted": 7,
+      "enacted": 6,
       "proposed": 2
     },
     "AZ": {
@@ -261,11 +261,9 @@
       "hays-county-tx",
       "baltimore-county-md",
       "paulding-county-ga",
-      "cumberland-county-nc",
       "snohomish-county-wa",
       "colleton-county-sc",
       "oklahoma-city-ok",
-      "starke-county-in",
       "coweta-county-ga",
       "jackson-county-mo",
       "fort-payne-al",
@@ -296,7 +294,6 @@
       "independence-mo",
       "archuleta-county-co",
       "galloway-township-nj",
-      "lycoming-county-pa",
       "haring-township-mi",
       "orion-township-mi",
       "newton-county-ga",
@@ -310,7 +307,6 @@
       "georgetown-ky",
       "shelby-county-ky",
       "webster-county-mo",
-      "spokane-county-wa",
       "pawhuska-ok",
       "cherry-county-ne"
     ],
@@ -322,11 +318,12 @@
       "hays-county-tx",
       "baltimore-county-md",
       "paulding-county-ga",
+      "cherokee-county-ga",
       "walker-county-ga",
       "gordon-county-ga",
-      "cumberland-county-nc",
       "mohawk-montgomery-co-ny",
       "yakima-county-wa",
+      "greensboro-nc",
       "snohomish-county-wa",
       "sanford-me",
       "colleton-county-sc",
@@ -334,7 +331,6 @@
       "russellville-ar",
       "louisville-ky",
       "oklahoma-city-ok",
-      "starke-county-in",
       "coweta-county-ga",
       "jackson-county-mo",
       "fort-payne-al",
@@ -384,7 +380,6 @@
       "chester-county-sc",
       "archuleta-county-co",
       "galloway-township-nj",
-      "lycoming-county-pa",
       "prichard-al",
       "savannah-ga",
       "lansing-mi",
@@ -408,7 +403,6 @@
       "shelby-county-ky",
       "webster-county-mo",
       "nodaway-county-mo",
-      "spokane-county-wa",
       "la-conner-wa",
       "bourbonnais-il",
       "harpersville-al",
@@ -429,7 +423,6 @@
       "dougherty-county-ga",
       "walker-county-ga",
       "gordon-county-ga",
-      "cumberland-county-nc",
       "mohawk-montgomery-co-ny",
       "yakima-county-wa",
       "greensboro-nc",
@@ -442,7 +435,6 @@
       "russellville-ar",
       "louisville-ky",
       "oklahoma-city-ok",
-      "starke-county-in",
       "coweta-county-ga",
       "jackson-county-mo",
       "springfield-mo",
@@ -512,7 +504,6 @@
       "chester-county-sc",
       "archuleta-county-co",
       "galloway-township-nj",
-      "lycoming-county-pa",
       "prichard-al",
       "savannah-ga",
       "lansing-mi",
@@ -540,7 +531,6 @@
       "orangetown-ny",
       "webster-county-mo",
       "nodaway-county-mo",
-      "spokane-county-wa",
       "la-conner-wa",
       "lincoln-county-wa",
       "bourbonnais-il",

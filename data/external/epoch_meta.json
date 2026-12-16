@@ -1,0 +1,10 @@
+{
+  "source": "https://epoch.ai/data/ai-data-centers",
+  "files": [
+    "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+    "https://epoch.ai/data/data_centers/data_centers.csv"
+  ],
+  "licence": "CC BY 4.0, credit Epoch AI",
+  "retrieved": "2026-12-16",
+  "sha256": "651cf7b170bbe77fe3cb98ee9fa44fc378712a7a560f14fab694d474a268e162"
+}
