@@ -98,7 +98,7 @@ BLOG_STORIES = [
         "body": """
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
 most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one. This week two stories
+for communities. This week two stories
 are about a pause finally catching up to a project, two are about the lines
 a moratorium draws — on a map and in megawatts — and the rest are reminders
 that buying more time is not the same as deciding anything.
@@ -126,14 +126,13 @@ data-center zoning ordinance in October instead. CityView NC and Cardinal
 Pine both describe December's vote as the council reversing course rather
 than following through on a plan already in motion.
 
-**What to learn — a council that rejects a moratorium once hasn't closed the
-question for good:** A failed motion is a vote on that specific ordinance,
-at that specific meeting, with that specific council majority — not a
-permanent ruling that the idea can never come back. Residents who keep
-showing up to hearings after an earlier loss, the way Fayetteville's did at
-the one CityView NC covered, can still get the outcome they wanted months
-later, especially once a separate process (here, the October zoning
-ordinance) has already done some of the groundwork. See the
+**Context: a council that rejects a moratorium once hasn't closed the
+question for good.** A failed motion is a vote on that specific ordinance,
+at that specific meeting, with that specific council majority, not a
+permanent ruling that the idea can never come back. In Fayetteville,
+residents kept speaking at hearings after the earlier loss, and the pause
+passed months later, after a separate process (here, the October zoning
+ordinance) had already done some of the groundwork. See the
 [North Carolina state page](/states/north-carolina.html), the
 [community page for Fayetteville](/communities/fayetteville-nc.html), our
 [moratorium tracker](/moratoriums.html), and our earlier look at
@@ -178,14 +177,14 @@ arguably more urgent for the resident who sued: whether Google can keep
 moving dirt at the site while that do-over is still pending, which turns
 entirely on how "activities performed pursuant to the agreement" gets read.
 
-**What to learn — a stop-work order's scope is its own legal fight, separate
-from the ruling that created it:** Winning an order that voids a government
+**Context: a stop-work order's scope is its own legal fight, separate
+from the ruling that created it.** An order that voids a government
 approval and halts "work" under it doesn't settle what counts as that work.
 A developer can argue in good faith that site preparation pre-dates or sits
-outside the voided agreement; a resident can argue the opposite. Watching a
-case like this means tracking two separate questions — was the approval
-valid, and what does the resulting order actually stop — not just the
-headline verdict. See the [Virginia state page](/states/virginia.html), the
+outside the voided agreement; a resident can argue the opposite. The case
+now turns on two separate questions, whether the approval was valid and
+what the resulting order actually stops, not just the headline verdict.
+See the [Virginia state page](/states/virginia.html), the
 [community page for Botetourt County](/communities/botetourt-county-va.html),
 the [project dossier](/projects/google-botetourt-greenfield-va.html), and
 our [permit paper-trail tools](/projects.html#records) for tracking a
@@ -237,15 +236,14 @@ counter-argument to the jobs and tax-revenue case a developer makes to win
 local support, and it stays available to residents whether or not the
 project ever breaks ground.
 
-**What to learn — read whose numbers you're being handed, on both sides:**
+**Context: both sets of numbers come from interested parties.**
 A developer's jobs projection is the developer's figure; an opposition
 group's commissioned study is the opposition group's figure. Route
 Fifty reported the Hicks study leaned on comparisons to other sites rather
 than a count specific to the Ridgeline project itself, and a state
 commerce-department page separately promotes hundreds of permanent jobs at
-the site — neither side's number is independently audited. Ask who paid
-for the study and what it measured before repeating either one at a
-hearing. See the [West Virginia state page](/states/west-virginia.html), the
+the site. Neither side's number is independently audited. See the
+[West Virginia state page](/states/west-virginia.html), the
 [community page for Mason County](/communities/mason-county-wv.html), and
 the [community page for Tucker County](/communities/tucker-county-wv.html).
 
@@ -280,12 +278,12 @@ already accepted. Amazon's purchase is the same pattern showing up on a map
 instead of in an ordinance's exemption clause: a company buying land just
 outside the boundary a city drew, rather than inside it.
 
-**What to learn — a moratorium's map is as important as its text:** A
+**Context: a moratorium's map is as important as its text.** A
 geographically partial pause creates an obvious incentive to site a project
 on the other side of the line, the same way a size-based exemption creates
-an incentive to build just under the threshold. Before relying on a
-moratorium to stop a specific project, check whether the parcel in question
-is actually inside the mapped boundary — not just inside the city limits.
+an incentive to build just under the threshold. Whether a pause reaches a
+specific project depends on whether the parcel is inside the mapped
+boundary, not just inside the city limits.
 See the [Colorado state page](/states/colorado.html), the
 [community page for Aurora](/communities/aurora-co.html), and our
 [moratorium tracker](/moratoriums.html).
@@ -321,13 +319,12 @@ AIB's own framing of its projects, staying "at or under" that number, shows
 a developer treating the moratorium's threshold less as a prohibition and
 more as a design spec to build to.
 
-**What to learn — a size-based moratorium is a line companies will design
-around:** When an ordinance exempts facilities below a megawatt (or
+**Context: a size-based moratorium is a line companies can design
+around.** When an ordinance exempts facilities below a megawatt (or
 square-footage, or acreage) threshold, that number becomes public
-information a developer can engineer toward — including by proposing
-several smaller facilities instead of one large one. Residents negotiating
-a CBA or reviewing a project application should ask whether a string of
-"just under the cap" proposals adds up to more total load than the
+information a developer can engineer toward, including by proposing
+several smaller facilities instead of one large one. A string of "just
+under the cap" proposals can add up to more total load than the
 moratorium was written to stop. See the
 [South Carolina state page](/states/south-carolina.html), the
 [community page for Spartanburg County](/communities/spartanburg-county-sc.html),
@@ -370,12 +367,12 @@ telling, hasn't had a new application to act on since October anyway — and
 the one large project already in the pipeline keeps moving regardless of
 either pause.
 
-**What to learn — an extension renews a pause, it doesn't rewrite what the
-pause covers:** A carve-out written into a moratorium's first version — for
-an already-approved project, a specific site, or anything else — persists
+**Context: an extension renews a pause, it doesn't rewrite what the
+pause covers.** A carve-out written into a moratorium's first version, for
+an already-approved project, a specific site, or anything else, persists
 through every renewal unless the council amends it. "The moratorium was
-extended" tells you a deadline moved; it doesn't tell you whether anything
-that was previously allowed to proceed is still allowed to proceed. See our
+extended" means a deadline moved; it doesn't say whether anything that was
+previously allowed to proceed is still allowed to proceed. See our
 [moratorium tracker](/moratoriums.html), the
 [community page for Savannah](/communities/savannah-ga.html), the
 [community page for Pittsburg](/communities/pittsburg-ca.html), and our
@@ -413,7 +410,7 @@ piece on [California's moratorium wave](/blog/california-moratorium-wave-2026).
 ---
 
 *Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -428,13 +425,14 @@ the newsletter below.*
         "author": "GridWatch AI",
         "tags": ["air quality", "gas turbines", "xAI", "Memphis", "Southaven", "Clean Air Act", "NAACP"],
         "summary": (
-            "A peer-reviewed MIT and Carbon Mapper study, reported by The New York Times on "
-            "Dec. 8, used NASA's TEMPO satellite to measure nitrogen oxides from the 69 "
-            "portable gas turbines powering SpaceX's Colossus 2 data center. It found almost "
-            "nothing before the turbines ran and about 870 kg of NOx an hour after, enough "
-            "that even the low end of the estimate would rank the site among the 14 largest "
-            "power-plant NOx emitters in the country. Mississippi says no rule was broken. "
-            "Here is what the study shows, what it doesn't, and how a resident can use it."
+            "A peer-reviewed MIT and Carbon Mapper study, reported by The New York "
+            "Times on Dec. 8, used NASA's TEMPO satellite to measure nitrogen "
+            "oxides from the 69 portable gas turbines powering SpaceX's Colossus 2 "
+            "data center. It found almost nothing before the turbines ran and about"
+            " 870 kg of NOx an hour after, enough that even the low end of the "
+            "estimate would rank the site among the 14 largest power-plant NOx "
+            "emitters in the country. Mississippi says no rule was broken. Here is "
+            "what the study shows, and what it doesn't."
         ),
         "body": """\
 For most of the last eighteen months, the argument over the gas turbines
@@ -496,8 +494,8 @@ satellite to see.
 
 ### The "19 times" figure — two framings
 
-You will see "19 times" in almost every headline about this study, and it is
-worth getting right before you repeat it:
+"19 times" appears in almost every headline about this study, and the two
+main sources frame it differently:
 
 - The **Times** reports that the 870 kg/hour average is roughly 19 times the
   maximum hourly rate allowed under the Mississippi permit for the **41
@@ -509,9 +507,8 @@ worth getting right before you repeat it:
 
 These are consistent — the permanent plant's limit assumes modern controls —
 but neither says the temporary turbines broke their own permit. They had
-none. The defensible way to say it at a hearing: *the temporary turbines
-emitted about 19 times the hourly rate Mississippi allows for the permanent
-plant built to replace them.*
+none. Stated precisely, the temporary turbines emitted about 19 times the
+hourly rate Mississippi allows for the permanent plant built to replace them.
 
 NOx matters because it is a family of gases that includes nitrogen dioxide,
 which the Clean Air Act regulates and which is linked to respiratory illness,
@@ -608,20 +605,10 @@ company, covers the period before and after the plant switched on, and
 publishes its method. And it showed that the regulators' own ground monitors
 were not positioned to see what happened.
 
-If a developer near you proposes "temporary," "bridge" or "portable" gas power
-while it waits for a grid connection, put these in writing before the vote:
-
-1. **How many units, how big, and until when?** Get a count, a megawatt
-   total and a hard end date in the approval itself, not in a press release.
-2. **Do they all have emissions controls from day one?** In Southaven, 55 of
-   69 did not, and that is the whole gap between a plume visible from space
-   and one that isn't.
-3. **Are there emissions caps on the temporary units?** Mississippi set none.
-4. **Who measures, where, and who sees it?** Ask for continuous emissions
-   monitoring on the units and a fence-line monitor downwind, with public
-   data. Regional monitors miles away can miss a plume.
-5. **What happens if the end date slips?** Write the consequence into the
-   agreement.
+In Southaven, the gap between a plume visible from space and one that isn't
+came down to equipment: 55 of the 69 portable units had no emissions
+controls, Mississippi set no emissions caps on the temporary fleet, and the
+regional monitors the company cites sit miles from the plant.
 
 ## See also
 
@@ -663,8 +650,8 @@ About twenty outlets covered the filing, and the headlines leaned on the
 phrase "jet engine" and a figure of 10,000 neighbors. The
 [57-page complaint](https://newjerseymonitor.com/wp-content/uploads/2026/12/Vineland-data-center-lawsuit.pdf),
 which the New Jersey Monitor published in full, is more specific than the
-coverage, and in a few places it says less than the headlines do. If you
-live near South Lincoln Avenue, here is what is actually in it.
+coverage, and in a few places it says less than the headlines do. Here is
+what is actually in it.
 
 One caution first. A complaint is one side's account. Nothing in it has been
 tested in court, no defendant has answered it, and no class has been
@@ -693,8 +680,7 @@ nuisance, nuisance per se, negligence, and negligence per se.
 The firms' press release
 [lists trespass](https://www.lieffcabraser.com/2026/12/lieff-cabraser-and-co-counsel-announce-federal-class-action-lawsuit-for-data-center-harms-against-microsoft-nebius-and-dataone/)
 among the allegations as well. The filed complaint has no trespass count,
-and the word does not appear in it. If you are describing this case to a
-neighbor or a council member, go by the complaint.
+and the word does not appear in it.
 
 The negligence per se claim is the one tied to a local law. It does not rest
 on a decibel limit. It rests on
@@ -815,17 +801,16 @@ So there are now two proposed classes with different lawyers, different
 defendants and different boundaries. The reporting we read does not say how
 the two cases will be coordinated, and we are not going to guess.
 
-## What a resident can take from this
+## What the filing does and does not change
 
-**Check the boundaries, not the radius.** The federal class is defined by
-named roads and water bodies. "Three miles" is a lawyer's shorthand.
+**The boundaries, not the radius, define the class.** The federal class is
+defined by named roads and water bodies. "Three miles" is a lawyer's shorthand.
 
 **The record residents built is in the complaint.** It cites a March 2026
 county health department noise citation, more than 100 noise complaints, the
 Vineland Environmental Commission's written comments, and Planning Board
 minutes from June 2024 in which the board was told that data centers "almost
-have no noise to them at all." Complaints filed with an agency, and remarks
-made on the record at a hearing, are what a lawsuit can later point to.
+have no noise to them at all."
 
 **A lawsuit is slow.** Nothing in this filing changes what the generators
 are allowed to do this week. That still sits with DEP.
@@ -858,9 +843,8 @@ cyberattack, and the boys have to work out what is really happening.
 
 What is really happening is data centers. This is the second time in a
 six-episode season the show has built an episode around them, and the finale
-is the sharper of the two. If you are a few weeks from a zoning vote, the
-plot will feel familiar, and the ending is worth thinking about before your
-own hearing.
+is the sharper of the two. In towns facing a zoning vote, the plot will feel
+familiar.
 
 A note on sourcing: this post describes the episode from published recaps
 and the official synopsis, not from a transcript. Where the recaps differ, we
@@ -944,10 +928,10 @@ over a vote the county never described on its agenda.
 ## What the show exaggerates
 
 The episode's version of the harm is a town-wide blackout caused directly by
-the data centers. Take that as a cartoon. The Pew numbers above measure what
+the data centers. That is a cartoon. The Pew numbers above measure what
 people believe about costs and quality of life, not what a specific project
-has done to a specific grid. At a hearing, argue from your utility's own
-filings and the project's own load request, not from a TV plot. Our
+has done to a specific grid. That evidence sits in a utility's own filings
+and a project's own load request. Our
 [permit paper trail](/projects) shows where those records live for each
 project we track.
 
@@ -986,7 +970,7 @@ with an amendment
 That date is Tuesday. What replaces the pause is the open question, and the
 [Nashville briefing](/communities/nashville-tn.html) tracks it.
 
-## The takeaway for your hearing
+## The ending
 
 In the episode, the town learns everything and changes nothing. The exposure
 is the climax, and then the people in the room accept the first offer that
@@ -1033,9 +1017,9 @@ permanent zoning ordinance to replace the pause, and the Plan Commission takes
 its first look on Monday, November 30.
 
 Local coverage has called it a hyperscale ban, and the city uses that word
-too. What the ordinance actually contains is a size limit. That difference is
-worth understanding if your town is partway through its own moratorium and
-has to decide what comes after it.
+too. What the ordinance actually contains is a size limit. That difference
+matters for any town partway through its own moratorium that has to decide
+what comes after it.
 
 Nothing here is law yet. The ordinance has been introduced and referred to
 committees. The city's own page says the text
@@ -1134,8 +1118,8 @@ moratorium "cannot be used to indefinitely prevent development and cannot be
 used to wait for other entities, like the state, to create rules for data
 centers."
 
-That is the city's reading of Wisconsin law, not a universal rule, and it is
-worth checking what your own state allows. But the logic applies widely. A
+That is the city's reading of Wisconsin law, not a universal rule; other
+states set their own limits. But the logic applies widely. A
 moratorium buys time to write rules. If the time runs out and no rules exist,
 the old code comes back. In Madison's case the city says that would mean
 "almost any type of data center development could be allowed" in business
@@ -1175,23 +1159,17 @@ From the city's page, confirmed by
 
 WMTV reports January 12 is the last scheduled council meeting before the
 moratorium expires on January 24. Every committee takes written comment by
-email, and the city says you do not need to attend to submit one.
+email, and the city says attendance is not required to submit one.
 
-## If your town is mid-moratorium
+## What stands out in the drafting
 
-Three things from Madison's file are worth borrowing.
-
-First, ask your planning staff for the same two lists Madison published: what
-the municipality can regulate under state law and what it cannot. It ends a
-lot of arguments about bans the town has no power to enact.
-
-Second, look at how the cap is written. Putting the size limit inside the
-definition of the use, and barring planned-development zoning from exceeding
-it, closes the two doors a large project would normally try.
-
-Third, watch the calendar. Madison scheduled its final vote 12 days before
-the pause ends. A moratorium that expires before the replacement passes
-protects no one.
+Madison published two lists up front: what a Wisconsin municipality can
+regulate under state law and what it cannot. Putting the size limit inside
+the definition of the use, and barring planned-development zoning from
+exceeding it, closes the two routes a large project would normally try. The
+timing is tight: the final vote is scheduled 12 days before the pause ends,
+and if the pause expires before the replacement passes, the old code comes
+back.
 
 ## See also
 
@@ -1220,9 +1198,9 @@ Everything below comes from the reporting listed at the end of this post. Where 
 
 ## What the council passed
 
-The moratorium prohibits data centers "west and south of the intersection of Powhaton Road and Interstate 70," according to [Sentinel Colorado](https://sentinelcolorado.com/metro/aurora-city-council-passes-data-center-moratorium-through-september-2027/). [Mile High CRE](https://milehighcre.com/aurora-city-council-approves-data-center-moratorium/) gives the same boundary and identifies the measure as Resolution R2026-146. It says the moratorium bars the acceptance, processing and approval of new data center applications in that area. [Denver7](https://www.denver7.com/news/local-news/vantage-drops-plans-for-data-center-after-community-concerns) quotes the boundary with a different road, "Aerotropolis Parkway," so check the adopted text before relying on a specific intersection.
+The moratorium prohibits data centers "west and south of the intersection of Powhaton Road and Interstate 70," according to [Sentinel Colorado](https://sentinelcolorado.com/metro/aurora-city-council-passes-data-center-moratorium-through-september-2027/). [Mile High CRE](https://milehighcre.com/aurora-city-council-approves-data-center-moratorium/) gives the same boundary and identifies the measure as Resolution R2026-146. It says the moratorium bars the acceptance, processing and approval of new data center applications in that area. [Denver7](https://www.denver7.com/news/local-news/vantage-drops-plans-for-data-center-after-community-concerns) quotes the boundary with a different road, "Aerotropolis Parkway," so the adopted text is the authority on the specific intersection.
 
-Three limits apply, and they are the part a resident should know:
+Three limits apply:
 
 - **It is partial.** Sentinel reports that Mayor Mike Coffman described it as a compromise that leaves out the vacant land on the east side of the city. The [Denver Gazette](https://www.denvergazette.com/2026/11/23/vantage-drops-aurora-location-for-trident-data-center/) quotes Coffman as excluding vacant land north of I-70 and east of Powhaton Road, which it describes as far from residential areas. Denver7's lede, by contrast, calls it a moratorium "within city limits." The other outlets describe a limited area.
 - **Applications already accepted are exempt.** Sentinel says this "includes Trident," and Mile High CRE confirms that previously accepted applications are exempt.
@@ -1236,7 +1214,7 @@ The Gazette reports that City Attorney Pete Schulte announced Vantage's decision
 
 Per the Gazette, Vantage had asked council in late October for at least 90 days to find another site and for the city to hold off on new data center rules. The Gazette also reports that council had advanced a resolution in a study session urging Vantage to move Trident, and that Vantage's announcement came before the formal vote. Outlets disagree on what happened to that resolution afterward. Sentinel says it was pulled from the agenda. Mile High CRE says it was postponed and returns on Dec. 7. Nothing in the coverage we read settles which is right.
 
-The reporting does not agree on how large the project was. The Gazette describes two stories and 1.5 million square feet on 108 acres, at the northwest corner of E-470 and East 48th Avenue. Mile High CRE gives about 860,000 square feet on 108 acres in two buildings. [Newsweek](https://www.newsweek.com/colorado-aurora-data-center-moratorium-trident-12762912) gives about 861,866 square feet, and Denver7 says nearly 900,000. None of the pages we read gives a megawatt figure. If you are citing Trident's size, cite the outlet and say the figures differ.
+The reporting does not agree on how large the project was. The Gazette describes two stories and 1.5 million square feet on 108 acres, at the northwest corner of E-470 and East 48th Avenue. Mile High CRE gives about 860,000 square feet on 108 acres in two buildings. [Newsweek](https://www.newsweek.com/colorado-aurora-data-center-moratorium-trident-12762912) gives about 861,866 square feet, and Denver7 says nearly 900,000. None of the pages we read gives a megawatt figure.
 
 Vantage's statement, as Denver7 reproduces it, also cites more than 3,000 construction jobs and 30 to 50 permanent jobs. Those are the company's figures. Sentinel quotes a labor union representative, Chaz Tedesco, who opposed the pause: "Aurora should not have to choose between protecting neighborhoods and supporting jobs."
 
@@ -1244,7 +1222,7 @@ Vantage's statement, as Denver7 reproduces it, also cites more than 3,000 constr
 
 Separately on Nov. 23, council voted unanimously on a ban on future sales and use tax incentives for data centers, per [Sentinel Colorado](https://sentinelcolorado.com/metro/aurora-city-council-passes-data-center-moratorium-through-september-2027/). It ends the practice of remitting sales or use tax back to data centers in exchange for jobs, but it does not apply to existing agreements. Sentinel's [earlier report on the ban](https://sentinelcolorado.com/metro/aurora-data-center-tax-incentive-ban-advances-amid-another-failed-push-for-a-moratorium/) says the city has already committed to four incentive agreements with a maximum total rebate of about $83 million, and that one of them, for Trident, could receive up to $39 million. Sentinel adds that the ban needs one more vote before it takes effect.
 
-Read that carefully. Vantage has dropped the site, but nothing in the coverage says the Trident incentive agreement is void or what happens to it. We found no reporting on that, so we are not claiming either way. Councilmember Coombs called the ban "performative" but voted for it, per Sentinel.
+Vantage has dropped the site, but nothing in the coverage says the Trident incentive agreement is void or what happens to it. We found no reporting on that, so we are not claiming either way. Councilmember Coombs called the ban "performative" but voted for it, per Sentinel.
 
 ## What comes next
 
@@ -1252,12 +1230,12 @@ Sentinel reports that council is working on development code changes. One propos
 
 Quotes from the meeting show the council is not of one mind on the goal. Coffman said, per Sentinel, "I'm just grateful that the nightmare is over with and that you prevailed." Councilmember Hancock said "data centers are here to stay" and that she is not in favor of the word moratorium. Councilmember Jackson said residents "don't want data centers in Aurora, period," and voted yes because the votes were not there for a total ban.
 
-## What this means if you are watching a similar fight
+## What the moratorium does and does not cover
 
-1. **Check the map.** A partial moratorium protects only the area it names. Aurora's covers the south and west, and the exclusion is vacant land in the east.
-2. **Check what is grandfathered.** Accepted applications are exempt. Trident was in that exempt group, and it left anyway. Residents had no legal lever on it from the moratorium.
-3. **Ask about existing incentive agreements.** A ban on new incentives leaves signed deals alone. The $83 million figure is a ceiling on agreements already made.
-4. **The next fight is the rulebook.** The pause lasts until the code is rewritten, so the setback distance and noise standards are where the outcome is decided.
+1. **The map.** A partial moratorium covers only the area it names. Aurora's covers the south and west, and the exclusion is vacant land in the east.
+2. **What is grandfathered.** Accepted applications are exempt. Trident was in that exempt group, and it left anyway. The moratorium gave residents no legal lever on it.
+3. **Existing incentive agreements.** A ban on new incentives leaves signed deals alone. The $83 million figure is a ceiling on agreements already made.
+4. **The rulebook.** The pause lasts until the code is rewritten, so the setback distance and noise standards are where the outcome is decided.
 5. **The site is not resolved.** Vantage said it is still looking for an alternative location. The Gazette said it had found none yet.
 
 ## Sources read
@@ -1282,11 +1260,10 @@ Quotes from the meeting show the council is not of one mind on the goal. Coffman
                  "FOIA", "lawsuits", "performance agreement", "accountability"],
         "summary": (
             "A Virginia circuit judge voided Botetourt County's 2025 deal with "
-            "Google and ordered construction stopped, because supervisors "
-            "voted on it after a closed session without saying what it was. "
-            "The county can hold a proper hearing and vote again. Here is "
-            "what the ruling says, what it does not, and what to check in "
-            "your own county's minutes."
+            "Google and ordered construction stopped, because supervisors voted on "
+            "it after a closed session without saying what it was. The county can "
+            "hold a proper hearing and vote again. Here is what the ruling says, "
+            "and what it does not."
         ),
         "body": """
 On Monday, November 23, a circuit judge in Botetourt County, Virginia ordered
@@ -1295,9 +1272,9 @@ Greenfield. He did not rule that the project is bad for the county, uses too
 much water, or violates zoning. He ruled that the Board of Supervisors never
 told the public what it was voting on.
 
-That is a narrower win than the headlines suggest, and a more useful one. Most
-residents fighting a data center cannot prove the project is harmful. Many can
-check whether their local board followed its own state's open-meetings law.
+That is a narrower ruling than the headlines suggest. It turns on process,
+not on the project's merits: whether the board followed the state's
+open-meetings law.
 
 ## What the judge ruled
 
@@ -1344,7 +1321,7 @@ vote."
 
 The county's lawyer described the problems as "technical violations" and said
 "magic words" were not used. The judge's answer, as quoted by Cardinal News,
-is the part worth remembering: the act "is a technical and strictly procedural
+is the core of the ruling: the act "is a technical and strictly procedural
 act," so "'magic words' must be used and 'technical violations' are not
 excused."
 
@@ -1362,8 +1339,7 @@ concluded the board's action "never became effective." Cardinal News reports
 he relied on a 2023 Virginia Supreme Court decision that voided Fairfax
 County's rewritten zoning ordinance over an open-meetings violation.
 
-Two neighboring sections matter to anyone thinking about a similar case in
-Virginia.
+Two neighboring sections also bear on open-meetings cases in Virginia.
 [Section 2.2-3712(A)](https://law.lis.virginia.gov/vacode/title2.2/chapter37/section2.2-3712/)
 requires the motion to enter closed session to identify the subject matter,
 state the purpose, and cite the exemption, and says a general reference is not
@@ -1416,31 +1392,17 @@ And the board that votes next is not the board that voted in 2025. Two of the
 five supervisors from that meeting are gone, replaced by members elected a few
 months after the deal was announced.
 
-## What to check in your own county
+## Beyond Virginia
 
 This ruling applies Virginia law. Every state has its own open-meetings act,
 with its own notice rules, deadlines and remedies, and a violation that
-voids a vote in Virginia may not void one where you live. So the lesson is
-not "sue over the agenda." It is that the paper trail of the
-approval meeting is public, checkable, and sometimes decisive.
-
-For the meeting where your project's key agreement was approved, pull the
-published agenda, the minutes, and the video if one exists, and ask:
-
-1. Was the item on the agenda that was published before the meeting, or added
-   during it?
-2. If there was a closed session, what did the motion to close say? Did it
-   name the subject, or only a category like "economic development"?
-3. When the board came back and voted, did anyone say out loud what the
-   resolution was and what it committed the county to?
-4. Was the public told at the time of the vote, or later?
-5. What does your state's law say happens to a vote that skipped those steps,
-   and how long do you have to challenge it?
-
-Question five needs a lawyer licensed in your state. The first four need a
-records request and an evening. In Botetourt, residents had been saying for
-more than a year that the process was wrong. What changed the outcome was
-finding the specific sentence in the statute that the meeting did not satisfy.
+voids a vote in Virginia may not void one elsewhere. What decided Botetourt
+was the public paper trail of the approval meeting: whether the item was on
+the published agenda, what the motion to enter closed session said, whether
+anyone stated what the resolution was when the board reconvened, and when
+the public was told. In Botetourt, residents had been saying for more than a
+year that the process was wrong. What changed the outcome was the specific
+sentence in the statute that the meeting did not satisfy.
 
 ## See also
 
@@ -1491,7 +1453,7 @@ finding the specific sentence in the statute that the meeting did not satisfy.
         "body": """
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
 most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one. This week's roundup
+for communities. This week's roundup
 runs from the country's single largest concentration of data centers to a
 town of about 11,000 people outside Scranton, and it shows the full range of
 ways a local government can respond to a project it didn't ask for.
@@ -1518,18 +1480,17 @@ other county's debate eventually gets compared to. A year-long pause there
 is a different kind of signal than the same pause in a town most people
 have never heard of.
 
-**What to learn — a "pause" and a "moratorium" aren't always the same
-legal tool, and the difference can decide what a county is allowed to do:**
+**Context: a "pause" and a "moratorium" aren't always the same
+legal tool, and the difference can decide what a county is allowed to do.**
 Virginia Mercury reported that the Loudoun County Attorney's Office had
 already determined the Board does not have the legal authority to halt
 *by-right administrative* applications — only the newer category of
 applications that require a legislative vote. That is why county
 officials are careful to call this a "pause" on legislative applications
 rather than a blanket moratorium: it is the broadest tool state law
-actually gives them, not the broadest tool they might want. Before you
-cite a neighboring county's moratorium as a model, find out whether your
-own state's enabling law lets your locality do the same thing, or only
-part of it. See the [Virginia state page](/states/virginia.html) and the
+actually gives them, not the broadest tool they might want. What one
+locality can pause depends on what its own state's enabling law allows.
+See the [Virginia state page](/states/virginia.html) and the
 [moratorium tracker](/moratoriums.html).
 
 *Sources: [Data Center Dynamics, Nov 17](https://www.datacenterdynamics.com/);
@@ -1568,13 +1529,12 @@ is dead, not paused: Minneapolis will spend the next month with zero data
 center rules in place while a new draft works through the planning
 process.
 
-**What to learn — know the override number before the vote, not after:**
+**Context: the override number is fixed before the vote.**
 A council that passes something on a narrow 7-6 margin has, by definition,
 not secured the votes to survive a mayoral veto if most charters require a
 two-thirds majority to override one — Minneapolis needed nine of thirteen.
-If your city's data center ordinance clears committee by a one- or
-two-vote margin, that margin tells you whether a veto is survivable before
-the mayor ever uses one. Rochester took the simpler, blunter path — a
+A one- or two-vote margin on a data center ordinance shows whether a veto
+is survivable before the mayor ever uses one. Rochester took the simpler, blunter path — a
 pause needs only a majority, which is why it passed with no project even
 on file yet. See the [Minnesota state page](/states/minnesota.html) and
 the [moratorium tracker](/moratoriums.html).
@@ -1611,15 +1571,14 @@ specific project, the NOVVA data center in Bayview, had been planning to
 grow from 9 to 36 megawatts by 2028; that expansion stays frozen for
 another ten months.
 
-**What to learn — an unfinished environmental study is itself a reason to
-extend a pause, and that's by design:** Several of the moratoriums we
-track exist specifically to buy time for a study the locality hasn't
-finished yet. When a report comes back incomplete or inconclusive, as
-San Francisco's did, that isn't a reason to let the pause lapse — in a
-well-run process it's the reason to extend it until the study is actually
-done. If your town's moratorium was passed "to study impacts," ask what
-specifically the study is supposed to answer, and whether an incomplete
-answer extends the pause or ends it. See the
+**Context: an unfinished environmental study can itself be the reason to
+extend a pause.** Several of the moratoriums we track exist specifically
+to buy time for a study the locality hasn't finished yet. When a report
+comes back incomplete or inconclusive, as San Francisco's did, extending
+the pause until the study is done is the course that design points to.
+For a moratorium passed "to study impacts," much depends on what the study
+is supposed to answer, and whether an incomplete answer extends the pause
+or ends it. See the
 [California state page](/states/california.html) and the
 [community page for San Francisco](/communities/san-francisco-ca.html).
 
@@ -1652,14 +1611,13 @@ percentages on a petition — that most residents watching a town board
 meeting have never heard of and that may not be resolved for days or weeks
 after the vote itself.
 
-**What to learn — in New York, and in some other states, a landowner
-protest petition can quietly change the number of votes a zoning change
-needs:** This is the single most consequential thing to check after a
-close local vote on a data center ban or ordinance: does your state's
-zoning enabling law let a qualifying group of affected landowners — not
-voters generally, specifically landowners — force a supermajority? If it
-does, find out the exact threshold (acreage percentage, not signature
-count) before declaring the vote final. See the
+**Context: in New York, and in some other states, a landowner protest
+petition can quietly change the number of votes a zoning change needs.**
+After a close local vote on a data center ban or ordinance, whether the
+result is final can depend on whether the state's zoning enabling law
+lets a qualifying group of affected landowners (not voters generally,
+specifically landowners) force a supermajority, and on the exact
+threshold, which is an acreage percentage, not a signature count. See the
 [New York state page](/states/new-york.html) and the
 [moratorium tracker](/moratoriums.html) for how we flag a status that
 hasn't actually settled yet.
@@ -1691,8 +1649,8 @@ settlement ends that fight by giving the borough guaranteed cash instead of
 the conditional-use hearings where residents could have pushed for
 specific limits (noise, setbacks, water use) project by project.
 
-**What to learn — a CBA that trades away your public hearing is trading
-away more than a vote:** A community benefits agreement is only as good as
+**Context: a CBA that trades away a public hearing trades away more than
+a vote.** A community benefits agreement is only as good as
 what it actually locks in, and what it gives up to get there. Olyphant's
 deal secures a payment schedule, but it also waives the conditional-use
 process — the mechanism that would have let the borough attach
@@ -1701,8 +1659,7 @@ CBA negotiated by one government body doesn't automatically cover every
 body with a stake in the outcome: a school district that isn't a signatory
 has no claim on the settlement, even though it's the one that will see new
 students, new infrastructure demands, or new tax base depending on how the
-deal is actually structured. Before your town trades hearings for cash,
-ask who else is affected and whether they're in the room. See the
+deal is actually structured. See the
 [community page for Olyphant](/communities/olyphant-pa.html).
 
 *Sources: [WVIA, Nov 18](https://www.wvia.org/);
@@ -1733,15 +1690,14 @@ lawsuit is not, by itself, a legal bar to a county continuing to approve
 permits; only a court order — an injunction — can do that, and none has
 been issued here.
 
-**What to learn — "approved" rarely means the last approval, and a
-lawsuit doesn't pause anything unless a judge says so:** Large projects
+**Context: "approved" rarely means the last approval, and a lawsuit
+doesn't pause anything unless a judge says so.** Large projects
 clear review in stages — rezoning, then a preliminary site plan, then a
 detailed development plan, then permits — and a story that says a project
-was "approved" is usually describing one stage, not the whole thing. Ask
-which stage, and what's still ahead. Separately, if you're counting on a
-lawsuit to slow a project down while it's litigated, check whether anyone
-has actually asked for — and been granted — a preliminary injunction;
-otherwise the county keeps approving things on its normal schedule while
+was "approved" is usually describing one stage, not the whole thing.
+Separately, a lawsuit slows a project only if someone has asked for, and
+been granted, a preliminary injunction; otherwise the county keeps
+approving things on its normal schedule while
 the case proceeds in parallel. See the
 [Georgia state page](/states/georgia.html) and the
 [Project Camellia dossier](/projects/openai-project-camellia-effingham-ga.html).
@@ -1772,14 +1728,12 @@ writing permanent rules, which is the same justification Loudoun, San
 Francisco and several towns on our tracker have used for their own
 extensions this year.
 
-**What to learn — your state's statutory cap on moratorium length tells
-you how often your town has to come back and vote:** Virginia caps a
-legislative pause at 12 months. Oregon caps one at 120 days. Those are
-wildly different rhythms for the same tool, and neither is a surprise if
-you read your own state's enabling statute before the first vote.
-A town that has to renew every four months gives residents four more
-chances a year to show up and be heard than one that only has to renew
-once a year — know which clock your own town is on. See the
+**Context: a state's statutory cap on moratorium length sets how often a
+town has to come back and vote.** Virginia caps a legislative pause at 12
+months. Oregon caps one at 120 days. Those are wildly different rhythms
+for the same tool, each set in the state's enabling statute. A town that
+has to renew every four months holds more public votes on the question
+each year than one that renews once a year. See the
 [Oregon state page](/states/oregon.html) and the
 [community page for Hillsboro](/communities/hillsboro-or.html).
 
@@ -1808,7 +1762,7 @@ once a year — know which clock your own town is on. See the
 ---
 
 *Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -1840,8 +1794,8 @@ no fixed dollar amount.
 
 That money becomes buildings, substations and power plants in specific
 counties. The prospectus does not say which ones. It contains no megawatt
-figures and no U.S. site names. To find out where Anthropic is going, a resident
-has to read its landlords' filings instead. This post does that for one site
+figures and no U.S. site names. Where Anthropic is going shows up instead in
+its landlords' filings. This post reads them for one site
 and sets it beside what the company has promised.
 
 ## What Anthropic has promised
@@ -1895,7 +1849,7 @@ According to that filing:
   and the cost of electricity.
 - A second lease covers **191 megawatts** at Riot's site in Rockdale.
 
-One clause deserves attention from anyone who follows the Texas grid. The
+One clause bears directly on the Texas grid. The
 filing says Riot may not curtail the tenant's power load, other than as
 mandatorily ordered by the utility or grid operator, or enroll the premises
 in voluntary demand response programs without the tenant's consent.
@@ -1908,21 +1862,20 @@ grid operator orders otherwise or Anthropic agrees.
 
 That is not a broken promise. Anthropic's February post says it will invest
 in ways to reduce its draw at peak times, and nothing in the lease stops it
-from consenting. But the lease puts that decision with the tenant, and
-residents of a state that has been through grid emergencies are entitled to
-ask how it will be used.
+from consenting. But the lease puts that decision with the tenant, in a
+state that has been through grid emergencies.
 
-## Questions the documents leave open
+## What the documents do not show
 
 None of what follows is an accusation. These are the things we looked for
 and did not find.
 
-1. **Is there a signed community benefit agreement at Corsicana or
-   Rockdale?** The policy page promises tens of millions per data center,
+1. **A signed community benefit agreement at Corsicana or Rockdale.** The
+   policy page promises tens of millions per data center,
    and says the company committed millions to repair a water system near
    one Texas data center, without naming the town. We found no signed
    agreement at any named site.
-2. **Does the tax-incentive pledge cover a leased site with a history?**
+2. **Whether the tax-incentive pledge covers a leased site with a history.**
    Navarro County commissioners
    [declined a reinvestment zone Riot requested in 2024](https://www.corsicanadailysun.com/news/commissioners-deny-reinvestment-zone-disapprove-bitcoin-tax-abatements/article_c294df5a-e075-11ee-a6d7-33f12c762991.html)
    after residents objected. We have not confirmed what, if any, abatement
@@ -1930,10 +1883,10 @@ and did not find.
    property taxes, the question of whether "no local tax incentives at future
    sites" covers an existing landlord arrangement is one for the company and
    the county.
-3. **Where is the price method?** The pledge to cover price increases
+3. **The price method.** The pledge to cover price increases
    depends on how the increase is measured. Until the method is published,
    nobody outside the company can check the arithmetic.
-4. **How much of the power is gas?** The prospectus says some planned
+4. **How much of the power is gas.** The prospectus says some planned
    facilities rely on dedicated on-site natural gas generation, with fuel
    costs passed through to Anthropic without a cap. The policy page says
    much of its new power is natural gas. On-site gas plants need air
@@ -1949,25 +1902,6 @@ filing for a 1.44-gigawatt campus about 250 kilometers west of Brisbane,
 with Anthropic as anchor tenant, drew nearly 600 public submissions, of
 which 595 opposed it or asked for delay
 ([via ThePrint](https://theprint.in/world/anthropics-australian-data-centre-overwhelmingly-opposed-by-residents/3103784/)).
-
-## How to use this if Anthropic is coming to your county
-
-The useful thing about written commitments is that you can hold someone to
-them. If a developer in your county says the tenant is Anthropic, print the
-policy page and bring it to the meeting. Then ask, on the record:
-
-1. Will you sign a community benefit agreement here, for how much, and who
-   enforces it?
-2. Is this site receiving any local tax abatement, including one granted to
-   the landlord?
-3. Has any official been asked to sign a nondisclosure agreement, by you or
-   by the developer?
-4. What is your estimate of this site's effect on local electricity prices,
-   and how was it calculated?
-5. Will this load take part in demand response?
-
-A company that has published these commitments should be able to answer all
-five. Record the answers.
 
 ## See also
 
@@ -1990,7 +1924,13 @@ five. Record the answers.
         "author": "GridWatch AI",
         "tags": ["election 2026", "House", "New Jersey", "Maine", "Wyoming",
                  "New York", "Virginia", "super PAC", "ratepayers", "accountability"],
-        "summary": "Our House tracker now records a result for every one of the 440 seats on the ballot: 434 winners and six races still in a recount or runoff. Seventy-eight winners have a documented position on data centers. Another 240 are on the record only for one near-unanimous vote. The rest have said nothing we could find, including the new member for the South Jersey district where Vineland sits. What the results show, where they cut against the easy story, and how to look up your own district.",
+        "summary": ("Our House tracker now records a result for every one of the 440 seats "
+                   "on the ballot: 434 winners and six races still in a recount or runoff."
+                   " Seventy-eight winners have a documented position on data centers. "
+                   "Another 240 are on the record only for one near-unanimous vote. The "
+                   "rest have said nothing we could find, including the new member for the"
+                   " South Jersey district where Vineland sits. What the results show, and"
+                   " where they cut against the easy story."),
         "body": """Every seat on the 2026 House ballot now has a result on our
 [House race tracker](/house-races.html): 434 with a winner and six still
 open. Each result links to the page it was read from. Most are news
@@ -1999,11 +1939,10 @@ labels its results official.
 
 The New York Times counted
 [257 Democratic seats with seven races uncalled as of Nov. 17](https://gvwire.com/?p=278474).
-That is the national picture. This post is about a narrower question that
-matters more if a data center is proposed near you: what has your
-representative actually said about it?
+That is the national picture. This post is about a narrower question: what
+has each representative actually said about data centers?
 
-For most districts, the honest answer is very little.
+For most districts, the answer is very little.
 
 ## The count
 
@@ -2019,8 +1958,7 @@ Of the 434 winners in our records:
   it.
 - **116 have no record we could find.** Many of these are new members.
 
-So roughly one winner in five has said something specific enough to hold
-them to.
+So roughly one winner in five has said something specific on the issue.
 
 ## Leaning toward faster buildout did not cost House members their seats
 
@@ -2044,8 +1982,8 @@ seats anyway: Gabe Evans in Colorado's 8th, the
 and Jeff Van Drew in New Jersey's 2nd.
 
 In House races, incumbency and the national mood decided more than any
-candidate's data center position did. Anyone telling you the House results
-were a referendum on data centers is ahead of the evidence.
+candidate's data center position did. Reading the House results as a
+referendum on data centers goes beyond the evidence.
 
 ## New Jersey's 2nd: a new member with no record
 
@@ -2063,8 +2001,7 @@ We have found no documented statement or action by Mullock on data centers.
 That is not a criticism of him. It is a gap, and it may be a gap in our
 research. But it means the district with one of the most contested data
 centers in the state is now represented by someone whose position residents
-cannot look up. If you have a source, [send it to us](/about.html). If you
-live there, it is a fair first question to put to his office.
+cannot look up. If you have a source, [send it to us](/about.html).
 
 ## New members who did take a position
 
@@ -2128,22 +2065,13 @@ We will update each when it is settled. California counties certify by
 Dec. 3 and the state by Dec. 11,
 [according to AP](https://www.ajc.com/news/2026/11/more-than-a-dozen-key-races-remain-too-early-to-call-one-week-after-election-day/).
 
-## Look up your district
-
-1. Open the [House tracker](/house-races.html) and type your state or your
-   representative's name.
-2. If your representative has a cited record, read the items and the date
-   we read them. A position from last spring may have moved.
-3. If the record is only the 417-3 vote, that is a starting point for a
-   letter, not an answer. The question to ask is what they will do beyond a
-   bill that nearly everyone supported.
-4. If there is no record, ask for one. A new member's staff is building its
-   list of constituent concerns right now. Being on it early is worth more
-   than being on it late.
+## Why the House matters here
 
 The federal government does not decide whether a data center gets built in
-your county. Your county does. But Congress sets the rules for who pays for
-the transmission lines, and that is the part that shows up on your bill.
+a given county. The county does. But Congress sets the rules for who pays for
+the transmission lines, and that is the part that shows up on residential
+bills. The [House tracker](/house-races.html) lists each member's cited
+record and the date we read it.
 
 ## See also
 
@@ -2168,7 +2096,7 @@ the transmission lines, and that is the part that shows up on your bill.
         "body": """Nvidia reported quarterly results on Nov. 17. The headline numbers were
 [revenue of $115.8 billion, up 103% from a year earlier, with $107.6 billion of it from data centers](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx).
 
-The number that matters to a resident is in a different document. The
+The number that matters locally is in a different document. The
 [CFO commentary filed with the SEC the same day](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27cfocommentary.htm)
 shows Nvidia has issued guarantees with a maximum exposure of $118.0 billion
 to help other companies build data centers. Of that, $105.0 billion is
@@ -2176,9 +2104,8 @@ credit support for one project: SB Energy's PORTS-Pike Technology Campus in
 Pike County, Ohio.
 
 A company that sells chips is now backing the land, the power and the
-buildings. If you live in southern Ohio, that tells you how badly the
-industry wants this site finished. It does not tell you the site has its
-approvals.
+buildings. That shows how badly the industry wants this site finished. It
+does not mean the site has its approvals.
 
 ## What the filing says
 
@@ -2273,25 +2200,24 @@ that:
   of Engineers as lead agency, and Ohio EPA had found a water-quality filing
   incomplete in July.
 
-We have not re-checked the status of those approvals since August, so treat
-them as the list of places to look, not as current status. The Ohio Power
+We have not re-checked the status of those approvals since August, so they
+describe what was pending then, not current status. The Ohio Power
 Siting Board holds public hearings and accepts public comments on
 transmission lines. A line across two counties affects landowners well
 outside Pike County.
 
-## Questions worth asking in Pike County
+## What the disclosures leave open
 
-1. **Who is on the hook if a building is finished and OpenAI stops
-   paying?** Under Nvidia's August disclosure, Nvidia, up to the $105
-   billion cap. That protects the landlord. Ask what protects the county's
-   tax base and the utility's other customers.
-2. **Is the $4.2 billion grid investment a binding condition?** A press
-   release is not a tariff. Ask AEP Ohio and the Public Utilities Commission
-   of Ohio where the commitment is written into an approved rate schedule.
-3. **What are the terms of the $80 million fund?** Who controls it, over how
-   many years, and what happens to it if only the first phase is built.
-4. **Which gas plants, and where?** More than 9 gigawatts of gas generation
-   means air permits. Each one has a public comment period.
+Under Nvidia's August disclosure, if a building is finished and OpenAI stops
+paying, Nvidia covers the shortfall up to the $105 billion cap. That protects
+the landlord; the disclosures do not address the county's tax base or the
+utility's other customers. The $4.2 billion grid investment is described in a
+press release, and a press release is not a tariff; neither announcement says
+whether the commitment is written into a rate schedule approved by the Public
+Utilities Commission of Ohio. The terms of the $80 million fund, including who
+controls it, over how many years, and what happens to it if only the first
+phase is built, have not been published. And more than 9 gigawatts of gas
+generation means air permits, each with a public comment period.
 
 Ohio's governor-elect has said she backs a conditional moratorium, as we
 covered in
@@ -2327,9 +2253,8 @@ That count comes from the research group Data Center Watch and was
 [reported by the Associated Press](https://www.nbcwashington.com/news/national-international/ai-data-centers-midterm-elections/4179349/)
 on Nov. 6.
 
-If you live near a proposed site, a governor-elect's moratorium pledge
-sounds like the end of your fight. It is not, and the reason matters for
-what you do at the next county meeting. A governor has three real levers:
+A governor-elect's moratorium pledge can sound like the end of a local
+fight. It is not. A governor has three real levers:
 executive orders over state agencies, appointments to the commissions that
 regulate utilities and permits, and a signature on whatever the legislature
 passes. Almost every pledge below depends on one of those, and each has a
@@ -2363,8 +2288,8 @@ cannot be frozen. What a Texas governor can do over time is reshape the
 Public Utility Commission and the state environmental agency through
 appointments.
 
-For a Texas resident, that means a project with permits in hand is still
-your county's problem, and the place to watch is the session that opens in
+In Texas, that means a project with permits in hand remains a county-level
+matter, and the next decision point is the legislative session that opens in
 January.
 
 ## Georgia: an executive order of uncertain footing
@@ -2389,7 +2314,7 @@ Democratic majority. One Democratic commissioner, Peter Hubbard, who was
 re-elected, said stopping data centers is not in his power or his interest,
 [Atlanta News First reported](https://www.atlantanewsfirst.com/2026/11/06/georgias-newly-flipped-utility-commission-targets-power-bills-shutoffs-data-centers/).
 What a commission controls is who pays for the power plants and lines, which
-is the part that reaches your bill.
+is the part that reaches customers' bills.
 
 ## Ohio, Kansas, Wisconsin
 
@@ -2406,7 +2331,7 @@ is the part that reaches your bill.
   intends to carry it out.
 
 None of these three has published a mechanism or a date. Until one does,
-treat each as a stated intention.
+each is a stated intention.
 
 ## The quieter lever: who sits on the utility commission
 
@@ -2423,7 +2348,7 @@ decides whether a utility's new substation for a data center is paid for by
 the data center or spread across every customer. Appointments take effect as
 terms expire, so the change arrives over years.
 
-Two results to keep straight:
+Two results are easy to misread:
 
 - **Arizona.** Democrats Jonathon Hill and Clara Pratte won seats on the
   Corporation Commission, where Republicans had held all five,
@@ -2450,19 +2375,15 @@ short.
 Those are estimates of announced projects, many of which would never have
 been built. They show where the pressure is, not what will happen.
 
-## What to do with this
+## What the pledges do not change
 
-1. **Do not stand down locally.** No pledge above stops a project that
-   already has its permits, and none takes effect before January.
-2. **Ask which lever.** When an official cites the governor-elect's
-   moratorium, ask whether it is an executive order, a bill or an
-   appointment, and when it takes effect.
-3. **Watch the commission.** Rate cases and large-load tariffs are where the
-   cost question is decided. Your state's commission and its open dockets
-   are on our [PUC directory](/puc.html).
-4. **Keep your own moratorium current.** A local pause with an end date
-   still expires on that date, whoever is governor. Check yours on the
-   [moratorium tracker](/moratoriums.html).
+No pledge above stops a project that already has its permits, and none takes
+effect before January. Each depends on a different lever, an executive order,
+a bill or an appointment, with its own timing. Rate cases and large-load
+tariffs are where the cost question is decided; each state's commission and
+its open dockets are on our [PUC directory](/puc.html). A local pause with an
+end date still expires on that date, whoever is governor; end dates are on
+the [moratorium tracker](/moratoriums.html).
 
 ## See also
 
@@ -2492,11 +2413,10 @@ result was read from. The Associated Press count stands at
 [56 Democratic seats to 44 Republican, with nine seats changing party](https://www.adn.com/politics/2026/11/17/democrat-mary-peltola-wins-us-senate-race-in-alaska-beating-incumbent-republican-dan-sullivan/),
 which AP describes as the most flips since 1958.
 
-If you are fighting a data center in your county, the party count is not the
-useful part. The useful part is what the person who now represents you said
-about data centers while asking for the job. That is what the tracker was
-built to hold, and this is the first time it can be read as a list of
-promises owed rather than a voter guide.
+Beyond the party count, this post looks at what each winner said about data
+centers while asking for the job. That is what the tracker was built to
+hold, and this is the first time it can be read as a record of campaign
+commitments rather than a voter guide.
 
 One caution before the list. Every result here is a news organization's call
 or projection. None had been certified by a state when we read them. Alaska's
@@ -2570,7 +2490,7 @@ Six of the nine flipped seats went to a candidate with a record on our page.
 
 The other three flips, in Alaska (Mary Peltola), Kansas (Adam Hamilton) and
 Mississippi (Scott Colom), went to candidates with no documented data center
-position in our records. If you live in one of those states and have a source,
+position in our records. If you have a source,
 [send it to us](/about.html).
 
 ## The seats that did not change hands
@@ -2603,7 +2523,7 @@ and that group voted Democratic 65 to 34. Asked how much AI data centers
 mattered to their vote for Congress, 23% said crucial and 33% said a major
 factor.
 
-Read that carefully. It is a rating voters gave when asked about the issue
+It is a rating voters gave when asked about the issue
 directly. A pre-election NBC poll found only 3% called AI data centers the
 most important issue facing the country,
 [as Reason noted](https://reason.com/2026/11/04/it-was-a-data-center-election-after-all/).
@@ -2623,16 +2543,12 @@ power them. That was a vote to begin debate, not final passage, and some
 Democrats want to wait for the new Congress. The new senators are sworn in in
 January.
 
-For a resident, the practical use of this list is narrow and real. When your
-senator's office tells you siting is a local matter, you can answer with the
-sentence they published during the campaign and the link to it.
-
 ## See also
 
 - [2026 Senate winners](/senate-winners.html): every seat, every result,
   every cited position.
 - [All 100 senators](/senators.html), including the ones who were not on
-  this ballot, with a letter generator for writing to yours.
+  this ballot.
 - [Officials scorecard](/scorecard.html): what sitting officials have
   actually voted for.
 - [Moratorium tracker](/moratoriums.html): what communities in these states
@@ -2672,7 +2588,7 @@ sentence they published during the campaign and the link to it.
         "body": """
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
 most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one. This week's theme is
+for communities. This week's theme is
 local government actually deciding things: eight different cities and
 counties landed in eight different places on the same spectrum, from
 outright ban to negotiated settlement, often within days of each other.
@@ -2701,15 +2617,14 @@ ordinance rather than relying on a temporary pause. This week's vote is
 what that moratorium time bought: standing rules, not a renewed pause and
 not a ban.
 
-**What to learn — "regulation" and "ban" are not points on the same scale:**
+**Context: "regulation" and "ban" are not points on the same scale.**
 A moratorium stops new applications for a fixed window. An ordinance that
 survives it can do one of three different things: ban data centers
 outright, allow them with conditions (setbacks, noise limits, water-use
 caps, zoning overlays), or do almost nothing. Minneapolis landed in the
 middle — new conditions, no ban — which is a different outcome than either
 a moratorium extension (see Oakland, next) or an outright prohibition.
-Before a hearing, ask which of the three your town's draft ordinance
-actually is; "new regulations" in a headline can describe any of them. See
+"New regulations" in a headline can describe any of the three. See
 the [Minnesota state page](/states/minnesota.html).
 
 *Sources: [FOX 9 Minneapolis-St. Paul, Nov 10](https://www.fox9.com/);
@@ -2738,13 +2653,12 @@ rules — the same thing Minneapolis just did, above — has to vote to extend
 it before that happens, in public, on the record. This is the second time
 Oakland has had to do that.
 
-**What to learn — a moratorium has an expiration date, and someone has to
-renew it on purpose:** Our tracker flags any moratorium whose dated term has
-lapsed as expired, because an expired pause is not a current protection — a
-resident citing a moratorium that quietly lapsed last month is citing
-nothing. If your community has a pause in place, find its actual end date
-(not the headline that announced it) and watch your council's calendar in
-the weeks before that date arrives. See the
+**Context: a moratorium has an expiration date, and someone has to
+renew it on purpose.** Our tracker flags any moratorium whose dated term has
+lapsed as expired, because an expired pause no longer restricts anything.
+The operative date is the end date in the ordinance, not the headline that
+announced it, and a renewal has to reach the council's agenda before that
+date arrives. See the
 [California state page](/states/california.html) and the
 [moratorium tracker](/moratoriums.html) for how to read an "effective
 status."
@@ -2776,13 +2690,12 @@ on its own. Losing a motion for a preliminary injunction does not end that
 lawsuit — it just means the moratorium stays in effect while the underlying
 case continues.
 
-**What to learn — "the judge ruled against the developer" is not the same
-as "the city won":** A preliminary injunction is an emergency, temporary
+**Context: "the judge ruled against the developer" is not the same
+as "the city won."** A preliminary injunction is an emergency, temporary
 order; denying one only means the judge didn't find grounds to pause the
 moratorium while the case proceeds, not that the moratorium itself was
-found lawful on the merits. Ask whoever briefs you on a pending case
-whether it was a motion for a preliminary injunction, a motion to dismiss,
-or a final judgment — they are different stages with very different
+found lawful on the merits. A motion for a preliminary injunction, a motion
+to dismiss and a final judgment are different stages with very different
 stakes. See the [Missouri state page](/states/missouri.html).
 
 *Sources: [Springfield Daily Citizen, Nov 6 & Nov 9](https://sgfcitizen.org/);
@@ -2813,15 +2726,14 @@ itself. A racketeering and fraud claim is a different kind of lawsuit: it
 alleges the deal itself, and the officials who approved it, were corrupt.
 That is a materially heavier accusation than a skipped public notice.
 
-**What to learn — when outlets disagree on a dollar figure, that's a flag
-to check the filing yourself, not split the difference:** We ran into the
+**Context: when outlets disagree on a dollar figure, the underlying
+filing is the authority.** We ran into the
 identical problem with New Jersey's ban count in August — see
 [Four Groups Counted New Jersey's Data Center Bans. They Got 37, 38, 50 and 69](/blog/new-jersey-ban-count-2026) —
 where different outlets were counting different things and calling it one
 number. A $20 billion and a $30 billion figure for the same project aren't
 rounding error; one is probably citing a different scope (land and
-buildings versus the full multi-year buildout). Before repeating either
-number, ask which document it comes from. See the
+buildings versus the full multi-year buildout). See the
 [Georgia state page](/states/georgia.html) and the
 [Project Camellia dossier](/projects/openai-project-camellia-effingham-ga.html).
 
@@ -2862,12 +2774,12 @@ proceed with conditions attached, instead of a moratorium that blocks it
 outright. Both are live options in the same North Texas region at the same
 time.
 
-**What to learn — a settlement that "secures protections" is only as good
-as what's actually in the agreement:** Headlines about Westlake used words
+**Context: a settlement that "secures protections" is only as strong
+as what's actually in the agreement.** Headlines about Westlake used words
 like "protections" and "agreement," but none of the coverage we found
-quotes the specific terms. Before treating a neighboring settlement as a
-template, ask for the development agreement itself — what it requires
-(water-use limits? noise limits? a buffer distance?) and who enforces it.
+quotes the specific terms. What it requires, such as any water-use limits,
+noise limits or buffer distance, and who enforces it, is in the development
+agreement itself.
 See our [ERCOT queue explainer](/blog/ercot-queue-explainer) for how a
 project like this gets its power in the first place, and the
 [Texas state page](/states/texas.html).
@@ -2898,12 +2810,12 @@ time to write. Tabling it isn't a rejection and isn't necessarily a delay
 tactic by itself — but it does mean the county's own commissioners didn't
 think the draft in front of them was specific enough to vote on.
 
-**What to learn — "tabled" means neither passed nor killed, and the clock
-still matters:** A tabled ordinance comes back for another vote — in this
+**Context: "tabled" means neither passed nor killed, and the clock
+still matters.** A tabled ordinance comes back for another vote — in this
 case, in two weeks — and the underlying moratorium's own expiration date
-doesn't pause itself to wait for it. If your town tables a draft ordinance,
-find out two things: when it comes back up, and whether the moratorium
-protecting you in the meantime has an end date of its own. See the
+doesn't pause itself to wait for it. In Warrick County, two dates now
+matter: when the ordinance comes back up, and when the existing pause ends.
+See the
 [Indiana state page](/states/indiana.html).
 
 *Sources: [WNIN, Nov 10](https://www.wnin.org/);
@@ -2922,14 +2834,13 @@ Three more results worth knowing about:
 | Aurora | CO | Moratorium rejected again; tax-incentive ban advances | Aurora's City Council rejected a renewed push for a data center moratorium for a second time this year, but advanced a separate ban on tax incentives for data centers — and state regulators said a major Aurora data center project may have violated state law ([Sentinel Colorado](https://sentinelcolorado.com/), [Denver Gazette](https://denvergazette.com/), [Colorado Public Radio](https://www.cpr.org/)) |
 | South Brunswick | NJ | Lawmakers ask state to withhold an air permit | U.S. Rep. Bonnie Watson Coleman and State Sen. Andrew Zwicker asked the New Jersey Department of Environmental Protection to pause or withhold an air permit for the proposed Sentinel Data Center, after residents packed a public meeting to oppose the project ([TAPinto](https://www.tapinto.net/), [MercerMe](https://mercerme.com/), [Patch](https://patch.com/)) |
 
-**What to learn — a rejected moratorium and a possible state-law violation
-are two completely different kinds of leverage:** Aurora's council can keep
-voting down a moratorium, but that vote has no bearing on whether the
-project itself is complying with state law — those are enforced by
-different bodies on different timelines. If a project near you has a
-pending regulatory question (an air permit, a water right, an
-interconnection filing), track that process on its own, separately from
-whatever your council does or doesn't pass. See the
+**Context: a rejected moratorium and a possible state-law violation
+are two separate processes.** Aurora's council can keep voting down a
+moratorium, but that vote has no bearing on whether the project itself is
+complying with state law; those are enforced by different bodies on
+different timelines. A pending regulatory question about a project (an air
+permit, a water right, an interconnection filing) runs on its own track,
+separate from whatever a council does or doesn't pass. See the
 [Colorado state page](/states/colorado.html) and the
 [PUC directory](/puc.html) for who actually regulates what.
 
@@ -2954,7 +2865,7 @@ whatever your council does or doesn't pass. See the
 ---
 
 *Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -2986,7 +2897,7 @@ the newsletter below.*
         "body": """
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
 most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one. This week's roundup
+for communities. This week's roundup
 covers Tuesday's elections, which touched nearly every story we have.
 
 ---
@@ -3012,14 +2923,14 @@ opposing a data center is no longer a fringe local-politics position. Every
 council member and state legislator up in the next cycle saw these numbers
 too.
 
-**What to learn — a ballot-measure win is a mandate, not an ordinance:**
+**Context: a ballot-measure win is a mandate, not an ordinance.**
 Voters approving a ban or a moratorium question tells elected officials what
 residents want, but in most places it still has to be implemented or
 re-passed as a specific ordinance with its own definitions, exemptions and
 enforcement mechanism — the same gap we flagged in
 [Pittsburg, California](/blog/week-in-review-2026-11-01) two weeks ago, where
 a disputed definitions section nearly let a project through a pause voters
-thought was airtight. After a ballot win near you, the next question is which
+thought was airtight. After a ballot win, the next question is which
 board writes the implementing ordinance, and when. See the
 [moratorium tracker](/moratoriums.html) for how local actions turn into
 enforceable rules.
@@ -3060,13 +2971,12 @@ of this week's headlines: a named operator confirming, on the record, that a
 specific local vote actually stopped a specific project — not just a pause
 while rules get written.
 
-**What to learn — a citizen-passed charter amendment is harder to undo than
-a council ordinance:** Oregon, Ohio's restriction took the form of a charter
+**Context: a citizen-passed charter amendment is harder to undo than
+a council ordinance.** Oregon, Ohio's restriction took the form of a charter
 amendment, which (unlike an ordinance a council adopted on its own vote)
 generally can't be repealed or weakened by that same council without going
-back to voters. If your community is choosing how to enact a restriction,
-ask whether a ballot-approved charter change is on the table — it changes who
-gets to undo it later. See the
+back to voters. The form a restriction takes changes who gets to undo it
+later. See the
 [Ohio state page](/states/ohio.html) and the
 [moratorium tracker](/moratoriums.html).
 
@@ -3102,12 +3012,10 @@ We've covered Georgia data center fights before in
 [our September look at Statesboro and Effingham County](/blog/georgia-data-center-lawsuits-statesboro-effingham-2026);
 this is the state-level piece of the same story.
 
-**What to learn — your PUC/PSC is often the most powerful official you've
-never heard of:** A zoning board can deny a site plan; a PUC decides whether
+**Context: a state utility commission often carries more weight than a
+zoning board.** A zoning board can deny a site plan; a PUC decides whether
 the rest of a utility's customers subsidize the power line built for one.
-Before a hearing, find out who regulates your state's utility — our
-[PUC directory](/puc.html) lists all 51 — and ask what rate case, if any, is
-open for the project near you. See the
+Our [PUC directory](/puc.html) lists all 51 state regulators. See the
 [Georgia state page](/states/georgia.html).
 
 *Sources: [The Daily Caller, Nov 6](https://dailycaller.com/);
@@ -3134,11 +3042,11 @@ national moratorium advocates like Sen. Bernie Sanders (more on him below) —
 a reminder that a campaign promise gets reinterpreted by interested parties
 the moment the polls close.
 
-**What to learn — track the bill, not the soundbite:** "The governor supports
+**Context: a campaign pledge is not a bill.** "The governor supports
 a moratorium" and "the legislature passed a moratorium extension" are
 different facts, and only one of them is binding. Once a legislative session
-opens, look for the actual bill number and its committee status rather than
-re-reading the campaign-trail quote. See our
+opens, the binding record is the actual bill number and its committee
+status, not the campaign-trail quote. See our
 [Texas ERCOT queue explainer](/blog/texas-ercot-queue-freeze-2026) for how the
 state's existing freeze actually works on the ground, and the
 [Texas state page](/states/texas.html).
@@ -3165,13 +3073,13 @@ hookup — is exactly what OpenAI is now promising, in public, to not do. That
 is a notable public commitment from a frontier AI lab, and also exactly the
 kind of pledge this site exists to track rather than take at face value.
 
-**What to learn — a company pledge is not a filed rate-case stipulation:**
+**Context: a company pledge is not a filed rate-case stipulation.**
 We've been here before. Our
 [look at Microsoft's ratepayer pledge](/blog/microsoft-ratepayer-pledge-hypocrisy-2026)
 found a gap between a company's public promise and what was actually on file
-with regulators. Before citing OpenAI's pledge at a hearing, ask your utility
-or PUC whether it appears as an actual rider or stipulation in an open rate
-case — not just a company blog post. See the [PUC directory](/puc.html).
+with regulators. OpenAI's pledge becomes binding only if it appears as an
+actual rider or stipulation in an open rate case, not just a company blog
+post. See the [PUC directory](/puc.html).
 
 *Sources: [Politico, Nov 5](https://www.politico.com/);
 [The New York Times, Nov 5](https://www.nytimes.com/);
@@ -3195,11 +3103,10 @@ and [Loudoun's pause vote](/blog/loudoun-pause-vote-2026) — and this week's
 results mean the next round of those votes happens under different political
 pressure than the last.
 
-**What to learn — "backed stricter regulation" can mean several different
-things:** A candidate's data center position usually bundles several
+**Context: "backed stricter regulation" can mean several different
+things.** A candidate's data center position usually bundles several
 separate levers — siting authority, by-right approval repeal, ratepayer cost
-allocation, water permitting — that don't all move together. Ask a newly
-elected official which specific lever they intend to pull first. See the
+allocation, water permitting — that don't all move together. See the
 [Virginia state page](/states/virginia.html).
 
 *Sources: [Politico, Nov 4](https://www.politico.com/);
@@ -3224,14 +3131,13 @@ Four more results to know about:
 | Unnamed district | NJ | Incumbent lost reelection | A sitting member of Congress whose district included a contested data center project lost reelection, according to [New Jersey Digest](https://newjerseydigest.com/) |
 | Boise | ID | Emergency moratorium proposed | Mayor Lauren McLean proposed an emergency moratorium on mega data centers within city limits; two councilmembers have voiced support ([KTVB](https://www.ktvb.com/)) |
 
-**What to learn — New Jersey's ban count is a trap, so don't quote a number
-you can't source yourself:** When we tried to pin down New Jersey's statewide
-ban total in August, four different groups published four different
-totals — see
+**Context: New Jersey's ban count shows how tallies diverge.** When we
+tried to pin down New Jersey's statewide ban total in August, four
+different groups published four different totals — see
 [Four Groups Counted New Jersey's Data Center Bans. They Got 37, 38, 50 and 69](/blog/new-jersey-ban-count-2026) —
-because they were counting different things. Treat any single "definitive"
-count of this week's results the same way: ask what, exactly, is being
-counted before you repeat it.
+because they were counting different things. Any single "definitive"
+count of this week's results depends in the same way on what exactly is
+being counted.
 
 ---
 
@@ -3252,7 +3158,7 @@ counted before you repeat it.
 ---
 
 *Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -3286,7 +3192,7 @@ the newsletter below.*
         "body": """
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
 most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one.
+for communities.
 
 ---
 
@@ -3310,12 +3216,11 @@ own pause rather than letting it lapse is a city that still doesn't have
 the zoning rules it set out to write five months ago — the moratorium is
 buying time the council hasn't yet used.
 
-**What to learn — a moratorium's value is what gets written during it, not
-how long it lasts:** An extension is not a result on its own; it's a
-deadline reset. If your city or county is mid-pause, the question worth
-asking at the next meeting isn't "will you extend it" but "what specific
-ordinance language exists right now, and when does the public get to
-comment on a draft." Charlotte's council is explicitly waiting on the
+**Context: a moratorium's value is what gets written during it, not
+how long it lasts.** An extension is not a result on its own; it's a
+deadline reset. What matters at the end of a pause is what specific
+ordinance language exists, and when the public gets to comment on a
+draft. Charlotte's council is explicitly waiting on the
 state legislature, which means the city's own rules may not move until
 well into 2027. See the
 [North Carolina state page](/states/north-carolina.html) and the
@@ -3352,13 +3257,13 @@ chamber told the council afterward, "you failed us," according to
 approve new restrictions barring data centers from mixed-use office zones,
 according to [Sentinel Colorado](https://sentinelcolorado.com/).
 
-**What to learn — check your council's own procedural rules before
-assuming a majority wins:** Aurora's charter requires a supermajority to
+**Context: a council's procedural rules can decide an outcome before
+the merits do.** Aurora's charter requires a supermajority to
 reconsider a resolution that already failed once, which is why a measure
 with more supporters than opponents still didn't get an up-or-down vote.
-Before a hearing, ask your city clerk what threshold your own council
-needs — simple majority, supermajority, or something else — because that
-number can decide the outcome before a single resident testifies. See the
+The threshold a council needs, whether a simple majority, a supermajority
+or something else, can decide the outcome before any public comment is
+heard. See the
 [Colorado state page](/states/colorado.html) and the
 [Aurora community page](/communities/aurora-co.html).
 
@@ -3391,11 +3296,10 @@ same protections a moratorium buys, but it only works if the standards
 adopted are actually specific and enforceable — "stricter rules" is only
 as strong as what's written in the ordinance.
 
-**What to learn — a rejected moratorium isn't automatically a loss, if
-real standards replace it:** Don't assume "no moratorium" means "no
-protection." Ask to see the actual ordinance text that passed instead, and
-check whether it sets numeric limits (decibels, gallons, setback feet) or
-just directs staff to "consider" impacts — the first is enforceable, the
+**Context: a rejected moratorium can still leave standards in place.**
+"No moratorium" does not mean no rules. What decides the effect is whether
+the ordinance text sets numeric limits (decibels, gallons, setback feet) or
+just directs staff to "consider" impacts; the first is enforceable, the
 second is a suggestion. See the
 [North Carolina state page](/states/north-carolina.html).
 
@@ -3425,13 +3329,10 @@ definitions actually cover is a preview of a fight residents elsewhere are
 likely to have once their own pause's text gets tested against a real
 application.
 
-**What to learn — read your moratorium's definitions section before
-celebrating it:** An ordinance that says "data center" without defining
-the term precisely can be argued around by a company whose facility fits
-some other description. If a pause is adopted near you, ask your council
-or its attorney to walk through, in plain language, exactly which kinds of
-facilities the definition does and doesn't reach — and get that answer on
-the record before the 45 days run out. See the
+**Context: a moratorium's reach depends on its definitions section.**
+An ordinance that says "data center" without defining the term precisely
+can be argued around by a company whose facility fits some other
+description. See the
 [California state page](/states/california.html) and the
 [Pittsburg community page](/communities/pittsburg-ca.html).
 
@@ -3458,17 +3359,14 @@ itself by six months.
 **Why it matters:** Oklahoma City's moratorium already carried an
 exemption for pending applications when it was adopted — this vote is that
 exemption working as designed, not a loophole discovered after the fact.
-Still, a resident who hears "the city has a data center moratorium" needs
-to know that the moratorium never applied to this specific 6-3 vote at
+Still, the city's moratorium never applied to this specific 6-3 vote at
 all.
 
-**What to learn — ask what a moratorium exempts on the day it's adopted,
-not after a project gets approved under it:** Grandfather clauses for
-applications already in the pipeline are common and often reasonable, but
-they mean a "pause" can have a parallel track running underneath it the
-whole time. When your own city or county adopts a moratorium, read the
-exemptions clause first — it tells you which projects the pause will
-never actually touch. See the
+**Context: what a moratorium exempts is fixed on the day it's adopted.**
+Grandfather clauses for applications already in the pipeline are common
+and often reasonable, but they mean a "pause" can have a parallel track
+running underneath it the whole time. The exemptions clause shows which
+projects the pause will never actually touch. See the
 [Oklahoma state page](/states/oklahoma.html) and the
 [Oklahoma City community page](/communities/oklahoma-city-ok.html).
 
@@ -3500,14 +3398,11 @@ the whole category. The aquifer recharge zone restriction is also notable
 on its own: it's a water-specific limit written directly into zoning,
 not a post-approval promise.
 
-**What to learn — case-by-case council approval is a different tool than
-a moratorium, with different leverage:** A moratorium stops everything for
-a fixed time; a specific-use authorization requirement stops nothing on
-its own, but gives your elected council a formal vote — and formal
-negotiating leverage — on every single future project, indefinitely. If
-your city is choosing between the two, ask which one actually guarantees
-residents a seat at the table for *the next* project, not just the current
-one. See [our hidden-water-cost explainer](/blog/hidden-water-cost) for why
+**Context: case-by-case council approval is a different tool than
+a moratorium.** A moratorium stops everything for a fixed time; a
+specific-use authorization requirement stops nothing on its own, but gives
+the elected council a formal vote on every single future project,
+indefinitely. See [our hidden-water-cost explainer](/blog/hidden-water-cost) for why
 aquifer recharge zones matter, and the
 [Texas state page](/states/texas.html).
 
@@ -3542,15 +3437,12 @@ Three more fights to know about:
 | Chesterfield County | VA | Community forum | County and tech-company representatives took resident questions on data center impacts at an Oct. 28 public forum |
 | Sioux County | IA | Ordinance vs. moratorium | County advanced a permanent data-center ordinance (25 MW cap, farmland and noise standards) toward a final vote; its existing one-year moratorium has not been confirmed lifted |
 
-**What to learn — "approved" at one level of government doesn't mean
-approved everywhere:** Springdale's borough council said yes to the data
+**Context: "approved" at one level of government doesn't mean
+approved everywhere.** Springdale's borough council said yes to the data
 center proposed there nearly a year ago, but the project still needs
 Allegheny County's separate land-use sign-off — exactly the multi-layer
 approval structure we've flagged before, and why residents are still
-organizing against a project some news coverage already treats as
-settled. If a project near you clears a city or borough vote, ask
-immediately which county, state, or utility approvals still stand between
-that vote and a shovel in the ground. See the
+opposing a project some news coverage already treats as settled. See the
 [moratorium tracker](/moratoriums.html) for every jurisdiction's current
 status.
 
@@ -3575,7 +3467,7 @@ status.
 ---
 
 *Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -3623,7 +3515,7 @@ According to [KTIV's report of the Sept. 30 special meeting](https://www.ktiv.co
 - **Aquifer.** Google said it will not draw cooling water from the Dakota Aquifer. That is Google's statement, not a term the reporting shows is written into the MOU.
 - **A site tour.** Google offered a tour of its existing data center in Papillion, Nebraska for council members and residents. No date has been set.
 
-Two things follow from that list. Reimbursed independent advisors are a real benefit to a small town that would otherwise be reviewing a hyperscale project on its own budget. And the moratorium clause means a future council that wants to pause the project loses the funding for its own advisors at the moment it acts. Whether that matters depends on how the city weighs it; the reporting does not say that anyone objected to the clause specifically. We could not obtain the MOU text itself, so these terms are as reported by the press, and a resident who intends to cite them should request the signed document from the city clerk.
+Two things follow from that list. Reimbursed independent advisors are a real benefit to a small town that would otherwise be reviewing a hyperscale project on its own budget. And the moratorium clause means a future council that wants to pause the project loses the funding for its own advisors at the moment it acts. Whether that matters depends on how the city weighs it; the reporting does not say that anyone objected to the clause specifically. We could not obtain the MOU text itself, so these terms are as reported by the press; the signed document is a city record.
 
 ## What is still undecided
 
@@ -3632,14 +3524,9 @@ Two things follow from that list. Reimbursed independent advisors are a real ben
 - **An ordinance is being drafted.** [KTIV reported](https://www.ktiv.com/2026/09/10/salix-ia-city-leaders-discuss-data-center-ordinance-future-conversations-with-google/) that at its Sept. 9 meeting the council began work on a data center ordinance. Burkhart proposed listing the council's concerns and desired provisions and sending them to SIMPCO, the regional planning council, to draft the ordinance, with town halls to follow for public input.
 - **The annexation is being challenged.** Iowa Public Radio reports Woodbury County is challenging the April annexation in court, arguing the city failed to properly notify residents and included property that does not border city limits. KTIV reported that the city filed a motion to dismiss. Overberg said at the Sept. 30 meeting that current lawsuits do not affect the MOU. Separately, Woodbury County's own June moratorium covers only unincorporated areas, so it does not apply inside Salix.
 
-## What a resident can take from this
+## Where it stands
 
-If you live in a town where a developer is being introduced through a utility letter, the Salix sequence is a useful template for questions to ask your own council:
-
-1. **Who pays for the outside review?** Ask for it in writing before any application arrives, and ask what happens to that money if the town later pauses.
-2. **Is the written record clear?** Salix spent two months arguing about whether a moratorium existed. Ask the clerk for the minutes and the adopted text, not anyone's recollection of a motion.
-3. **Is there an ordinance yet?** The Google representative's own point was that Salix's code has no data center provisions. Standards written before a proposal arrives are harder to negotiate away than standards written after.
-4. **Who owns the land today?** Options and annexation are not a sale, and the mayor says no project proceeds without one.
+Salix spent two months disputing whether a moratorium existed before the Oct. 14 resolution settled it. The town's code still has no data center provisions, which was the Google representative's own point, and an ordinance is only being drafted. The land has not been sold, and the mayor says no project proceeds without a sale.
 
 None of this is an approval of a data center. It is a council choosing to study first, with the developer paying part of the bill and the political option of a moratorium still open at a price.
 
@@ -3804,42 +3691,31 @@ initiative under Kansas law. A Lyon County District Court judge ordered the
 city to put the question on the November 3 ballot — though the ordinance
 cannot take effect while litigation continues.
 
-## What this means for a community considering a moratorium
+## What the cases show
 
-These cases are not academic. If your town is debating a data center pause,
-the 2026 lawsuits offer five practical lessons:
+Across the 2026 lawsuits, the same five factors keep shaping the outcome:
 
-1. **Know your state's police powers.** Hill County lost because Texas counties
-   have limited authority. A municipality in a home-rule state has broader
-   powers than an unincorporated county in a Dillon's Rule state. Check whether
-   your jurisdiction has explicit authority to impose land-use moratoria before
-   you vote.
+1. **State police powers.** Hill County lost because Texas counties have
+   limited authority. A municipality in a home-rule state has broader powers
+   than an unincorporated county in a Dillon's Rule state.
 
-2. **Document the public health or safety basis.** Pima County's Goldwater
-   Institute challenge targets the gap between the county's stated concern and
-   its evidence. If your moratorium cites health, water, or infrastructure
-   impacts, have the supporting data ready before the vote, not after the
-   lawsuit.
+2. **The stated public health or safety basis.** The Goldwater Institute's
+   challenge in Pima County targets the gap between the county's stated
+   concern and its evidence.
 
-3. **Follow your own procedures to the letter.** Wilmington's ordinances were
-   invalidated not because of what they said but because the city skipped
-   public notice requirements. Developers look for procedural errors first.
+3. **Procedure.** Wilmington's ordinances were invalidated not because of
+   what they said but because the city skipped public notice requirements.
 
-4. **Anticipate the timing of applications.** Cave City's and Smithfield's
-   developers filed applications just before the bans took effect. If a
-   moratorium is under consideration, the developer's application may already
-   be in the mail. Consult your attorney about vested-rights doctrine in your
-   state.
+4. **The timing of applications.** Cave City's and Smithfield's developers
+   filed applications just before the bans took effect, and both developers
+   point to the filing date.
 
-5. **Budget for the defense.** Andover Township told residents it "intends to
-   vigorously defend" the lawsuit. Defense costs money. A community that passes
-   a moratorium should plan for legal fees the way it plans for any other
-   public expenditure.
+5. **Defense costs.** Andover Township told residents it "intends to
+   vigorously defend" the lawsuit, and a defense carries legal fees.
 
 The moratorium wave is real — our [tracker](/moratoriums) now counts more than
 780 active data center moratoriums across the United States. The lawsuit wave
-that follows it is real too. A community that understands both is better
-positioned than one that sees only the first.
+that follows it is real too.
 
 ---
 
@@ -3940,33 +3816,19 @@ public filing and its zoning vote — the window this site exists to serve —
 shrinks to zero. Ending NDAs does not guarantee transparency, but it removes
 the legal barrier that made transparency impossible.
 
-## What a community should do with this
+## What the announcement does not specify
 
-If Amazon announces a data center in your area and references Built Together,
-three questions are worth asking before the zoning hearing:
-
-1. **What is the dollar figure for your community, not the national total?**
-   A billion dollars divided across every AWS data center market is a different
-   number than a billion dollars in your county. Get the local commitment in
-   writing before the vote, not after.
-
-2. **How does the community investment compare to the tax incentives Amazon is
-   requesting?** Indiana's $561 million in sales tax exemptions in a single
-   year is public record. Your state's incentive package should be too. If the
-   give-back is smaller than the giveaway, that is a negotiating fact, not a
-   reason to refuse — but it belongs on the table.
-
-3. **Is the NDA actually gone for your project?** The national policy
-   announcement is not a binding contract with your planning board. Ask
-   whether any confidentiality agreement, letter of intent, or
-   pre-development agreement restricts what your elected officials can
-   disclose, and ask it on the record.
+AWS did not say how the $1 billion will be divided among its data center
+markets, so the national total says little about the commitment in any single
+county. The program also does not address the state tax incentives Amazon
+already claims, such as the $561 million in Indiana sales tax exemptions in
+2025, which are public record. And the NDA change was announced as a national
+company policy, not as a binding agreement with any individual planning board.
 
 Built Together is the first time a hyperscaler has put a dollar figure on
-community investment at this scale. That is worth noting. Whether the figure
-is large enough to change the economics of a data center deal in any
-individual community is a question the community has to answer with its own
-numbers.
+community investment at this scale. Whether the figure is large enough to
+change the economics of a data center deal in any individual community depends
+on local numbers the announcement does not provide.
 
 ---
 
@@ -3990,12 +3852,10 @@ Moratorium count from the [GridWatch AI tracker](/moratoriums).*
         "tags": ["Georgia", "Alabama", "Ohio", "Augusta", "Birmingham",
                  "Roswell", "Pierce Township", "moratoriums", "zoning"],
         "summary": (
-            "In September, moratoriums in Augusta, Georgia, Birmingham, "
-            "Alabama and Roswell, Georgia all came to an end. Each city "
-            "replaced its pause with permanent rules, but the rules are not "
-            "alike, and Augusta's passed by a single vote. What they cover, "
-            "and what a resident can learn from them before their own "
-            "town's pause runs out."
+            "In September, moratoriums in Augusta, Georgia, Birmingham, Alabama and"
+            " Roswell, Georgia all came to an end. Each city replaced its pause "
+            "with permanent rules, but the rules are not alike, and Augusta's "
+            "passed by a single vote. What they cover, and how they differ."
         ),
         "body": """A moratorium is a clock, not a decision. It stops applications
 for a set period so a town can write rules, and when the clock runs out, the
@@ -4003,8 +3863,7 @@ rules written in the meantime are what a developer will actually face. This
 month three Southern cities reached the end of that clock, and each one
 replaced its pause with a permanent ordinance.
 
-If your town is partway through a pause right now, these three are worth
-reading closely. They show how much a set of rules can vary, how close the
+The three ordinances show how much a set of rules can vary, how close the
 final vote can be, and which projects were never covered by the pause in the
 first place.
 
@@ -4041,8 +3900,7 @@ of the 29-page final draft, released on September 9, says it would:
 
 Those figures come from the draft as WRDW described it. We could not confirm
 from an open source whether commissioners amended any of them before the
-vote, so check the adopted text with the clerk before you cite one of these
-numbers as Augusta law.
+vote, so the adopted text may differ.
 
 The five no votes were not a formality. Commissioner Jordan Johnson told
 [Augusta CEO](https://augustaceo.com/news/2026/09/augusta-commissioner-says-new-data-center-regs-do-not-go-far-enough/)
@@ -4095,9 +3953,8 @@ energy consumption.
 
 That recap does not list the actual numbers, and we could not find an open
 source that does. Roswell shows a common gap. The vote gets covered, but the
-numbers a resident would need to hold a developer to are only in the adopted
-ordinance itself. We found no report of a further extension after
-September 20.
+specific standards are only in the adopted ordinance itself. We found no
+report of a further extension after September 20.
 
 ## The other way a moratorium ends
 
@@ -4113,24 +3970,6 @@ Neither approach is automatically better. An extension buys time, but Augusta
 shows that commissions can split on how much time they are willing to add. A
 permanent ordinance ends the uncertainty, but it also sets a standard the
 next applicant only has to meet.
-
-## What to take from this if your town is mid-pause
-
-- **Find the expiry date and put it on a calendar.** Our
-  [moratorium tracker](/moratoriums.html) lists the end date for every row
-  that has one and marks the rows where no date has been recorded.
-- **Ask which projects the pause excluded.** Augusta's excluded two projects
-  already under construction, and Birmingham's excluded Nebius. A pause can
-  sound citywide and still leave out the project you are worried about.
-- **Get the draft and track each number in it.** Setback distances, decibel
-  limits, water caps and generator rules are where these ordinances differ.
-  Birmingham residents asked for 1,000 feet, and the council adopted 500.
-- **Watch the hearing schedule.** Augusta's extension came with a condition:
-  three public hearings in community centers before a permanent ordinance.
-  Conditions like that are worth asking for whenever an extension is on the
-  agenda.
-- **Read the adopted text, not the recap.** A news story or a city newsletter
-  will tell you a rule passed. Only the ordinance tells you what it requires.
 
 ## See also
 
@@ -4154,10 +3993,10 @@ next applicant only has to meet.
         "summary": (
             "NJDEP's order against DataOne is five pages long, and it says more "
             "than the headlines about it. The $1,072,000 penalty covers 62 gas "
-            "engines installed and run without permits. The company has 45 days "
-            "to file permit applications, and the engines only have to stop if "
-            "it misses that filing deadline. Here is what the order requires, "
-            "what it leaves open, and what Vineland residents can check next."
+            "engines installed and run without permits. The company has 45 days to "
+            "file permit applications, and the engines only have to stop if it "
+            "misses that filing deadline. Here is what the order requires, and what"
+            " it leaves open."
         ),
         "body": """\
 On September 22 the New Jersey Department of Environmental Protection
@@ -4170,8 +4009,7 @@ number and a line about "45 days or shut down."
 
 DEP also published the order itself, a five-page
 [Administrative Order and Notice of Civil Administrative Penalty Assessment](https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf).
-If you live near the South Lincoln Avenue site, that document matters more
-than any article about it. Here is what it says.
+The order says more than most of the coverage of it. Here is what it says.
 
 ## What the state found
 
@@ -4208,7 +4046,7 @@ that DataOne had no permit for power generators and had not applied for one.
 
 ## What the order requires, and when
 
-Paragraph 4 is the part residents should read closely. DataOne must submit
+Paragraph 4 sets the deadlines. DataOne must submit
 permit and certificate applications
 [within 45 days of receiving the order](https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf),
 and it must answer any DEP request for more information within 14 days. The
@@ -4243,7 +4081,7 @@ states that requesting a hearing
 [does not pause its terms](https://dep.nj.gov/wp-content/uploads/newsrel/2026/dataone75894-aonocapa.pdf),
 so the 45-day filing requirement runs either way.
 
-The rest of the order recites the law, and residents should know it. The
+The rest of the order recites the law. The
 order covers only the violations it lists, and DEP says it keeps the right
 to take further action. The Air Pollution Control Act separately sets
 penalties of up to $10,000 for a first offense, $25,000 for a second and
@@ -4298,31 +4136,23 @@ Those are opinions, and they are attributed to the people who hold them. The
 order is a fact: a large fine, a filing deadline, and no requirement to
 stop the engines while that deadline runs.
 
-## What a resident can do with this
+## What is not yet public
 
-**Track the two deadlines.** Twenty days to request a hearing and 45 days to
-file applications, both counted from a receipt date DEP has not published.
-You can ask DEP's Bureau of Air Compliance & Enforcement – Southern, in
-Camden, which the order names, when DataOne received the order and whether
-it filed a hearing request. The order's enforcement ID is
-**PEA260001-75894**. Use it in every request.
+Several pieces of the record are still missing. The date DataOne received the
+order, which starts both the 20-day hearing window and the 45-day filing
+window, has not been published, and neither has whether the company requested
+a hearing. The order names DEP's Bureau of Air Compliance & Enforcement –
+Southern, in Camden, as the office handling the case, under enforcement ID
+**PEA260001-75894**. The attachment explaining how DEP arrived at $1,072,000,
+and whether any economic-benefit amount was calculated, is not part of the
+published PDF. Once DataOne files, the applications go to DEP's Bureau of
+Stationary Sources. DEP has not said whether the permit for 123 MW of gas
+engines will have a public notice and comment period.
 
-**Request the missing attachment.** The penalty rationale is part of the
-public enforcement record. An
-[OPRA request](https://www.nj.gov/dep/opra/) for the attachment to
-PEA260001-75894 will show how DEP arrived at $1,072,000, and whether any
-economic-benefit amount was calculated.
-
-**Watch for the applications.** Once DataOne files, the applications go to
-DEP's Bureau of Stationary Sources. Ask DEP directly whether the permit for
-123 MW of gas engines will have a public notice and comment period, and
-get the answer in writing.
-
-**If you live somewhere else,** notice the order of events here. The
-engines were running before any agency with authority over air emissions
-had approved them. A local site plan approval does not cover that. The
-separate state air permit is where a resident can see what a facility is
-actually allowed to burn.
+The order of events here is also notable. The engines were running before
+any agency with authority over air emissions had approved them. A local site
+plan approval does not cover that. The separate state air permit is where a
+facility's allowed emissions are set.
 
 ---
 
@@ -4344,13 +4174,13 @@ actually allowed to burn.
         "tags": ["California", "Newsom", "legislation", "ratepayer protection",
                  "water", "CPUC", "CEQA", "disclosure", "cost-shifting"],
         "summary": (
-            "On September 21, Governor Newsom signed seven data center bills "
-            "into law -- the same package he blocked a year ago. The laws shift "
-            "grid upgrade costs to operators, mandate water and energy disclosure, "
-            "and strip a blanket environmental exemption. But every dollar figure "
-            "and megawatt trigger is delegated to future CPUC rulemaking, with no "
-            "filing deadline. Here is what each bill actually requires, what it "
-            "leaves to regulators, and what a community can use right now."
+            "On September 21, Governor Newsom signed seven data center bills into "
+            "law -- the same package he blocked a year ago. The laws shift grid "
+            "upgrade costs to operators, mandate water and energy disclosure, and "
+            "strip a blanket environmental exemption. But every dollar figure and "
+            "megawatt trigger is delegated to future CPUC rulemaking, with no "
+            "filing deadline. Here is what each bill actually requires, and what it"
+            " leaves to regulators."
         ),
         "body": """\
 On September 21, 2026, Governor Gavin Newsom signed seven bills regulating
@@ -4468,26 +4298,22 @@ barrel of public outcry that says we don't want them at all ... then you
 know the atmosphere has changed"
 ([CalMatters, Sep 2026](https://calmatters.org/economy/technology/2026/09/new-california-laws-data-centers/)).
 
-## What a community can use right now
+## What changed for pending proposals
 
-If you are in a California town with a data center proposal in front of
-your planning commission, three things changed on September 21:
+For California data center proposals now before local planning bodies, three
+things changed on September 21:
 
-1. **The CEQA exemption is gone.** SB 887 means a developer can no longer
-   skip environmental review. If someone tells you the project is exempt,
-   cite SB 887.
+1. **The blanket CEQA exemption is gone.** Under SB 887, a developer can no
+   longer skip environmental review.
 
-2. **Water disclosure is now a condition of the permit.** AB 2469 bars your
-   local government from approving a new or expanded facility unless the
-   developer discloses its water plan and covers infrastructure costs. If
-   your planning commission is about to vote without that disclosure, the
-   vote is premature.
+2. **Water disclosure is now a condition of approval.** AB 2469 bars local
+   governments from approving a new or expanded facility unless the developer
+   discloses its water plan and covers infrastructure costs.
 
-3. **The cost-shifting argument has a statute behind it.** SB 886 and
-   AB 2383 establish the principle that data centers pay their own
-   transmission and generation costs. The tariffs are not written yet, but
-   the legislative intent is on the record — and a community benefit
-   agreement can reference it.
+3. **The cost-shifting principle is in statute.** SB 886 and AB 2383
+   establish that data centers pay their own transmission and generation
+   costs. The tariffs are not written yet, but the legislative intent is on
+   the record.
 
 The Data Center Coalition, whose members include Google, Microsoft, and
 OpenAI, warned that "further regulation could push the data center industry
@@ -4497,9 +4323,9 @@ Arnab Pal of Deploy Action responded: "I don't think these bills are the
 end of this fight"
 ([CalMatters, Sep 2026](https://calmatters.org/economy/technology/2026/09/new-california-laws-data-centers/)).
 
-He is probably right. The laws are a framework, not a finished product.
-The CPUC rulemaking will determine whether the framework has teeth. Watch
-CPUC Proceeding A.24-11-007.
+The laws are a framework, not a finished product. The CPUC rulemaking will
+determine how the cost provisions work in practice. The proceeding to watch
+is CPUC Proceeding A.24-11-007.
 
 ---
 
@@ -4521,12 +4347,12 @@ CPUC Proceeding A.24-11-007.
                  "Texas", "Abbott", "California", "Newsom", "Republican",
                  "moratorium", "ratepayer protection"],
         "summary": (
-            "On September 19, President Trump announced an 'AI Force' modeled on the Space Force "
-            "and promised an AI czar. Four days earlier, his own pollster told Republican "
-            "candidates that unqualified support for data centers is 'a losing position.' "
-            "The same weekend, Texas froze all data center environmental permits and California "
-            "signed seven data center laws. What actually happened, and what it means for "
-            "communities heading into a hearing."
+            "On September 19, President Trump announced an 'AI Force' modeled on "
+            "the Space Force and promised an AI czar. Four days earlier, his own "
+            "pollster told Republican candidates that unqualified support for data "
+            "centers is 'a losing position.' The same weekend, Texas froze all data"
+            " center environmental permits and California signed seven data center "
+            "laws. What actually happened, and what it means for local decisions."
         ),
         "body": """\
 On September 19, 2026, President Trump posted on Truth Social that he was
@@ -4662,12 +4488,12 @@ poll found 70% of Americans oppose data center construction in their
 communities
 ([CalMatters, Sep 2026](https://calmatters.org/economy/technology/2026/09/new-california-laws-data-centers/)).
 
-## What this means if you are heading into a hearing
+## What the announcement does and does not change
 
 The AI Force announcement does not change federal law. It does not override
-your local zoning code. It does not preempt your state's environmental
-permits. What it does is signal that the White House will continue to push
-for faster federal permitting on public lands — the July 2025 Executive
+local zoning codes. It does not preempt state environmental permits. What it
+does is signal that the White House will continue to push for faster federal
+permitting on public lands — the July 2025 Executive
 Order 14318 on data center permitting is the operative policy, and that
 order applies to projects over 100 MW on federal land
 ([Federal Register](https://www.whitehouse.gov/presidential-actions/2025/07/accelerating-federal-permitting-of-data-center-infrastructure/)).
@@ -4675,21 +4501,16 @@ order applies to projects over 100 MW on federal land
 What *has* changed this week is the political landscape. The president's own
 pollster is telling Republican candidates not to say "I support building more
 data centers." An RNC committeewoman is running a bus tour against them. The
-two largest states — one red, one blue — froze permits and signed laws on the
-same day. And the conditions that Abbott, Newsom, Fabrizio, and every
-Republican on that Newsweek list are converging on are the same ones
-communities have been asking for all along:
+two largest states, one red and one blue, froze permits and signed laws on
+the same day. Abbott, Newsom, Fabrizio and the Republicans on the Newsweek
+list are converging on a similar set of conditions:
 
-1. **Pay your own infrastructure costs.** No ratepayer subsidies for grid
-   upgrades or transmission builds.
-2. **Disclose water and power use.** Not voluntarily — as a condition of the
-   permit.
-3. **Accept enforceable accountability.** Not a promise in a press release —
-   a condition in the zoning approval or the utility contract.
-
-If your town is negotiating with a developer right now, those three conditions
-are no longer a wish list. They are what the president's own pollster is
-telling his party's candidates to demand.
+1. **Developers pay their own infrastructure costs,** with no ratepayer
+   subsidies for grid upgrades or transmission builds.
+2. **Water and power use is disclosed** as a condition of the permit rather
+   than voluntarily.
+3. **Accountability is enforceable,** written into a zoning approval or a
+   utility contract rather than a press release.
 
 ---
 
@@ -4728,9 +4549,8 @@ and signed the deal for OpenAI's Project Camellia.
 
 Neither complaint asks a judge to decide whether a data center is a good
 idea. Both argue that the local government skipped steps it was required to
-take. For a resident weeks from a vote, that is the useful part: the grounds
-these suits rest on are things you can check in public records before the
-vote, not only after it.
+take, and the grounds these suits rest on are matters of public record that
+existed before the votes, not only after them.
 
 ## Statesboro: a rezoning appeal filed on a 30-day clock
 
@@ -4746,10 +4566,9 @@ On September 17, eleven residents and the nonprofit Coastal Communities
 United filed what the [Herald describes](https://www.statesboroherald.com/local/eleven-citizens-and-nonprofit-group-file-legal-challenge-to-statesboro-data-center-rezoning/)
 as a "petition for review/appeal and request for declaratory judgment" in
 Bulloch County Superior Court, naming the city and 4AM Development. The
-Herald says it was filed to meet a 30-day deadline. That deadline is the
-first thing to take from this case. The window to appeal a zoning decision
-is short. Residents who wait to see whether the project actually moves
-forward can lose the right to challenge it.
+Herald says it was filed to meet a 30-day deadline. The window to appeal a
+zoning decision is short, and residents who wait to see whether a project
+actually moves forward can lose the right to challenge it.
 
 According to the Herald and [WTOC](https://www.wtoc.com/2026/09/22/group-sues-statesboro-over-data-center-rezoning/),
 the petition argues that:
@@ -4783,8 +4602,7 @@ Warner Robins attorney, represents them.
 under Georgia's Zoning Procedures Law stays proceedings. But City Attorney
 Cain Smith told the Herald the lawsuit would not, on its own, stay the
 project's special use permit process unless a court grants injunctive
-relief. If you are relying on a filing to freeze a project, get a lawyer's
-answer on this for your own case. Don't assume it.
+relief.
 
 The city confirmed it was served on September 21. In a statement quoted by
 WTOC, the city said it "intends to meet" the 30-day response deadline and
@@ -4842,42 +4660,17 @@ The stakes are large. The authority's memorandum of understanding with Octans
 [grants a 50% property tax abatement for 15 years](https://www.wtoc.com/2026/07/30/records-show-effingham-county-leaders-finalized-massive-tax-break-20b-openai-data-center-day-before-public-announcement/),
 and WTOC reported it was signed the day before the public announcement. WTOC
 and the Effingham Herald now put the value of the abatements at nearly $900
-million. Neither outlet says how that figure was calculated, so attribute it
-to them if you repeat it. The Herald describes the project as needing up to
-3.2 gigawatts of power.
+million. Neither outlet says how that figure was calculated. The Herald
+describes the project as needing up to 3.2 gigawatts of power.
 
 The authority told the Herald it "will respond appropriately through the
 legal process." It told The Current it would review the allegations once it
 receives formal notice. No court has ruled in either Effingham case.
 
-## What a resident can do with this before the vote
+## Where the cases stand
 
-These two cases show two separate ways to challenge a data center decision,
-and each one depends on records you can collect now.
-
-1. **Know your appeal deadline before the vote.** The Statesboro petition was
-   filed to beat a 30-day window. Find out your state's deadline for appealing
-   a zoning decision, and line up a lawyer before council votes, not after.
-2. **Read your community's own data center ordinance against the
-   application.** If your town has already adopted size limits, compare them
-   with what the developer requested from the utility, not only with the
-   square footage on the site plan. In Statesboro, the gap between 99 MW and
-   the hyperscale limit is the heart of the ordinance claim.
-3. **List what the city did not ask for.** Traffic studies, environmental
-   review and hazardous-materials review of generators and batteries are
-   concrete, checkable items. Put the question of whether each one was
-   required on the record at the hearing.
-4. **Look past the zoning board.** In Effingham, the land sale and the tax
-   break went through a development authority, not the county commission.
-   Get that body's agendas, meeting notices and executive-session minutes. A
-   code name on an agenda, a meeting moved without notice, or a property sale
-   with no vote is each its own claim under open-government law.
-5. **File records requests early and keep the dates.** A request that goes
-   unanswered becomes evidence, as the Effingham plaintiffs' records claim
-   shows.
-
-None of this guarantees a result. Both cases are at the very start: the
-defendants have not yet answered in court.
+Both cases are at the very start. The defendants have not yet answered in
+court.
 
 **See also:** [Burkhalter Road project dossier](/projects.html#p-burkhalter-road-statesboro-ga) ·
 [Project Camellia dossier](/projects.html#p-openai-project-camellia-effingham-ga) ·
@@ -4899,12 +4692,11 @@ defendants have not yet answered in court.
                  "Pacifico Energy", "natural gas", "Climate Week",
                  "renewable energy claims", "private equity", "off-grid power"],
         "summary": (
-            "During Climate Week NYC, Amazon workers and Bill McKibben pointed "
-            "at the 35-turbine gas plant Amazon is financing in Pecos County, "
-            "Texas. The same week, that plant's developer met Brewster County "
-            "officials about a second off-grid data center and gas plant in "
-            "the Glass Mountains. What a county in that position should know "
-            "about the claims on both sides."
+            "During Climate Week NYC, Amazon workers and Bill McKibben pointed at "
+            "the 35-turbine gas plant Amazon is financing in Pecos County, Texas. "
+            "The same week, that plant's developer met Brewster County officials "
+            "about a second off-grid data center and gas plant in the Glass "
+            "Mountains. What the claims on both sides do and do not show."
         ),
         "body": """\
 Climate Week NYC opened on September 20, and data centers are the theme it
@@ -4921,7 +4713,6 @@ earlier, [Marfa Public Radio reported](https://www.marfapublicradio.org/news/202
 that Pacifico Energy, the company developing the Pecos County plant, had met
 Brewster County officials about a similar project: an off-grid data center and
 natural-gas power plant on a roughly 8,400-acre ranch in the Glass Mountains.
-If you live in the Big Bend, this post is mostly for you.
 
 ## What is already built in Pecos County
 
@@ -4943,17 +4734,16 @@ its timeline. In brief:
   the state signed off on.
 
 Because the plant does not connect to the ERCOT grid, it largely sidesteps the
-fights a resident would normally use. When Gov. Abbott [paused new data center
+reviews that apply to grid-connected projects. When Gov. Abbott [paused new data center
 approvals](https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/)
 pending an ERCOT and PUCT audit in August, off-grid projects like this one
 were noted as largely unaffected. There is no utility rate case, so there is no
-ratepayer docket to intervene in.
+ratepayer docket.
 
 ## What the Climate Week protest actually claimed
 
 The protesters' central number is that Amazon's renewable share is "closer to
-22%," not 100%. It is worth knowing exactly where that number comes from before
-anyone repeats it at a microphone.
+22%," not 100%. Here is where each number comes from.
 
 - **Amazon's claim** is precise about its wording. Its [2025 sustainability report](https://www.aboutamazon.com/news/sustainability/amazon-sustainability-report-2025)
   says it *matched* 100% of the electricity its global operations consumed
@@ -4972,12 +4762,11 @@ anyone repeats it at a microphone.
   (purchased electricity) up 34%. Amazon's own framing was that AI is
   "creating new demands for energy, water, and infrastructure."
 
-Both of the first two statements can be true at once, and that is the useful
-point for a county. An annual renewable *match* made through credit purchases
-elsewhere does nothing to the air permit, the turbines, or the water drawn at a
-site in West Texas. If a developer or tenant tells a commissioners court that
-the project is "100% renewable," the question to ask is: matched how, where,
-and in which hours? And does that include the power plant on this site?
+Both of the first two statements can be true at once. An annual renewable
+*match* made through credit purchases elsewhere does nothing to the air
+permit, the turbines, or the water drawn at a site in West Texas. A "100%
+renewable" claim does not by itself say how the power was matched, where, in
+which hours, or whether it covers a power plant on the site.
 
 ## What happened in Brewster County
 
@@ -4995,16 +4784,15 @@ residents spoke against it, citing air quality, noise, and the dark skies that
 the region's tourism depends on. No development agreement was presented,
 though the idea came up several times.
 
-A Brewster County resident is in a stronger position than Pecos County was,
-for one reason: they know what the first project looks like. In Pecos County,
-the county's leverage was the [Chapter 312 tax abatement](https://www.co.pecos.tx.us/commissioners-court-regular-session-agenda-6222026/)
+Brewster County officials have something Pecos County did not: a first
+project to look at. In Pecos County, the county's main lever was the [Chapter 312 tax abatement](https://www.co.pecos.tx.us/commissioners-court-regular-session-agenda-6222026/)
 for the GW Ranch reinvestment zone, heard in June 2026. Texas counties generally
 lack zoning power over unincorporated land, so an abatement agreement is where
 conditions go.
 Floyd County commissioners [said they would use](https://www.rfdtv.com/texas-county-uses-tax-incentives-to-steer-data-center-development)
 exactly that tool to put conditions on Amazon's Floydada campus. If Pacifico
-wants an abatement in Brewster County, that agreement is where noise limits,
-lighting, water reporting, and decommissioning terms get written, or don't.
+seeks an abatement in Brewster County, that agreement is where noise limits,
+lighting, water reporting, and decommissioning terms would be set.
 
 ## Who is paying for the gas buildout
 
@@ -5024,20 +4812,8 @@ read its framing as advocacy, but its numbers are cited:
 
 Why this matters locally: the entity across the table from a county is often
 not the brand on the building. In Pecos County the plant is Pacifico's and the
-campus is Amazon's, filed under Amazon Data Services. When a new developer
-arrives, find out who owns it, who finances it, and who the tenant is. Then
-make any commitment bind the entity that will actually be there in ten years.
-
-## Questions for a commissioners court
-
-1. Will the plant connect to ERCOT? If not, which state review applies, and
-   is the air permit already filed with TCEQ?
-2. What is the permitted CO2 and NOx ceiling, and what is the expected actual
-   operating profile?
-3. Where does the water come from, and will withdrawals be reported publicly?
-4. Who is the tenant? Is the tenant a party to the abatement agreement?
-5. If the company claims renewable energy, is that an annual match through
-   credits, or generation on this site?
+campus is Amazon's, filed under Amazon Data Services. Owner, financier and
+tenant can be three different companies.
 
 ## See also
 
@@ -5055,7 +4831,11 @@ make any commitment bind the entity that will actually be there in ten years.
         "date": _dt.date(2026, 9, 20),
         "author": "GridWatch AI",
         "tags": ["Virginia", "Loudoun County", "moratoriums", "zoning", "data centers", "Amazon"],
-        "summary": "The world's largest data center market voted 7-1-1 on September 15 to direct staff to draft a twelve-month pause. It did not enact one, the formal vote is in October, and the county attorney's memo says a true moratorium is not legal in Virginia at all. Here is the language that survives a county attorney, and the application type no pause can touch.",
+        "summary": ("The world's largest data center market voted 7-1-1 on September 15 to "
+                   "direct staff to draft a twelve-month pause. It did not enact one, the "
+                   "formal vote is in October, and the county attorney's memo says a true "
+                   "moratorium is not legal in Virginia at all. Here is what the memo says"
+                   " survives legal review, and the application type no pause can touch."),
         "body": """On the night of Tuesday, September 15, the Loudoun County Board of Supervisors
 took a 7-1-1 vote on data centers. By Wednesday morning the headlines read
 "Loudoun County votes to pause new data center applications," "Loudoun County
@@ -5063,10 +4843,7 @@ board pauses data center applications," and "Data center hot spot Loudoun
 County puts pause on new developments for one year."
 
 None of those is quite what happened. The gap between them and the record
-matters, because Loudoun is the county every other county cites. If you stand
-up at your own hearing in October and say the world's largest data center
-market has paused data centers, someone on the dais with a county attorney
-next to them is going to correct you.
+matters, because Loudoun is the county every other county cites.
 
 Here is what the board actually did.
 
@@ -5093,13 +4870,12 @@ moratorium, and described it as a way to give the county time to write new
 rules for data centers and their effects on nearby communities, according to
 [WJLA](https://wjla.com/news/local/loudoun-county-data-centers-development-applications-board-supervisors-pause-northern-virginia-regulations-leesburg-catoctin-grid-reliability-dominion-energy-merger-power-lines-laws).
 
-One more wrinkle worth knowing before you cite a date: the outlets do not
-agree on when the final vote lands. The Loudoun Times-Mirror says October 20.
+The outlets also do not agree on when the final vote lands. The Loudoun
+Times-Mirror says October 20.
 [Potomac Local](https://www.potomaclocal.com/2026/09/16/news-links-sept-16-2026/),
 citing FOX 5, says supervisors expect to take the item up again October 13.
-Check the county's published agenda before you build a plan around either one.
 
-## The county attorney's sentence is the one to carry
+## What the county attorney said
 
 County Attorney Leo Rogers told the board that moratoriums are not legal in
 Virginia, but that a pause to let the county update its zoning would be. The
@@ -5110,8 +4886,8 @@ Loudoun Times-Mirror quotes his publicly released memo directly:
 > for a year from the Planning Commission's public hearing of the
 > application."
 
-Read that twice, because it sets the ceiling on what any Virginia locality can
-promise you. The delay attaches to a specific application, runs a year from
+In the county attorney's reading, that sets the ceiling for any Virginia
+locality. The delay attaches to a specific application, runs a year from
 the Planning Commission's public hearing on it, and applies to rezonings and
 special exceptions — the legislative applications that need a board vote.
 
@@ -5172,25 +4948,19 @@ one. Front Royal's 90-day moratorium, passed 6-0 on July 6, 2026, expires
 October 4, 2026 — which is before Loudoun's own formal vote, on either of the
 reported October dates.
 
-So the honest summary of Virginia's pause wave is that it is real, it is
-spreading, and not one of its instruments is a ban. They are clocks.
+So Virginia's pause wave is real and spreading, but none of its instruments
+is a ban. They are clocks.
 
-## What this means if you are three weeks from a vote
+## Where Loudoun stands
 
-Say "Loudoun County's board voted 7-1-1 on September 15 to direct staff to
+As of the September 15 vote, Loudoun County's board has directed staff to
 draft a twelve-month pause on legislative data center and substation
-applications, with a formal vote expected in October." That sentence survives
-a county attorney. "Loudoun paused data centers" does not.
-
-Ask your own attorney the Rogers question directly: can we delay action on a
-rezoning or special exception, and for how long from the Planning Commission's
-public hearing? In Virginia the answer is bounded, and knowing the bound is
-worth more than the word.
-
-And watch which application type your project is. A pause that covers
-legislative applications is no help against a site plan filed under
-decades-old zoning. If the project near you is administrative, the fight is
-about whether that classification is correct — not about a pause.
+applications, with a formal vote expected in October. Under the county
+attorney's reading, Virginia law bounds any such delay at a year from the
+Planning Commission's public hearing on a specific rezoning or special
+exception. A pause on legislative applications does not reach a site plan
+filed under existing zoning, so for an administrative application the
+dispute is over whether that classification is correct.
 
 Our Loudoun County moratorium row still reads **Proposed**, because that is
 what it is until October. It will change when the board changes it, not when
@@ -5216,17 +4986,17 @@ the headlines do.
         "date": _dt.date(2026, 9, 12),
         "author": "GridWatch AI",
         "tags": ["nebraska", "moratoriums", "data centers", "eminent domain", "public power", "tenaska", "conflict of interest"],
-        "summary": "Nebraska now has 19 data center moratorium entries on our tracker \u2014 16 enacted, two "
-                   "proposed, one withdrawn \u2014 almost all of them county-level and almost all of them passed "
-                   "in 2026. Over the same months, the Legislature passed and the governor signed a law "
-                   "narrowing public power\u0027s eminent domain authority to make room for privately built "
-                   "generation serving loads above 1,000 megawatts. Both things are true at once, and if you "
-                   "live in southeast Nebraska they are about the same project.",
+        "summary": ("Nebraska now has 19 data center moratorium entries on our tracker — 16"
+                   " enacted, two proposed, one withdrawn — almost all of them county-"
+                   "level and almost all of them passed in 2026. Over the same months, the"
+                   " Legislature passed and the governor signed a law narrowing public "
+                   "power's eminent domain authority to make room for privately built "
+                   "generation serving loads above 1,000 megawatts. Both things are true "
+                   "at once, and in southeast Nebraska they are about the same project."),
         "body": """
-If you are trying to understand what is happening in Nebraska, the useful frame is
-not "is the state for or against data centers." It is that two levels of government
-moved in opposite directions during the same twelve months, and the gap between them
-is where a resident actually has leverage.
+The useful frame for Nebraska is not "is the state for or against data centers."
+It is that two levels of government moved in opposite directions during the same
+twelve months.
 
 Start with the counties. Our tracker now carries
 [19 Nebraska entries](/moratoriums) \u2014 16 enacted moratoriums, two still proposed, and
@@ -5239,7 +5009,7 @@ cryptocurrency mining. County Clerk Jennifer Nicholson put the reasoning plainly
 "Data centers are popping up everywhere. We are in the middle of redoing our
 comprehensive plan and zoning regulations."
 
-That is the honest version of what most of these ordinances are. They are not bans.
+That is what most of these ordinances are. They are not bans.
 They are a county buying time to write rules before it has to apply rules it does not
 have. Nebraska Public Media
 [contacted all 93 counties](https://nebraskapublicmedia.org/en/news/news-articles/data-centers-are-eyeing-nebraska-heres-how-counties-are-responding/)
@@ -5257,15 +5027,15 @@ a privately owned electric generation facility built to serve a single industria
 with new load greater than 1,000 megawatts. Its requirements apply to contracts entered
 into on or before December 31, 2031.
 
-Read that threshold again, because it is the tell. A 1,000-megawatt single-site
+The threshold is the key detail. A 1,000-megawatt single-site
 industrial load is not a factory. In 2026 it is a hyperscale data center campus, and
 the law exists to let a private developer build the power plant next to it without a
 public utility being able to take that plant over.
 
 The Legislature also passed [LB663](https://nebraskapublicmedia.org/en/news/news-articles/data-centers-are-eyeing-nebraska-heres-how-counties-are-responding/),
 which sets a strict timeline for county boards processing special and conditional use
-permit applications \u2014 a quieter change, but one that directly constrains the body a
-resident shows up to lobby.
+permit applications, a quieter change that directly constrains the county boards
+that decide them.
 
 ## The project underneath the policy
 
@@ -5284,14 +5054,13 @@ power plant in the state. The documents indicated a possible 2029 online date. G
 and Tenaska declined to comment; the public power districts said they do not discuss
 potential customers before a public announcement.
 
-Treat those numbers as what they are: a reporter\u0027s reading of planning documents for a
-project no company has confirmed. But note the fit. A project needing more than 1,000
+Those numbers are a reporter's reading of planning documents for a project no
+company has confirmed. But the fit is close: a project needing more than 1,000
 megawatts at one site is exactly the project LB1261 was written to accommodate.
 
 ## The disclosure
 
-One more thing from the same reporting, because it is the kind of fact a resident
-should have before a hearing. State Senator Myron Dorn, whose district includes Gage
+One more fact from the same reporting. State Senator Myron Dorn, whose district includes Gage
 County, [optioned roughly 80 acres of his own land to Tenaska](https://flatwaterfreepress.org/nebraska-lawmaker-among-those-who-optioned-land-for-potential-data-center-project/)
 earlier in 2026. He filed a conflict of interest disclosure on March 18, 2026 \u2014 the
 day floor debate on LB1261 began, and after reporters contacted him. Under Nebraska
@@ -5299,9 +5068,10 @@ rules the disclosure did not preclude him from voting, and he voted. "My vote is
 one of 49," he told Flatwater. "This bill will benefit the entire state and any
 landowner who may contract with a private entity."
 
-Nothing here has been found unlawful, and we are not saying it was. The point is
-narrower and more useful: when a bill removes a local check on a specific class of
-project, ask who near you has already signed an option.
+Nothing here has been found unlawful, and we are not saying it was. The
+disclosure shows that at least one senator who voted on LB1261 had optioned land
+to Tenaska, the company assembling the kind of project the bill's threshold
+describes.
 
 ## Where towns went further than counties
 
@@ -5316,8 +5086,8 @@ area. Jayden Speed of Cass County Data Center Watch told WOWT that residents in 
 Murray and Plattsmouth were already using the ordinance as a model.
 
 That is the first Nebraska municipality on our tracker with a standing ban rather than
-a timed pause, and it is worth understanding why it could do that when its county could
-not: different zoning jurisdiction, different tool.
+a timed pause. It could do that when its county could not because it has its own
+zoning jurisdiction and a different tool.
 
 ## And where a county backed off
 
@@ -5330,26 +5100,17 @@ argued an effective moratorium already existed, because "you only build these th
 industrial land" and there are "very few spaces where you could pull a data center or
 much of anything that was currently zoned industrial out there."
 
-We record that row as **Withdrawn**, not as a defeat and not as a win. If you are
-citing Nebraska at a hearing, this is the row most likely to be thrown back at you, so
-know what it says: a county concluded its zoning map was already doing the work a
-moratorium would have done. Whether that holds depends entirely on how much industrial
-land your own jurisdiction has.
+We record that row as **Withdrawn**, not as a defeat and not as a win. What it
+records is a county concluding that its zoning map was already doing the work a
+moratorium would have done. Whether that reasoning carries elsewhere depends on how
+much industrial land a jurisdiction has.
 
-## What to take from this
+## What the pattern shows
 
-Three practical things, if you are weeks out from a vote in a state with a friendly
-legislature and an unfriendly map:
-
-1. **Check which zoning jurisdiction you are actually in.** Nehawka acted because the
-   county pause did not reach it. The reverse is also common \u2014 residents lobbying a
-   village board over land the county controls.
-2. **Read the state law for thresholds, not for sentiment.** LB1261 does not say
-   "data center" anywhere in its operative threshold. It says 1,000 megawatts at a
-   single site. Thresholds are where the carve-outs live.
-3. **Ask what a pause is for.** Every Nebraska county clerk quoted above gave the same
-   answer: time to finish a comprehensive plan. A moratorium with no drafting work
-   behind it just expires.
+Nehawka acted because the county pause did not reach land under its own zoning.
+LB1261 does not say "data center" anywhere in its operative threshold. It says
+1,000 megawatts at a single site. And every Nebraska county clerk quoted above gave
+the same reason for a pause: time to finish a comprehensive plan.
 
 **See also:** our [Nebraska state briefing](/states/nebraska) for the full county-by-county
 list with sources and dates, and the community pages for
@@ -5407,11 +5168,11 @@ That last bill is the one that tells the story.
 
 ## The 2025 veto and the 2026 question
 
-In October 2025, Governor Newsom vetoed [AB 93](https://a21.asmdc.org/press-releases/20251014-governor-vetoes-papan-bill-track-data-center-water-use) — a bill by the same Assemblymember Papan requiring data center operators to disclose their expected water use when applying for a business license. It was a disclosure requirement. No limits, no caps, no denial of permits. Just tell the public how much water you plan to use.
+In October 2025, Governor Newsom vetoed [AB 93](https://a21.asmdc.org/press-releases/20251014-governor-vetoes-papan-bill-track-data-center-water-use) — a bill by the same Assemblymember Papan requiring data center operators to disclose their expected water use when applying for a business license. It was a disclosure requirement, with no limits, no caps and no denial of permits.
 
 Newsom's veto message: "I am reluctant to impose rigid reporting requirements about operational details on this sector without understanding the full impact on businesses and the consumers of their technology."
 
-The same session, he signed [SB 57](https://sd18.senate.ca.gov/news/legislation-protect-california-ratepayers-paying-data-centers-energy-costs-signed-law), a study mandate directing the CPUC to examine data center electricity impacts on ratepayers. No teeth — findings not even due until January 2027.
+The same session, he signed [SB 57](https://sd18.senate.ca.gov/news/legislation-protect-california-ratepayers-paying-data-centers-energy-costs-signed-law), a study mandate directing the CPUC to examine data center electricity impacts on ratepayers. It set no requirements, and its findings are not due until January 2027.
 
 That was the state of California data center policy twelve months ago: one study, one veto, and a governor who framed a water disclosure requirement as too burdensome.
 
@@ -5427,7 +5188,7 @@ Two California members have taken significant action at the federal level.
 
 ## What to watch
 
-Newsom's deadline is the end of September. If he signs SB 887, California becomes the first state to require environmental review for every data center project statewide — a stronger position than any of the 23 local moratoriums on their own. If he vetoes it, the local moratoriums become the only line of defense, and several of them expire within weeks.
+Newsom's deadline is the end of September. If he signs SB 887, California becomes the first state to require environmental review for every data center project statewide — a stronger position than any of the 23 local moratoriums on their own. If he vetoes it, the local moratoriums remain the main local restriction, and several of them expire within weeks.
 
 Five California moratoriums expire before the end of October: [Tulare County](../communities/tulare-county-ca) on October 2, [Calaveras County](../communities/calaveras-county-ca) on October 9, [Lake Elsinore](../communities/lake-elsinore-ca) on October 9, [Morgan Hill](../communities/morgan-hill-ca) on October 10, and [Escondido](../communities/escondido-ca) on October 12. Whether those communities extend, let lapse, or convert to permanent zoning will depend in part on what Sacramento does first.
 
@@ -5466,10 +5227,9 @@ fight was withdrawn earlier this year. There is, according to
 [New Hampshire Public Radio](https://www.nhpr.org/politics/2026-09-09/nottingham-voters-approve-moratorium-data-centers-nh-newhampshire),
 no hyperscale data center anywhere in the state.
 
-That combination — no project, no industry, overwhelming votes against it — is
-what makes New Hampshire worth reading if you live somewhere the buildout has
-already arrived. Four towns here have now used four different legal tools, and
-the differences between those tools are the whole lesson.
+That combination, with no project, no industry and overwhelming votes against
+it, is what makes New Hampshire notable. Four towns here have now used four
+different legal tools, and the differences between those tools are the story.
 
 ## Four towns, four instruments
 
@@ -5522,12 +5282,11 @@ regulators for a viability study on an interconnection of
 as InDepthNH reported. A Bow official confirmed "high-level discussions." The
 exact size and siting are not in the public record yet.
 
-Three hundred and fifty megawatts is the number to hold onto. In a
+Three hundred and fifty megawatts is the key number. In a
 [May column](https://indepthnh.org/2026/05/16/distant-dome-state-bites-the-bullet-on-data-centers/)
 for InDepthNH, Garry Rayno put New England's spare capacity at roughly 300 to
-400 megawatts. That is the analyst's figure, not a grid operator's filing, and
-you should cite it as his — but it explains why the governor's objection is
-about electricity rather than land.
+400 megawatts. That is the analyst's figure, not a grid operator's filing, but
+it explains why the governor's objection is about electricity rather than land.
 
 ## The governor's moratorium is real, and it is slow
 
@@ -5540,7 +5299,7 @@ that." She said ISO-New England's leadership had confirmed to her that a large
 data center would raise regional prices, and she wants a moratorium lasting "a
 period of years."
 
-Read the mechanism, not the headline. Ayotte plans to put the moratorium in her
+The mechanism matters more than the headline. Ayotte plans to put the moratorium in her
 next budget, which means it would not take effect before **July 2027** unless
 she moves it by executive order first. Democrats in the State House have
 announced a 24-month moratorium proposal for the 2027 session, with a
@@ -5548,9 +5307,8 @@ announced a 24-month moratorium proposal for the 2027 session, with a
 has pledged a day-one executive order, per InDepthNH.
 
 Every one of those is a promise about next year. The four town ordinances above
-are in force now. If you are a resident anywhere, that gap is the practical
-point: state-level relief runs on a legislative calendar, and your zoning board
-does not.
+are in force now. State-level action runs on a legislative calendar, and local
+zoning boards do not.
 
 ## The preemption fight already happened once
 
@@ -5571,32 +5329,28 @@ Then Ammon himself moved to table it, and the House did so **304 to 11**,
 The bill died at the June 4 adjournment. Taking it back off the table would
 take a two-thirds vote.
 
-Two things travel from that. The first is that preemption arrived as an
+Two things stand out. The first is that preemption arrived as an
 amendment to a bill local-government advocates supported — it did not arrive
-with its own name and its own hearing. If you are tracking a state bill because
-its title sounds protective, track the amendments, not the title. The second is
+with its own name and its own hearing. The second is
 that a 304-11 tabling vote is what it looks like when a legislature decides an
 industry question is politically radioactive. That is the same body whose
 members represent Canterbury and Nottingham.
 
-## What to take from a state with nothing built
+## How the instruments compare
 
-Do not read New Hampshire as proof that towns win. Read it as a catalog of what
-each instrument costs and buys:
+The New Hampshire record does not show that towns win. It shows what each
+instrument costs and buys:
 
-- A **town-meeting zoning ban** is the strongest and the hardest — it needs a
+- A **town-meeting zoning ban** is the strongest and the hardest: it needs a
   ballot, and Rochester's lawyers concluded their city could not do it at all.
-  Ask your own attorney what your state's enabling statute allows before you
-  draft one.
-- **Confinement zoning** — permitted in exactly one district, by conditional
-  use permit — does the work of a ban without being one. It survives legal
-  review better and reads as neutral on its face.
-- A **moratorium** buys a study window and nothing else. It is worth exactly
-  the zoning you write during it.
+- **Confinement zoning**, permitted in exactly one district by conditional
+  use permit, does the work of a ban without being one. It reads as neutral
+  on its face.
+- A **moratorium** buys a study window and nothing else. Its effect depends on
+  the zoning written during it.
 - **Definitions** are the precondition for all three.
 
-And whichever you pursue, watch the statehouse the entire time. Every one of
-these ordinances would have been void under SB 439 as amended.
+Every one of these ordinances would have been void under SB 439 as amended.
 
 ## See also
 
@@ -5799,14 +5553,13 @@ demand in Northern Virginia
 Northern Virginia is the largest data center market in the world. Dominion's
 grid there is under extraordinary strain: the utility has said publicly that
 data centers account for the vast majority of new load on its system. The SCC's
-ruling was a straightforward application of cost-causation — the principle that
-the customer driving a grid upgrade should pay for it.
+ruling applied cost-causation, the principle that the customer driving a grid
+upgrade should pay for it.
 
 Microsoft's position, in the appeal, is that the SCC's methodology is flawed
-and the charges are disproportionate. That may or may not be true on the merits.
-What is not in dispute is the timing: the company that signed a pledge promising
-ratepayers wouldn't bear these costs is now in court arguing it shouldn't have
-to bear them either.
+and the charges are disproportionate. The merits have not been decided. The
+appeal comes eight months after Microsoft signed a pledge that data center
+growth would not raise household electricity costs.
 
 ### Wisconsin: Microsoft protests a $500 million transmission plan
 
@@ -5818,17 +5571,15 @@ Wisconsin — load that Microsoft's own campuses are a significant part of
 ([Wisconsin Watch](https://wisconsinwatch.org/2026/07/big-tech-and-data-centers-strain-wisconsins-electric-grid/)).
 
 Microsoft's FERC filing argues that the plan overbuilds for speculative demand
-and that cost allocation across the region is unfair. Again, these may be
-legitimate engineering objections. But the pattern is the same: sign the pledge
-in Washington, contest the bill in the docket.
+and that cost allocation across the region is unfair. As in Virginia, the
+filing comes after Microsoft signed the pledge.
 
-### The pledge has no teeth
+### The pledge is voluntary
 
 The ratepayer protection pledge is **voluntary and non-binding**. There is no
 enforcement mechanism, no penalty for violation, and no federal agency
 monitoring compliance. It is, in the language of corporate governance, an
-aspirational statement — the energy-policy equivalent of a sustainability
-report's forward-looking disclaimer.
+aspirational statement.
 
 This is not a secret. When the Brookings Institution
 [analyzed the pledge](https://www.brookings.edu/articles/data-centers-and-electricity-what-to-know/)
@@ -5848,51 +5599,36 @@ footprint. ICF International projects **15–40% residential rate increases by
 A Consumer Reports survey found **75% of Americans** lack confidence that
 technology companies will cover their share of grid costs.
 
-### What this means for communities
+### What the two cases show
 
-If you are a resident in a state where a data center developer has signed
-the ratepayer pledge, here is what the Virginia and Wisconsin cases tell you:
+**The pledge is not a contract.** It does not bind a company before a state
+utility commission, in state court, or at FERC.
 
-**1. The pledge is not a contract.** It does not bind the company at your PUC,
-in your state court, or at FERC. If a developer cites the pledge in a public
-hearing, ask them to put the same commitment in a **written condition of
-approval** — with the same dollar figures, the same infrastructure scope, and
-the same penalties for breach that any other commercial contract would carry.
+**The regulatory filings carry the company's position.** The pledge was
+announced in January. The Virginia appeal was filed in September. The
+Wisconsin FERC protest was filed months before that. The
+[PUC directory](/puc.html) lists commission websites for all 50 states plus
+D.C.
 
-**2. Watch the docket, not the press release.** The pledge was announced in
-January. The Virginia appeal was filed in September. The Wisconsin FERC
-protest was filed months before that. If you are tracking a data center
-project in your community, the company's regulatory filings — at the PUC, the
-SCC, FERC, or state court — are where its actual position lives. The
-[PUC directory](/puc.html) has commission websites and complaint links for
-all 50 states plus D.C.
+**Cost-causation is the principle at issue.** The Virginia SCC did not invent
+a new rule. It applied a standard regulatory principle: the customer that
+causes a grid upgrade pays for it.
 
-**3. Cost-causation is the principle that matters.** The Virginia SCC didn't
-invent a new rule. It applied a standard regulatory principle: the customer
-that causes a grid upgrade pays for it. If your state's PUC has not yet
-applied this principle to data center load, ask your commissioners — by name,
-on the record — whether they intend to.
-
-**4. Transmission is where the money hides.** In both Virginia and Wisconsin,
-the contested costs are **transmission** — the high-voltage lines connecting
-a data center campus to the grid. This is the same pattern we documented in
-the [Meta Hyperion analysis](meta-hyperion-louisiana-ratepayer-fight-2026):
+**The contested costs are transmission.** In both Virginia and Wisconsin, the
+disputed costs are for the high-voltage lines connecting data center campuses
+to the grid. This is the same pattern we documented in the
+[Meta Hyperion analysis](meta-hyperion-louisiana-ratepayer-fight-2026):
 a developer commits to paying for on-site infrastructure while the lines
-reaching the site go into the general rate base. Ask which side of the meter
-the commitment covers.
+reaching the site go into the general rate base.
 
-**5. Federal pledges do not preempt state regulators.** The White House cannot
+**Federal pledges do not preempt state regulators.** The White House cannot
 order a Virginia SCC commissioner or a Wisconsin PSC commissioner to do
-anything. Rate design is a state function. If the pledge matters to your
-fight, use it as a floor — *your own company signed this* — and then push
-for an enforceable state-level mechanism.
+anything. Rate design is a state function.
 
 Ari Peskoe, director of the Electricity Law Initiative at Harvard Law School,
 [told the Financial Times](https://www.ft.com/content/f86672dd-5ee5-46f6-8419-3c959814dd1c):
 "I would have guessed for a trillion-dollar corporation like Microsoft, the
-amount of money at issue here is not worth the PR pushback." The fact that
-Microsoft calculated otherwise tells you everything about the gap between a
-pledge and a filing.
+amount of money at issue here is not worth the PR pushback."
 
 ### Sources
 
@@ -5930,8 +5666,8 @@ pledge and a filing.
         ),
         "body": """\
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one.
+most important data center stories from the past seven days and what they
+mean.
 
 ---
 
@@ -5958,22 +5694,13 @@ because it shows the water fight moving past cooling water, the number most
 communities ask about first, to every other draw a campus this size puts on
 a local aquifer.
 
-**What to learn — a public notice is the opening, not the end, of a water
-fight:** Virginia's DEQ, like most state environmental agencies, is required
-to publish a public notice before approving a groundwater withdrawal permit,
-with a comment period before any decision. That notice is exactly what let
-King George's water utility and Sen. Stuart get on record before a permit
-was ever granted. Two things to do before your own county's aquifer is on
-the line:
-
-1. Ask your county's public works or water utility department whether it
-   tracks pending withdrawal permits near local wellfields — the utility
-   often has more technical standing to object than an individual resident.
-2. Search your state environmental agency's public-notice log directly
-   rather than waiting for a news story; by the time a story runs, the
-   comment period may already be closing. See our breakdown of how these
-   water numbers actually add up in
-   [The Hidden Water Cost of Your AI Prompt](/blog/hidden-water-cost).
+**How the notice worked:** Virginia's DEQ, like most state environmental
+agencies, is required to publish a public notice before approving a
+groundwater withdrawal permit, with a comment period before any decision.
+That notice is what let King George's water utility and Sen. Stuart get on
+record before a permit was ever granted. Our breakdown of how these water
+numbers add up is in
+[The Hidden Water Cost of Your AI Prompt](/blog/hidden-water-cost).
 
 *Sources: [Virginia Mercury, Aug 26](https://virginiamercury.com/);
 [Maryland Matters, Aug 30](https://marylandmatters.org/);
@@ -6002,11 +5729,6 @@ ordinance is a legislative act, harder to undo, and — as this case shows —
 strong enough to make a legal challenge to the weaker order pointless before
 it was ever decided.
 
-**What to learn — know which body actually controls the pause you're
-citing:** If your county has both a moratorium-by-executive-order and a
-council considering its own ordinance, the executive order is the more
-fragile one. Push for the council vote, not just the order, because that is
-the version a developer's lawyers will actually have to litigate around.
 Montgomery County's tracker row and the underlying ordinance are on our
 [moratorium tracker](/moratoriums.html) and its
 [community page](/communities/montgomery-county-md.html).
@@ -6033,20 +5755,15 @@ to [WYPR](https://www.wypr.org/). At the hearing itself, residents spoke
 overwhelmingly against large data centers, per
 [CBS News Baltimore](https://www.cbsnews.com/baltimore/).
 
-**Why it matters:** Baltimore County shows what a moratorium is actually
-for, used correctly: not a permanent ban, but time bought to write specific,
-defensible rules — a zoning-only restriction, an agricultural-land carve-out,
-a residential setback — before the pause lapses and applications resume
-under whatever standard existed before.
+**Why it matters:** Baltimore County is using its pause to write specific
+rules (a zoning-only restriction, an agricultural-land carve-out, a
+residential setback) before the pause lapses and applications resume under
+whatever standard existed before.
 
-**What to learn — an extension vote is not a rubber stamp; show up for the
-report, not just the vote:** The draft rules a planning board produces
-during a moratorium usually become the actual standard once the pause ends,
-regardless of whether the council also extends it. If your county is in a
-moratorium, find out when its planning board's report becomes public — often
-weeks before the final council vote — and comment on the rules themselves,
-not just on whether to extend the clock. Baltimore County's moratorium and
-its January 2027 expiration are recorded on our
+**What comes next:** The draft rules a planning board produces during a
+moratorium usually become the actual standard once the pause ends, whether or
+not the council also extends it. Baltimore County's moratorium and its January
+2027 expiration are recorded on our
 [moratorium tracker](/moratoriums.html) and
 [community page](/communities/baltimore-county-md.html).
 
@@ -6081,15 +5798,12 @@ Watch](https://westvirginiawatch.com/) reported in February that the
 enabling legislation passed the House without the local-control or
 water-protection provisions some lawmakers sought.
 
-**What to learn — a state "certification" is not the same thing as a local
-permit, and residents can lose the hearing they assumed they'd get:** Before
-assuming a data center project in your state will go through your county's
-normal zoning process, ask whether your state has a fast-track certification
-or siting law like West Virginia's, and if so, what it does and does not
-require locally. Mason County's earlier data-center buyout program for
-neighboring homeowners — the first of its kind, profiled in our own reporting
-— is one arrangement that still exists even when the zoning fight
-doesn't.
+**What it means locally:** A state certification is not the same thing as a
+local permit, and projects certified under West Virginia's law do not go
+through the county's normal zoning or public-hearing process. Mason County's
+earlier data-center buyout program for neighboring homeowners, the first of
+its kind and profiled in our own reporting, is one arrangement that exists
+outside that process.
 
 *Sources: [West Virginia Public Broadcasting, Sep 4](https://wvpublic.org/);
 [WV MetroNews, Sep 3](https://wvmetronews.com/);
@@ -6121,17 +5835,12 @@ argues the county broke its own procedural rules to reach that decision. If
 a court agrees, the zoning change itself could be thrown out regardless of
 what anyone thinks of the project.
 
-**What to learn — a skipped hearing is its own, separate claim:** Most
-states require a specific number of public hearings, at specific bodies,
-before certain zoning changes take effect, and those requirements exist
-independent of whether the ultimate decision was reasonable. If your county
-approved a rezoning tied to a data center, check whether it actually held
-every hearing your state's zoning-enabling statute requires — county
-commission minutes and agendas are public record, and a missed hearing is
-often easier to prove than a broader "the process was unfair" argument.
-NDAs signed by public employees are a
-separate flag: ask your county attorney directly whether any official signed
-one related to a pending project.
+**The legal theory:** Most states require a specific number of public
+hearings, at specific bodies, before certain zoning changes take effect, and
+those requirements exist independent of whether the ultimate decision was
+reasonable. County commission minutes and agendas are public record, and a
+missed hearing is often easier to prove than a broader claim that the process
+was unfair.
 
 *Sources: [The Current, Sep 3](https://thecurrentga.org/);
 [Georgia Public Broadcasting, Sep 3](https://www.gpb.org/);
@@ -6158,15 +5867,11 @@ project already in the pipeline. Mount Pleasant's is preemptive — written
 before any application exists, specifically so the definition and the rules
 are settled before a developer, not after.
 
-**What to learn — a moratorium written before a project arrives is easier to
-defend in court than one written in response to one:** Courts have been more
-skeptical of moratoriums that look like they were written to stop a single,
-named, already-filed project — that pattern is exactly what's being
-litigated in a Michigan lawsuit we covered two weeks ago. A pause adopted for
-a stated planning purpose, before any specific application exists, is the
-more legally durable version of the same tool. If your town hasn't had a
-data center proposal yet, this is the argument for asking it to act now
-rather than waiting for one.
+**The legal angle:** Courts have been more skeptical of moratoriums that look
+like they were written to stop a single, named, already-filed project. That
+pattern is what's being litigated in a Michigan lawsuit we covered two weeks
+ago. A pause adopted for a stated planning purpose, before any specific
+application exists, is the more legally durable version of the same tool.
 
 *Sources: [Live 5 News, Aug 31](https://www.live5news.com/);
 [The Post and Courier, Aug 31](https://www.postandcourier.com/);
@@ -6193,14 +5898,10 @@ she wins. What it signals is that data centers, water and electricity costs
 have moved from a local zoning fight into a statewide campaign issue that a
 candidate expects to help, not hurt, a run for governor.
 
-**What to learn — track the platform, not just the press conference:** A
-candidate's data-center platform is a useful benchmark for what "good"
-policy could look like in your state, but it is not enforceable until it
-becomes a bill that passes and is signed. If a candidate in your state makes
-a promise like this, the concrete next step to watch is whether a sitting
-legislator introduces the actual bill — Texas's 2027 legislative session,
-not the campaign trail, is where any of this would actually happen. Track
-who represents you and what they've said on the record with our
+**What comes next:** A candidate's platform is not enforceable until it
+becomes a bill that passes and is signed. Texas's 2027 legislative session,
+not the campaign trail, is where any of this would actually happen. Officials'
+on-the-record positions are tracked on our
 [officials scorecard](/scorecard.html).
 
 *Sources: [El Paso Matters, Aug 31](https://elpasomatters.org/);
@@ -6226,10 +5927,9 @@ who represents you and what they've said on the record with our
 
 ---
 
-*Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
-a story we should cover? Reach out at hello@aigridwatch.com or sign up for
-the newsletter below.*
+*Every Sunday we cover the week's most important data center stories and
+explain the underlying concepts. Know a story we should cover? Reach out at
+hello@aigridwatch.com or sign up for the newsletter below.*
 """,
     },
     {
@@ -6244,7 +5944,7 @@ the newsletter below.*
         "summary": "Loudoun votes on pause options September 15 and on 23 grandfathered projects October 6; Fairfax's Planning Commission hears the Plaza 500 substation September 24. Behind them sits a governor who has said no to a statewide pause, a rate class that makes 25 MW customers pay for the grid they reserve, and a Dillon's Rule that limits what any county can actually stop.",
         "body": """
 Virginia has more data centers than any other state, and for most of the last
-decade the fights over them were local and lost. That changed this summer.
+decade the fights over them stayed local. That changed this summer.
 Between July 22 and September 1, the state's largest data center county voted
 to draft a pause, its most populous county set a hearing on a substation that
 a congressman has asked it to deny, two more counties asked the governor for a
@@ -6252,8 +5952,8 @@ statewide moratorium, and the governor's office said no. Three of the votes
 that follow from all this land in the next five weeks.
 
 This post is the calendar, with one caveat repeated throughout: in Virginia a
-"moratorium" is a word the county attorney will correct, and the difference
-matters to anyone planning to quote one at a hearing.
+"moratorium" is a word the county attorney will correct, and the legal
+difference matters.
 
 ## September 15 — Loudoun County: pause options
 
@@ -6301,9 +6001,9 @@ board delayed that vote and asked the county attorney to review the proposal
 to avoid lawsuits, according to [FOX 5](https://www.fox5dc.com/news/vote-delayed-proposal-halt-loudoun-county-data-center-projects).
 It returns October 6.
 
-Read the two items together. The September 15 vote is about applications that
+The two items are distinct. The September 15 vote is about applications that
 have not been filed. The October 6 vote is about 23 that were approved under
-the old rules. A resident who wants either should say which one.
+the old rules.
 
 ## September 24 — Fairfax County: the Plaza 500 substation
 
@@ -6330,9 +6030,8 @@ character and quality of life of adjacent neighborhoods," per [his
 office](https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9183).
 The Planning Commission's review is scheduled for September 24 at 7 p.m.; the
 [dossier](/projects.html#plaza-500-lincolnia-va) has the full timeline back
-to the 2024 SCC transmission case, and the [Fairfax community
-page](/communities/fairfax-county-va.html) has all ten supervisors' district
-inboxes and the county's speaker sign-up rules.
+to the 2024 SCC transmission case, and the county's governing body is on the
+[Fairfax community page](/communities/fairfax-county-va.html).
 
 ## The ask that Richmond turned down
 
@@ -6360,8 +6059,7 @@ rejected.
 
 ## What the state did instead
 
-Two things, and both are worth more at a hearing than a moratorium request
-that was declined.
+The state took two other steps.
 
 First, the rate class. On November 25, 2025 the State Corporation Commission
 issued its final order in Dominion's biennial review, case PUR-2025-00058,
@@ -6385,21 +6083,8 @@ requires annual water consumption estimates in rezoning and permit decisions;
 and HB 1393, directing Dominion to petition the SCC for rates that recover new
 generating-capacity costs from 25 MW customers. The governor's July 6 release
 says she signed the generator, local-assessment and ratepayer measures, but it
-names no bill numbers, so confirm each bill's final status on the
-legislature's information system before quoting one.
-
-## What to do with this
-
-If you live in Loudoun, the September 15 and October 6 items are different
-votes and the board's contact line is one number: 703-777-0204, with all nine
-supervisors listed on the [community
-page](/communities/loudoun-county-va.html). If you live in Fairfax, the
-September 24 hearing is at the Planning Commission, not the Board, and you sign
-up with the Commission. If you live anywhere else in the state, the strongest
-sentence available to you is not "the county should pass a moratorium" — the
-county attorney will explain why it cannot — but "the applicant should be
-required to disclose its contracted demand under GS-5 and its water estimate
-under SB 553 before this board votes."
+names no bill numbers, so the release alone does not confirm each bill's final
+status.
 
 ## See also
 
@@ -6420,7 +6105,10 @@ under SB 553 before this board votes."
         "date": _dt.date(2026, 9, 5),
         "author": "GridWatch AI",
         "tags": ["North Carolina", "moratoriums", "local government", "zoning"],
-        "summary": "Eight North Carolina councils and county boards paused data centers in August, or extended a pause that was about to lapse. The terms range from six months to two years, and half of them carry a size threshold or a geographic carve-out that a resident quoting them at a hearing needs to know about.",
+        "summary": ("Eight North Carolina councils and county boards paused data centers in"
+                   " August, or extended a pause that was about to lapse. The terms range "
+                   "from six months to two years, and half of them carry a size threshold "
+                   "or a geographic carve-out that changes what they cover."),
         "body": """
 North Carolina's data center pauses came in a cluster last month. Between
 August 3 and August 25, five county boards and three city councils either
@@ -6432,9 +6120,9 @@ from [11 and 17](https://nsjonline.com/article/2026/08/data-center-moratoriums-s
 a month earlier. Our own [tracker](/moratoriums.html) lists 28 pauses in
 force in the state as of this post, each with its source and end date.
 
-The headline number is the least useful thing about these votes. What matters
-to someone three weeks from a zoning hearing is *what each one actually
-covers*, because the eight are not alike. Four have a size threshold. Two
+The headline number says little about these votes. What matters is *what each
+one actually covers*, because the eight are not alike. Four have a size
+threshold. Two
 apply only outside town limits. Three end early if the jurisdiction adopts new
 rules. One of them was extended for twice as long as the agenda proposed, and
 another was lengthened after residents asked for something far longer.
@@ -6467,8 +6155,8 @@ Network](https://www.elonnewsnetwork.com/article/2026/08/alamance-county-commiss
 The ordinance applies to "large-scale" projects, which the county defines as
 needing 10 megawatts or more, and it requires the board to meet at least 30
 days before the August 2027 expiry to decide whether to let it lapse or extend
-it. Commissioner Ed Priola's remark that non-disclosure agreements "should be
-not part of government" is worth keeping for your own hearing.
+it. Commissioner Ed Priola said non-disclosure agreements "should be not part
+of government."
 [Community page](/communities/alamance-county-nc.html).
 
 **Yadkin County, August 17 — two years, unincorporated areas only.** The
@@ -6505,8 +6193,7 @@ ordinance due in December and adoption targeted for May.
 reports the vote was 4-1, that it runs to May 2027 in step with the City of
 Durham's separate pause, and that the lone no vote, Commissioner Nida Allam,
 objected to the exemption: facilities under 100,000 square feet that use
-closed-loop cooling and have no diesel backup generators are not covered. If
-you live near a smaller proposed site, read that exemption twice.
+closed-loop cooling and have no diesel backup generators are not covered.
 [Community page](/communities/durham-county-nc.html).
 
 **Kings Mountain, August 25 — extended twelve months.** The city's original
@@ -6532,25 +6219,23 @@ any of it. [Community page](/communities/whiteville-nc.html).
 **Thresholds cut both ways.** Alamance and Greensboro draw the line at 10 MW;
 Durham County at 100,000 square feet. A threshold keeps a pause from sweeping
 in a hospital's server room, which is why counsel likes it. It also means a
-developer can size a first phase to slip under it. Ask your own planning staff
-which number their draft uses, and why.
+developer can size a first phase to slip under it.
 
 **"County" often means "unincorporated."** Yadkin's board said so on the
 record. Durham County and the City of Durham have two separate moratoriums
-with two separate end dates. If your project sits inside town limits, a county
-pause may not apply to it at all, and a hearing where you cite the wrong one
-is a hearing you lose.
+with two separate end dates. A county pause may not apply inside town limits
+at all.
 
 **The clock has escape hatches.** Whiteville's pause ends the day the city
 adopts a text amendment. Alamance requires a decision meeting 30 days before
 expiry. Kings Mountain shows the other direction: a "six-month" pause adopted
 in February now runs eighteen months. Our tracker derives each row's status from its stated end
 date, so a lapsed pause shows as *Expired* rather than staying "Enacted"
-forever. Check the date on the row before you read it aloud.
+forever.
 
-**Length is negotiable in the room.** Yadkin doubled its term after an hour of
+**Length can change at the meeting.** Yadkin doubled its term after an hour of
 comment. Greensboro added two months. Neither board arrived intending to do
-that. Show up with a specific number and a reason for it.
+that.
 
 ## What this does not tell you
 
@@ -6582,26 +6267,22 @@ to watch.
                  "Stafford Township", "East Brunswick", "litigation",
                  "Data Center Fair Share Act", "analysis"],
         "summary": (
-            "Three New Jersey towns banned data centers on the same night in "
-            "late August. Four organizations published a statewide count in "
-            "the same two weeks and got four different numbers, because they "
-            "are counting different things. Here is why the discrepancy "
-            "matters more than any of the four totals \u2014 and what to ask "
-            "your clerk before you cite one at a hearing."
+            "Three New Jersey towns banned data centers on the same night in late "
+            "August. Four organizations published a statewide count in the same two"
+            " weeks and got four different numbers, because they are counting "
+            "different things. Here is why the discrepancy matters more than any of"
+            " the four totals."
         ),
         "body": """
 Three New Jersey towns banned data centers on the same night in late August.
-That is now an ordinary week here. It raises a question a resident three weeks
-from a zoning vote actually needs answered: how many towns have done this, and
-is mine one of them?
+That is now an ordinary week here. It raises a basic question: how many towns
+have done this?
 
 Four organizations published a count in the last two weeks of August. They got
 37, 38, "more than 50," and 69.
 
-None of them is wrong, exactly. They are counting different things. Working out
-why is more useful than any of the four numbers, because the same ambiguity is
-sitting inside your own town's ordinance, and it is the first thing a
-developer's attorney will go looking for.
+None of them is wrong, exactly. They are counting different things, and the
+reasons they differ say more than any of the four numbers.
 
 ## The four counts
 
@@ -6632,7 +6313,7 @@ Stafford or East Brunswick, and the tracker marks them as such.
 
 ## Why the counts diverge
 
-Three reasons, all of which matter for your town.
+Three reasons.
 
 **A ban, a moratorium and a zoning amendment are not the same instrument.**
 Stafford Township's Ordinance 2026-22, [reported by
@@ -6651,27 +6332,12 @@ Plainfield and Plainfield. A count that includes introductions runs ahead of a
 count that waits for second reading. The Inquirer
 [reported in early August](https://www.inquirer.com/south-jersey/monroe-township-data-center-lawsuit-ban-collingswood-20260805.html)
 that Collingswood had a data center ban headed for final passage in early
-September. We have not confirmed the outcome, so we are not counting it, and
-neither should you until you see the adopted text.
+September. We have not confirmed the outcome, so we are not counting it.
 
 **Documentation costs time.** The largest count is also the one with the least
 per-town paperwork: most entries on the Pinelands list carry no ordinance
 number. That is not a knock on a tracker doing more than anyone else in the
-state. It is a warning about what happens to an undocumented number once it is
-repeated in a council chamber.
-
-## The number is not your argument. The ordinance is.
-
-If you stand up and say sixty-nine New Jersey towns have banned these, expect
-to be asked which ones — and expect the applicant's attorney to have read three
-of them and found one that only regulates building height.
-
-The stronger move is to bring a single ordinance, ideally from a town that
-resembles yours, and read the operative sentence out loud. Ask your clerk for
-five things: the ordinance number, the **adopted** text rather than the
-introduced draft, the zoning districts it covers, the effective date, and
-whether any pending application was grandfathered. That last one decides
-everything.
+state. It does mean the number is harder to verify town by town.
 
 ## What a ban actually stops
 
@@ -6696,12 +6362,11 @@ facility that would have drawn 1.4 GW at full capacity. The developer's own
 advertises the site at 1300 Wheaton Avenue as a "66-acre master-planned
 development" with "2.9M SQ FT of optimized technical space," a "1.4 GW" scale
 horizon, "49 MW Live redundant substation energy" today, and a five-acre
-freshwater cooling pond. Note that the two square-footage figures do not match:
-2.6 million from the newsroom, 2.9 million from the developer. Cite whichever
-you want, but say whose number it is. Our project dossier records that no site
-plan was ever formally submitted to the city — which is worth knowing before
-you describe the ban as having stopped a project that was, on the public
-record, still a marketing page. See our
+freshwater cooling pond. The two square-footage figures do not match: 2.6
+million from the newsroom, 2.9 million from the developer. Our project dossier
+records that no site plan was ever formally submitted to the city, so on the
+public record the project the ban is credited with stopping was still a
+marketing page. See our
 [Millville briefing](/communities/millville-nj.html).
 
 **Monroe Township and Andover: banned, then sued.** Monroe adopted a
@@ -6724,10 +6389,8 @@ defective notice and an arbitrary Land Use Board review.
 reported township officials said they intend to defend and have no interest in
 settling.
 
-Neither suit has produced a ruling. That is the point. For a town with a live
-application, a ban is the start of the fight, not the end of it — and a town
-that acts before an application lands is in a materially stronger position than
-one that acts after.
+Neither suit has produced a ruling. For a town with a live application, a ban
+has so far been the start of litigation rather than the end of the dispute.
 
 ## The state layer
 
@@ -6737,9 +6400,7 @@ the Data Center Fair Share Act (S731/A796), which
 describes as creating "a new ratepayer class and rate structure for data
 centers, ensuring they pay for their own energy use and associated grid
 infrastructure," and requiring large loads to "cut back before residential
-ratepayers are impacted" when the grid is strained. A town that cannot get a
-ban through can still make the cost-shifting argument the state has now written
-into law.
+ratepayers are impacted" when the grid is strained.
 
 ## See also
 
@@ -6815,8 +6476,7 @@ U.S. now leads roughly three to one.
 Texas alone accounts for 122 GW in development \u2014 31% of the national total,
 up 51% in six months \u2014 with 77 GW of that designated for data centers.
 
-Now the caveats, which matter more than the headline if you are the one
-standing up at a hearing:
+Now the caveats, which matter more than the headline:
 
 - **About 86% of the U.S. pipeline is announced or pre-construction**, not
   under construction. An announcement is a press release, not a turbine.
@@ -6831,11 +6491,11 @@ GEM's own project manager, Jenny Martos, framed the tracker's limits plainly:
 this wave of proposals is "running headlong into the hurdles of an already
 tight gas market."
 
-Use the caveats in both directions. When a developer presents new on-site
-generation as settled, ask which phase it is in, who is supplying the
-turbines, and what the contracted delivery date is. When an opponent cites
-189 GW as though it were poured concrete, the same question applies. **The
-number that belongs in a hearing record is the phase, not the total.**
+The caveats cut both ways. On-site generation presented as settled may still
+be at the announcement stage, without a named turbine supplier or a
+contracted delivery date. The 189 GW total, likewise, is a development
+pipeline, not poured concrete. **For any single project, the phase matters
+more than the total.**
 
 ### Part 2 \u2014 Pike County is the template, not the exception
 
@@ -6866,8 +6526,8 @@ much of that is displaced. We made the same point about Amazon's
 when the generation is behind the meter, the ratepayer argument thins out
 and the leverage moves to the air permit and the local land-use process.
 
-Two doors are still wide open at Piketon, and they are worth naming because
-they generalize:
+Two public processes still apply at Piketon, and both apply to similar
+projects elsewhere:
 
 - **The transmission still gets sited publicly.** AEP Ohio's roughly 50-mile,
   765 kV Piketon Area Improvements Project runs through Pike, Jackson, and
@@ -6894,13 +6554,12 @@ fleet \u2014 and found:
 - By 2030, the associated annual withdrawals could reach **4.1 to 7.6
   trillion gallons.**
 
-One precision note, because it will be the first thing a developer's
-consultant says: **withdrawal and consumption are not the same number.**
+One precision note: **withdrawal and consumption are not the same number.**
 A once-through cooled plant withdraws enormous volumes and returns most of
 it (warmer); a cooling-tower plant withdraws less and evaporates most of what
-it takes. Coverage of this report uses both words. When you cite it, cite the
-metric \u2014 and when a company gives you a water figure, ask which one it is,
-and whether it covers generation or only the building.
+it takes. Coverage of this report uses both words, and company water figures
+do not always say which metric they report or whether they cover generation
+or only the building.
 
 On disclosure, the gap is stark. **Meta is the only hyperscaler that reports
 indirect water embedded in purchased electricity, and its 2024 figure was
@@ -6911,9 +6570,9 @@ Microsoft said whether they track it at all
 ([Latitude Media, Aug 26](https://www.latitudemedia.com/news/data-centers-hidden-water-footprint-is-linked-to-the-grid/)).
 
 So when a project promises a closed-loop cooling system and a modest gallons-
-per-day figure, that promise is real \u2014 and it is describing the small half
-of the footprint. **The question that gets you the other half is: where does
-this facility's power come from, and how much water does *that* plant use?**
+per-day figure, that promise is real, and it describes the small half of the
+footprint. **The other half depends on where the facility's power comes from,
+and how much water *that* plant uses.**
 
 ### Part 4 \u2014 The door that is closing
 
@@ -6939,7 +6598,7 @@ That framing is worth taking literally, because it defines where the fight
 now is. **The proposal does not forbid public notice. It removes the federal
 floor requiring it.** Every state keeps the authority to require notice and
 comment in its own minor NSR program \u2014 and after this rule, that becomes a
-state-by-state decision made by your state air agency, not a national
+state-by-state decision made by each state's air agency, not a national
 guarantee.
 
 Roughly 200 environmental, health, and community organizations, plus more
@@ -6954,34 +6613,20 @@ standards for gas plants, arguing the 40% capacity-factor threshold and
 carbon-capture requirement are "untenable" given data-center load growth
 ([Utility Dive, Aug 2026](https://www.utilitydive.com/news/electric-co-ops-repeal-epa-gas-power-plant-emissions-rules/828377/)).
 
-### What this changes about your hearing
+### What the shift means
 
-1. **Ask first whether the generation is grid-connected or behind the
-   meter.** The answer determines whether there is a rate case to intervene
-   in at all. If there isn't, the air permit and local land use are the whole
-   board \u2014 start there on day one, not after the first hearing.
-2. **Ask your state air agency, in writing, whether it will keep public
-   notice and comment in its minor NSR program** regardless of what the
-   federal floor says. Get the answer on the record before a permit is
-   pending, not after. This is the single highest-leverage thing to do in
-   response to the EPA proposal, and it is a state-level ask.
-3. **Ask for the water number that covers generation**, not just the
-   building \u2014 and pin down withdrawal versus consumption. Our
-   [impact calculator](/impact.html) gives you a defensible per-facility
-   estimate to bring as a baseline.
-4. **Follow the transmission.** Even where the plant is private, the lines
-   usually are not. Your [state PUC or siting board](/puc.html) is a public
-   docket with intervenor rights.
-5. **Check the paper trail before you argue.** Every dossier on the
-   [project tracker](/projects.html) lists where that project's permits and
-   filings actually live, and distinguishes a public register from a
-   pre-built search \u2014 because citing a search result at a hearing is how a
-   resident loses one.
+Whether a project's generation is grid-connected or behind the meter
+determines whether there is a rate case at all. Where there is not, the air
+permit and local land use are the main public processes. After the EPA rule,
+whether minor NSR permits come with public notice and comment becomes a
+decision for each state air agency rather than a national guarantee.
 
-> The old script assumed the utility built the power plant and the community
-> argued about the data center. Increasingly it is one application, one set
-> of owners, and one permit \u2014 the air permit. Find out today whether your
-> state intends to keep telling you when one is filed.
+The transmission usually remains public even where the plant is private:
+lines go through a [state PUC or siting board](/puc.html) docket with
+intervenor rights. Every dossier on the [project tracker](/projects.html)
+lists where that project's permits and filings actually live, and our
+[impact calculator](/impact.html) gives a per-facility water estimate as a
+baseline.
 
 ### Sources
 
@@ -7009,15 +6654,14 @@ carbon-capture requirement are "untenable" given data-center load growth
                  "executive order", "Texas", "Abbott", "polling", "midterms",
                  "analysis"],
         "summary": (
-            "In an interview that aired August 23, President Trump said "
-            "communities rejecting data centers are \"making a mistake\" and "
-            "that the industry could be \"bigger than oil.\" That doubles down "
-            "on eighteen months of federal policy — permitting orders, federal "
-            "land, a FERC interconnection push, and a 300-signatory ratepayer "
-            "pledge with no enforcement mechanism. We walk through what the "
-            "administration has actually done, what reporters and analysts "
-            "across the spectrum say about it, and what none of it changes "
-            "about the vote in front of your planning board."
+            "In an interview that aired August 23, President Trump said communities"
+            " rejecting data centers are \"making a mistake\" and that the industry "
+            "could be \"bigger than oil.\" That doubles down on eighteen months of "
+            "federal policy — permitting orders, federal land, a FERC "
+            "interconnection push, and a 300-signatory ratepayer pledge with no "
+            "enforcement mechanism. We walk through what the administration has "
+            "actually done, what reporters and analysts across the spectrum say "
+            "about it, and what it does and does not change for local votes."
         ),
         "body": """\
 On August 23, 2026, an interview President Trump recorded with his former
@@ -7037,9 +6681,8 @@ state's position *"a mistake"* and said the industry *"could be bigger than
 oil"* ([Texas Tribune, Aug 7](https://www.texastribune.org/2026/08/07/donald-trump-texas-data-centers-greg-abbott/)).
 
 Those remarks are not off-the-cuff. They are the rhetorical layer on top of a
-federal program that has been building since July 2025. If you are heading
-into a zoning hearing, it is worth knowing exactly what that program does —
-and, more importantly, what it does not do.
+federal program that has been building since July 2025. What follows is what
+that program does, and what it does not do.
 
 ---
 
@@ -7091,8 +6734,7 @@ and businesses
 [POWER Magazine](https://www.powermag.com/white-house-expands-data-center-ratepayer-pledge-as-congress-moves-to-codify-protections/);
 [NOTUS](https://www.notus.org/energy/trump-expands-ratepayer-pledge-republican-governors-utilities)).
 
-The five commitments are worth reading closely, because they are close to what
-communities have been asking for:
+The pledge contains five commitments:
 
 1. Build, bring, or buy new power supply to cover the load
 2. Pay for the new power delivery infrastructure
@@ -7126,8 +6768,8 @@ adults are not confident** developers will actually cover their own costs.
 degrowth outfit, [supports the pledge](https://alec.org/article/data-centers-energy-demand-and-the-ratepayer-protection-pledge/)
 but frames the whole question as regulatory competition — states with
 "complex mandates and higher energy costs risk deterring data center
-investment." That is the honest version of the industry's argument, and it is
-the one your developer will make: *if you say no, they go somewhere else.*
+investment." That is the core of the industry's argument: *if a state or
+community says no, the project goes somewhere else.*
 
 **FERC's own ratepayer advocates aren't satisfied.** Consumer advocates from
 four PJM states plus the Pennsylvania Office of Consumer Advocate told FERC
@@ -7193,45 +6835,38 @@ That is the pledge, with a statute behind it.
 
 ---
 
-### Part 4 — What this actually means for your hearing
+### Part 4: What the federal program does and does not cover
 
-Here is the part that matters, and it is the part the coverage tends to bury.
-
-**1. The federal orders do not preempt you.** MultiState's tracker is explicit:
+**1. The federal orders do not preempt local rules.** MultiState's tracker is explicit:
 the executive orders "do not preempt state permitting requirements, zoning
 laws, or energy regulations"
 ([MultiState](https://www.multistate.us/insider/2026/4/14/federal-ai-data-center-policy-meets-resistance-from-state-lawmakers)).
 A December 2025 order directed Commerce to publish a list of state AI laws
 deemed invalid; as of MultiState's April review, no such list had been
-published. Federal enthusiasm is not federal authority. Your zoning code is
-still your zoning code.
+published. Local zoning authority is unchanged by the orders.
 
 **2. The 100 MW threshold leaves most projects out.** The federal fast lane
 starts at 100 MW and $500 million. States are legislating down to **10 MW**,
 and 27 of them are advancing large-load bills; California, Ohio and Utah have
 enacted them. Maine is positioned to enact the first statewide moratorium,
-through November 2027. The project in front of your board is far more likely
-to be governed by that layer than by anything in Washington.
+through November 2027. A typical project before a local board is far more
+likely to be governed by that layer than by anything in Washington.
 
-**3. The pledge is a document you can hold a developer to — locally.** This is
-the single most useful thing to take from the last six months. If your
-developer's parent company is on the White House list, they have publicly
-committed to bringing their own power, paying for delivery infrastructure, and
-paying **whether or not they use it**. The pledge has no federal enforcement.
-A community benefits agreement does. Ask, on the record, whether they will
-put commitments 1, 2 and 3 into a binding CBA and a signed tariff — and note
-the answer in the minutes either way.
+**3. The pledge has no federal enforcement mechanism.** Signatory companies
+have publicly committed to bringing their own power, paying for delivery
+infrastructure, and paying **whether or not they use it**. Those commitments
+bind a particular project only where they are written into an enforceable
+instrument, such as a community benefits agreement or a signed tariff.
 
 **4. "They'll just go elsewhere" is testable, not axiomatic.** Brookings cites
 Sightline Climate's estimate that as much as half of announced 2026 projects
 may never materialize, and counts at least 48 projects worth $156 billion
 blocked by local opposition in 2025. That is not proof a given developer is
-bluffing. It is proof the sector's announcement pipeline is not the same thing
-as its build pipeline — and your board is entitled to ask which one it is
-looking at.
+bluffing. It is evidence that the sector's announcement pipeline is not the
+same thing as its build pipeline.
 
-**5. Watch the interconnection venue, not the podium.** FERC's show-cause
-orders will reshape how your RTO treats large loads over the next year, and
+**5. The interconnection venue matters as much as the podium.** FERC's
+show-cause orders will reshape how RTOs treat large loads over the next year, and
 state PUCs will decide the rate class question. Those are the proceedings
 where the money actually moves. Our [permit and docket lookup](/projects.html)
 points at the RTO queue and PUC docket for a given project.
@@ -7248,8 +6883,8 @@ things. What it does not have is a mechanism. It is a promise made in
 Washington that has to be enforced in fifty state capitals and several
 thousand county buildings, by people with no obligation to enforce it.
 
-Which puts the burden exactly where it has been all along. The pledge only
-becomes real in the room where the vote happens. Bring a copy.
+In practice, whether the pledge's commitments bind any particular project
+will be decided in state rate proceedings and local approvals.
 
 ---
 
@@ -7388,25 +7023,25 @@ in verified and responsible projects."* Senate Majority Leader Pittman
 complained that his chamber's own tax-exemption repeal bill was derailed by
 House amendments.
 
-### What this means for your community
+### What it could mean beyond Pennsylvania
 
-Even outside Pennsylvania, the GRID framework changes the landscape:
+Several parts of the GRID framework could carry over to other states:
 
-**1. "Growth pays for growth" is now precedent.** Before this, communities
-had to argue from scratch that data centers should fund their own grid
-upgrades. Pennsylvania just made it the default. Cite it.
+**1. "Growth pays for growth" is now a state default.** Before this, the
+principle that data centers should fund their own grid upgrades was argued
+project by project. Pennsylvania made it the default.
 
-**2. The local-veto model is replicable.** Requiring local approval before
+**2. The local-approval model is replicable.** Requiring local approval before
 state permits is something any governor can do by executive order. It doesn't
 require new legislation.
 
-**3. The NDA ban sets a standard.** If Pennsylvania's governor says
-non-disclosure agreements on public infrastructure decisions are unacceptable,
-your planning board can say the same thing.
+**3. The NDA ban sets a standard.** Pennsylvania now treats non-disclosure
+agreements on public infrastructure decisions as unacceptable for projects
+seeking state support.
 
-**4. Fast Track removal is the real leverage.** The single most concrete action
-was pulling Amazon's \\$20 billion projects from expedited permitting. It signals
-that even the largest developers can't buy their way past community opposition.
+**4. Fast Track removal is the most concrete step.** Pulling Amazon's \\$20 billion
+projects from expedited permitting applied the framework to two of the state's
+highest-profile projects.
 
 **5. Watch the legal challenge.** The consent-order model is legally novel for
 data centers. If it survives court challenge, it becomes a template. If it
@@ -7429,18 +7064,6 @@ without an outright moratorium. For context:
 Pennsylvania's approach is different: it doesn't stop projects, it conditions
 them. Whether that's stronger or weaker depends on enforcement — and whether
 the consent-order model holds up in court.
-
-### What to do now
-
-- **Read the [full executive order](https://www.pa.gov/content/dam/copapwp-pagov/en/governor/documents/eo2026_05_protecting%20pennsylvania%20consumers%20from%20data%20center%20impacts_final_executed.pdf)**
-  — print the GRID requirements list for your next planning meeting
-- **If you're in Pennsylvania**, your municipality now has veto power under
-  the GRID framework
-- **If you're anywhere else**, bring the "growth pays for growth" principle
-  and the NDA ban to your council. Pennsylvania just proved a governor can do
-  this without the legislature
-- **Contact your governor's office** using our [state directory](/states/) —
-  executive orders don't require legislative majorities
 
 ---
 
@@ -7670,9 +7293,9 @@ CEO Jeff Martin backed the pause, supporting "durable long-term outcomes."
 This is the most powerful signal yet that the "build first, ask permission
 later" era of data center development may be ending — at least in Texas.
 
-For communities currently fighting data center proposals, the audit provides
-new leverage. If the state itself is questioning whether these projects are
-worth the cost, a local planning board has cover to ask the same questions.
+The audit raises at the state level the same questions, on tax incentives,
+water, and community impacts, that local planning boards weighing data center
+proposals have been asking.
 
 For communities where projects are already approved, the freeze changes nothing
 directly. But the audit's findings — particularly on tax incentives and
@@ -7818,19 +7441,17 @@ to come": Amazon has historically bought its power from the ordinary utility
 mix, and a shift to dedicated off-grid gas at this scale signals, in his
 words, "an explosion of off-grid gas projects" in Texas and beyond.
 
-### Why this doesn't fit the usual playbook
+### Why the usual rate-case process doesn't apply
 
-Every negotiating framework on this site — the [impact
-calculator](/impact.html), the [PUC directory](/puc.html) — assumes a data center is buying its power from
-a regulated utility, which means there's a rate case, a docket, and a
-ratepayer-impact number a community can put in front of a commissioner. An
-off-grid, behind-the-meter power plant sidesteps that structure entirely.
-There's no utility rate case to intervene in, because ratepayers aren't
-paying for it — which is exactly what "won't raise electricity costs for
-Texas families" means, and exactly why it's true.
+The [impact calculator](/impact.html) and [PUC directory](/puc.html) on this
+site assume a data center is buying its power from a regulated utility, which
+means there's a rate case, a docket, and a ratepayer-impact number in front
+of a commissioner. An off-grid, behind-the-meter power plant sidesteps that
+structure entirely. There's no utility rate case to intervene in, because
+ratepayers aren't paying for it, which is exactly what "won't raise
+electricity costs for Texas families" means, and exactly why it's true.
 
-That doesn't mean there's no leverage. It means the leverage moves to
-different doors:
+The public decision points move elsewhere:
 
 - **Air permits, not rate cases.** A 35-turbine gas plant needs air-quality
   permits from the Texas Commission on Environmental Quality (TCEQ), and
@@ -7841,23 +7462,16 @@ different doors:
   argued on the record.
 - **County tax abatements are still on the table.** Texas's data-center
   incentive statutes and county-level abatement agreements are negotiated
-  locally, independent of how the facility gets its power. That's still the
-  point where a community can attach binding community-benefit conditions.
+  locally, independent of how the facility gets its power, and binding
+  community-benefit conditions can be attached at that stage.
 - **Land use and zoning haven't gone anywhere.** A 7.65 GW gas plant is a
   large industrial facility in its own right, sited on land Pecos County
   still has zoning and permitting authority over.
 
-The lesson for any community facing a similar "we'll build our own power"
-pitch: ask *immediately* whether the plant will be grid-connected. If the
-answer is no, the ratepayer argument disappears — and the fight has to move
-to the air permit and the local land-use process on day one, not after the
-first hearing.
-
-> If a facility like this is proposed near you, the state and county air
-> permit is usually where public comment actually lands — check your
-> [state profile](/states/) for the environmental regulator to watch, and
-> use the [story tracker](/story-tracker.html) to see whether other
-> communities are already organizing around it.
+For any similar "we'll build our own power" proposal, whether the plant is
+grid-connected decides the process. If it is not, there is no ratepayer
+proceeding, and the public review happens in the air permit and the local
+land-use process.
 
 ### Sources
 
@@ -7881,12 +7495,11 @@ first hearing.
                  "Epoch AI", "backlash", "midterms", "negotiation",
                  "community advocacy", "analysis"],
         "summary": (
-            "The Times went looking for a way to describe the scale of the "
-            "AI build-out and landed on comparisons to the railroads and the "
-            "Manhattan Project. The chip count — doubling roughly every nine "
-            "months — is the number that explains why the pipeline of new "
-            "proposals isn't slowing down. Here's what the rest of the "
-            "numbers mean if you're the one facing the next one."
+            "The Times went looking for a way to describe the scale of the AI "
+            "build-out and landed on comparisons to the railroads and the Manhattan"
+            " Project. The chip count — doubling roughly every nine months — is the"
+            " number that explains why the pipeline of new proposals isn't slowing "
+            "down. Here's what the rest of the numbers mean for local proposals."
         ),
         "body": """\
 [The *New York Times*' July 29 feature on the AI build-out](https://www.nytimes.com/interactive/2026/07/29/technology/ai-chips-data-center-boom.html)
@@ -7919,15 +7532,14 @@ plainly to the *Times*: "It's hard to get your mind around the scale."
 
 ### Why "doubling every nine months" matters more than any single project
 
-Most community fights are fought project by project — one rezoning
-application, one interconnection request, one hearing at a time. That's the
-right way to fight the project in front of you. But the compute numbers are
-the reason there will be another one behind it, and another behind that.
+Most local disputes play out project by project: one rezoning application,
+one interconnection request, one hearing at a time. The compute numbers are
+the reason there will be another one behind each, and another behind that.
 If the chip count really doubles every nine months through 2028, the
 pipeline of proposals hitting county planning boards over the next two
-years won't be a continuation of the last two — it will be several times
-larger. A county that has fielded one data-center proposal so far should
-plan for that not being the last.
+years won't be a continuation of the last two; it will be several times
+larger. A county that has fielded one data-center proposal so far is
+unlikely to have seen its last.
 
 ### The backlash the Times itself flagged
 
@@ -7936,67 +7548,44 @@ own: data centers are shaping up as a **major issue in November's midterm
 elections**, part of a "growing national movement" pushing back on the
 industry — a trend the *Times* [documented in its own April
 piece](https://www.nytimes.com/2026/04/27/technology/ai-artificial-intelligence-backlash.html).
-That's a national newsroom confirming what this site's [story
+That matches what this site's [story
 tracker](/story-tracker.html) and [moratorium tracker](/moratoriums.html)
 show every week in the headlines: this isn't a scattering of local NIMBY
-disputes, it's a recognized national pattern, and organizers can now cite a
-midterm-election-level story to make that case to a skeptical council
-member.
+disputes, it's a recognized national pattern.
 
-### The bubble question is also a negotiating window
+### The bubble question
 
 Economists quoted in the piece — including Philippe Aghion, who won the
 2025 Nobel in economic science for research on innovation-driven growth —
 point out that every past infrastructure boom of this shape (railroads,
 electrification, the dot-com buildout) has been followed by a bust before
 the technology's benefits fully materialized. Nobody knows if or when that
-happens to AI. But the possibility cuts two ways for a community
-negotiating right now:
+happens to AI. But the possibility has two implications for projects now
+in local review:
 
-- **Leverage now may be as good as it gets.** A developer racing to lock in
+- **Developers are under time pressure now.** A developer racing to lock in
   capacity while the "arms race" framing holds (the *Times* quotes Oxford
   economist Carl Benedikt Frey: "if they don't invest, they are
   acknowledging defeat") is under real time pressure to get local approval
-  fast. That urgency is exactly what makes binding community-benefit terms
-  negotiable *before* groundbreaking, in a way they may not be once a project is
-  already operating.
-- **Decommissioning and stranded-asset language matters more, not less.**
+  fast. Community-benefit terms are typically settled *before*
+  groundbreaking, while that urgency lasts.
+- **Decommissioning and stranded-asset terms carry more weight.**
   If capital spending this far ahead of realized revenue does correct, the
-  facility that gets built fastest is also the one a community most needs
-  a binding decommissioning bond and site-restoration clause for. We
+  facilities built fastest are the most exposed, which is the case
+  decommissioning bonds and site-restoration clauses are written for. We
   covered the same stranded-asset dynamic on the gas-plant side of this
   equation in [our post on Meta's Louisiana
-  buildout](meta-hyperion-louisiana-ratepayer-fight-2026) — the logic holds
+  buildout](meta-hyperion-louisiana-ratepayer-fight-2026); the logic holds
   here too.
 
-### What to do with it
+### Federal policy is pushing for speed
 
-1. **Don't wait to see if the boom slows before you organize.** The
-   Times' own numbers say it's accelerating, not cooling — if a proposal
-   is active near you, the decisions are being made now.
-2. **Translate "gigawatts of compute" into your own numbers.** The
-   \\$40–60B-per-gigawatt figure is a national average, not what's proposed
-   in your county — run the actual facility size through the [impact
-   calculator](/impact.html) for water, electricity, and rate-impact
-   estimates specific to your state.
-3. **Expect federal policy to keep favoring speed.** The same week this
-   piece ran, the *Times* reported on the [White House's AI
-   framework](https://www.nytimes.com/2026/08/04/technology/white-house-ai-framework.html)
-   pushing to fast-track approvals nationally. As we wrote after Amazon's
-   Pecos County, Texas plant, that shifts real leverage toward local air
-   permits and zoning review — the layers federal fast-tracking reaches
-   slowest.
-4. **The capital is real, which means the ask can be too.** \\$750 billion
-   in hyperscaler spending this year alone means a "we can't afford
-   community benefits" objection from a developer this size rarely
-   survives scrutiny.
-
-The Times went looking for a comparison big enough to describe this
-build-out and landed on the Manhattan Project. Whatever you think of that
-comparison, the practical takeaway for a community is the same one that
-document always has: the people who show up to the hearing before the
-decision is made get a very different outcome than the people who show up
-after.
+The same week this piece ran, the *Times* reported on the [White House's AI
+framework](https://www.nytimes.com/2026/08/04/technology/white-house-ai-framework.html)
+pushing to fast-track approvals nationally. As we wrote after Amazon's
+Pecos County, Texas plant, that shifts the remaining public review toward
+local air permits and zoning, the layers federal fast-tracking reaches
+slowest.
 
 ### Sources
 
@@ -8021,22 +7610,20 @@ after.
                  "Northern Virginia", "Indiana", "community advocacy",
                  "buyouts", "explainer"],
         "summary": (
-            "It's the first question at every hearing: will a data center "
-            "tank my home's value? The honest answer isn't the scary one or "
-            "the industry one. The headline studies say \"no measurable "
-            "drag\" — but most were commissioned by developers, measure "
-            "average distance rather than the house across the street, and "
-            "come from hot markets where everything appreciates. Here's what "
-            "the evidence really says, and the move that beats arguing about it."
+            "It's the first question at every hearing: will a data center tank my "
+            "home's value? The honest answer isn't the scary one or the industry "
+            "one. The headline studies say \"no measurable drag\" — but most were "
+            "commissioned by developers, measure average distance rather than the "
+            "house across the street, and come from hot markets where everything "
+            "appreciates. Here's what the evidence really says."
         ),
         "body": """\
 It is the first question at almost every hearing, and the one residents are
 most often told not to worry about: *will a data center lower my home's
 value?*
 
-The honest answer is neither the frightening one nor the reassuring one the
-developer's consultant will give you. The evidence is genuinely mixed — and
-understanding **why** it's mixed is what lets you act on it.
+The evidence is genuinely mixed, and understanding **why** it's mixed explains
+most of the disagreement.
 
 ### What the headline studies say
 
@@ -8056,23 +7643,22 @@ Two studies get cited constantly, and both point the same way:
   ([Bisnow's roundup](https://www.bisnow.com/national/news/data-center-community-relations/data-centers-may-not-be-a-drag-on-nearby-home-prices-135084)
   covers both.)
 
-If you stop reading there — as the pitch deck wants you to — the answer is
-"no effect." But three things about these studies deserve the fine print.
+Taken at face value, the answer is "no effect." But three things about these
+studies deserve the fine print.
 
 ### Read the fine print
 
 **1. Who paid for them.** The Integra Realty analysis was an appraisal
-prepared in support of a proposed data center. Industry-commissioned studies
-reliably find industry-friendly results. That doesn't make them wrong — but it
-means they are advocacy, not neutral science.
+prepared in support of a proposed data center. That doesn't make it wrong, but
+it is not an independent study.
 
 **2. Averages hide the house across the street.** That same Indiana study,
 broken out by county, is far less tidy: only one of the four counties (St.
 Joseph) showed homes near the data center gaining *more* value. In the other
 three — Allen, LaPorte, and Clark — homes near the facility appreciated **1%,
 6%, and 9% less** than the surrounding market. The headline "42 versus 41"
-washes all of that out. A county-wide average is not the appraisal on *your*
-street.
+washes all of that out. A county-wide average is not the appraisal on any
+particular street.
 
 **3. A rising tide hides the drag.** Both studies come from markets that were
 appreciating fast. When every home is going up 40%, a data center's drag can
@@ -8101,22 +7687,20 @@ overall, while a separate George Mason–led analysis found new data centers
 **slowed local home-price growth**. Even the industry-friendly work rarely
 finds a clean positive — it finds "not as much, not as fast."
 
-The practical takeaway: the closer your home is to the fence line, the less the
-countywide averages tell you, and the more the appraisal turns on the specific
-site — its setbacks, its cooling design, and which direction the substation
-faces.
+The closer a home is to the fence line, the less the countywide averages say
+about it, and the more its appraisal turns on the specific site: its setbacks,
+its cooling design, and which direction the substation faces.
 
 ### What actually moves the number
 
 The studies measure sale prices; they rarely isolate the things a neighbor
-actually experiences. Those are the externalities to name at a hearing:
+actually experiences:
 
 - **Noise** — a continuous low-frequency hum from cooling systems and
   generator testing that travels farther than ordinary sound and penetrates
   walls. The WHO's night-noise guideline sits around **40–45 dB**, which is
   why some local noise rules cap a facility at **45 dBA
-  at the nearest residential property line**. Ask what the projected level is
-  at *your* lot line, not at the fence.
+  at the nearest residential property line**.
 - **Construction traffic** for the 12–18 months of the build — heavy trucks,
   road wear, and dust on a rural road that never carried it before.
 - **Viewshed** — windowless industrial walls, security fencing, and substations
@@ -8127,19 +7711,16 @@ actually experiences. Those are the externalities to name at a hearing:
   [2°C on average from 2004 to 2024](https://fortune.com/2026/04/01/ai-data-centers-heat-island-hyperscalers/)
   — a measurable "data heat island" that raises neighbors' own cooling bills.
 
-### The bottom line — and the move
+### The bottom line
 
-"No measurable effect on average" is not "no effect on your house." The
+"No measurable effect on average" is not "no effect on every house." The
 evidence is mixed, mostly developer-funded, and almost never isolates
 immediate adjacency in a normal market.
 
-So don't get pulled into arguing the studies — **neutralize the risk
-instead.** Communities facing pipelines, wind farms, and mines have won
-property-value guarantees and voluntary buyout programs
-for fifty years; there is no reason a \\$30-billion data center can't fund the
-same. Make a property-value protection a condition of approval, not a hope.
-Then run your own local numbers on the
-[impact calculator](/impact) and bring them to the meeting.
+Communities facing pipelines, wind farms, and mines have negotiated
+property-value guarantees and voluntary buyout programs for fifty years.
+Local power, water, and rate estimates for a given facility are on the
+[impact calculator](/impact).
 """,
     },
 
@@ -8156,18 +7737,16 @@ Then run your own local numbers on the
                  "subsidies", "Virginia", "construction", "clawbacks",
                  "community advocacy", "explainer"],
         "summary": (
-            "Every data center pitch leads with jobs — usually thousands of "
-            "them. The number that actually matters is far smaller and fully "
-            "knowable: a typical hyperscale hall runs on about 50 full-time "
-            "workers, half of them contractors. Here's the real math from "
-            "Virginia's own legislative watchdog, the construction mirage "
-            "behind the big headline, and the three questions that put it on "
-            "the record."
+            "Every data center pitch leads with jobs — usually thousands of them. "
+            "The number that actually matters is far smaller and fully knowable: a "
+            "typical hyperscale hall runs on about 50 full-time workers, half of "
+            "them contractors. Here's the real math from Virginia's own legislative"
+            " watchdog, and the construction numbers behind the big headline."
         ),
         "body": """\
 Every data center proposal leads with jobs. The banner number is almost always
-in the thousands. The number that matters for your community is far smaller —
-and, unlike most of the pitch, it is precisely knowable.
+in the thousands. The number of permanent operating jobs is far smaller, and,
+unlike most of the pitch, it is precisely knowable.
 
 ### The claim versus the reality
 
@@ -8189,7 +7768,7 @@ by definition, to run on automation.
 center employs security staff, HVAC and mechanical technicians, a few
 electricians, and a small network/facilities crew. The servers are owned and
 operated remotely by the tenant; the "high-tech jobs" mostly live at a
-corporate campus in another state. What lands in your county is a hardened,
+corporate campus in another state. What lands in the host county is a hardened,
 lightly-staffed industrial building.
 
 ### The construction mirage
@@ -8205,16 +7784,15 @@ deciding whether to support a rezoning.
 
 JLARC credits data centers with **74,000 jobs, \\$5.5 billion in labor income,
 and \\$9.1 billion in annual GDP** across all of Virginia. Those numbers are
-real — but the majority is construction and indirect activity, not permanent
-operations. When a developer quotes a *statewide industry total* to describe
-*your one facility*, that is the sleight of hand to watch for. The state's whole
-data center sector is not moving into your county; roughly fifty operating jobs
-are.
+real, but the majority is construction and indirect activity, not permanent
+operations. A statewide industry total does not describe a single facility: the
+state's whole data center sector is not moving into one county; roughly fifty
+operating jobs are.
 
 ### The number nobody puts on the slide: cost per job
 
-Here is where it stings, and it's not a hypothetical — the per-job math has
-been done. Good Jobs First found that eleven of the largest data centers
+The per-job math has been done. Good Jobs First found that eleven of the
+largest data centers
 received public subsidies worth
 [about \\$1.95 million per permanent job](https://www.datacenterdynamics.com/en/news/research-us-state-subsidies-pay-2-million-per-data-center-job/).
 In Ohio, the per-job cost runs roughly **\\$1.4 million at Google's** facilities
@@ -8222,10 +7800,9 @@ and **\\$1 million at Meta's**. For comparison, Good Jobs First recommends state
 cap data-center subsidies at **\\$50,000 per job** — the deals on the table today
 routinely run twenty to forty times that.
 
-Two facts make it worse. First, the giveaway is often unnecessary: Georgia's
-own analysis concluded that **about 70% of data-center projects would have
-located there even without the subsidy** — the state is paying billions for
-investment it was already getting. Second, the largest state exemptions now
+Two further findings. First, Georgia's own analysis concluded that **about
+70% of data-center projects would have located there even without the
+subsidy**. Second, the largest state exemptions now
 cost
 [over \\$1 billion a year each](data-center-tax-break-blowouts-2026), and Georgia
 alone raised its projected FY2026 loss to **\\$2.5 billion**. The jobs are real.
@@ -8260,15 +7837,13 @@ effects for a given project size.
                  "New York", "public opinion", "politics", "media",
                  "community advocacy", "analysis"],
         "summary": (
-            "The Ezra Klein Show's August 4 episode is titled \"The A.I. "
-            "Revolt Is Here,\" and its subject is data centers — the "
-            "bipartisan opposition, Hochul's New York moratorium, and the "
-            "100-plus moratorium proposals nationwide. When the country's "
-            "flagship policy podcast frames local zoning fights as a "
-            "national political force, the leverage map has changed. "
-            "Here's what the episode covers, what our own tracker shows, "
-            "and why this moment favors communities that are ready to "
-            "negotiate."
+            "The Ezra Klein Show's August 4 episode is titled \"The A.I. Revolt Is "
+            "Here,\" and its subject is data centers — the bipartisan opposition, "
+            "Hochul's New York moratorium, and the 100-plus moratorium proposals "
+            "nationwide. When the country's flagship policy podcast frames local "
+            "zoning fights as a national political force, the politics have "
+            "changed. Here's what the episode covers and what our own tracker "
+            "shows."
         ),
         "body": """\
 The Ezra Klein Show's August 4 episode is titled
@@ -8328,7 +7903,7 @@ near-consensus one — and it's strongest in the rural and exurban
 counties where the projects actually land, the same places we mapped in
 our [rural buildout coverage](/states/).
 
-### The question Klein asks is the question that matters
+### Construction, or A.I. itself?
 
 Midway through the framing there's a distinction worth sitting with: how
 much of the backlash is about **the construction** — the noise, the
@@ -8337,43 +7912,38 @@ water, the transmission lines, the tax deals — and how much is about
 sense that a handful of companies are reshaping the economy without
 asking anyone.
 
-For communities, the honest answer is: it doesn't matter, and the
-distinction mostly benefits developers. Every concrete grievance in the
-first category is negotiable — that's what
+The distinction has practical consequences. The grievances in the first
+category are the ones local agreements address: that's what
 CBAs, water agreements,
 noise limits in permits, and
 [tax-deal transparency](data-center-tax-break-blowouts-2026) are for.
-The second category is why the leverage exists. A developer who can no
-longer count on the national narrative treating opponents as cranks has
-a much stronger incentive to sign something enforceable.
+The second category is harder to settle project by project, and it is what
+has turned scattered local disputes into a national story. A developer that
+can no longer count on the national narrative treating opponents as cranks
+has a stronger incentive to sign something enforceable.
 
-### Moratoriums are negotiating positions, not endings
+### How moratoriums have ended
 
 The episode asks whether slowing A.I. down is good or bad. Our outcome
-data suggests that's the wrong binary. Of the six resolved moratorium
-fights we've documented in the
+data suggests the result is usually less binary than that. Of the six
+resolved moratorium fights we've documented in the
 [tracker's case studies](/moratoriums), **three ended with the community
-securing a Community Benefit Agreement** — the moratorium wasn't the end
-state, it was the leverage that produced a deal. One produced a
+securing a Community Benefit Agreement**; in those cases the moratorium
+preceded a negotiated deal rather than ending the project. One produced a
 sustained ban, one a political shift, and only one ended with no
-protections. A pause that forces real terms onto paper is not
-anti-growth; it's the mechanism by which growth starts paying its own
-way.
+protections.
 
-That's the reading we'd offer of Hochul's New York order, too: a
-one-year clock during which the state writes rules — not a wall. The
-communities that come out of these pauses best are the ones that spend
-the year preparing, not celebrating.
+Hochul's New York order is structured the same way: a one-year clock during
+which the state writes rules, not a permanent ban.
 
-### If the revolt is here, be ready to negotiate
+### What comes next
 
 The [moratorium tracker](/moratoriums) shows what 47 other jurisdictions
 did, and what happened next.
 
 The episode's title is a diagnosis. Whether the revolt produces
-enforceable community wins or just louder hearings is decided county by
-county — usually in the ninety days after everyone else stops paying
-attention.
+enforceable agreements or only louder hearings will be decided county by
+county.
 """,
     },
     # ── Data center tax-break cost blowouts (Good Jobs First, June 2026) ─
@@ -8389,15 +7959,13 @@ attention.
                  "Ohio", "Texas", "Virginia", "Indiana", "state budgets",
                  "transparency", "analysis"],
         "summary": (
-            "Four states now lose more than \\$1 billion a year to data "
-            "center sales-tax exemptions — and every one of them originally "
-            "projected a fraction of that. Georgia revised its estimate up "
-            "664% in one January. Ohio's real cost came in at 12 times its "
-            "projection. Indiana admitted 83% of its subsidy went to one "
-            "company: Amazon. Fourteen states still won't publish a number "
-            "at all. Here's what the June 2026 Good Jobs First report "
-            "found, and what it means for the fiscal-note fight in your "
-            "county."
+            "Four states now lose more than \\$1 billion a year to data center "
+            "sales-tax exemptions — and every one of them originally projected a "
+            "fraction of that. Georgia revised its estimate up 664% in one January."
+            " Ohio's real cost came in at 12 times its projection. Indiana admitted"
+            " 83% of its subsidy went to one company: Amazon. Fourteen states still"
+            " won't publish a number at all. Here's what the June 2026 Good Jobs "
+            "First report found, and what it means for state fiscal notes."
         ),
         "body": """\
 A headline crossed our [news feed](../news/) this week —
@@ -8516,24 +8084,17 @@ at minimum impose moratoriums until costs are known, and add caps,
 sunsets, transparency requirements, and construction-phase-only
 eligibility to anything that survives.
 
-### What this means at your county hearing
+### What the record shows about fiscal notes
 
 Every one of these numbers started as a fiscal note that said \"no
-significant impact.\" The useful number is the tax revenue projection **after** all abatements, signed by an
-independent economist — not the developer. This report is the evidence
-for why that demand is reasonable. When the official estimates in
-Georgia, Ohio, and North Carolina were off by 8×, 12×, and 14×, \"trust
-the fiscal note\" is not a plan.
+significant impact.\" The official estimates in Georgia, Ohio, and North
+Carolina were off by 8×, 12×, and 14×.
 
-Three GridWatch tools pair with this story:
+Related GridWatch pages:
 
 - **[Your bill, explained](/bills)** — how data center load shows up on
   residential electric bills, the other half of the subsidy story.
-- **[PUC directory](/puc)** — where to file comments in your state.
-
-If a developer's pitch deck says the tax break \"pays for itself,\" ask
-which of these ten states' fiscal offices reviewed the math. The answer
-so far, everywhere anyone has checked, is that nobody did.
+- **[PUC directory](/puc)**: state utility commissions and their dockets.
 """,
     },
     # ── Meta Hyperion (Richland Parish, LA) — who pays for 5 GW ──────────
@@ -8584,9 +8145,8 @@ transmission line** whose primary purpose is to serve one tenant
 ([Alliance for Affordable Energy](https://www.all4energy.org/watchdog/meta-data-center-to-cause-entergy-bill-increase/),
 [Union of Concerned Scientists](https://blog.ucs.org/paul-arbaje/entergy-wants-to-fast-track-gas-plants-for-meta-data-center-leaving-ratepayers-with-the-bill/)).
 
-Both statements are true at the same time. Understanding how is the
-difference between a good faith debate and a marketing war — and it is a
-model every community facing a hyperscale project should study.
+Both statements are true at the same time. The rest of this piece explains
+how.
 
 ### What Meta actually pays for
 
@@ -8616,8 +8176,7 @@ The clean way to read that promise is narrow. It does **not** cover:
 So when Meta says \"we pay the full cost,\" it is telling the truth about
 the meter reading. When advocates say \"households will pay \\$8–13 more per
 month,\" they are telling the truth about the rate base. **The two numbers
-describe different things.** The trick, for a community negotiating a similar
-deal, is to make sure both are on the table.
+describe different things.**
 
 ### How the vote actually happened
 
@@ -8643,101 +8202,50 @@ was rejected — responded that the pledge, absent enforcement, is
 [cold comfort](https://earthjustice.org/press/2026/earthjustice-clients-in-louisiana-respond-to-white-house-ratepayer-protection-pledge)
 in states where the approval clock is already running.
 
-### Ten lessons for a community facing a hyperscale project
+### What the Louisiana record shows
 
-Louisiana is not the first state to run this play, and it will not be the
-last. Here is what to take from it, in the order the fights actually
-happen:
+Louisiana is not the first state to approve a deal of this shape, and it will
+not be the last. The record so far:
 
-**1. Ask what \"pays for its own power\" actually covers.**
-Contract electricity at the meter? Yes. Transmission built to reach the
-site? Rarely. Substation upgrades? Sometimes. Capacity-market and
-regional-grid ripple effects? Almost never. Stranded-asset risk on 30-year
-power plants if the tenant leaves? Never. Model clauses that separate these
-buckets and assign each one **by name** to Meta or to ratepayers are the
-single most valuable thing a CBA negotiator can push for. \"Full cost\" is
-a marketing phrase, not a rate structure.
+**What \"pays for its own power\" covers.** Contract electricity at the meter,
+plus dedicated upgrades tied to the campus. Not the transmission line built to
+reach the site, not capacity-market and regional-grid effects, and not the
+stranded-asset risk on 30-year power plants if the tenant leaves. \"Full cost\"
+refers to the first category.
 
-**2. The size you're told is the floor, not the ceiling.**
-Meta announced Hyperion as a \\$10 billion project. It became \\$27 billion.
-It is now over \\$50 billion, 5 GW, and ten gas plants — up from an initial
-three. Anchor every objection you file, every impact estimate you cite, and
-every clause you negotiate to the **build-out ceiling** the developer's own
-site plan permits, not the number in the press release.
+**The project kept growing.** Meta announced Hyperion as a \\$10 billion
+project. It became \\$27 billion. It is now over \\$50 billion, 5 GW, and ten
+gas plants, up from an initial three.
 
-**3. Fight the docket schedule, not just the docket contents.**
-The 2025 Louisiana PSC vote didn't lose on the merits — it was moved forward
-months and noticed with a week's warning. If your local hearing suddenly
-jumps up on the calendar, that is the substantive fight. Motions for
-continuance, procedural objections, and a public paper trail on the schedule
-change are more valuable in that moment than another expert filing on the
-merits.
+**The schedule shaped the vote.** The 2025 Louisiana PSC vote was moved
+forward months and noticed with about a week's warning.
 
-**4. The regulator's own independent monitor is your most credible witness.**
-The \\$8–13/month figure came from the PSC's monitor's filed report, not
-from an advocacy group. Every state PUC has an equivalent — a consumer
-advocate, an independent monitor, an office of ratepayer counsel — with
-subpoena power the utility can't ignore. Their filings are the most
-quotable documents in any commissioner's inbox. Find yours before the
-first hearing.
+**The bill estimate came from the regulator's own monitor.** The \\$8–13/month
+figure came from the PSC monitor's filed report, not from an advocacy group.
 
-**5. Transmission is where the cost hides.**
-The \\$470M+ 60-mile line is going into Entergy's rate base, meaning every
-Louisiana customer pays it off over decades. Whenever a developer commits
-to \"paying for on-site infrastructure,\" ask specifically: **which side of
-the utility fence?** On-site substations may be theirs. The line reaching
-that substation almost never is.
+**The \"customer savings\" figure is a comparison.** Meta's \\$2.65B
+customer-savings figure is calculated **versus a hypothetical
+counter-factual**: what customers would have paid if the plants were built
+under a different rate design. It does not mean bills go down.
 
-**6. Beware the \"customer savings\" framing.**
-Meta's \\$2.65B customer-savings figure is calculated **versus a hypothetical
-counter-factual** — what customers would have paid if the plants were built
-under a different rate design. It is not \"your bill goes down.\" Any time
-you see a benefits number, ask: *savings compared to what?* If the answer
-isn't a specific alternative filed on the docket, treat it as advertising.
+**The federal pledge has no state enforcement.** Rate design happens at state
+PUCs, and the White House cannot compel a Louisiana commissioner to do
+anything.
 
-**7. State attorneys general and governors are leverage — use them.**
-Gov. Landry publicly warned about a separate Entergy plant purchase in
-June 2026. That single statement, from a Republican governor of the state
-hosting the deal, is worth more than fifty comment letters. Identify the
-elected officials in your state who have said *anything* skeptical, put
-their words on the record, and ask commissioners to respond to them by
-name.
+**Lease terms are shorter than asset lives.** Meta signs 10-to-15-year lease
+commitments. The gas plants Entergy is building have 30-to-40-year physical
+lives and financing to match. Who carries those costs after the lease term
+is the open question.
 
-**8. Federal pledges without state enforcement mean nothing.**
-The 2026 White House ratepayer-protection pledge sounds like coverage. It
-provides none. Rate design happens at state PUCs. If your fight is at the
-PUC, cite the federal pledge as a floor — then insist on a state-level
-enforcement mechanism, because the White House cannot compel a Louisiana
-commissioner to do anything.
+**The effects reach past Louisiana.** Louisiana isn't in PJM, so the direct
+capacity-market spillover is limited, but the MISO-South zone still sees rate
+impacts from load additions of this size, and Louisiana's neighbors are
+already asking about cost allocation.
 
-**9. Frame the debate around asset lifespans, not press releases.**
-Meta signs 10-to-15-year lease commitments. The gas plants Entergy is
-building have 30-to-40-year physical lives and financing to match. The
-question every commissioner should have to answer on the record: *what
-happens in year sixteen?* Force that question into the hearing transcript
-and you have changed the shape of every future proceeding.
-
-**10. Get the ripple effects on the record early.**
-Louisiana isn't in PJM, so the direct capacity-market spillover is limited —
-but the MISO-South zone still sees rate impacts from load additions of this
-size, and Louisiana's neighbors are already asking about cost allocation.
-Even if your state's fight is local, the RTO or independent operator
-serving it has a filing docket where the *neighboring* impacts get argued.
-Enter appearances there too. Precedents set in one state are cited in
-every state after it.
-
-Bundle these together and the pattern is clear: **hyperscale approvals are
-not won on the merits, they're won on process, timing, and paperwork.** The
-same utility that assured Louisiana ratepayers they wouldn't pay a dime is
+The same utility that assured Louisiana ratepayers they wouldn't pay a dime is
 now, on the docket, asking them to pay hundreds of millions. Both statements
 were made in good faith by people convinced of their own version of the
-truth. The community's job is to make sure the second version — the one
-filed under oath — is the one commissioners have to answer for.
-
-> Louisiana isn't alone. If you want to see whether your state's PUC has
-> opened a docket on data-center cost allocation, the
-> [PUC directory](/puc.html) has commission websites and complaint links
-> for all 50 states plus D.C.
+truth.
 
 ### Sources
 
@@ -8916,37 +8424,12 @@ load at this scale didn't exist until AI.
 
 ---
 
-### What you can do with these numbers
+### What to watch
 
-If you live in PJM territory — Delaware, Illinois, Indiana, Kentucky,
-Maryland, Michigan, New Jersey, North Carolina, Ohio, Pennsylvania, Tennessee,
-Virginia, West Virginia, or D.C. — here's how to use this:
-
-1. **Find the capacity charge on your bill.** It's usually inside "supply" or
-   "generation service." Your utility's tariff schedule will break it out.
-   Once you see it, you'll understand why your bill moved.
-
-2. **Ask your state PUC one question:** *"What is my utility's plan to ensure
-   data center load growth doesn't raise residential capacity costs further?"*
-   File it in writing. It becomes part of the record in any future rate case.
-
-3. **Support cost-causation reform.** Whether it's the POWER Act in Illinois,
-   the Market Monitor's separate-auction proposal at FERC, or your state's own
-   version — the policy ask is the same: large loads should pay for the
-   capacity they require, not externalize it onto 67 million households.
-
-4. **Show up at PJM stakeholder meetings.** PJM's Board is actively
-   deliberating on data center demand management *right now*. Public pressure
-   from ratepayer advocates — including the Citizens Utility Board, NRDC,
-   state consumer advocates, and individual residents — is what moves the
-   timeline from "under study" to "implemented."
-
-The capacity market is the most expensive part of your bill that you've never
-heard of. Now you've heard of it — and you know who's driving the price.
-
-> Use the **Your Utility Bill** tab for a full breakdown of how capacity
-> charges flow from the auction to your monthly statement, and the
-> **States & Officials** tab to find your PUC's complaint portal.
+PJM's Board is deliberating on data center demand management, and PJM has
+asked FERC to approve a temporary reliability backstop auction. The Market
+Monitor's separate-auction proposal is before FERC, and the Citizens Utility
+Board expects Illinois's POWER Act to return after it failed in spring 2026.
 """,
     },
     # ── Regulatory gap-shopping / oversight sidestep ────────────────────
@@ -8964,12 +8447,11 @@ heard of. Now you've heard of it — and you know who's driving the price.
             "In Tucker County, West Virginia, one developer told the DEP it "
             "controlled 10,000 acres — and told the Department of Commerce its "
             "project was merely \"conceptual.\" Both agencies say there's no "
-            "contradiction, because neither one reviews the whole project. That "
-            "gap isn't a West Virginia quirk. It's the buildout's default "
-            "operating mode, and it shows up in seven recognizable forms — from "
-            "\"nonroad engine\" turbine exemptions in Memphis to shell-company "
-            "NDAs in Wisconsin to by-right zoning in Virginia. Here's the "
-            "taxonomy, and the questions that close each gap."
+            "contradiction, because neither one reviews the whole project. That gap"
+            " isn't a West Virginia quirk. It's the buildout's default operating "
+            "mode, and it shows up in seven recognizable forms — from \"nonroad "
+            "engine\" turbine exemptions in Memphis to shell-company NDAs in "
+            "Wisconsin to by-right zoning in Virginia. Here's the taxonomy."
         ),
         "body": """\
 On July 1, 2026, West Virginia's Department of Commerce decided that a data
@@ -9022,8 +8504,8 @@ summed up the result: *"We can do pretty much whatever we want to do up there."*
 authorized to speak on behalf of the company," that his remarks were "solely in
 his personal capacity," and denied the company had a hand in drafting the law.)
 
-Forrester's response is the line worth carrying into your own hearing: **"Even
-data center developers don't want these things in their own backyard."**
+Forrester's response: **"Even data center developers don't want these things
+in their own backyard."**
 
 The reason he *could* advocate for zoning in Belmont while his company faced
 none in Tucker County is West Virginia
@@ -9031,8 +8513,8 @@ none in Tucker County is West Virginia
 the Power Generation and Consumption Act, effective July 11, 2025. Certified
 microgrid districts and certified high-impact data centers **may not be subject
 to county or municipal zoning, noise, viewshed, lighting, development, or land
-use ordinances.** The state didn't just fragment review — it deleted the one
-layer of government that answers a phone call from a resident.
+use ordinances.** The law does more than fragment review: for certified
+projects, it removes the local layer of government entirely.
 
 ---
 
@@ -9122,35 +8604,22 @@ The federal layer is starting to notice — FERC's December 2025 PJM co-location
 order forced tariff changes precisely because co-located load was escaping the
 cost-allocation rules that apply to everyone else, on the principle that "costs
 must be allocated to those who cause them and benefit from them." State
-ratepayer advocates told FERC in July 2026 it still doesn't go far enough. But
-federal cost-allocation reform doesn't help you at a county hearing next month.
+ratepayer advocates told FERC in July 2026 it still doesn't go far enough.
+Federal cost-allocation reform also does not reach county-level approvals.
 
 ---
 
-### Six questions that close the gaps
+### What usually goes undisclosed
 
-Put these in writing — to the developer, the agency, and your elected officials.
-A refusal to answer is itself a public record you can cite.
-
-1. **"List every permit, certification, and approval this project requires, and
-   name the agency and decision-maker for each."** Ask for the *whole* list.
-   The list itself reveals which venues you still have standing in — and the
-   deadlines you're about to miss.
-2. **"What did you tell each of those agencies about land control, project
-   size, and generating capacity?"** Then compare the filings. Discrepancies
-   like Tucker County's are only visible if someone reads them side by side.
-3. **"Which agency is evaluating cumulative impact — air, water, noise, traffic,
-   and rates together?"** If the honest answer is *none*, that is the finding.
-   Say it out loud at the hearing and ask your council to request one.
-4. **"Are the generators permitted as emergency, synthetic minor, or major
-   source — and what is the annual hours cap?"** Then ask who verifies the
-   hours and whether run-time logs are public.
-5. **"Has any official here signed an NDA relating to this project? Produce it."**
-   Ask at an open meeting, on the record. In several states this question alone
-   has driven legislation.
-6. **"Is the utility's contract for this load public and unredacted?"** If not,
-   your PUC — not your planning board — is where the money gets decided. Find
-   yours in the **States & officials** tab.
+Across these cases, several basic facts rarely sit in any one public place:
+the full list of permits and approvals a project needs and which agency
+decides each; whether what the developer told each agency about land control,
+project size, and generating capacity matches (Tucker County's discrepancy
+was visible only when the filings were read side by side); whether any agency
+is evaluating cumulative impact across air, water, noise, traffic, and rates;
+how backup generators are permitted and whether their run-time logs are
+public; whether local officials have signed NDAs; and whether the utility's
+contract for the load is public and unredacted.
 
 ---
 
@@ -9162,10 +8631,9 @@ contradictory identities at the same time — real enough for an air permit,
 conceptual enough to dodge disclosure — and that under current law, **both can
 be true simultaneously.**
 
-Communities keep losing these fights not because they show up unprepared, but
-because they show up at the *one* venue that was never empowered to consider
-what they came to say. Map the venues first. Then decide where to spend your
-people.
+The pattern also explains why local opposition often fails to change
+outcomes: residents tend to show up at the *one* venue that was never
+empowered to consider what they came to say.
 
 *Sources: [Mountain State Spotlight, "Tucker County residents want to know what
 Fundamental Data is planning," July 23, 2026](https://mountainstatespotlight.org/2026/07/23/data-center-sidestep-oversight/);
@@ -9214,9 +8682,9 @@ and cryptocurrency mining."* The agency devotes a call-out box to data-center
 projections showing demand reaching **more than 400 TWh by 2030 — over 10% of
 all U.S. electricity**.
 
-If you're a resident wondering whether the data center proposed outside town
-has anything to do with the new 500 kV line proposed *through* it, the federal
-government just answered you.
+For residents wondering whether the data center proposed outside town has
+anything to do with the new 500 kV line proposed *through* it, the federal
+government has now answered.
 
 ---
 
@@ -9244,35 +8712,32 @@ designated corridor, federal regulators gain *backstop siting authority* —
 meaning a transmission project rejected or delayed at the state or local
 level can still move forward.
 
-Translation for communities: the maps in this draft are an early look at
-where federal authority may eventually reach. The time to influence that is
-**now, during the comment period** — not after a corridor lands on your county.
+The maps in this draft are an early look at where federal authority may
+eventually reach.
 
 ---
 
-### Four things communities should take from it
+### What the study says, and what it leaves open
 
-**1. You now have federal validation.** When a developer's consultant tells
-your planning board that a data center has nothing to do with rising
-delivery charges, you can quote the Department of Energy: load growth, led
-by data centers, is the principal driver of the country's transmission
-needs. Print the study's data-center box (p. 80) and bring it.
+**1. Federal confirmation of the data center link.** The Department of Energy
+now states that load growth, led by data centers, is the principal driver of
+the country's transmission needs. The study's data-center box is on p. 80.
 
 **2. The bill for all of this is unassigned.** The study identifies *need* —
 it is silent on *who pays*. Transmission costs flow into the delivery
 portion of every electric bill by default, and utilities earn a regulated
 return on every mile they build (which is one reason incumbents built 98%
-of it). Unless your state adopts large-load tariffs and cost-causation
-rules, a buildout justified by data-center demand lands on households.
-That's the fight at your PUC, and the study is your exhibit A.
+of it). Without state large-load tariffs and cost-causation rules, a
+buildout justified by data-center demand lands on households. That question
+is decided at state PUCs.
 
 **3. Nobody actually knows how much of this demand is real.** FERC's own
 projection spans **13 to 55 GW** by 2030 — the top of the range is four
 times the bottom. Speculative and duplicate interconnection requests
 ("phantom load") are inflating forecasts everywhere. If lines get built for
-load that never materializes, ratepayers hold the bag for decades. The ask:
-load commitments, minimum-take contracts, and developer-funded upgrades
-*before* shovels move — so the party creating the risk carries it.
+load that never materializes, ratepayers hold the bag for decades. Load
+commitments, minimum-take contracts, and developer-funded upgrades *before*
+construction are the mechanisms that put that risk on the party creating it.
 
 **4. The cheapest fix is flexibility, not always wire.** The study notes
 most congestion costs pile up in just **5% of hours** — the same peak hours
@@ -9285,13 +8750,11 @@ of new large load if that load agreed to curtail just **0.5% of annual hours
 power plants and transmission lines. DOE says congestion concentrates in 5%
 of hours; Duke says you only need the flexible loads to stand down in 0.5%
 of them. Texas already wrote a version of this into law (SB 6: ERCOT can
-curtail large loads in emergencies). Communities and PUCs should demand the
-same: flexible-load agreements and grid-enhancing technologies evaluated
-*before* approving billion-dollar buildouts that peak-shave for a handful of
-hours a year. *(We break down the Duke numbers — and the SLA and rate-design
+curtail large loads in emergencies). Flexible-load agreements and
+grid-enhancing technologies are the alternative to billion-dollar buildouts
+that peak-shave for a handful of hours a year. *(We break down the Duke numbers — and the SLA and rate-design
 reasons operators resist them — in* **"Why Your Electric Bill Is Going Up —
-and What Data Centers Have to Do With It"** *elsewhere on this blog, with the
-full research library in the* **Your utility bill** *tab.)*
+and What Data Centers Have to Do With It"** *elsewhere on this blog, and on the* [bills page](/bills)*.)*
 
 ---
 
@@ -9309,27 +8772,12 @@ wherever the benefits and burdens land on different people.
 
 ---
 
-### What to do with it
+### What to watch
 
-1. **File a comment — by September 7, 2026.** The 60-day window closes
-   then; email your comments to
-   [NeedsStudy.Comments@hq.doe.gov](mailto:NeedsStudy.Comments@hq.doe.gov)
-   (details on [DOE's Needs Study page](https://www.energy.gov/oe/national-transmission-needs-study)).
-   Tell them transmission driven by large loads should be paid for by
-   large loads — and that corridor designations need real local process.
-2. **Cite it at your next hearing.** Pair it with your numbers from the
-   **Local Impact Calculator** and the rate-impact background in **Your
-   utility bill**.
-3. **Ask your utility one question in writing:** *What share of your
-   planned transmission spending is driven by data-center load, and under
-   what tariff will it be recovered?* Their answer (or refusal) is a
-   public-comment exhibit.
-4. **Find your regulator** in **States & officials** — rate cases, not
-   zoning hearings, are where transmission costs are actually assigned.
-
-The grid is being rebuilt around AI demand either way. The only open
-question is whether communities shape the terms — and this study, for all
-its dry federal prose, just handed them the evidence.
+The 60-day public comment window on the draft closes **September 7, 2026**
+(details on [DOE's Needs Study page](https://www.energy.gov/oe/national-transmission-needs-study)).
+The final study feeds DOE's corridor designations, and transmission costs
+are assigned in state rate cases, not zoning hearings.
 
 *Sources: [DOE 2026 National Transmission Needs Study — Draft for
 Consultation and Public Comment](https://www.energy.gov/oe/national-transmission-needs-study),
@@ -9351,16 +8799,16 @@ February 2025.*
         "tags": ["BNEF", "grid demand", "forecast", "gas generation", "capex",
                  "PJM", "ERCOT", "rates", "community impact"],
         "summary": (
-            "BloombergNEF just raised its U.S. data-center power forecast by 83% — to "
-            "194 GW by 2035 — meaning one out of every five units of electricity generated "
-            "in the country would flow to a data center. With hyperscalers on track to spend "
-            "\\$700 billion this year and 124 GW of on-site gas plants in the pipeline, "
-            "the energy system your community depends on is being reshaped in real time."
+            "BloombergNEF just raised its U.S. data-center power forecast by 83% — "
+            "to 194 GW by 2035 — meaning one out of every five units of electricity"
+            " generated in the country would flow to a data center. With "
+            "hyperscalers on track to spend \\$700 billion this year and 124 GW of "
+            "on-site gas plants in the pipeline, the U.S. energy system is being "
+            "reshaped in real time."
         ),
         "body": """\
 On July 21, [BloombergNEF released an updated forecast](https://www.latitudemedia.com/news/bnef-nearly-doubled-its-forecast-for-us-data-center-power-demand/)
-that should stop every utility commissioner, planning-board member, and ratepayer
-advocate in their tracks: U.S. data centers are now projected to reach **194 gigawatts**
+showing that U.S. data centers are now projected to reach **194 gigawatts**
 of power demand by 2035 — an **83% increase** from BNEF's own December 2025 estimate
 of 106 GW.
 
@@ -9424,20 +8872,19 @@ transmission interconnection would be approved. Only one fully off-grid facility
 currently operational — SpaceX's **Colossus 2** in Memphis — but the pipeline is
 enormous.
 
-For communities, on-site gas generation raises a distinct set of questions:
+On-site gas generation raises a distinct set of issues:
 
 - **Air quality:** These are industrial combustion facilities sited next to (or inside)
-  data-center campuses, often in areas zoned for commercial or light-industrial use.
-  What are the local emissions permits? What monitoring is in place?
-- **Water:** Gas-fired generation requires cooling. Does the on-site plant draw from
-  the same water source as the data center's cooling system?
+  data-center campuses, often in areas zoned for commercial or light-industrial use,
+  and they need their own emissions permits and monitoring.
+- **Water:** Gas-fired generation requires cooling, which can draw on the same water
+  source as the data center's cooling system.
 - **Stranded assets:** If grid interconnection eventually arrives, or if clean-energy
-  mandates tighten, do these gas plants become stranded infrastructure — and who pays
-  for decommissioning?
+  mandates tighten, these gas plants could become stranded infrastructure, which
+  raises the question of who pays for decommissioning.
 - **Climate commitments:** Every hyperscaler has a net-zero or carbon-free energy
   target. Building 124 GW of new gas capacity is difficult to reconcile with those
-  pledges. Ask developers how on-site gas fits their published decarbonization
-  timeline.
+  pledges.
 
 Mark Daly, BNEF's head of technology and innovation,
 [acknowledged the execution risk](https://finance.yahoo.com/technology/ai/articles/data-centers-track-suck-fifth-110000467.html):
@@ -9484,39 +8931,26 @@ so much for ratepayers.
 
 ---
 
-### What this means for your community
+### What the forecast changes
 
-If you're in a state where data centers are being proposed or built, this forecast
-changes the negotiating landscape:
+The forecast shifts several arguments in local and state proceedings:
 
-1. **The "we'll be a small part of the grid" argument is dead.** At 20% of national
-   electricity and 34% in PJM, data centers are not marginal load. They are the
-   dominant new demand source. Any developer who frames their facility as
-   insignificant to the grid is contradicted by their own industry's forecasts.
+1. **Data centers are no longer marginal load.** At 20% of national
+   electricity and 34% in PJM, data centers are the dominant new demand
+   source. A developer framing a facility as insignificant to the grid is
+   contradicted by its own industry's forecasts.
 
-2. **On-site gas plants need separate scrutiny.** A data center with its own gas
-   turbines is an industrial power plant. It should face the same environmental
-   review, air-quality permitting, and community notification as any other fossil-fuel
-   generating facility. Don't let "behind the meter" mean "behind the curtain."
+2. **On-site gas plants are power plants.** A data center with its own gas
+   turbines is an industrial generating facility, and how it is classified
+   determines what environmental review, air-quality permitting, and public
+   notice it gets.
 
-3. **Rate-impact analysis is non-negotiable.** With PJM capacity prices already
-   reflecting data-center demand, every new large-load interconnection should trigger
-   a ratepayer-impact study. If your utility or PUC isn't requiring one, ask why.
-
-4. **Binding commitments beat press releases.** \\$700 billion in hyperscaler capex
-   means enormous leverage for communities willing to negotiate. Use it. Demand
-   community benefit agreements with annual reporting, rate-protection guarantees
-   confirmed by utility testimony, water-use caps, decommissioning bonds, and local
-   hiring commitments — before the vote, not after.
+3. **Rate impact is the central cost question.** With PJM capacity prices
+   already reflecting data-center demand, each new large-load interconnection
+   raises the question of who pays.
 
 15 state legislatures have already considered temporary development bans. New York
-enacted the first statewide moratorium. The political window for negotiating strong
-community protections is open — but it won't stay open forever as developers lock in
-sites and break ground.
-
-> Model the local impact on the **Learn & Simulate** tab, check who's building
-> near you on the **🏢 Data Centers** tab, and build your CBA on the
-> **🛡️ Negotiation Toolkit** tab.
+enacted the first statewide moratorium.
 """,
     },
     # ── Amazon site-selection interview ───────────────────────────────────
@@ -9530,10 +8964,11 @@ sites and break ground.
         "author": "GridWatch AI",
         "tags": ["Amazon", "AWS", "site selection", "water", "nuclear", "rates", "hyperscaler", "analysis"],
         "summary": (
-            "In a Latitude Media interview, Amazon's energy chief laid out a sophisticated "
-            "site-selection strategy — picking locations where new load 'benefits the grid,' "
-            "pledging full cost coverage, and touting a 52% water-efficiency gain. The claims "
-            "are worth understanding, because the playbook is coming to a town near you."
+            "In a Latitude Media interview, Amazon's energy chief laid out a "
+            "sophisticated site-selection strategy — picking locations where new "
+            "load 'benefits the grid,' pledging full cost coverage, and touting a "
+            "52% water-efficiency gain. The claims are worth understanding, because"
+            " the same approach is being pitched to other towns."
         ),
         "body": """\
 A [Latitude Media interview published July 17](https://www.latitudemedia.com/news/inside-amazons-approach-to-data-center-sustainability-a-conversation-with-brandon-oyer/)
@@ -9543,9 +8978,9 @@ philosophy that has evolved from "where can we plug in renewables?" to **"where 
 grid actually need us?"** — a framing that, if taken at face value, turns the developer
 from a burden on the grid into a benefactor.
 
-The interview is worth reading in full, because the specific claims Amazon makes are
-exactly the ones your planning board will hear when an AWS-affiliated LLC shows up at
-a hearing. Here's what was said, what checks out, and what's missing.
+The interview is worth reading in full, because these claims are the core of
+Amazon's case for new sites. Here's what was said, what checks out, and what's
+missing.
 
 ---
 
@@ -9563,10 +8998,10 @@ From the grid operator's perspective, a large anchor tenant *can* accelerate
 infrastructure modernization that benefits everyone. From the community's perspective,
 the question is whether that benefit is contractually guaranteed or just implied.
 
-**The community question:** "Beneficial to the grid" and "beneficial to residents"
+**The distinction:** "Beneficial to the grid" and "beneficial to residents"
 are not the same thing. A utility that gains a 200 MW anchor customer may improve
-system economics while still socializing transmission costs. Ask: *Who pays for the
-new substation? Is the rate benefit in writing, or in a press release?*
+system economics while still socializing transmission costs. The interview does
+not say whether the rate benefit is written into a contract or tariff.
 
 ---
 
@@ -9598,18 +9033,17 @@ utility or regulatory confirmation. The critical distinction — which the inter
 doesn't address — is between **direct** costs (the data center's own interconnection
 and consumption) and **indirect, system-wide** costs (capacity-market impacts,
 transmission overbuild, peak-load socialization). As we detailed in our
-[utility-bill explainer](#), PJM's independent market monitor found data centers were
+[utility-bill explainer](/blog/utility-bill-explainer-2026), PJM's independent market monitor found data centers were
 responsible for **63% of an 833% capacity-price increase** — even though each
 individual facility paid its direct costs in full.
 
 A data center can simultaneously (a) pay more than its direct cost-to-serve and
 (b) drive up system-wide capacity costs that land on everyone else's bill. Amazon's
-claims address (a). Your electric bill reflects (b).
+claims address (a). Residential bills reflect (b).
 
-**What to demand:** Don't accept "we pay our own way" as the full answer. Ask your
-PUC or utility commission: *Has the utility filed testimony confirming that this
-facility's load will not increase residential capacity charges?* That's a testable,
-auditable claim — and it's the one that matters.
+Utility testimony filed with the state commission confirming that a facility's load
+will not increase residential capacity charges would make the claim testable and
+auditable. The interview cites none.
 
 ---
 
@@ -9631,10 +9065,10 @@ reactors (SMRs), starting at **80 MW** per unit, partnered with **Energy Northwe
 for offtake commitments. Oyer frames this as potentially establishing an industry
 model for nuclear deployment without ratepayer financial risk.
 
-**Community note:** SMRs remain pre-commercial. No SMR has delivered power to a U.S.
+**Note:** SMRs remain pre-commercial. No SMR has delivered power to a U.S.
 data center. The X-energy investment is a bet on future technology, not a
-current-state energy source. When a developer tells your planning board the facility
-will be powered by nuclear, ask: *When? And what powers it until then?*
+current-state energy source; a facility described as nuclear-powered would run on
+other sources until SMRs are operating.
 
 ---
 
@@ -9665,14 +9099,11 @@ air-cooled and hybrid designs.
 
 **What's missing:** "Water positive" is a corporate-defined metric, not a regulatory
 standard. It typically means the company funds water-replenishment projects *somewhere*
-that offset the volume consumed *somewhere else*. If your aquifer drops, the fact that
-Amazon funded an irrigation project in Mississippi doesn't refill it. The relevant
-question is always local: *What is the net water impact on this watershed, this
-aquifer, this municipal supply?*
-
-**What to demand:** Facility-level water-use disclosures (gallons per day, source,
-and discharge), not global averages. If the developer cites "water positive," ask:
-*Where is the replenishment, and does it benefit this community's water supply?*
+that offset the volume consumed *somewhere else*. An irrigation project in Mississippi
+does not refill a drawn-down aquifer elsewhere. The relevant measure is always local:
+the net water impact on a given watershed, aquifer, or municipal supply. The interview
+gives global figures, not facility-level water use (gallons per day, source, and
+discharge).
 
 ---
 
@@ -9682,47 +9113,15 @@ The most important thing about this interview is what it *doesn't* contain: no
 critical questions, no independent verification, and no community voices offering
 counterpoints. This is Amazon's narrative, presented on Amazon's terms.
 
-That's not a criticism of the journalism — corporate profile interviews serve a
-purpose. But communities should recognize the format for what it is: a **pre-packaged
-site-selection pitch**. Every claim Oyer makes is the claim your planning board will
-hear, often verbatim, when the development agreement comes up for a vote.
+That's not a criticism of the journalism; corporate profile interviews serve a
+purpose. But the format amounts to a site-selection pitch.
 
 Oyer's closing line captures the tone: *"From the top of Amazon leadership, all the
 way to the people who are building and monitoring our substations, we're all aligned
 on the mission: build responsibly, build economically, and strive to be the most
 responsible partner."*
 
-That's a corporate value statement. Your job is to convert it into **contractual
-commitments** — CBAs, rate guarantees, water-use caps, decommissioning bonds — before
-the vote, not after.
-
----
-
-### What to do with this
-
-If Amazon (or any hyperscaler) is siting in your community, this interview is a
-useful decoder ring for the pitch you're about to receive:
-
-1. **They'll say they benefit the grid.** Ask your utility to confirm, in filed
-   testimony, that the facility will not increase residential rates or capacity
-   charges.
-
-2. **They'll cite clean energy commitments.** Ask what percentage is operational
-   *today* at *this* facility, versus contracted for future delivery elsewhere.
-
-3. **They'll tout water efficiency.** Ask for facility-level daily water consumption,
-   source, and whether "water positive" credits benefit your local watershed.
-
-4. **They'll promise jobs and investment.** Ask for a binding community benefit
-   agreement with annual reporting, clawback provisions if commitments aren't met,
-   and a decommissioning bond.
-
-The hyperscalers aren't wrong that well-sited data centers can benefit a community.
-But "can benefit" and "will benefit" are separated by a contract. Get it in writing.
-
-> Model the numbers on the **🛡️ Negotiation Toolkit** tab, check the operator's
-> footprint on the **🏢 Data Centers** tab, and review Amazon's environmental data
-> on the **📊 Corporate Profiles** tab.
+That's a corporate value statement, not a contractual commitment.
 """,
     },
     # ── Port Washington / Stargate land rush ────────────────────────────────
@@ -9777,20 +9176,20 @@ farm becomes a seven-figure check.
 Here's the part the headline captures: *some sellers wish they'd held out.* That regret
 isn't irrational — it's the predictable result of an **information asymmetry**.
 
-When you're the first to sign, you're negotiating against a developer who knows exactly
-how many acres it needs, how the parcels fit together, and what the whole campus is
-worth. You know none of that. Early sellers priced their land against *farmland* comps.
-The developer priced it against a **\\$15 billion campus** that couldn't be built without
-it. Sellers who held their ground longer — or whose parcel turned out to be a
-must-have for the site plan — generally did better than the neighbors who took the
-first "generous" offer.
+The first sellers to sign were negotiating against a developer that knew exactly
+how many acres it needed, how the parcels fit together, and what the whole campus
+was worth. The sellers knew none of that. Early sellers priced their land against
+*farmland* comps. The developer priced it against a **\\$15 billion campus** that
+couldn't be built without it. Sellers who held their ground longer, or whose parcel
+turned out to be a must-have for the site plan, generally did better than the
+neighbors who took the first offer.
 
-The lesson isn't "everyone should have held out forever." It's that **the developer's
-walk-away price and yours are wildly different numbers, and only one side knew both.**
+The developer's walk-away price and the sellers' were wildly different numbers,
+**and only one side knew both.**
 
 ### The neighbors who didn't win the lottery
 
-Selling your land was the good outcome. The harder story belongs to the residents who
+Selling was the good outcome. The harder story belongs to the residents who
 **didn't** sell — and are being pulled into the project anyway.
 
 Powering the campus requires up to **~900 MW** of electricity, which means new
@@ -9813,12 +9212,10 @@ GDP, and roughly **\\$175 million** toward local power, water, and transport upg
 The company also says a majority of the campus's power will come from zero-emission
 resources.
 
-Treat those as the developer's projections, not settled facts — the jobs figure in
+Those are the developer's projections, not settled facts. The jobs figure in
 particular tends to shrink between the press release and the finished, largely-automated
 building (a **200 MW data center typically employs 50–150 people** once operational, as
-we detail in the ERCOT and moratorium pieces below). The point isn't that the numbers
-are worthless; it's that they're the *opening bid* in a negotiation, not the final
-accounting.
+we detail in the ERCOT and moratorium pieces below).
 
 ### Port Washington isn't an outlier — it's the template
 
@@ -9826,9 +9223,8 @@ The reason this story matters beyond one Wisconsin town: the same playbook is be
 in dozens of places at once. A [CommercialSearch survey of emerging data-center markets](https://www.commercialsearch.com/news/10-emerging-data-center-markets-to-watch/)
 (July 2026) makes the pattern explicit — site selection has flipped from *network
 connectivity* toward **power availability, cheap land, and "minimal permitting
-obstacles."** In plain terms, developers are hunting for exactly what Port Washington
-offered: large rural parcels, an accommodating grid, and neighbors who haven't organized
-yet.
+obstacles."** In plain terms, developers are looking for what Port Washington
+offered: large rural parcels, an accommodating grid, and little organized opposition.
 
 Two of these campuses are literally the **same OpenAI–Oracle Stargate program** as
 Wisconsin's — Port Washington in the Midwest, and **Project Jupiter**, a **\\$165 billion**
@@ -9856,119 +9252,13 @@ guardrails *already exist*, sometimes before ground is broken. The pattern we fl
 our Morgan Stanley analysis holds: the capital follows the path of least resistance —
 and the resistance is learning to get there first.
 
-If your metro is on this list, Port Washington is your preview. The window to negotiate
-opens *before* the quietly-named LLCs have bought the first 500 acres — not after.
+### A contrasting case in Pennsylvania
 
-### What this means for your community
-
-Port Washington is a preview of what a Stargate-scale campus does to a rural land market —
-and a checklist of what to get right before the offers start:
-
-**1. Assume the developer knows more than you do.** They've mapped every parcel and
-priced the whole campus. If offers are arriving quietly through LLCs, that's a signal
-the assembly is bigger than any one seller is being told. Our **Data Centers** tab lists
-the LLCs hyperscalers use so you can connect a local filing to its parent.
-
-**2. Neighbors have more leverage together than apart.** Piecemeal selling is exactly
-the dynamic that leaves early sellers with regret. Landowners who compare notes — or
-negotiate as a bloc — close the information gap the developer relies on.
-
-**3. The windfall and the burden land on different people.** Sellers get millions;
-neighbors get transmission easements and eminent domain. A **community benefit agreement**
-negotiated *before* the permit vote is how a town spreads the upside and cushions the
-people carrying the cost. Model one on the **Negotiation Toolkit** tab.
-
-**4. Fight the fights that actually convert.** As we've documented, the data-center
-defeats that stick often turn on **procedure and grid/transmission terms**, not vibes —
-the environmental review, the routing of the lines, the ratepayer impact of ~900 MW of
-new load. Put those objections on the record with the people who vote. Use the
-**States & Officials** tab.
-
-### So how does a community actually capture the value?
-
-Diagnosing the asymmetry only helps if it points to action. Here is the toolkit
-communities use to turn a data center from a windfall-for-a-few into shared, durable
-local value — roughly in order of leverage:
-
-**1. Negotiate the land as a bloc, not parcel by parcel.** The single biggest value leak
-in Port Washington was sequential selling. Landowners who form a negotiating group — or
-grant a shared option to one broker or attorney — deny the developer its favorite tactic:
-picking people off one at a time at farmland prices. If the campus can't be built without
-your collective acreage, price it against the campus, not the crop. It works: in **Salem
-Township, Pennsylvania, 96 landowners pooled ~1,700 acres and sold together** to QTS (a
-Blackstone company) for **\\$586 million** — about **\\$330,000 an acre** — and a second
-neighborhood bloc has since lined up a ~\\$1.2 billion follow-on. Same AI land rush as
-Wisconsin; opposite outcome, because they moved as one. *(The Toolkit tab now has a
-"Negotiate as a bloc" playbook, a model no-individual-deals clause, and a downloadable
-checklist.)*
-
-**2. Put the money in a Community Benefit Agreement — before the permit vote.** A CBA is a
-legally binding contract, separate from zoning, in which the developer commits cash and
-concessions in exchange for community support. Leverage is highest before the vote and
-near-zero after. New York's EO 62 set a public benchmark: **~\\$1 million per megawatt** as
-a starting point — a ~900 MW campus like Port Washington's would *open* negotiations near
-**\\$900 million** in community benefits. Model your own on the **🛡️ Negotiation Toolkit** tab.
-
-**3. Replace the tax abatement with a host fee or PILOT.** The standard deal — a 10–20 year
-property-tax abatement — starves exactly the schools and roads that absorb the impact.
-Counter with a **Payment In Lieu Of Taxes** or an **annual host fee** (per MW or per acre)
-that escalates with inflation and starts on day one. A megawatt of always-on load can
-support a recurring payment, not just a one-time check.
-
-**4. Set up a data dividend — the Alaska model.** Alaska pays every resident an annual
-dividend from oil revenue. A community can structure the same thing: route a slice of the
-host fee or a per-MWh levy into a **permanent local fund** that pays residents or
-underwrites property-tax relief for the life of the facility. That's the difference between
-a few farmers getting rich once and the whole town getting a raise for 30 years. The
-**Data Dividend calculator** on the Negotiation Toolkit tab sizes it.
-
-**5. Make the data center pay for its own grid.** The ~900 MW is the biggest hidden cost:
-if its new generation and transmission get socialized, everyone's electric bill rises (see
-the capacity-charge story below). Demand a **large-load tariff** that assigns the full cost
-of new generation and transmission to the facility, plus closed-loop cooling and
-water-replenishment commitments in writing.
-
-**6. Get the transmission-corridor neighbors paid — recurring, not one-time.** For the
-residents facing eminent domain, push for above-market easements structured as **annual
-line-rental payments** rather than a single condemnation check, plus routing that avoids
-homes. The people carrying the wires should share the upside, not just the burden.
-
-**7. Bond the exit.** Data centers become obsolete. Require a **decommissioning bond** up
-front so the town isn't left with a stranded concrete shell and a cleanup bill.
-
-The through-line: value you capture **contractually, before the vote, and structured as
-recurring revenue** beats a one-time land check every time. A land sale pays the person who
-holds the deed; a CBA, a host fee, and a data dividend pay the whole community — including
-the neighbors who never got an offer.
-
-### Where to find the numbers (close the information gap yourself)
-
-Every mechanism above depends on knowing what your land and your megawatts are actually
-worth. Most of that price signal is **public** — communities just don't know where to look.
-Here's where it lives:
-
-- **County Register of Deeds / Recorder** — the strongest signal of all. Every land sale
-  is public record, so the developer has *already told you* what it will pay: look up what
-  the neighbor who sold first actually got. (In Port Washington, the "\\$9.3 million parcel"
-  figure came straight from public records.)
-- **USDA NASS QuickStats & Land Values Summary** — the agricultural baseline, free:
-  cropland value in \\$/acre by state and county. This is your "before AI" floor — the
-  number the developer's premium multiplies. *(Now built into the app — see below.)*
-- **Federal Reserve district Ag-Credit surveys** (Chicago, Kansas City, Dallas, Minneapolis
-  Fed) — quarterly farmland-value trends.
-- **Good Jobs First "Subsidy Tracker"** — every tax abatement and subsidy already handed to
-  a data center, by locality. Shows what other towns gave away — and to whom.
-- **New York's EO 62 Community Investment Framework** — the public **~\\$1M/MW** community
-  benefit benchmark to anchor a CBA.
-- **CBRE / JLL / Cushman & Wakefield** data-center market reports — what a megawatt of
-  capacity actually rents for, so you can price the campus the way the operator does.
-- **Your state PUC dockets** (Wisconsin: the PSC) — the transmission and large-load
-  filings that reveal the grid cost, and the easements headed for your neighbors.
-
-We wired the first two into the **🛡️ Negotiation Toolkit** tab: a **Land price-discovery**
-tool now shows the USDA cropland baseline for your state, converts any per-acre offer into a
-multiple over farmland value, and links straight to your county's deed records and the live
-USDA and Good Jobs First databases. Diagnose the asymmetry, then close it.
+In **Salem Township, Pennsylvania, 96 landowners pooled ~1,700 acres and sold
+together** to QTS (a Blackstone company) for **\\$586 million**, about **\\$330,000
+an acre**, and a second neighborhood bloc has since lined up a ~\\$1.2 billion
+follow-on. It is the same AI land rush as Wisconsin, with the opposite result for
+sellers, who negotiated as one group rather than parcel by parcel.
 
 ### The bottom line
 
@@ -9977,14 +9267,6 @@ millionaires overnight. That's true, and it's also the smaller half of the story
 full version is about **who had the information and who didn't**: a developer that knew
 the campus was worth \\$15 billion, sellers who priced against soybeans, and neighbors
 who get the wires but not the check.
-
-Communities can't stop the AI land rush from coming. But they can refuse to negotiate
-in the dark — which is the one condition under which everybody but the developer
-loses.
-
-> Model the numbers on the **🛡️ Negotiation Toolkit** tab, trace the operators and
-> their LLCs on the **🏢 Data Centers** tab, and put your objection on the record via
-> the **🗂️ States & Officials** tab.
 """,
     },
     # ── Morgan Stanley opposition analysis ──────────────────────────────────
@@ -10008,8 +9290,8 @@ has become the single biggest bottleneck for AI data center expansion. Their num
 are stark: **\\$156 billion** in data center projects were canceled or delayed during
 2025, with another **\\$130 billion** disrupted in Q1 2026 alone.
 
-We ran their thesis against everything we track. Here's where they're right, where
-they're incomplete, and what it means for your community.
+We ran their thesis against everything we track. Here's where they're right and where
+they're incomplete.
 
 ### The moratorium wave is real — and accelerating
 
@@ -10096,29 +9378,22 @@ concerned residents.
 The capital isn't disappearing. It's following the path of least resistance
 — literally.
 
-### What this means for communities
+### What it means for communities
 
-**1. If a developer is courting your town, you have more leverage than you
-think.** Morgan Stanley just told its institutional clients that community
-opposition is the #1 risk to a \\$500 billion capital cycle. That's your
-negotiating position stated in the language Wall Street understands.
+**1. Opposition is now a priced risk.** Morgan Stanley just told its institutional
+clients that community opposition is the #1 risk to a \\$500 billion capital cycle.
 
-**2. The window for negotiation is now.** Developers are racing to lock in
-sites before the opposition movement matures further. If your county is
-being approached, the CBA negotiation happens before the permit vote, not
-after. Use the **Negotiation Toolkit** tab to prepare.
+**2. Developers are moving fast.** Developers are racing to lock in sites before the
+opposition movement matures further, and community benefit agreements are typically
+negotiated before the permit vote, not after.
 
-**3. Watch the geographic displacement.** If your state enacts restrictions
-(as New York just did), neighboring states without protections will see an
-influx. If you're in a state that hasn't acted, the developer may already
-be scouting your county. Check the **Data Centers** tab to see what's in
-your pipeline.
+**3. Restrictions displace projects.** If a state enacts restrictions (as New York
+just did), neighboring states without them may see an influx.
 
 **4. "Canceled" doesn't always mean canceled.** Some of the \\$156B in
 "disrupted" projects will resurface in new jurisdictions with new LLCs and
-new permitting applications. Track the operators and their subsidiary
-companies — our **Operators** registry lists the LLCs that hyperscalers
-use so you can connect a new filing to its parent company.
+new permitting applications. Our **Operators** registry lists the LLCs that
+hyperscalers use, linking new filings to their parent companies.
 
 ### The bottom line
 
@@ -10126,21 +9401,13 @@ Is Morgan Stanley right? **Mostly, yes.** Community opposition is a real,
 material constraint on the data center buildout — and the financial markets
 are finally pricing it in.
 
-But the deeper story is one they don't fully tell: the opposition isn't
-killing the buildout, it's **democratizing** it. For the first time,
-communities have enough organized power to demand a seat at the table
-before the concrete is poured. New York's \\$1M/MW community benefit
-benchmark, the proliferating moratoriums, the 50% public concern numbers
-— these aren't obstacles to progress. They're the market correcting for
-decades of data centers arriving with tax breaks and leaving communities
-with the bill.
+The deeper story is one they don't fully tell: the opposition isn't stopping
+the buildout so much as changing its terms. New York's \\$1M/MW community benefit
+benchmark, the proliferating moratoriums, and the 50% public concern numbers all
+shift more of the cost, and more of the decision, toward the places where projects
+land.
 
-The question isn't whether the data centers get built. They will. The
-question is whether your community gets a fair deal when they do.
-
-> Use the **Negotiation Toolkit** tab to model community benefit agreements,
-> the **Data Centers** tab to see what's in your region's pipeline, and the
-> **States & Officials** tab to contact your representatives.
+The question isn't whether the data centers get built, but on what terms.
 """,
     },
     # ── NY Moratorium ───────────────────────────────────────────────────────
@@ -10208,40 +9475,28 @@ Hudson Valley to the Finger Lakes — had been pushing back against proposed cam
 and several local moratoriums were already in place (Lysander, Perth, St. Lawrence
 County).
 
-### What it means for your community
+### What it means beyond New York
 
-Even if you're not in New York, EO 62 changes the landscape:
+EO 62 changes the landscape outside the state as well:
 
-**1. The \\$1M/MW benchmark is now public.** Before this, communities negotiated in
-the dark. The state of New York just told every planning board in America what a
-megawatt of data center capacity is worth to the developer. Use it.
+**1. The \\$1M/MW benchmark is now public.** Before this, there was no published
+state benchmark for these negotiations. New York's figure gives planning boards
+elsewhere a public reference point for what a megawatt of data center capacity is
+worth to the developer.
 
 **2. The GEIS model is replicable.** Other states can adopt the same uniform
 environmental review framework instead of letting each project define its own
 scope of impact.
 
-**3. Developers will route around.** Expect an acceleration of data center proposals
-in states without moratoriums or strong environmental review — making it even more
-important for those communities to be prepared with CBA demands before the developer
-arrives.
+**3. Developers may route around.** Proposals could shift toward states without
+moratoriums or strong environmental review.
 
 **4. The moratorium is temporary.** One year. The real legacy is the regulatory
 framework that comes out of it — the standards, the community benefit formula, and
 the environmental review process. Watch what New York builds during this pause.
 
-### What to do now
-
-- **Read the executive order** in full:
-  [EO 62 text](https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops)
-- **Use our Data Dividend Calculator** on the Negotiation Toolkit tab to model what
-  the \\$1M/MW benchmark means for your specific facility
-- **Download the Model CBA Clauses** and bring them to your next planning commission
-  meeting — the NY framework validates every provision we recommend
-- **Contact your state legislators** using the States & Officials tab if you want
-  your state to follow New York's lead
-
-The era of data centers arriving with no accountability is ending. New York just
-proved that states can act — and communities should demand it.
+The full text of the order is available from the governor's office:
+[EO 62 text](https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops)
 """,
     },
     # ── Story 0 ──────────────────────────────────────────────────────────────
@@ -10461,11 +9716,9 @@ engineering. It's a regulatory and commercial framework that lets the largest
 electricity consumers externalize their peak-load costs onto everyone else's bill.
 
 Until that framework changes, residential ratepayers bear the cost of keeping the
-grid ready for loads that refuse to flex.
+grid ready for large loads that do not curtail at peak.
 
-> **Explore more:** Use the **💡 Your Utility Bill** tab for an interactive breakdown
-> of bill components, the **🕐 Grid Timing** tab to see real-time grid stress in your
-> region, and the **🏛️ Officials** tab to contact your legislators about rate reform.
+> **More:** the [bills page](/bills) breaks down the parts of a residential bill.
 """,
     },
     # ── Story 1 ──────────────────────────────────────────────────────────────
@@ -10522,17 +9775,13 @@ subsidies and progressives focused on environmental justice.
 
 ### What it means for communities
 
-For residents living near proposed sites, the moratorium wave offers breathing room —
-time to negotiate community-benefit agreements, demand noise and water-use disclosures,
-and push for impact assessments *before* ground is broken rather than after.
+For towns near proposed sites, a moratorium pauses approvals while local governments
+work out community-benefit terms, noise and water-use disclosure rules, and impact
+assessments before ground is broken rather than after.
 
 For the industry, it signals that the era of frictionless expansion is over. The
 companies that engage early, share operational data transparently, and invest in
 genuine community benefit will find smoother paths than those that don't.
-
-> Use the **Officials** tab to find your state legislators and their documented
-> stances on data-center policy — and the **Community & Backlash** tab to see what
-> residents in your area are already organizing around.
 """,
     },
     # ── Story 2 ──────────────────────────────────────────────────────────────
@@ -10573,9 +9822,8 @@ Data-center water use has two components:
   coal-heavy grid, the water embedded in its electricity can **dwarf** the water
   used on-site. The US Geological Survey estimates 1.5–2.0 L/kWh for coal generation.
 
-The **Footprint calculator** (Technical deep-dive tab) accounts for both: open
-its *Water methodology* panel to pick an operator WUE and a grid mix, and it
-splits your water footprint into on-site and off-site components.
+A full water footprint accounts for both: the operator's on-site water use
+(WUE) and the water embedded in the grid mix it draws from.
 
 ### Scale matters — but so does location
 
@@ -10588,19 +9836,12 @@ corridors** — Northern Virginia, Central Texas, Phoenix metro, The Dalles — 
 always align with water abundance. A campus drawing 3 million gallons per day in Goodyear,
 Arizona hits differently than the same facility in upstate New York.
 
-### What you can do with this information
+### What the averages leave out
 
-The point isn't to stop using AI. It's to ensure that:
-
-1. **Developers disclose water use** at the facility level, not just global averages.
-2. **Planning boards require water-impact assessments** before approving new campuses
-   in drought-prone regions.
-3. **Grid operators account for indirect water** when modeling the full resource cost
-   of new data-center loads.
-
-> Use the **Footprint calculator** (Technical deep-dive tab) to estimate the
-> water footprint of your own AI usage, and the **Grid Timing** tab to understand
-> how the generation mix in your region affects both carbon *and* water.
+Operator water figures like the WUE numbers above are global averages rather than
+facility-level disclosures, so they say little about the draw on a particular aquifer
+or river. The indirect water embedded in a campus's electricity is separate from what
+it uses on-site, and depends on the regional grid mix.
 """,
     },
     # ── Story 3 ──────────────────────────────────────────────────────────────
@@ -10679,9 +9920,6 @@ ERCOT's Board of Directors is considering a **queue-management reform** that wou
 require refundable deposits and milestone deadlines to clear speculative filings.
 The April 2026 presentation to the Texas Senate Business & Commerce Committee
 signaled that legislators are paying attention.
-
-> Use the **Data Centers** tab to see the live ERCOT large-load queue data and
-> the **Officials** tab to contact your Texas state legislators directly.
 """,
     },
     # ── Story 4 ──────────────────────────────────────────────────────────────
@@ -10695,17 +9933,16 @@ signaled that legislators are paying attention.
         "author": "GridWatch AI",
         "tags": ["community", "policy", "site-selection", "risk", "zoning"],
         "summary": (
-            "Data-center developers don't have a risk category called 'protests.' They "
-            "have 'social license to operate' — and organized community opposition has "
-            "now blocked or delayed an estimated \\$64 billion in projects. Here's how the "
-            "industry actually scores the risk that you'll show up to a hearing."
+            "Data-center developers don't have a risk category called 'protests.' "
+            "They have 'social license to operate' — and organized community "
+            "opposition has now blocked or delayed an estimated \\$64 billion in "
+            "projects. Here's how the industry actually scores that risk."
         ),
         "body": """\
 Ask a data-center developer whether they worry about protests and you'll get a careful
-answer. That's because inside the industry, *"protest"* isn't a risk category. What you
-do when you pack a planning-board hearing gets filed under a quieter, more clinical
-heading — and understanding that heading tells you exactly how much leverage residents
-actually have.
+answer. That's because inside the industry, *"protest"* isn't a risk category. Community
+opposition at planning-board hearings gets filed under a quieter, more clinical heading,
+and that heading shows how the industry prices local resistance.
 
 ### The term of art: "social license to operate"
 
@@ -10757,11 +9994,11 @@ The scoring is weighted by **topic** and by **geography**:
 
 One sobering data point on *whose* voice the coverage reflects: in the media these tools
 ingest, **industry sources supply 51% of quotes at 90% positive sentiment**, while
-individual citizens are just **4% of quotes at a 6-to-1 negative ratio**. The models
-know residents are outgunned in the press — which is precisely why an organized,
-on-the-record community can move the needle out of proportion to its size.
+individual citizens are just **4% of quotes at a 6-to-1 negative ratio**. Industry
+voices dominate the coverage these models learn from, and residents appear in it
+only rarely.
 
-### What "risk" means to them — and why it favors you
+### What "risk" means to developers
 
 Crucially, the industry doesn't fear a picket line directly. It fears what the picket
 line *converts into*. Opposition is classified as a **second-order, indirect risk** —
@@ -10776,37 +10013,19 @@ dangerous because it becomes:
 - **Financing risk** — whether "announced demand" is actually *executable* at the
   proposed site.
 
-That chain — protest → delay/denial → dead capital — is the whole reason a resident at
-a microphone matters. You are not the risk. You are the *trigger* for the risks they've
-already priced.
+That chain, from opposition to delay or denial to stranded capital, is what the
+industry is actually pricing. Opposition itself is not the risk; it is the trigger for
+risks already in the model.
 
-### The mitigation playbook (read it as a tell)
+### The mitigation playbook
 
 How developers respond reveals how they think. The countermeasures — **community-benefit
 agreements**, local-hiring pledges, front-loaded water-recycling and renewable
 commitments, choosing pro-development counties on purpose, and assembling land through
-blandly-named LLCs to avoid attention — are all attempts to *manufacture* social license
+blandly-named LLCs to avoid attention — are all attempts to build social license
 before opposition can organize. The single most effective counter they cite is
-unglamorous: **early, continuous communication.** Opposition thrives on being surprised.
-
-### What it means for communities
-
-The lesson isn't that protest is futile — it's the opposite. The industry has spent real
-money building tools to detect you *early* precisely because organized, informed, on-the-
-record opposition is one of the few forces that reliably converts into delay and denial.
-Three things maximize that leverage:
-
-1. **Show up early and on the record.** Sentiment models weight documented, attributed
-   opposition — public comment, letters, meeting testimony — far more than social-media
-   noise.
-2. **Lead with noise, water, and cost.** These are the objections the industry's own
-   scoring rates as stickiest and hardest to spin.
-3. **Watch the procedure.** The biggest data-center defeat of the cycle turned on a
-   notice technicality, not a vote. Entitlements have rules; enforcing them is leverage.
-
-> Use the **Community & Backlash** tab to see what residents near you are already
-> organizing around, and the **Officials** tab to put your documented objection on the
-> record with the people who actually vote on the rezoning.
+unglamorous: **early, continuous communication.** In the industry's reading, opposition
+grows when residents are surprised.
 """,
     },
     # ── Week in Review ──────────────────────────────────────────────────────
@@ -10829,8 +10048,8 @@ Three things maximize that leverage:
         ),
         "body": """\
 Welcome to the first GridWatch AI Week in Review — a Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one.
+most important data center stories from the past seven days and the context
+behind each one.
 
 ---
 
@@ -10844,14 +10063,9 @@ noise, and the transformation of agricultural land.
 **Why it matters:** This is one of the clearest examples of community
 opposition directly influencing a hyperscaler's site-selection decision.
 Calvert County isn't a regulatory powerhouse — it's a rural county of about
-93,000 people. What residents had was organization, turnout at public
-hearings, and specific demands. Amazon didn't lose a lawsuit. It decided the
-political cost wasn't worth it.
-
-**The lesson:** Site selection is a business decision. When communities make
-a project politically expensive — through organized testimony, media
-coverage, and specific conditions — developers will go elsewhere. That's
-leverage, and it works even without a moratorium.
+93,000 people. That opposition relied on organization, turnout at public
+hearings, and specific demands. Amazon didn't lose a lawsuit; it withdrew
+after that opposition, citing a changed business environment.
 
 *Source: [Capital Gazette, Aug 14](https://www.capitalgazette.com/)*
 
@@ -10881,11 +10095,9 @@ Most large data centers reject heat one of three ways:
 | **Air-cooled (dry) cooling** | Near zero | Good (PUE 1.3–1.4) | Higher capex, needs more land |
 | **Closed-loop / liquid-to-chip** | Low — recirculates coolant | Excellent (PUE 1.05–1.15) | Highest capex |
 
-Developers default to evaporative cooling because it's cheapest. But "cheapest
-for the developer" isn't the same as "cheapest for the community" once you
-account for the water those towers consume. When negotiating a CBA, asking
-**what cooling technology will be used** is one of the most important
-questions — and the answer directly determines your community's water exposure.
+Developers default to evaporative cooling because it has the lowest capital
+cost, but it also has the highest water draw. The cooling technology chosen
+for a campus largely determines how much local water it consumes.
 
 *Source: [The Telegraph, Aug 14](https://www.telegraph.co.uk/)*
 
@@ -10920,8 +10132,7 @@ the queue, delays legitimate projects, and forces grid planners to model
 a future that will never arrive.
 
 Abbott's audit is asking a simple question: **which of these 300 projects
-are real?** That's a question every community with a proposed data center
-should be asking too.
+are real?**
 
 *Sources: [Houston Public Media, Aug 15](https://www.houstonpublicmedia.org/);
 [fox34.com, Aug 15](https://www.fox34.com/)*
@@ -10940,24 +10151,16 @@ Cooling fans, backup generators, and HVAC systems run 24/7. The sound
 isn't always loud in decibel terms — it's the *constancy* and the
 low-frequency character that makes it debilitating.
 
-**What to learn — how to negotiate noise protections *before* a project is
-approved:**
-
-1. **Demand a noise study** as part of the site plan review. The developer
-   should model expected dBA levels at the nearest property line — not just
-   at the facility boundary.
-
-2. **Set a hard limit**, not a guideline. Many communities use 55 dBA during
-   the day and 45 dBA at night, measured at the nearest residence.
-   Write it into the CBA or zoning conditions with an enforcement mechanism.
-
-3. **Require sound walls and equipment enclosures** as conditions of
-   approval, not voluntary commitments. Once the permit is issued, voluntary
-   measures evaporate.
-
-4. **Include a complaint-response protocol.** The CBA should specify who
-   residents call, how quickly the operator must respond, and what happens
-   if readings exceed the limit.
+**What to learn — how local noise protections are written:** Noise rules
+are usually set before approval, during site plan review. Common elements
+include a developer noise study modeling expected dBA levels at the nearest
+property line rather than only at the facility boundary; hard limits written
+into zoning conditions or a CBA with an enforcement mechanism (many
+communities use 55 dBA during the day and 45 dBA at night, measured at the
+nearest residence); sound walls and equipment enclosures required as
+conditions of approval rather than voluntary commitments; and a
+complaint-response protocol specifying who residents contact, how quickly
+the operator must respond, and what happens if readings exceed the limit.
 
 *Source: [bgr.com, Aug 12](https://www.bgr.com/)*
 
@@ -10975,10 +10178,9 @@ authority — rather than waiting for legislation — to set data center
 standards. The order creates a framework that other mayors can replicate
 without going through a city council vote.
 
-**The lesson:** Executive orders are faster than ordinances but weaker —
-the next mayor can revoke them. If your city's mayor issues an EO, the
-next step is to push for a permanent ordinance that codifies the same
-protections.
+**The limits:** Executive orders are faster than ordinances but weaker,
+since the next mayor can revoke them. Making the same standards permanent
+would take a city council ordinance.
 
 *Sources: [CBS News, Aug 11](https://www.cbsnews.com/);
 [ABC7 Chicago, Aug 11](https://abc7chicago.com/)*
@@ -11005,8 +10207,8 @@ protections.
   data centers
   ([WSOC TV, Aug 11](https://www.wsoctv.com/))
 - **Aurora, CO** — Council rejected a 6-month moratorium but approved new
-  regulations and water-use requirements — a reminder that a moratorium
-  isn't the only path to protections
+  regulations and water-use requirements, a route that skips a moratorium
+  entirely
   ([Sentinel Colorado, Aug 11](https://www.sentinelcolorado.com/))
 
 **What to learn — the anatomy of a moratorium:**
@@ -11028,8 +10230,8 @@ approved under inadequate ones. Here's how they typically work:
 - **What doesn't stop:** Projects with already-issued permits typically
   aren't affected. The pause covers *new* applications.
 
-A moratorium is the opening move, not the endgame. The real work is what
-the community writes during the pause.
+A moratorium is a first step rather than a final policy; its lasting
+effect comes from the rules written during the pause.
 
 > Track active moratoriums on the
 > [Moratorium Tracker](/moratoriums.html).
@@ -11052,7 +10254,6 @@ information. It's less effective now that residents can look up how many
 permanent jobs a data center actually creates (50–150 per facility),
 how much water it uses, and what happened to electricity rates in Northern
 Virginia. Information asymmetry was the industry's advantage.
-**Platforms like this one exist to close that gap.**
 
 *Sources: [NC Newsline, Aug 15](https://ncnewsline.com/);
 [San Antonio Report, Aug 15](https://sanantonioreport.org/)*
@@ -11071,8 +10272,8 @@ Virginia. Information asymmetry was the industry's advantage.
 ---
 
 *This is the first of our weekly roundups. Every Sunday we'll cover the
-week's most important data center stories, explain the underlying concepts,
-and point you to the tools you need. Know a story we should cover? Reach
+week's most important data center stories and explain the underlying
+concepts. Know a story we should cover? Reach
 out through the signup form in the site footer.*
 """,
     },
@@ -11090,10 +10291,10 @@ out through the signup form in the site footer.*
                  "Michigan", "New York", "policy", "analysis"],
         "summary": (
             "Axios reports that data center opposition is scrambling the 2026 "
-            "midterms. Candidates in both parties are racing to distance "
-            "themselves from projects their own leaders spent years courting. "
-            "What started as scattered local fights has become a cross-partisan "
-            "national movement — and it's changing how elections are won."
+            "midterms. Candidates in both parties are racing to distance themselves"
+            " from projects their own leaders spent years courting. What started as"
+            " scattered local fights has become a cross-partisan national issue, "
+            "and it's changing how campaigns are run."
         ),
         "body": """\
 For two years, community opposition to data centers has been dismissed as
@@ -11134,19 +10335,19 @@ votes.
 
 ---
 
-### Why this matters for your community
+### What changed
 
-If you're organizing against a proposed data center, the political ground
-just shifted under your feet — in your favor. Here's what changed:
+The political ground under local data center fights has shifted. Four
+changes stand out:
 
 **1. The "jobs and investment" talking point has a counter-message now.**
 
 For years, developers and their political allies have led with economic
 benefits. That message is now being turned against incumbents. When Brown
 calls Husted "the face of data centers," he's making the economic argument
-a liability. The subtext: *those jobs came at your expense.*
+a liability. The subtext is that those jobs came at residents' expense.
 
-**2. Elected officials are scrambling to get on your side.**
+**2. Elected officials are changing positions.**
 
 Abbott in Texas. Shapiro in Pennsylvania. Hochul in New York. These aren't
 insurgent candidates — they're sitting governors reversing their own
@@ -11159,47 +10360,28 @@ board and county commission below them.
 Axios quotes a Republican operative saying the hyperscalers' comms teams
 "don't know how to fight" and are "just used to fluffy ads and corporate
 media." The industry's proposed solution is to expand workforce programs,
-community funds, and promises to cover infrastructure costs. That's an
-important concession — but it's also a list of things communities can
-demand in writing, with enforcement mechanisms, before any project breaks
-ground.
+community funds, and promises to cover infrastructure costs. Those are
+concessions, though none is binding unless it is written into an agreement
+with enforcement mechanisms.
 
 **4. The ratepayer-protection pledge sets a new floor.**
 
 President Trump's ratepayer-protection pledge — which Google, Microsoft,
 Meta, Oracle, xAI, OpenAI, and Amazon have all signed — requires companies
-to cover power generation and grid upgrades. That's significant, but a
-pledge is not a permit condition. Communities should insist these
-commitments appear in binding agreements, not press releases.
+to cover power generation and grid upgrades. A pledge, however, is not a
+permit condition and is not enforceable the way a binding agreement is.
 
 ---
 
-### What to do with this moment
+### What to watch
 
-The Axios piece captures something we've been tracking at GridWatch for
-months: the gap between how the industry talks about opposition (as a
-communications problem) and what opposition actually is (a political
-force). Here's how to use this moment:
-
-**Cite the political cost.** When you testify at a public hearing, you can
-now point to specific races where data center support is a losing position.
-Abbott reversed course in Texas. Shapiro added guardrails in Pennsylvania.
-Gray won a primary on an anti-data-center platform in Wyoming. These are
-facts your planning board can't ignore.
-
-**Demand binding conditions, not promises.** The industry is offering
-community funds and workforce programs, and the question is whether those
-end up in writing.
-
-**Connect with the national movement.** Your town's fight is no longer
-isolated. The [moratorium tracker](/moratoriums.html) now lists over 100
-actions across the country. Find communities in similar situations, compare
-notes, and share what's working.
-
-**Move before the election.** The window between now and November is when
-elected officials are most responsive. If your state legislators, county
-commissioners, or city council members haven't taken a public position on
-data centers, now is the time to put them on the record.
+The Axios piece describes a gap GridWatch has tracked for months: the
+industry treats opposition as a communications problem, while candidates
+are treating it as a political force. The [moratorium tracker](/moratoriums.html)
+now lists over 100 actions across the country. With the midterms in
+November, the open question is how many state legislators, county
+commissioners and city council members who have not yet taken a public
+position on data centers will do so before the vote.
 
 ---
 
@@ -11211,12 +10393,9 @@ think tank — it was residents showing up at planning meetings, organizing
 on Nextdoor, and telling their elected officials that data centers are a
 voting issue.
 
-The political class is now catching up to what communities already knew:
-that the costs of data centers — to water, to electric bills, to quality
-of life — are real, and that voters will punish anyone who ignores them.
-
-If you're in the middle of a fight, this is validation. If you're just
-getting started, this is wind at your back. Use it.
+Candidates in both parties are now treating the costs of data centers, to
+water, to electric bills, to quality of life, as an issue voters weigh at
+the ballot box.
 
 ---
 
@@ -11247,8 +10426,8 @@ Aug 20, 2026](https://www.axios.com/2026/08/20/data-center-uproar-2026-midterms)
         ),
         "body": """\
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one.
+most important data center stories from the past seven days and the context
+behind each one.
 
 ---
 
@@ -11281,9 +10460,9 @@ bind a future governor, who can rescind it. GRID's designers built around
 that weakness with a consent-order model rather than an outright ban —
 details worth reading in full in
 [Pennsylvania Just Told Data Centers: Build Your Own Power, or Don't Build Here](/blog/pennsylvania-grid-executive-order-2026).
-The follow-up ask for residents is to push legislators to codify the same
-protections into statute before the next election changes who's signing
-orders. See our analysis of the broader political shift in
+Making the same protections permanent would take legislation codifying
+them into statute, which a future governor could not simply rescind. See
+our analysis of the broader political shift in
 [Data Center Opposition Just Became a National Political Force](/blog/data-center-midterms-politics-2026).
 
 *Sources: [WHYY, Aug 18](https://whyy.org/); [NBC News, Aug 18](https://www.nbcnews.com/);
@@ -11319,8 +10498,8 @@ already control or have under contract.
 A "regulatory takings" lawsuit — the theory behind the \\$300 million claim —
 argues a zoning change went so far it amounts to the government seizing the
 property without paying for it. Courts set a high bar for these claims, but
-towns should expect them any time a ban follows a specific project's
-announcement rather than a general policy review. Track the state's growing
+they are most likely when a ban follows a specific project's announcement
+rather than a general policy review. Track the state's growing
 list on the [moratorium tracker](/moratoriums.html).
 
 *Sources: [Hudson County View, Aug 20](https://hudsoncountyview.com/);
@@ -11343,16 +10522,14 @@ farms, wells, small water utilities — are already competing for a shrinking
 supply. Adding a data center's cooling demand into that basin isn't a
 theoretical risk; it's math the state had already done.
 
-**What to learn — how to find out if your basin is already stressed:**
-
-1. Ask your state's water authority (in Nevada, the Division of Water
-   Resources) whether your basin has a designated status — over-appropriated,
-   critical management area, or similar.
-2. If it does, that status is a stronger legal hook than a general "we're
-   worried about water" comment at a hearing — it's the state's own finding.
-3. Ask what cooling technology is proposed. Evaporative cooling draws far
-   more water than air-cooled or closed-loop systems — see our breakdown in
-   last week's issue.
+**What to learn — basin designations carry legal weight:** State water
+authorities (in Nevada, the Division of Water Resources) assign designated
+statuses to stressed basins, such as over-appropriated or critical
+management area. That designation is the state's own finding, which gives
+it more legal weight than general concern about water raised at a hearing.
+The proposed cooling technology also matters: evaporative cooling draws far
+more water than air-cooled or closed-loop systems, as covered in last
+week's issue.
 
 *Sources: [Nevada Current, Aug 20](https://nevadacurrent.com/);
 [KSNV, Aug 19](https://news3lv.com/)*
@@ -11377,10 +10554,9 @@ already living with them.
 typically applies only to *new* applications filed after the ordinance takes
 effect. Projects that already have a complete application on file are often
 "grandfathered" and continue under the old rules unless the ordinance
-explicitly says otherwise. If your city is about to vote on a pause, ask
-your council member directly: does this apply to applications already in
-the pipeline, or only future ones? That one sentence in the ordinance
-determines whether the pause protects your neighborhood or just the next one.
+explicitly says otherwise. Whether an ordinance covers applications already
+in the pipeline, or only future ones, determines which projects the pause
+actually reaches.
 
 *Sources: [WTKR, Aug 19](https://www.wtkr.com/);
 [The Virginian-Pilot, Aug 19](https://www.pilotonline.com/);
@@ -11402,19 +10578,14 @@ the petition — is an aggressive move, and it puts the city in the position
 of fighting its own residents' right to vote on the issue rather than
 fighting the data center developer.
 
-**What to learn — protecting your right to petition:**
-
-- Most states set specific rules for what a petition must contain and how
-  many signatures are needed (often a percentage of votes cast in the last
-  municipal election). Get those rules from your city clerk *before* you
-  circulate anything, in writing.
-- If a city challenges your petition's validity, that's a normal legal step.
-  A lawsuit specifically aimed at the *organizers*, asking a court to block
-  the vote entirely, is a different and more aggressive posture — document
-  it and get it in front of local media.
-- El Dorado's outcome — a judge ordering the city to either act or let
-  voters decide — is the precedent to cite if your city tries to simply
-  ignore a valid petition.
+**What to learn — how petition challenges work:** Most states set specific
+rules for what a petition must contain and how many signatures are needed
+(often a percentage of votes cast in the last municipal election). A city
+challenging a petition's validity is a normal legal step. A lawsuit aimed
+at the organizers themselves, asking a court to block the vote entirely, is
+a different and more aggressive posture. El Dorado's outcome, a judge
+ordering the city to either act or let voters decide, is a precedent for
+cases where a city declines to act on a valid petition.
 
 *Sources: [Johnson County Post, Aug 18](https://johnsoncountypost.com/);
 [KMBC, Aug 21](https://www.kmbc.com/);
@@ -11434,18 +10605,18 @@ forming a Data Center Task Force to study the industry's local impact.
 pattern documented in multiple environmental-justice studies: developers
 disproportionately target land near lower-income and majority-Black
 communities, where zoning is often lighter and organized political
-opposition is assumed to be weaker. DeKalb's win is a direct rebuttal to
-that assumption — and a reminder that a sustained, year-long campaign,
-not just a single hearing, is often what it takes.
+opposition is assumed to be weaker. DeKalb's outcome cuts against that
+assumption, and it came after a year-long campaign rather than a single
+hearing.
 
 **What to learn — task forces are slower, but they can outlast a single
 project fight:** A task force doesn't stop any specific proposal the way a
 moratorium does. What it can do is build the data and political cover for
 stronger permanent rules — recommending noise limits, water reporting, or
-a siting map that keeps future projects away from residential areas. If
-your city forms one, push to get a resident or community advocate seated on
-it, not just industry and staff representatives. More on organizing for the
-long fight in
+a siting map that keeps future projects away from residential areas. Who
+sits on a task force, whether residents and community advocates or only
+industry and staff representatives, shapes what it recommends. More on how
+developers weigh sustained opposition in
 [How the Industry Files Your Protest](/blog/social-license-risk-2026).
 
 *Sources: [Capital B News Atlanta, Aug 18](https://atlanta.capitalbnews.org/);
@@ -11497,8 +10668,8 @@ sometimes wins — a lawsuit like Gibraltar's.
 
 ---
 
-*Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+*Every Sunday we cover the week's most important data center stories
+and explain the underlying concepts. Know
 a story we should cover? Reach out through the signup form in the site
 footer.*
 """,
@@ -11528,8 +10699,8 @@ footer.*
         ),
         "body": """\
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one.
+most important data center stories from the past seven days and the context
+behind each one.
 
 ---
 
@@ -11559,25 +10730,18 @@ Georgia's PSC did add safeguards this time — but "safeguards were added"
 and "the public can verify the number" are two different things, and only
 one of them happened here.
 
-**What to learn — how to ask for the number behind the number:** A PSC or
+**What to learn — what stays public in a confidential docket:** A PSC or
 PUC docket is a public record, even when specific contract exhibits are
-filed confidentially. You can:
-
-1. Look up your state's docket for the case (Georgia's is searchable
-   through the PSC's own site) and read the *order* — commissioners
-   usually have to explain, in writing, why they found a proposed rate or
-   contract "just and reasonable," even when the underlying numbers are
-   redacted.
-2. Ask whether an independent consumer advocate's office (most states have
-   one) intervened in the case — their filings are often less redacted
-   than the utility's.
-3. Compare the claimed savings to your own bill category. A statewide
-   "$950 million" figure sounds large; divided across millions of
-   ratepayers it may be a few dollars a month — see our breakdown of how
-   utility bills actually work in
-   [Why Your Electric Bill Is Going Up — and What Data Centers Have to Do
-   With It](/blog/utility-bill-explainer-2026). Georgia's own PUC contact
-   and docket links are on our [PUC directory](/puc.html).
+filed confidentially. Commissioners usually have to explain, in a written
+order, why they found a proposed rate or contract "just and reasonable,"
+even when the underlying numbers are redacted. When a state's independent
+consumer advocate (most states have one) intervenes, its filings are often
+less redacted than the utility's. Scale matters too: a statewide
+"$950 million" figure divided across millions of ratepayers may come to a
+few dollars a month. See how utility bills actually work in
+[Why Your Electric Bill Is Going Up — and What Data Centers Have to Do
+With It](/blog/utility-bill-explainer-2026). Georgia's own PUC contact
+and docket links are on our [PUC directory](/puc.html).
 
 *Sources: [AJC, Aug 27](https://www.ajc.com/); [CleanTechnica, Aug 28](https://cleantechnica.com/);
 [thecurrentga.org, Aug 27](https://thecurrentga.org/); [CBS News, Aug 28](https://www.cbsnews.com/)*
@@ -11600,18 +10764,16 @@ banning specific projects locally, while the state is building the
 disclosure and tax infrastructure to hold *every* data center in the state
 accountable, not just the ones a town happens to catch. A reporting mandate
 doesn't stop a project the way a ban does — but it creates a public record
-of exactly how much water and power a facility uses, which is the evidence
-residents need for the *next* fight.
+of exactly how much water and power a facility uses, which future local
+disputes can draw on.
 
 **What to learn — disclosure laws are a different tool than bans, and they
-compound over time:** A mandatory reporting law only works if someone
-actually pulls the reports once they're filed. Once New Jersey's BPU starts
-collecting this data, expect it to become public record — mark your
-calendar to request it, the way advocates already do with New Jersey's
-[hidden water costs](/blog/hidden-water-cost). Pair a reporting requirement
-with a request in your own town's community benefit agreement for the same
-disclosure at the local level — see how tax breaks like the one New
-Jersey just ended got scrutinized nationally in
+compound over time:** A mandatory reporting law only matters if the reports
+are pulled and read once they're filed. Once New Jersey's BPU starts
+collecting this data, it is expected to become public record. For
+background on how data center water use adds up, see
+[the hidden water cost of AI](/blog/hidden-water-cost). For how tax breaks
+like the one New Jersey just ended got scrutinized nationally, see
 [The \\$327 Million Guess That Became \\$2.5 Billion](/blog/data-center-tax-break-blowouts-2026).
 
 *Sources: [NJ.com, Aug 27](https://www.nj.com/); [NJBIZ, Aug 28](https://njbiz.com/);
@@ -11642,14 +10804,14 @@ developer runs that equipment before the permits are issued, it's usually
 because waiting for the permit would have delayed opening the facility, not
 because the equipment is exempt from needing one.
 
-**What to learn — how to check whether a facility near you actually has
-its permits:** Don't take a company's word that a project is "fully
-permitted." Your state environmental agency's air-permit database (or, if
-none exists, a public records request) will show what's actually been
-issued and for what equipment. GridWatch AI's own
-[project paper-trail tool](/projects.html#records) walks through where to
-look state by state. And this is exactly the kind of gap a developer can
-exploit when a project touches multiple agencies — see
+**What to learn — where permit status is recorded:** Whether a project is
+"fully permitted" is a matter of public record, not company statements.
+State environmental agencies' air-permit databases (or, where none exists,
+public records requests) show what has actually been issued and for what
+equipment. GridWatch AI's own
+[project paper-trail tool](/projects.html#records) covers where those
+records sit state by state. Projects that touch multiple agencies can also
+fall into the gaps between them; see
 [One Project, Two Stories: How Data Center Developers Shop the Gaps Between
 Agencies](/blog/oversight-gaps-agency-shopping-2026).
 
@@ -11712,18 +10874,18 @@ the issue.
 **Why it matters:** Last week we covered Pennsylvania's executive order
 requiring developers to fund their own power infrastructure before getting
 a state permit. Texas's "pause" looks similar on the surface but is
-weaker: it's a directive to two agencies (ERCOT and the PUCT) to slow-walk
+weaker: it's a directive to two agencies (ERCOT and the PUCT) to slow
 interconnection reviews while they audit, not a new permitting requirement
 written into law. Nothing in it stops a future governor — or this one,
 after the audit ends — from waving projects through unchanged.
 
-**What to learn — separating a real pause from a stalling tactic:** Ask
-three questions about any government "pause" on data center approvals:
-(1) Is there a **statutory or regulatory basis** for it, or is it purely a
-directive that could be reversed by the next phone call? (2) Is there a
-**published end date or trigger** for when the pause lifts? (3) What
-happens to projects **already in the queue** when it does? Texas's answer
-to all three is currently "unclear," which is different from Nevada's
+**What to learn — what makes a pause durable:** Three features determine
+how much a government "pause" on data center approvals holds: whether it
+has a **statutory or regulatory basis** or is purely a directive that could
+be reversed at any time, whether it has a **published end date or trigger**
+for when it lifts, and what happens to projects **already in the queue**
+when it does. Texas's answer to all three is currently "unclear," which is
+different from Nevada's
 water-basin ban or Coachella's ordinance above, both of which rest on a
 specific legal finding. For background on what's actually backed up in the
 queue Abbott paused, see
@@ -11791,14 +10953,12 @@ data centers in the past seven days:
 | Isanti | MN | Moratorium extended | 1 year |
 | Lancaster County | NE | Moratorium introduced | Not yet voted |
 
-**What to learn — check whether a ban covers your address, not just your
-county:** Pierce County's ban, like several others this year, applies only
-to *unincorporated* areas — land outside any city or town's own boundary.
-If you live inside an incorporated city within a county that just passed a
-ban, that county's ordinance may not cover your street at all; you'd need
-your city council to pass its own. Always ask your local clerk which map
-the ordinance actually applies to before you tell your neighbors it
-protects them.
+**What to learn — county bans and city limits:** Pierce County's ban, like
+several others this year, applies only to *unincorporated* areas, meaning
+land outside any city or town's own boundary. Land inside an incorporated
+city within that county may not be covered by the county ordinance at all;
+covering it would take a separate ordinance from the city council. The
+ordinance itself specifies which map it applies to.
 
 *Sources: [fox21online.com, Aug 25](https://www.fox21online.com/) (Carlton County);
 [WSBT, Aug 28](https://www.wsbt.com/) (Elkhart); [WRAL, Aug 28](https://www.wral.com/) (Cary);
@@ -11825,8 +10985,8 @@ protects them.
 
 ---
 
-*Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+*Every Sunday we cover the week's most important data center stories
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -11864,8 +11024,8 @@ the newsletter below.*
         ),
         "body": """\
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one.
+most important data center stories from the past seven days and the context
+behind each one.
 
 ---
 
@@ -11893,10 +11053,9 @@ citing farmland preservation rather than any specific pending project.
 **What to learn — a county ban only holds if its cities pass one too:**
 A board of county commissioners or a fiscal court almost never has zoning
 authority inside an incorporated city sitting inside the county — that city
-has its own council and its own zoning map. If your county passes a
-countywide-sounding ban, ask directly whether it covers incorporated cities
-or only unincorporated land; if it's the latter, a developer can simply
-target land inside city limits instead. Woodford County closed that door by
+has its own council and its own zoning map. A countywide-sounding ban may
+cover only unincorporated land, in which case a developer can target land
+inside city limits instead. Woodford County closed that door by
 getting Versailles and Midway to act at the same time. See Kentucky's row on
 our [moratorium tracker](/moratoriums.html) and the
 [Kentucky state page](/states/kentucky.html).
@@ -11934,9 +11093,9 @@ sweeping in a small server closet, but it also means anything proposed at
 9.9 MW falls outside it entirely — worth watching whether an applicant
 resizes a project to duck the line. The conversion clause matters just as
 much: without it, a developer could buy an existing warehouse already zoned
-for industrial use and skip site-plan review altogether. If your own
-county's moratorium doesn't name a size threshold or say anything about
-converted buildings, ask why not before you assume it covers everything.
+for industrial use and skip site-plan review altogether. A moratorium
+that names no size threshold and says nothing about converted buildings
+may cover less than it appears to.
 See our [Georgia state page](/states/georgia.html) for the rest of this
 year's coastal moratorium wave.
 
@@ -11973,16 +11132,14 @@ Resources Commission voted 8–0 in June 2026 to approve construction on the
 land already taken from Garrett. The Rappahannock Tribe is separately
 appealing DEQ's permit approval in a case a judge has allowed to proceed.
 
-**What to learn — read what got removed from a permit application, not just
-what's currently in it:** A county can drop a phrase like "industrial
-cooling" from a filing without changing the pipeline's route, capacity, or
-ultimate customers. If a public water project near you once mentioned an
-industrial use and later doesn't, ask your utility directly who the
-customers of that new capacity will actually be — the disclosure history is
-public record even after the wording changes. And once land has been taken
-under eminent domain for a declared "public use," courts have set a high bar
-for reversing it later; the fight to prevent a taking is almost always more
-winnable *before* it happens than after. See our breakdown of how these
+**What to learn — what got removed from a permit application matters
+too:** A county can drop a phrase like "industrial cooling" from a filing
+without changing the pipeline's route, capacity, or ultimate customers.
+Earlier versions of a filing remain public record after the wording
+changes, though they do not answer who the customers of the new capacity
+will be. Once land has been taken under eminent domain for a declared
+"public use," courts have set a high bar for reversing it later, so
+challenges after the fact face long odds. See our breakdown of how these
 numbers work in
 [The Hidden Water Cost of Your AI Prompt](/blog/hidden-water-cost) and
 Virginia's entries on the [moratorium tracker](/moratoriums.html).
@@ -12017,12 +11174,12 @@ floor wouldn't ban states from keeping their own notice-and-comment rules,
 but it would let states that don't have an independent statutory requirement
 drop the practice entirely.
 
-**What to learn — check whether your state's comment right survives on its
-own, not just because of federal law:** Some states have their own
+**What to learn — whether state comment rights survive on their own:**
+Some states have their own
 public-participation statutes for air permits that exist independently of
 the federal minimum EPA is proposing to remove; others rely entirely on the
-federal requirement and would lose the practice the day it disappears. Ask
-your state environmental agency, in writing, whether its own law requires
+federal requirement and would lose the practice the day it disappears.
+Which group a state falls into depends on whether its own law requires
 public notice and comment for minor-source permits regardless of what EPA
 does. The story right below is exactly what this comment window is supposed
 to catch.
@@ -12061,13 +11218,10 @@ application even filed. It's a live example of what the EPA's proposed
 comment-period rollback in the story above is actually deciding the fate of.
 
 **What to learn — equipment can arrive and start running before the permit
-paperwork does; ask directly, don't wait for a notice:** If a data center
-under construction near you already has visible generators or turbines on
-site, you don't need to wait for a public notice to find out whether they're
-permitted — call or email your state environmental agency's air permitting
-office and ask whether an air permit has been issued or applied for at that
-specific address. That question is public record whether or not a comment
-period is open.
+paperwork does:** Whether an air permit has been issued or applied for at a
+specific address is public record whether or not a comment period is open,
+and a state air permitting office can confirm it for a site where
+generators or turbines are already visible.
 
 *Sources: [Floodlight, Aug 27](https://floodlightnews.org/);
 [Latitude Media, Aug 31](https://www.latitudemedia.com/);
@@ -12098,15 +11252,13 @@ granted to a built facility is a much harder legal fight than freezing new
 applications — most of the actions reported this week are the latter, not
 the former.
 
-**What to learn — ask whether your state's data-center tax break has a
-clawback, and whether it's ever been used:** A tax exemption granted by
+**What to learn — clawback terms decide what can be undone:** A tax exemption granted by
 statute or by a negotiated development agreement usually specifies, in
 writing, whether the state can revoke or recapture it and under what
-conditions — job-count minimums, investment thresholds, a sunset date. Pull
-that document (or ask your state's economic development agency for it)
-before assuming a deal already signed in your community can simply be
-undone by statute — that is exactly the harder fight some Ohio legislators
-are now attempting, distinct from the new-application freezes most other
+conditions — job-count minimums, investment thresholds, a sunset date.
+Those terms determine whether a deal already signed can be undone by
+statute, which is the harder fight some Ohio legislators are now
+attempting, distinct from the new-application freezes most other
 states have managed so far.
 
 *Sources: [Wall Street Journal, Sep 9](https://www.wsj.com/);
@@ -12132,8 +11284,8 @@ states have managed so far.
 
 ---
 
-*Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+*Every Sunday we cover the week's most important data center stories
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -12171,8 +11323,8 @@ the newsletter below.*
         ),
         "body": """\
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one.
+most important data center stories from the past seven days and the context
+behind each one.
 
 ---
 
@@ -12201,10 +11353,10 @@ question directly to voters rather than leaving it to a council vote alone.
 tools with different durability:** A council-passed moratorium can be
 reversed by the next council election or renegotiated with a developer's
 lawyers; a charter amendment approved directly by voters is generally much
-harder for a future council to undo on its own. If your community is
-choosing between the two paths, ask which one your state's election law
-actually allows at the local level, and whether your council has the votes
-to refer the question to the ballot instead of deciding it themselves. Ohio
+harder for a future council to undo on its own. Which path is available
+depends on what a state's election law allows at the local level, and on
+whether a council refers the question to the ballot instead of deciding it
+itself. Ohio
 communities are on our [moratorium tracker](/moratoriums.html); see the
 [Ohio state page](/states/ohio.html) for the full list.
 
@@ -12237,11 +11389,10 @@ informal staff contact rather than a signed permit.
 moratorium can't retroactively erase it:** Most states' vested-rights
 doctrine protects a developer who has taken substantial, good-faith steps
 toward a project — which can include site-plan meetings with staff, not
-only an issued permit — before a new ordinance takes effect. If your
-county is drafting a moratorium in response to a project you already know
-about, ask your county attorney directly how far back the county's own
-staff contact with that developer goes, and whether it could support a
-vested-rights claim like this one. A pause written before any known
+only an issued permit — before a new ordinance takes effect. For a
+moratorium drafted in response to a known project, how far back the
+county's own staff contact with that developer goes can decide whether a
+vested-rights claim like this one succeeds. A pause written before any known
 applicant exists, like the ones we've
 [covered before](/blog/week-in-review-2026-09-13), is much harder to
 undermine this way. See [Chatham County's community page](/communities/chatham-county-nc.html).
@@ -12284,15 +11435,14 @@ weeks ago in the context of the EPA's proposal to loosen federal air-permit
 comment rules — Virginia's fine shows a state enforcing its own permit
 limits without any federal comment rule doing the work.
 
-**What to learn — "by-right" is the zoning term worth knowing cold:** A
+**What to learn — what "by-right" means:** A
 by-right use is one a zoning code already allows outright, with no public
 hearing required before a permit issues; a special-use or conditional-use
-permit requires one. If a data center has been proposed as by-right in your
-jurisdiction, that is very likely why you never got a hearing notice — ask
-your zoning office directly whether the parcel's current zoning classifies
-data centers as by-right, and if a bill like Virginia's is moving in your
-state, that is the specific provision to ask your legislator whether it
-covers your zoning district too. See our
+permit requires one. A data center proposed as by-right typically moves
+forward with no hearing notice to neighbors at all. Whether a parcel's
+current zoning classifies data centers as by-right, and whether a
+statewide change like Virginia's reaches that zoning district, decide who
+gets a hearing. See our
 [Virginia state page](/states/virginia.html) for the framework's full text
 and the reaction from both sides.
 
@@ -12320,21 +11470,17 @@ Jupiter data center in Doña Ana County.
 
 **Why it matters:** A moratorium pledge from a candidate whose campaign has
 taken money from the industry it would pause is not proof the pledge is
-hollow, but it is exactly the kind of fact a resident should be able to
-check before a vote, and it is the reason campaign-finance disclosures are
-public in the first place. Haaland's plan would set a statewide floor while
+hollow, but it is the kind of fact campaign-finance disclosures exist to
+make public. Haaland's plan would set a statewide floor while
 letting counties adopt stricter rules or outright bans, meaning it does not
 preempt tougher local action already underway.
 
-**What to learn — a candidate's donor list is a public record you can check
-before the pledge, not after:** Every state publishes candidate contribution
-data, usually searchable by employer or donor name, well before election
-day. Before repeating any candidate's data-center promise at a town hall,
-search their own state's campaign-finance database for the developer's
-name, its executives' names, and known shell entities tied to the specific
-project you're fighting — the disclosure is usually there weeks before a
-reporter writes the story about it. Track what's on the ballot with our
-[officials scorecard](/scorecard.html).
+**What to learn — donor lists are public before the vote:** Every state
+publishes candidate contribution data, usually searchable by employer or
+donor name, well before election day. Contributions from a developer, its
+executives, or shell entities tied to a specific project are often on file
+weeks before a reporter writes about them. Officials' records are tracked
+on our [officials scorecard](/scorecard.html).
 
 *Sources: [Searchlight New Mexico, Sep 18](https://searchlightnm.org/);
 [Source New Mexico, Sep 17](https://sourcenm.com/);
@@ -12364,15 +11510,14 @@ exhaust, is a reminder that the infrastructure risk isn't only air
 emissions; a bulk fuel tank near a waterway is a spill risk under normal
 operation, glitch or not.
 
-**What to learn — ask what's stored on site, not only what's burned:** A
+**What to learn — what's stored on site, not only what's burned:** A
 site's air permit covers what a generator emits when it runs, but a
 separate set of state rules — usually administered by the same environmental
 agency, often called something like a "discharge prevention" or spill
 program — governs how much fuel can be stored on site and what containment
-is required around the tank. If a data center near you already has
-generators installed, ask your state environmental agency two separate
-questions: what's the air permit status, and what's the facility's spill
-prevention and containment plan for its fuel storage. See our breakdown of
+is required around the tank. A facility with generators installed
+therefore has two separate compliance records: its air permit status, and
+its spill prevention and containment plan for fuel storage. See our breakdown of
 water and resource risk in
 [The Hidden Water Cost of Your AI Prompt](/blog/hidden-water-cost).
 
@@ -12402,14 +11547,12 @@ attached to it — deliberately or not — well before a private buyer ever
 shows up. Whether this specific restriction was properly released is now a
 legal question for a court, not a settled fact either side can claim yet.
 
-**What to learn — pull the deed history yourself before assuming a
-restriction was honored:** County deed and property records are public and
+**What to learn — how deed restrictions follow land:** County deed and property records are public and
 usually searchable online by parcel number; a restriction like "for use as
 parkland" typically has to be formally released, amended, or litigated away
-— it doesn't lapse just because the land changed hands. If a data center is
-proposed on land that was ever public, donated, or held by an economic
-development authority in your community, pull the deed chain before the
-hearing, not after a reporter or an attorney general does it for you. See
+— it doesn't lapse just because the land changed hands. Land that was once
+public, donated, or held by an economic development authority is where such
+restrictions can turn up, and the full deed chain is public record. See
 [Texas's state page](/states/texas.html) for the rest of this year's
 water-reporting and siting fights there.
 
@@ -12439,9 +11582,7 @@ data centers in the past seven days:
 When the same action spreads to a third, then a fourth city in one metro
 area within weeks, later councils are usually not deciding the underlying
 question from scratch — they're often adopting language modeled closely on
-the city that acted first. If a neighboring city just passed a moratorium,
-ask your own council whether they've seen that city's ordinance text before
-you draft your own from nothing.
+the city that acted first.
 
 *Sources: [Calexico Chronicle, Sep 18](https://www.calexicochronicle.com/)
 (Calexico); [TAPinto, Sep 17](https://www.tapinto.net/) (Newark);
@@ -12473,8 +11614,8 @@ you draft your own from nothing.
 
 ---
 
-*Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+*Every Sunday we cover the week's most important data center stories
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -12516,8 +11657,8 @@ the newsletter below.*
         ),
         "body": """\
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one.
+most important data center stories from the past seven days and the context
+behind each one.
 
 ---
 
@@ -12534,7 +11675,7 @@ company a 45-day deadline to bring the generators into compliance or shut
 them down, and that the same site had separately built an unpermitted
 1.5-million-gallon fuel tank.
 
-**Why it matters:** A fine this size is real leverage, but it only arrived
+**Why it matters:** A fine this size is significant, but it only arrived
 after 62 generators were already running — this is enforcement catching up
 to a violation, not a permit process that caught it in advance. Vineland has
 no data center moratorium of its own; the city's approach so far has been to
@@ -12542,16 +11683,14 @@ approve the project and then fine violations after the fact, which is a
 fundamentally different tool than the pause-first approach dozens of other
 communities have chosen this year.
 
-**What to learn — ask what a facility's *approved* equipment list actually
-says, not just whether it has a permit:** A data center's zoning approval
+**What to learn — zoning approval and equipment permits are separate
+records:** A data center's zoning approval
 typically references a specific site plan, and a separate air permit
 (or exemption) covers each individual piece of combustion equipment like a
 backup generator. A facility can hold a valid zoning approval while running
-equipment that was never separately permitted, and that gap is often what a
-public records request to your state environmental agency — not the zoning
-office — will surface. See the full paper trail on
-[Vineland's project dossier](/projects.html) and how to pull the same kind
-of record for a project in your own community.
+equipment that was never separately permitted, and that gap shows up in
+state environmental agency records rather than at the zoning office. See
+the full paper trail on [Vineland's project dossier](/projects.html).
 
 *Sources: [WHYY, Sep 22](https://whyy.org/);
 [New Jersey Monitor, Sep 22](https://newjerseymonitor.com/);
@@ -12574,17 +11713,17 @@ change overhauls the county's approval framework for future projects.
 [last week's roundup](/blog/week-in-review-2026-09-20) when Gov. Spanberger
 proposed ending it statewide above 25 megawatts. This week, Virginia's
 single largest data-center jurisdiction did essentially the same thing on
-its own, at the county level, ahead of any statewide law actually passing —
-a reminder that a county board doesn't have to wait on the legislature to
-close the by-right gap in its own zoning code.
+its own, at the county level, ahead of any statewide law actually passing,
+showing that a county board can close the by-right gap in its own zoning
+code without waiting on the legislature.
 
 **What to learn — a county can end by-right approval faster than a state
-can pass a law, but check whether it applies to pending applications too:**
+can pass a law, but pending applications are a separate question:**
 Local zoning text amendments generally take effect on adoption unless the
 ordinance says otherwise, but they don't automatically reach back to
-applications already filed under the old rules. If your county is
-considering the same move, ask specifically whether it covers projects
-already in the pipeline or only new filings — that distinction decided the
+applications already filed under the old rules. Whether such an amendment
+covers projects already in the pipeline or only new filings is the
+distinction that decided the
 outcome in the Chatham County, North Carolina vested-rights case we
 [covered last week](/blog/week-in-review-2026-09-20). See
 [Prince William County's community page](/communities/prince-william-county-va.html)
@@ -12618,10 +11757,7 @@ just a renewed request for data.
 the enforcement behind it:** Plenty of state and local rules require a
 company to report water or power use, but the requirement often carries no
 real penalty for simply not answering until, as in Texas, an attorney
-general or agency decides to make an example of the non-responders. If your
-state or utility has a disclosure rule a project near you may be ignoring,
-ask directly what happens when a company doesn't respond — and who has the
-authority to escalate it if nothing does.
+general or agency decides to make an example of the non-responders.
 
 *Sources: [USA Today, Sep 24](https://www.usatoday.com/);
 [KXAN Austin, Sep 24](https://www.kxan.com/);
@@ -12647,12 +11783,11 @@ this week. Seeing lawmakers from both parties target the same practice in
 the same week suggests the Effingham fight isn't an isolated complaint; it's
 becoming a live federal legislative target.
 
-**What to learn — an NDA on a public deal is a red flag to ask about, even
-where it isn't yet illegal:** Before assuming your local development
-authority signed away its ability to disclose terms, ask directly (in
-writing, so it's a record) whether any confidentiality agreement covers the
-project, what it covers, and whether your state's open-records law creates
-an exception for it regardless of what the NDA says.
+**What to learn — NDAs and open-records law:** Where NDAs on public deals
+are not yet illegal, what they actually restrict depends on whether a
+confidentiality agreement covers the project, what it covers, and whether
+the state's open-records law creates an exception regardless of what the
+NDA says.
 
 *Sources: [Rep. Tom Barrett, Sep 24](https://barrett.house.gov/);
 [Rep. Raja Krishnamoorthi, Sep 23](https://krishnamoorthi.house.gov/)*
@@ -12670,21 +11805,16 @@ wrongful-death suit.
 
 **Why it matters:** Two unrelated lawsuits against the same facility in the
 same week — one from neighbors over noise, one from a worker's family over a
-death on site — is a pattern worth naming on its own: it's evidence that
-whatever review process the project went through did not anticipate either
+death on site — suggests that whatever review process the project went through did not anticipate either
 kind of harm, operational or off-site.
 
-**What to learn — get a noise-ordinance baseline before a facility opens,
-not after you're already living with it:** Many local noise ordinances set
-a specific decibel limit measured at the property line, sometimes with
-stricter limits at night, rather than a vague "no unreasonable noise"
-standard. Ask your zoning office what the actual numeric limit is for your
-district, and take baseline sound-meter readings (a smartphone app is
-enough to document a pattern, even if not admissible on its own) before
-construction finishes — a "before" measurement is much harder to dispute
-than a complaint filed after the fact. See our
-[health risk pages](/health-risks.html) for the fuller list of what to
-document.
+**What to learn — noise limits are usually numeric:** Many local noise
+ordinances set a specific decibel limit measured at the property line,
+sometimes with stricter limits at night, rather than a vague "no
+unreasonable noise" standard. Readings taken before a facility opens give
+a baseline that is harder to dispute than complaints filed after the fact.
+See our [health risk pages](/health-risks.html) for more on noise and other
+health effects.
 
 *Sources: [WREG, Sep 25](https://wreg.com/);
 [Local Memphis, Sep 25](https://www.localmemphis.com/);
@@ -12707,18 +11837,16 @@ consultants instead.
 analysis behind it are two different levers, and they can move in opposite
 directions in the same week. Trading a volunteer resident body for paid
 consultants isn't necessarily worse — consultants can bring expertise a
-task force may lack — but it does change who is in the room, and residents
-who counted the moratorium as a win should still be asking who replaces
-their seat at the table.
+task force may lack — but it does change who is in the room, and it
+removes residents' direct seat at the table.
 
-**What to learn — ask who is paying the consultants and what their scope of
-work covers:** When a county replaces a citizen board with hired
-consultants, find out whether the county or the developer (often through an
-escrow or reimbursement arrangement) is funding the contract, and request
-the scope of work and any conflict-of-interest disclosures before the
-consultants' findings shape a vote. A moratorium buys time; it doesn't by
-itself guarantee residents get to use that time the way a task force would
-have let them. See
+**What to learn — who pays the consultants, and for what:** When a county
+replaces a citizen board with hired consultants, the contract may be funded
+by the county or by the developer (often through an escrow or reimbursement
+arrangement), and the scope of work and any conflict-of-interest
+disclosures set what the consultants examine before their findings shape a
+vote. A moratorium buys time; it doesn't by itself guarantee residents a
+role in how that time is used. See
 [Palm Beach County's community page](/communities/palm-beach-county-fl.html)
 and the full [moratorium tracker](/moratoriums.html).
 
@@ -12745,14 +11873,12 @@ data centers in the past seven days:
 | Chicago | IL | Mayor Johnson proposes moratorium | 12 months (proposed) |
 | Denton | TX | First council hearing on a pause | Under consideration |
 
-**What to learn — the proposed duration is itself a signal worth asking
-about:** A 120-day pause (Pima County) buys a council time to hold a few
+**What to learn — the proposed duration is itself a signal:** A 120-day pause (Pima County) buys a council time to hold a few
 hearings; a 15-month pause chosen deliberately over a permanent ban (Anne
 Arundel County) signals the board wants a real study period without
 foreclosing approval later; an extension through a specific future date
-(Baltimore County, to December 2027) tells you exactly when the fight
-reopens. Before celebrating any moratorium as a win, ask your own council
-which of these three postures theirs actually is.
+(Baltimore County, to December 2027) sets exactly when the question
+reopens.
 
 *Sources: [ABC7 Los Angeles, Sep 20](https://abc7.com/) (LA County);
 [AZ Luminaria, Sep 23](https://azluminaria.org/) (Pima County);
@@ -12787,8 +11913,8 @@ which of these three postures theirs actually is.
 
 ---
 
-*Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+*Every Sunday we cover the week's most important data center stories
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -12830,8 +11956,8 @@ the newsletter below.*
         ),
         "body": """\
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one.
+most important data center stories from the past seven days and the context
+behind each one.
 
 ---
 
@@ -12856,9 +11982,7 @@ before the next project gets approved.
 **What to learn — a short pause is a tool, not a verdict:** 45 days is barely
 enough time to hold one or two hearings, which means the real fight over
 whether San Francisco and Oakland get a longer moratorium, a permanent
-ordinance, or nothing at all is still ahead. If your own council passes a
-short pause, treat it as a deadline to organize before, not a result to
-celebrate. See the full [moratorium tracker](/moratoriums.html) and the
+ordinance, or nothing at all is still ahead. See the full [moratorium tracker](/moratoriums.html) and the
 [California state page](/states/california.html).
 
 *Sources: [Bloomberg, Oct 7](https://www.bloomberg.com/);
@@ -12887,16 +12011,14 @@ facility locations out of public view. Two state agencies pulling in
 opposite directions on data center transparency in the same month is worth
 watching regardless of how the suit resolves.
 
-**What to learn — "confidential" is a legal category, not a given, and it's
-worth contesting:** Utilities and regulators often claim location or
+**What to learn — "confidential" is a legal category, not a given:** Utilities and regulators often claim location or
 load data is protected as a trade secret or critical-infrastructure
 information. That claim isn't automatically correct — many states have a
 public-interest override or require the agency to justify the
-withholding specifically, not categorically. If a utility or state agency in
-your area refuses to disclose a data center's location or power draw, ask
-specifically which statute they're citing and whether it's been tested in
-court. See the [Texas state page](/states/texas.html) and our
-[PUC directory](/puc.html) for how to file your own request.
+withholding specifically, not categorically. Whether a refusal to disclose
+a data center's location or power draw holds up depends on the specific
+statute cited and whether it has been tested in court. See the
+[Texas state page](/states/texas.html) and our [PUC directory](/puc.html).
 
 *Sources: [Texas Tribune, Oct 6](https://www.texastribune.org/);
 [KXAN Austin, Oct 9](https://www.kxan.com/);
@@ -12926,16 +12048,12 @@ disagreement in Memphis — over an xAI-linked data center buildout that has
 also drawn a wrongful-death suit and a noise lawsuit we covered in
 [September's roundup](/blog/week-in-review-2026-09-27) — has outpaced the
 council's ability to manage the room. A city and a county both drafting their
-own ordinances at the same time also means residents need to track two
-separate votes, not one.
+own ordinances at the same time also means two separate votes, not one.
 
-**What to learn — know which body actually has jurisdiction over the parcel
-you care about:** A data center sited within city limits is governed by the
+**What to learn — which body has jurisdiction depends on the parcel:** A data center sited within city limits is governed by the
 city council's zoning code; one in unincorporated county land answers to the
 county commission instead, and the two bodies can move on completely
-different timelines, as Memphis and Shelby County are doing right now.
-Before you track a vote, confirm with your clerk's office which jurisdiction
-the specific parcel sits in. See
+different timelines, as Memphis and Shelby County are doing right now. See
 [Memphis's community page](/communities/memphis-tn.html) and the
 [Tennessee state page](/states/tennessee.html).
 
@@ -12961,17 +12079,15 @@ adopted pause runs six months from enactment.
 **Why it matters:** This is the gap between "a moratorium passed" and "the
 moratorium residents wanted" made concrete with real numbers: six months
 versus the 32 months activists requested, a more than five-to-one
-difference. A headline that says a city "passed a moratorium" doesn't tell
-you which side of that gap your own council landed on.
+difference. A headline that says a city "passed a moratorium" doesn't say
+which side of that gap a council landed on.
 
-**What to learn — ask for the proposed duration in writing before the vote,
-not after:** When your council is considering a pause, get the specific
-number of months on the record ahead of the hearing — from the ordinance
-text, not a summary — and compare it to what residents are asking for.
-Raleigh's six months buys time for one planning cycle; a group asking for 32
-months is asking for enough time to rewrite the zoning code entirely. Those
-are different asks and your testimony should match which one your council is
-actually voting on. See the
+**What to learn — duration is the key number in a moratorium:** The
+specific number of months is set in the ordinance text, not the summary.
+Raleigh's six months buys time for one planning cycle; a group asking for
+32 months is asking for enough time to rewrite the zoning code entirely.
+Those are different policies, even though both get reported as "a
+moratorium." See the
 [North Carolina state page](/states/north-carolina.html).
 
 *Sources: [WRAL, Oct 6](https://www.wral.com/);
@@ -13008,10 +12124,9 @@ just fined.
 than one agency, and each keeps its own log:** An air or power-generation
 permit violation (Georgia's case) and a stormwater/sediment-control
 violation (Virginia's case) are enforced by different divisions, often under
-different statutes, even at the same company. If you want the complete
-compliance picture for a project near you, you generally have to request
-records from each relevant division separately — the zoning office's file
-won't show you either one. See the [Georgia](/states/georgia.html) and
+different statutes, even at the same company. A complete compliance
+picture for a project generally means records from each relevant division
+separately; the zoning office's file shows neither. See the [Georgia](/states/georgia.html) and
 [Virginia](/states/virginia.html) state pages.
 
 *Sources: [WSB-TV, Oct 6](https://www.wsbtv.com/);
@@ -13073,9 +12188,9 @@ seven days:
 **What to learn — extensions are their own kind of signal:** Lexington
 didn't just pass a pause, it extended one it already had, out to a specific
 date two years away — a sign the council still doesn't consider its original
-review finished. If your own community already has a moratorium on the
-books, the date it's set to expire (or whether it gets extended before that
-date) tells you exactly when the real decision will actually get made. See
+review finished. For any community with a moratorium on the books, the
+date it's set to expire (or an extension before that date) marks when the
+real decision gets made. See
 the full [moratorium tracker](/moratoriums.html) for all tracked
 jurisdictions and their expiration dates.
 
@@ -13110,8 +12225,8 @@ jurisdictions and their expiration dates.
 
 ---
 
-*Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+*Every Sunday we cover the week's most important data center stories
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -13128,8 +12243,8 @@ the newsletter below.*
         "summary": "Oregon Gov. Tina Kotek ordered state regulators to stop issuing air and water permits for new data centers until mid-2027, and Milwaukee's Common Council unanimously passed its own one-year moratorium. In Texas, Hood County commissioners rejected a developer's settlement offer and permit appeal despite an explicit threat of a lawsuit, while in Massachusetts, a Planning Board quietly killed a $3-4 billion data center campus by refusing to extend a permit the developer let lapse. Plus: Memphis and Shelby County both advance competing moratorium ordinances, a month-old New Jersey diesel spill still hasn't drawn a fine, and West Virginia's governor strikes a deal to relocate a rare 200-tree chestnut grove instead of clearing it.",
         "body": """
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one.
+most important data center stories from the past seven days and the context
+behind each one.
 
 ---
 
@@ -13159,13 +12274,11 @@ over how far an executive can act without the Legislature.
 
 **What to learn — an executive order is only as strong as the authority
 behind it:** Kotek's own office is the one saying she can't ban data
-centers on private land by herself. If your governor or mayor issues an
-order, find out in the same news cycle which specific permits or approvals
-it actually freezes, because "pause" can mean anything from a total halt to
-a narrow hold on one agency's paperwork. Oregon's Data Center Advisory
-Committee is taking public comment on its preliminary recommendations
-through Oct. 24 — a concrete, date-stamped way for residents in any state
-to see what a formal rulemaking process looks like. See the
+centers on private land by herself. Which specific permits or approvals an
+order freezes is the key detail, because "pause" can mean anything from a
+total halt to a narrow hold on one agency's paperwork. Oregon's Data Center
+Advisory Committee is taking public comment on its preliminary
+recommendations through Oct. 24. See the
 [moratorium tracker](/moratoriums.html) and the
 [Oregon state page](/states/oregon.html).
 
@@ -13194,12 +12307,10 @@ before the citywide moratorium even passed. That is the sequence worth
 noting — organized opposition to one specific proposal is what produced a
 citywide policy, not the other way around.
 
-**What to learn — a single fight, won locally, is how citywide rules get
-written:** Milwaukee's moratorium didn't start as a citywide campaign; it
-started as neighbors objecting to one redevelopment plan. If you're facing
-a single proposed site, documenting your specific objections on the record
-is also laying groundwork your city council can point to later if it
-decides to write a general ordinance. See the
+**What to learn — citywide rules can grow out of a single site fight:**
+Milwaukee's moratorium didn't start as a citywide campaign; it started as
+neighbors objecting to one redevelopment plan. The record built in that one
+dispute preceded the council's general ordinance. See the
 [Wisconsin community page for Milwaukee](/communities/milwaukee-wi.html)
 and the [moratorium tracker](/moratoriums.html).
 
@@ -13236,10 +12347,9 @@ legal risk, not a bluff, and they still said no.
 their own project is a negotiating position, not a fact about the law:** A
 threat framed as "we'll build something bigger and worse if you don't take
 this deal" is still just a prediction about the next move, not a legal
-consequence of this one. If a developer tells your council or commission
-that rejecting a compromise invites something worse, ask your own counsel
-what authority the body actually has — the answer in Texas is that it
-depends heavily on whether you're a city or a county. See the
+consequence of this one. What a local body can do in response depends on
+its authority, and in Texas that depends heavily on whether it is a city
+or a county. See the
 [Texas community page for Hood County](/communities/hood-county-tx.html)
 and [last month's roundup on developer lawsuits](/blog/data-center-developer-lawsuits-moratorium-bans-2026).
 
@@ -13274,10 +12384,10 @@ given parcel is covered.
 **What to learn — an ordinance that passes "first reading" has two more
 votes to go:** Tennessee county ordinances require three separate readings
 before taking effect, and the Shelby County measure's 5-4 margin with four
-abstentions means it could still fail on a later reading. Don't report a
-multi-reading ordinance as "passed" until it clears its final vote — see
-[the Shelby County ordinance's next scheduled stop, Oct. 21](https://www.memphisflyer.com/),
-and [Memphis's community page](/communities/memphis-tn.html).
+abstentions means it could still fail on a later reading. A multi-reading
+ordinance has not passed until it clears its final vote; the
+[Shelby County ordinance's next scheduled stop is Oct. 21](https://www.memphisflyer.com/).
+See [Memphis's community page](/communities/memphis-tn.html).
 
 *Sources: [Action News 5, Oct 13](https://www.actionnews5.com/);
 [Memphis Flyer, Oct 12](https://www.memphisflyer.com/);
@@ -13307,13 +12417,11 @@ moratorium in effect; City Councilor Kristen Mello noted a developer is
 free to try again once it expires next July, but said any new proposal
 would need stronger water-supply protections than this one had.
 
-**What to learn — track your local permit's actual expiration date, not
-just whether a project was "approved":** An approval from years ago can
+**What to learn — approvals can expire:** An approval from years ago can
 quietly lapse if a developer never acts on it — and a planning board that
 won't extend it is functionally the same as a denial, without ever holding
-a vote that looks like one. If a project near you was approved long ago and
-you haven't heard updates, check whether its permit has an expiration
-clause and when it falls due. See [our hidden-water-cost explainer](/blog/hidden-water-cost)
+a vote that looks like one. Whether an old approval is still live depends
+on its permit's expiration clause and when it falls due. See [our hidden-water-cost explainer](/blog/hidden-water-cost)
 for the kind of water-supply language Westfield's councilor says the next
 version will need.
 
@@ -13345,11 +12453,11 @@ enforcement-catches-up-later pattern we flagged with
 and Virginia's citations [last week](/blog/week-in-review-2026-10-11).
 
 **What to learn — "diesel backup generator" means there's a fuel tank, and
-fuel tanks leak:** Every data center of any size keeps diesel on hand for
+fuel tanks can leak:** Every data center of any size keeps diesel on hand for
 backup power, which means every data center of any size is a potential
-spill site, not just an electricity user. If you're negotiating with a
-developer, ask specifically about tank capacity, containment design, and
-who the facility is required to notify — and how fast — if a tank fails.
+spill site, not just an electricity user. Tank capacity, containment
+design, and notification rules (who must be told, and how fast, if a tank
+fails) govern that risk.
 See the [New Jersey state page](/states/new-jersey.html).
 
 *Sources: [W.Media, Oct 12](https://w.media/)*
@@ -13377,10 +12485,7 @@ season. A sample of three more actions still in motion:
 protection:** Nothing in federal or West Virginia law required Nscale to
 move these trees rather than clear them; the commitment came from public
 pressure plus a governor's announcement, the same kind of negotiated
-mitigation residents elsewhere have won on noise limits or water caps. If
-a site near you has a specific natural feature worth protecting, naming it
-explicitly in testimony is what gives a developer or official something
-concrete to agree to. See the [moratorium tracker](/moratoriums.html) for
+mitigation seen elsewhere on noise limits or water caps. See the [moratorium tracker](/moratoriums.html) for
 every jurisdiction's status and deadline.
 
 *Sources: [Cybernews, Oct 11](https://cybernews.com/);
@@ -13406,8 +12511,8 @@ every jurisdiction's status and deadline.
 
 ---
 
-*Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+*Every Sunday we cover the week's most important data center stories
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -13446,8 +12551,8 @@ the newsletter below.*
         ),
         "body": """
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one. This week's roundup
+most important data center stories from the past seven days and the context
+behind each one. This week's roundup
 runs from a governor's office in Austin to a Planning Commission in Hilo,
 and it's a reminder that "the pause" and "the ban" are rarely single, simple
 things — they're usually several different tools, held by several different
@@ -13489,10 +12594,9 @@ second, separate TCEQ pause on environmental permits. Outlets that described
 "Texas reopening for data centers" this week were, almost without exception,
 only describing the second one.
 
-**What to learn — when a state has two overlapping data center freezes from
-two different agencies, track them separately:** A resident who only
-remembers "Texas paused data centers" has no way to tell, from a headline
-alone, which pause a given story is about — the interconnection queue freeze
+**What to learn — two overlapping freezes from two different agencies are
+separate stories:** A headline that says only "Texas paused data centers"
+doesn't say which pause a given story is about — the interconnection queue freeze
 (ERCOT/PUC, still active, audit due Dec. 10) or the environmental permit
 freeze (TCEQ, lifted Nov. 16). They move on different clocks, answer to
 different agencies, and a story about one lifting says nothing about the
@@ -13541,9 +12645,8 @@ project their own commissioners already approved.
 it has a real, often high, signature bar:** Georgia's constitution lets
 citizens force a public vote on certain county actions through a home-rule
 petition — a mechanism distinct from, and harder to use than, simply showing
-up to a commission meeting. If your state's constitution has an equivalent
-provision, find out the exact signature threshold and deadline before you
-count on it; 14,000 signatures is what it took here, and that number isn't
+up to a commission meeting. States with an equivalent provision set their
+own signature thresholds and deadlines; 14,000 signatures is what it took here, and that number isn't
 transferable to a smaller county with fewer registered voters. See the
 [Georgia state page](/states/georgia.html), our earlier piece on
 [the lawsuits piling up against Georgia data centers](/blog/georgia-data-center-lawsuits-statesboro-effingham-2026),
@@ -13581,9 +12684,8 @@ cover the project that provoked it:** Nashville's pause was written in
 response to the DC Blox/zoo dispute, but because that project was already
 filed before the ordinance passed, the moratorium never actually stopped
 it — only litigation, a zoning appeal, or a new eminent-domain fight can.
-Before you credit a moratorium with protecting your community from a
-specific project, check whether that project was already in the pipeline
-when the clock on the pause started. See the
+Whether a moratorium reaches a specific project depends on whether that
+project was already in the pipeline when the pause started. See the
 [Tennessee state page](/states/tennessee.html), the
 [community page for Nashville](/communities/nashville-tn.html), and the
 [moratorium tracker](/moratoriums.html).
@@ -13619,10 +12721,9 @@ decision.
 council's final vote are not the same thing, and they can land on different
 numbers:** Bloomington's advisory Planning Commission proposed one length
 of extension; the elected City Council, which actually has the authority to
-adopt it, is the body whose vote counts. When you're trying to track what a
-city "did," find out which body you're reading about — an advisory
-recommendation can be a useful signal of where a council is headed, but it
-isn't the ordinance. See the [Illinois state page](/states/illinois.html)
+adopt it, is the body whose vote counts. An advisory recommendation can be
+a useful signal of where a council is headed, but it isn't the
+ordinance. See the [Illinois state page](/states/illinois.html)
 and the [community page for Bloomington](/communities/bloomington-il.html).
 
 *Sources: [NPR Illinois, Nov 17](https://www.nprillinois.org/);
@@ -13653,13 +12754,12 @@ advocacy group's — that actually ranks a project against others nationally
 gives a community a comparison point no single state permit filing provides
 on its own.
 
-**What to learn — label advocacy-group data as exactly that, and use it
-anyway:** A Sierra Club ranking is not a government finding, and it should
-be described as what it is — an advocacy organization's own analysis — not
-as an official determination. That doesn't make it worthless: the
-underlying air-permit numbers it draws on are the same public filings
-anyone can pull from the state regulator, and a national comparison is
-something no single county's permit record gives you by itself. Separately,
+**What to learn — an advocacy group's ranking is not a government
+finding:** A Sierra Club ranking is an advocacy organization's own
+analysis, not an official determination. The underlying air-permit numbers
+it draws on are public filings with the state regulator, and a national
+comparison is something no single county's permit record provides by
+itself. Separately,
 the flooding complaints are a reminder that a facility doesn't need a
 finished building to start affecting its neighbors — erosion during site
 work is itself an enforceable violation, and the enforcement order here
@@ -13689,18 +12789,18 @@ hyperscale campuses the bill is actually aimed at.
 
 **Why it matters:** An outright ban sounds like the simplest tool available
 to a community — but "ban data centers" only works if the ordinance says,
-precisely, what a data center is. Get the definition wrong and you either
-ban things nobody intended to touch, or leave a loophole wide enough for the
-exact project you were trying to stop.
+precisely, what a data center is. A definition that misses either bans
+things nobody intended to touch or leaves a loophole wide enough for the
+exact project the ban was aimed at.
 
-**What to learn — before you support a ban, read its definition section
-against your own area's existing infrastructure:** Ask what else, besides
-the hyperscale campus everyone's picturing, uses language like "facility
-that houses computing equipment" or "high electrical load" — a phone
-company's switching station, a hospital's server room, a water utility's
-SCADA building. Hawaii County's monthslong delay isn't a sign the ban is
-failing; it's what happens when a planning commission actually does the
-work of checking a draft against cases its sponsors hadn't considered. See
+**What to learn — a ban's definition section decides what it covers:**
+Language like "facility that houses computing equipment" or "high
+electrical load" can also describe infrastructure besides the hyperscale
+campus everyone's picturing: a phone company's switching station, a
+hospital's server room, a water utility's SCADA building. Hawaii County's
+monthslong delay isn't a sign the ban is failing; it's what happens when a
+planning commission checks a draft against cases its sponsors hadn't
+considered. See
 the [Hawaii state page](/states/hawaii.html).
 
 *Sources: [Civil Beat](https://www.civilbeat.org/);
@@ -13729,8 +12829,8 @@ the [Hawaii state page](/states/hawaii.html).
 
 ---
 
-*Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+*Every Sunday we cover the week's most important data center stories
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
@@ -13771,8 +12871,8 @@ the newsletter below.*
         ),
         "body": """
 Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
-most important data center stories from the past seven days, what they mean
-for communities, and what you can learn from each one. This week two stories
+most important data center stories from the past seven days and the context
+behind each one. This week two stories
 are about tools that finally arrived on schedule, one is about a company's
 announcement landing in the middle of its neighbors' scrutiny, and the rest
 are reminders that a pause and a lawsuit solve different problems.
@@ -13803,10 +12903,9 @@ government that set itself a deadline four months ago and met it.
 
 **What to learn — a "proposed" moratorium on a tracker is a process with its
 own calendar, not a maybe:** When a local government announces it's
-"considering" or "moving toward" a pause, look for the actual hearing and
-adoption dates attached to that process, the way Denton's were reported back
-in August. Those dates are usually public record well before the final vote,
-and they tell you when to actually show up. See the
+"considering" or "moving toward" a pause, the process usually has hearing and
+adoption dates attached, the way Denton's were reported back in August.
+Those dates are usually public record well before the final vote. See the
 [Texas state page](/states/texas.html) and our explainer on
 [the hidden water cost behind these fights](/blog/hidden-water-cost).
 
@@ -13898,9 +12997,8 @@ $17 billion" and "county tightens data center zoning" as opposing signals
 about one deal. They're not — one is a company describing its own plans,
 the other is a local government regulating a different company's project,
 and a third is that same local government regulating its own rules for
-future projects. Track the company, the project and the government action
-as three separate threads before concluding any of them changed because of
-the others. See the
+future projects. They are three separate threads, and none of them
+necessarily changed because of the others. See the
 [Georgia state page](/states/georgia.html), our earlier piece on
 [Georgia's data center lawsuits](/blog/georgia-data-center-lawsuits-statesboro-effingham-2026),
 and the community pages for
@@ -13972,8 +13070,7 @@ as modest and reported the council signaled openness to future development.
 which suggests the moratorium's terms don't resolve every objection to this
 specific site.
 
-**What to learn — read what a moratorium extension actually says before
-treating it as a continued "no":** A council that extends a pause "modestly"
+**What to learn — an extension is not necessarily a continued "no":** A council that extends a pause "modestly"
 while signaling openness to future development, as reported here, is not
 necessarily holding the line — it may be buying time to negotiate terms
 rather than planning to block the project outright. If residents are suing
@@ -14005,12 +13102,10 @@ specific project has been approved — the fight here is over what the
 ordinance will allow once it's adopted, not over a single pending
 application.
 
-**What to learn — a packed hearing over a draft ordinance is the moment to
-get specific language changed, before it's a moratorium to repeal or a
-permit to challenge:** Once a county adopts a data center ordinance, the
+**What to learn — a draft ordinance sets the baseline:** Once a county adopts a data center ordinance, the
 definitions, setbacks and noise limits it contains become the baseline every
-future project is measured against. A hearing on the draft, while it's still
-a draft, is the cheapest point in the whole process to fix a weak provision.
+future project is measured against. Provisions are easiest to change while
+the ordinance is still a draft.
 See the [Wisconsin state page](/states/wisconsin.html) and the
 [community page for Manitowoc County](/communities/manitowoc-county-wi.html).
 
@@ -14042,9 +13137,8 @@ read explains what changed.
 **What to learn — "the moratorium passed" doesn't tell you whether it passed
 in the form its original sponsor wanted:** A proposal and the ordinance that
 eventually clears a vote can diverge significantly through amendments,
-negotiation and compromise. When a sponsor votes no on their own idea's
-final form, that's worth asking the commission about directly — the vote
-count alone won't tell you what moved. See the
+negotiation and compromise. When a sponsor votes no on the final form of
+their own proposal, the vote count alone doesn't show what changed. See the
 [Florida state page](/states/florida.html) and the
 [community page for Orange County](/communities/orange-county-fl.html).
 
@@ -14075,8 +13169,8 @@ count alone won't tell you what moved. See the
 
 ---
 
-*Every Sunday we cover the week's most important data center stories,
-explain the underlying concepts, and point you to the tools you need. Know
+*Every Sunday we cover the week's most important data center stories
+and explain the underlying concepts. Know
 a story we should cover? Reach out at hello@aigridwatch.com or sign up for
 the newsletter below.*
 """,
