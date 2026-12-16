@@ -30,7 +30,7 @@
     "v": 2
   },
   "communities/": {
-    "hash": "f1e0e223324d5990",
+    "hash": "3211fdf23fafb168",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -40,7 +40,7 @@
     "v": 2
   },
   "communities/abilene-tx": {
-    "hash": "f239f056caffa068",
+    "hash": "9274acbe0f6c3dca",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -220,8 +220,8 @@
     "v": 2
   },
   "communities/atlanta-ga": {
-    "hash": "3da0a8cfddb89572",
-    "lastmod": "2026-12-15",
+    "hash": "5e0da4eef165dcf7",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "communities/augusta-ga": {
@@ -315,8 +315,8 @@
     "v": 2
   },
   "communities/beaufort-county-nc": {
-    "hash": "94a2f9db413b5b92",
-    "lastmod": "2026-12-15",
+    "hash": "788a07d55a3ea0a1",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "communities/bell-county-ky": {
@@ -430,7 +430,7 @@
     "v": 2
   },
   "communities/botetourt-county-va": {
-    "hash": "d662ea9f72cafa81",
+    "hash": "e34eb25ef187dc88",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -715,7 +715,7 @@
     "v": 2
   },
   "communities/cass-county-in": {
-    "hash": "54de41fd327774fb",
+    "hash": "8d032ff22ff4a3e4",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -745,8 +745,8 @@
     "v": 2
   },
   "communities/champaign-county-il": {
-    "hash": "ce5e7a47b2eb5922",
-    "lastmod": "2026-12-15",
+    "hash": "b150f2adc6eff5f2",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "communities/charleston-il": {
@@ -1040,7 +1040,7 @@
     "v": 2
   },
   "communities/cumberland-county-nc": {
-    "hash": "33c949ed769d4693",
+    "hash": "2c658959a6b4f0ec",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -1650,8 +1650,8 @@
     "v": 2
   },
   "communities/grand-county-ut": {
-    "hash": "057e149ee28dfaee",
-    "lastmod": "2026-12-15",
+    "hash": "3b7d851e512cdd45",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "communities/grand-junction-co": {
@@ -1700,7 +1700,7 @@
     "v": 2
   },
   "communities/greensboro-nc": {
-    "hash": "90989f96d84e670f",
+    "hash": "28fbda96e3717e4b",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -2410,8 +2410,8 @@
     "v": 2
   },
   "communities/leon-county-fl": {
-    "hash": "5dbb3fa9535e82ff",
-    "lastmod": "2026-12-15",
+    "hash": "f5cec4744aee30b7",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "communities/leray-ny": {
@@ -2670,8 +2670,8 @@
     "v": 2
   },
   "communities/manitowoc-county-wi": {
-    "hash": "0a25226f6dd021e6",
-    "lastmod": "2026-12-15",
+    "hash": "b751ffd86e15b973",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "communities/mankato-mn": {
@@ -2745,7 +2745,7 @@
     "v": 2
   },
   "communities/mason-county-wv": {
-    "hash": "a4ef95599c41bc96",
+    "hash": "07efb1f43644a8e9",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -2810,8 +2810,8 @@
     "v": 2
   },
   "communities/mercer-county-ky": {
-    "hash": "81faa1b2f90cd9d1",
-    "lastmod": "2026-12-15",
+    "hash": "fde88e732485ebe0",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "communities/mercer-county-nd": {
@@ -3115,7 +3115,7 @@
     "v": 2
   },
   "communities/new-orleans-la": {
-    "hash": "7fae20f58fdca61e",
+    "hash": "143bf33f821e399c",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -4070,8 +4070,8 @@
     "v": 2
   },
   "communities/spartanburg-county-sc": {
-    "hash": "9c6eb850c45c0067",
-    "lastmod": "2026-12-15",
+    "hash": "a242219bcc36c120",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "communities/spokane-county-wa": {
@@ -4940,7 +4940,12 @@
     "v": 2
   },
   "complaints": {
-    "hash": "6c89a8b327a2c01c",
+    "hash": "d3c32d2447227b11",
+    "lastmod": "2026-12-16",
+    "v": 2
+  },
+  "costs-and-community-payments": {
+    "hash": "b02d877357a5835c",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5005,7 +5010,7 @@
     "v": 2
   },
   "news/": {
-    "hash": "dc0f752a4cd1d717",
+    "hash": "706f06bbac321fb8",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5015,7 +5020,7 @@
     "v": 2
   },
   "open-data": {
-    "hash": "98bdc6d422ea72cd",
+    "hash": "dd1dd0cb7f8c10ca",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5030,18 +5035,18 @@
     "v": 2
   },
   "projects/216-greenfield-road-lancaster-city-pa": {
-    "hash": "97d6337a42546e20",
+    "hash": "a5f82ddecbbeeae1",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/2184-industrial-drive-lvip-i-city-of-bethlehem-pa": {
-    "hash": "78455d51138c652f",
-    "lastmod": "2026-12-15",
+    "hash": "4b2faf95be835b6e",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/4-3-salem-township-data-center-salem-township-pa": {
-    "hash": "672636ad2f3ddc6f",
-    "lastmod": "2026-12-15",
+    "hash": "24dc24099b82a0b9",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/a1-data-center-millville-nj": {
@@ -5055,33 +5060,33 @@
     "v": 2
   },
   "projects/accokeek-center-stafford-va": {
-    "hash": "d0b5cf7b7c16d393",
-    "lastmod": "2026-12-15",
+    "hash": "c24cf0ca9dff09d1",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/aligned-hale-county-tx": {
-    "hash": "acc536d7a95d56c9",
-    "lastmod": "2026-12-15",
+    "hash": "adf8a47711d62b39",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/aligned-pataskala-oh": {
-    "hash": "2a47ad4f7b3559a6",
-    "lastmod": "2026-12-15",
+    "hash": "4b46d0f7d5e21fa4",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/aligned-shippingport-pa": {
-    "hash": "7b6e443c824031ca",
-    "lastmod": "2026-12-15",
+    "hash": "5e7c08c0ba13267c",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/amazon-bridgefield-ashburn-va": {
-    "hash": "a6e85933db817b2b",
-    "lastmod": "2026-12-15",
+    "hash": "461324f2e35f9b9e",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/amazon-floydada-floyd": {
-    "hash": "1b87d944ee05156e",
-    "lastmod": "2026-12-15",
+    "hash": "95b0794015080c04",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/amazon-fort-stockton-pecos": {
@@ -5090,7 +5095,7 @@
     "v": 2
   },
   "projects/amazon-madison-mega-site": {
-    "hash": "b234dd49b5d60f72",
+    "hash": "7548befdad20794b",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5100,28 +5105,28 @@
     "v": 2
   },
   "projects/amazon-ridgeland": {
-    "hash": "f0a9b5b477f5ce59",
+    "hash": "2bb7609ef1788331",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/amazon-warrenton-blackwell-road-va": {
-    "hash": "7df804cb9552c760",
-    "lastmod": "2026-12-15",
+    "hash": "7605f2257219d0b3",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/amazon-web-services-unnamed-data-center-center-township-pa": {
-    "hash": "476c1f84eae2456f",
-    "lastmod": "2026-12-15",
+    "hash": "5600a610fadd7cf8",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/amazon-web-services-unnamed-data-center-center-township-pa-52": {
-    "hash": "5adfda1c00dd32ec",
-    "lastmod": "2026-12-15",
+    "hash": "516d96f9e8dc182a",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/andover-twp-stickles-pond": {
-    "hash": "7e4e5d1fa15d49ca",
-    "lastmod": "2026-12-15",
+    "hash": "a6ad3ce141f12ea6",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/antelope-data-campus-iron-county-ut": {
@@ -5130,12 +5135,12 @@
     "v": 2
   },
   "projects/anthropic-amazon-new-carlisle": {
-    "hash": "d2cd9a28866363c7",
+    "hash": "98dea47474bb0a5b",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/anthropic-lake-mariner": {
-    "hash": "e329660663ebc5ab",
+    "hash": "712325f2a9969604",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5150,8 +5155,8 @@
     "v": 2
   },
   "projects/archbald-i-llc-archbald-ii-llc-unnamed-data-centers-archbald-borough-pa": {
-    "hash": "42d65e444cd0fca5",
-    "lastmod": "2026-12-15",
+    "hash": "589033d579902848",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/atlas-bloomfield-ct": {
@@ -5165,28 +5170,28 @@
     "v": 2
   },
   "projects/avison-young-unnamed-data-center-city-of-wilkes-barre-pa": {
-    "hash": "dd792ab490cc289e",
-    "lastmod": "2026-12-15",
+    "hash": "b4ada3ee1007dc4c",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/aws-berwick": {
-    "hash": "1dc92fae963a4289",
+    "hash": "a97d742bd6fec140",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/aws-caddo-parish-la": {
-    "hash": "4bd4d810cfb1c398",
-    "lastmod": "2026-12-15",
+    "hash": "e2c6409af505072a",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/aws-calvert-technology-center-md": {
-    "hash": "1ab48c2827d593e9",
-    "lastmod": "2026-12-15",
+    "hash": "20dde98f31671072",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/aws-falls-township-pa": {
-    "hash": "e1d65fc59875d544",
-    "lastmod": "2026-12-15",
+    "hash": "e562bb39b0a1235b",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/aws-madison-county-ms": {
@@ -5195,13 +5200,13 @@
     "v": 2
   },
   "projects/aws-new-carlisle-in": {
-    "hash": "b9a4cf0c48393e98",
-    "lastmod": "2026-12-15",
+    "hash": "81986b358d551904",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/aws-salem-township-pa": {
-    "hash": "55489ded96ed7951",
-    "lastmod": "2026-12-15",
+    "hash": "c156b9a10a7db1df",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/bastrop-bcg-cedar-creek-campus": {
@@ -5210,28 +5215,28 @@
     "v": 2
   },
   "projects/black-mountain-fort-worth-tx": {
-    "hash": "ca5c6ab4f8b49894",
-    "lastmod": "2026-12-15",
+    "hash": "7c2e5d79add0cb72",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/blue-ladder-wolcott-data-center-in": {
-    "hash": "4ee960137da50cab",
+    "hash": "6c17f9c1e19e1c46",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/bradenton-crossings-fl": {
-    "hash": "579143d616752a96",
-    "lastmod": "2026-12-15",
+    "hash": "e2d50be741bbe231",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/breaker-street-data-center-jessup-borough-pa": {
-    "hash": "ff9db5e991533341",
-    "lastmod": "2026-12-15",
+    "hash": "b994401282411e3b",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/brewster-land-company-llc-unnamed-data-center-dorrance-township-pa": {
-    "hash": "d066ae747beacfd5",
-    "lastmod": "2026-12-15",
+    "hash": "fa1fc4ce08ca6fd1",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/brookfield-paducah-ky": {
@@ -5240,18 +5245,18 @@
     "v": 2
   },
   "projects/burkhalter-road-statesboro-ga": {
-    "hash": "4f13d67954728ade",
-    "lastmod": "2026-12-15",
+    "hash": "dc490b2c70b6ebe8",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/carbon-node-east-panther-creek-nesquehoning-borough-pa": {
-    "hash": "07a54c54a33e3d59",
-    "lastmod": "2026-12-15",
+    "hash": "9d0039912d884e42",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/cave-city-doyle-avenue-data-center": {
-    "hash": "7e6c82a87640fc9e",
-    "lastmod": "2026-12-15",
+    "hash": "0cfb34161d3f1f14",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/clarksdale-data-center-ms": {
@@ -5265,17 +5270,17 @@
     "v": 2
   },
   "projects/cloudhq-mount-prospect-il": {
-    "hash": "71f51f6b53f05e4f",
-    "lastmod": "2026-12-15",
+    "hash": "3e558c8fffbe69dc",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/colossus-1": {
-    "hash": "37dac1fcd452ba84",
+    "hash": "91e10aee9d91c0ad",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/colossus-2": {
-    "hash": "b82cb267c2805586",
+    "hash": "53b78a278706ae4b",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5285,52 +5290,52 @@
     "v": 2
   },
   "projects/compass-wakarusa-ks": {
-    "hash": "d11714c4b193cf15",
-    "lastmod": "2026-12-15",
+    "hash": "8e96cfd8a2ee5e6c",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/coresite-de3-denver-co": {
-    "hash": "814960e56f6ebbea",
-    "lastmod": "2026-12-15",
+    "hash": "2a0a705ce60de899",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/coreweave-chester-va": {
-    "hash": "8ec62727a0f45aaf",
+    "hash": "971a4b64707013fd",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/coreweave-dalton-1-2": {
-    "hash": "eb9de73bdaeafb08",
+    "hash": "679100695862d2bd",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/coreweave-denton-tx": {
-    "hash": "18cd37c88c989773",
+    "hash": "c76cbfdc60a801e0",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/coreweave-ellendale-nd": {
-    "hash": "c5aeeeb7e4c17612",
+    "hash": "8794abb5d541847c",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/coreweave-helios": {
-    "hash": "0996e9d59e019625",
+    "hash": "2497f03c454b147f",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/coreweave-marble-nc": {
-    "hash": "5855d914c153a5d1",
+    "hash": "a74aa2638bdf9b82",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/coreweave-muskogee-ok": {
-    "hash": "c3e3dafd59f72aa1",
+    "hash": "accb563fa8dcfc2e",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/crusoe-abilene-expansion": {
-    "hash": "e662888c91c6d38b",
+    "hash": "1ac326cf599b3441",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5350,8 +5355,8 @@
     "v": 2
   },
   "projects/databank-cartersville-ga": {
-    "hash": "0a68119eb7a1703e",
-    "lastmod": "2026-12-15",
+    "hash": "2bb450db818e3896",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/databank-red-oak-tx": {
@@ -5360,8 +5365,8 @@
     "v": 2
   },
   "projects/dc-blox-warren-township-in": {
-    "hash": "90acc1bccaaf82a2",
-    "lastmod": "2026-12-15",
+    "hash": "0704f7b6cf6bcd6a",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/decennial-group-akron-fulton-in": {
@@ -5370,18 +5375,18 @@
     "v": 2
   },
   "projects/deep-green-lansing-mi": {
-    "hash": "5df6804523e1f14e",
+    "hash": "2e8bc41ce54b6a5f",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/dickerson-atmosphere-montgomery-md": {
-    "hash": "3a37fda7362ab0d8",
-    "lastmod": "2026-12-15",
+    "hash": "d0c3e543cc74f910",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/dickson-city-data-center-dickson-city-borough-pa": {
-    "hash": "bd4a820c13a541b0",
-    "lastmod": "2026-12-15",
+    "hash": "d3a51b331abb8968",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/digital-realty-astra-desoto-ks": {
@@ -5395,8 +5400,8 @@
     "v": 2
   },
   "projects/drox-rural-hall-nc": {
-    "hash": "e15ae042ca0571f0",
-    "lastmod": "2026-12-15",
+    "hash": "a2d1fd4d795a4f6b",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/dulles-cloud-south-va": {
@@ -5405,8 +5410,8 @@
     "v": 2
   },
   "projects/east-vincent-pennhurst": {
-    "hash": "1d0ebba19423b441",
-    "lastmod": "2026-12-15",
+    "hash": "7e2051db81abb62d",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/edgecore-louisa-county-va": {
@@ -5415,8 +5420,8 @@
     "v": 2
   },
   "projects/emaus-ave-warehouse-city-of-allentown-pa": {
-    "hash": "a983fcf03ba2f330",
-    "lastmod": "2026-12-15",
+    "hash": "e77485c1be4e1479",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/energence-utah-duchesne-county": {
@@ -5430,13 +5435,13 @@
     "v": 2
   },
   "projects/erwin-street-tyler-tx": {
-    "hash": "09481a55b0c6070b",
-    "lastmod": "2026-12-15",
+    "hash": "34195d5547172a16",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/fezzik-energy-unnamed-data-center-midland-borough-pa": {
-    "hash": "d5bc48b60dc151c0",
-    "lastmod": "2026-12-15",
+    "hash": "d4a7950ba24e326b",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/flexential-kaufman-tx": {
@@ -5450,8 +5455,8 @@
     "v": 2
   },
   "projects/frackville-data-new-caste-township-pa": {
-    "hash": "68f1def1126bfa10",
-    "lastmod": "2026-12-15",
+    "hash": "b6e73f8e2119a2a8",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/gemini-sioux-falls-sd": {
@@ -5460,8 +5465,8 @@
     "v": 2
   },
   "projects/goodman-san-jose-ca": {
-    "hash": "e6054b6c256b3d9c",
-    "lastmod": "2026-12-15",
+    "hash": "7f2706a1b6e56957",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/goodnight": {
@@ -5470,7 +5475,7 @@
     "v": 2
   },
   "projects/google-arcola": {
-    "hash": "c75f2b4796ef90a7",
+    "hash": "6c041313e0c4ba0a",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5485,27 +5490,27 @@
     "v": 2
   },
   "projects/google-bristow": {
-    "hash": "97701f38dcb9f87b",
+    "hash": "641e6ef2d234da57",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-cedar-rapids": {
-    "hash": "69b26bd2f09443a2",
+    "hash": "2d6882e9737bd98b",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-columbus": {
-    "hash": "040e32dc0b71f0dc",
+    "hash": "2b96fa9db8f5e0f4",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-council-bluffs-east": {
-    "hash": "b88611f118420ea2",
+    "hash": "01fb673f151d038e",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-fort-wayne": {
-    "hash": "7f1e1c198818cdf9",
+    "hash": "bf421b0c239e591e",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5515,67 +5520,67 @@
     "v": 2
   },
   "projects/google-hermantown-mn": {
-    "hash": "114d737ede8eb1f6",
-    "lastmod": "2026-12-15",
+    "hash": "e8e22767f3fcfd98",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-kansas-city-east": {
-    "hash": "30c923dc2d9ca4a7",
+    "hash": "248ded7d3f3ba317",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-lancaster": {
-    "hash": "a967a70ade668347",
+    "hash": "700e7c0747f24b4f",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-lincoln": {
-    "hash": "2c86ca5c5017b57c",
+    "hash": "09ef8fd8187094ec",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-mesa": {
-    "hash": "4a67a9b36ef6de40",
+    "hash": "98b87ae86db354b9",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-midlothian": {
-    "hash": "86028bd833339e9c",
+    "hash": "21e1796f6af11344",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-new-albany": {
-    "hash": "53e0dfb118127eeb",
+    "hash": "d921581d8fdac5be",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-omaha": {
-    "hash": "98a178544804d1b9",
+    "hash": "91f8aad7e7bf9422",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-papillion": {
-    "hash": "cba068776af8e39b",
+    "hash": "6cc500b115ae0211",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-pryor-north": {
-    "hash": "bc5ff475d261ae13",
+    "hash": "555436244b3b5b7e",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-red-oak": {
-    "hash": "303484c429afda57",
+    "hash": "8f4eedd2ffccd02c",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-storey-county": {
-    "hash": "fe8201e0fd63c169",
+    "hash": "c1de294b742ef301",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/google-the-dalles": {
-    "hash": "ac72fb7faa39b7a1",
+    "hash": "3f1c6a5501ef107f",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5585,23 +5590,23 @@
     "v": 2
   },
   "projects/gouldsboro-data-center-project-project-gold-clifton-covington-townships-pa": {
-    "hash": "b1eac871e9b7b70e",
-    "lastmod": "2026-12-15",
+    "hash": "5a2b9940cbb1195d",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/great-stream-commons-data-center-gregg-township-pa": {
-    "hash": "b8f92ee0f6be2817",
-    "lastmod": "2026-12-15",
+    "hash": "f6d08c00b5bd4fdb",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/hanover-township-starpointe-pa": {
-    "hash": "2d66c2a093a5c5ab",
-    "lastmod": "2026-12-15",
+    "hash": "5b3943db9609f6e4",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/hendricks-unnamed-data-center-penn-forest-township-pa": {
-    "hash": "0841ba486ae7cb18",
-    "lastmod": "2026-12-15",
+    "hash": "2029852c1d3b59e2",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/hexa-monroe-township-nj": {
@@ -5610,23 +5615,23 @@
     "v": 2
   },
   "projects/highlands-east-data-center-lower-swatara-swatara-townships-pa": {
-    "hash": "b9a11c36f151ed67",
-    "lastmod": "2026-12-15",
+    "hash": "6465f9b22a477697",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/highlands-west-data-center-lower-swatara-swatara-townships-pa": {
-    "hash": "1a5ae4e9d634e9ab",
-    "lastmod": "2026-12-15",
+    "hash": "3afe74177b85430c",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/highridge-data-center-butler-township-pa": {
-    "hash": "0b7df34188100e55",
-    "lastmod": "2026-12-15",
+    "hash": "4c06483a129bd431",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/hoffman-estates-karis-plum-farms": {
-    "hash": "87209114611b9c4d",
-    "lastmod": "2026-12-15",
+    "hash": "e67278449e86f3a1",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/homer-city-redevelopment-llc-unnamed-data-center-center-township-pa": {
@@ -5635,13 +5640,13 @@
     "v": 2
   },
   "projects/hunlock-data-center-hunlock-township-pa": {
-    "hash": "cc7dfee038889565",
-    "lastmod": "2026-12-15",
+    "hash": "90c53037a30ddebe",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/hut-8-ventures-hydril-data-center-rochester-township-pa": {
-    "hash": "23917a894e140775",
-    "lastmod": "2026-12-15",
+    "hash": "0131017b26156e6b",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/hut8-google-west-feliciana-la": {
@@ -5655,8 +5660,8 @@
     "v": 2
   },
   "projects/inver-grove-heights-mn": {
-    "hash": "c85988b8f03f9d94",
-    "lastmod": "2026-12-15",
+    "hash": "93c197f2f02c2d01",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/iron-mountain-hutto-tx": {
@@ -5670,43 +5675,43 @@
     "v": 2
   },
   "projects/keystone-connect-upper-burrell-township-pa": {
-    "hash": "446f7f36bd718ac5",
-    "lastmod": "2026-12-15",
+    "hash": "fbbc4dcfece33794",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/king-of-prussia-mlp-pa": {
-    "hash": "de16e3bfef2570fa",
-    "lastmod": "2026-12-15",
+    "hash": "eca84151a5fe9caa",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/kline-township-data-center-development-kline-township-pa": {
-    "hash": "9d9e9d573824bc36",
-    "lastmod": "2026-12-15",
+    "hash": "36d48ebbdcc57d9c",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/ksr-unnamed-data-center-plains-township-pa": {
-    "hash": "1e22e6469e521f3c",
-    "lastmod": "2026-12-15",
+    "hash": "692e288b9032d01b",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/lancaster-ai-hub-east-formerly-referred-to-as-216-greenfield-road-chirisa-technology-parks-phase-2-city-of-lancaster-pa": {
-    "hash": "1e877f0c2238f060",
-    "lastmod": "2026-12-15",
+    "hash": "6c7ba7000a38a7ae",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/lancaster-ai-hub-west-harrisburg-place-owner-llc-chirisa-technology-parks-city-of-lancaster-pa": {
-    "hash": "203aac144d81e6d4",
-    "lastmod": "2026-12-15",
+    "hash": "e27f7b29ea9e2679",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/lbt-investment-group-llc-unnamed-data-center-sugarloaf-township-pa": {
-    "hash": "998d9b91e8ba758c",
-    "lastmod": "2026-12-15",
+    "hash": "52b7703643a184a3",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/linde-corporation-unnamed-data-center-clinton-township-pa": {
-    "hash": "789dd48e4f4e6247",
-    "lastmod": "2026-12-15",
+    "hash": "067be2081e1d4564",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/linea-energy-manchester-township-in": {
@@ -5715,23 +5720,23 @@
     "v": 2
   },
   "projects/londonderry-data-center-londonderry-township-pa": {
-    "hash": "faa0a87b2ed6b329",
-    "lastmod": "2026-12-15",
+    "hash": "48498e35dfe2602c",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/lovejoy-panhandle-road-data-center": {
-    "hash": "9cf388a9459302ef",
-    "lastmod": "2026-12-15",
+    "hash": "bd5710bf1377a367",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/lower-mount-bethel-technology-center-lower-mount-bethel-township-pa": {
-    "hash": "0a893dfaf8620b25",
-    "lastmod": "2026-12-15",
+    "hash": "a6e560fc3748788e",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/marietta-powers-ferry-data-center": {
-    "hash": "c1deeffb6b60960b",
-    "lastmod": "2026-12-15",
+    "hash": "95edb01238e724c7",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/mason-county-hyperscale-campus": {
@@ -5740,7 +5745,7 @@
     "v": 2
   },
   "projects/meta-aiken": {
-    "hash": "76b990a8b5ef8aae",
+    "hash": "fb16b0bb521d56d8",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5750,12 +5755,12 @@
     "v": 2
   },
   "projects/meta-cheyenne": {
-    "hash": "7521b88662ef3c05",
+    "hash": "7685933de10bb5a8",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-eagle-mountain": {
-    "hash": "f74c0399548ee5f3",
+    "hash": "9a8c5e328f6f4d09",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5765,12 +5770,12 @@
     "v": 2
   },
   "projects/meta-gallatin": {
-    "hash": "69fd5ef0dae33547",
+    "hash": "9a2e6d926a36bac0",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-huntsville": {
-    "hash": "305e25d8425005a0",
+    "hash": "a455b4b2a28b2685",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5780,68 +5785,68 @@
     "v": 2
   },
   "projects/meta-jeffersonville": {
-    "hash": "78fbf9852f2eb24b",
+    "hash": "f1d69fd6773a4d4a",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-kuna": {
-    "hash": "a5d14ac890d408cd",
+    "hash": "6621ccfa13a5ca41",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-leap-lebanon-in": {
-    "hash": "5c0405844ad5f38b",
-    "lastmod": "2026-12-15",
+    "hash": "12c65bf6839eb7bd",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-los-lunas": {
-    "hash": "9602213e8c2a9d8b",
+    "hash": "2b7a51aaef862506",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-montgomery": {
-    "hash": "b36c8fd099640dfc",
+    "hash": "a99d8f6e2e35e75c",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-prometheus": {
-    "hash": "450da2bb50bcb416",
+    "hash": "c9ae53b78fc4e04e",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-qts-hillsboro-2": {
-    "hash": "acd90c21335739fc",
+    "hash": "026d72fcfe41857a",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-rosemount": {
-    "hash": "0b5908067b25ec21",
+    "hash": "b1b19086adc626f6",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-sarpy": {
-    "hash": "294e0af8a8c6d1d6",
+    "hash": "a3b52784ce926acc",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/meta-temple": {
-    "hash": "441069cc6bc9977a",
+    "hash": "dd5e639332899e71",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/metrobloks-martindale-brightwood-in": {
-    "hash": "019e3cf34fbb1230",
-    "lastmod": "2026-12-15",
+    "hash": "0b391d63f9d049dd",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/microsoft-catawba-county-nc": {
-    "hash": "8861571d8af779a5",
-    "lastmod": "2026-12-15",
+    "hash": "ad62a46a8cf34656",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/microsoft-central-ohio": {
-    "hash": "5ad799812b472e24",
-    "lastmod": "2026-12-15",
+    "hash": "2aa4b20d397a87f3",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/microsoft-cheyenne-expansion": {
@@ -5850,27 +5855,27 @@
     "v": 2
   },
   "projects/microsoft-fairwater-atlanta": {
-    "hash": "d8c2a6e4fd0733ea",
+    "hash": "1d80e0481132aff1",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/microsoft-fairwater-wisconsin": {
-    "hash": "d6e458176b7a170d",
+    "hash": "0ba90a5b782ce7dc",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/microsoft-goodyear": {
-    "hash": "53218e6aa8f01616",
+    "hash": "2c231624bc911725",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/microsoft-la-porte-in": {
-    "hash": "fa03b01c955b8989",
-    "lastmod": "2026-12-15",
+    "hash": "43d4954451f67d7d",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/microsoft-nebius-new-jersey": {
-    "hash": "3d28480b5b272eed",
+    "hash": "4ca6dd66fab1d179",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5880,17 +5885,17 @@
     "v": 2
   },
   "projects/microsoft-project-osmium": {
-    "hash": "8cdeb49f5be8b678",
+    "hash": "59296227cfff0ec7",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/microsoft-sat14": {
-    "hash": "732cef7ed2e90767",
+    "hash": "b0bb90989b7208e2",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/microsoft-sat40": {
-    "hash": "bc0c227fe625ac57",
+    "hash": "55ad9fd8081fb434",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -5915,8 +5920,8 @@
     "v": 2
   },
   "projects/mount-carmel-township-data-center-mount-carmel-township-pa": {
-    "hash": "5db614e20861f7ac",
-    "lastmod": "2026-12-15",
+    "hash": "3cfcb4e06b25dbbc",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/msb-sulphur-springs-tx": {
@@ -5925,13 +5930,13 @@
     "v": 2
   },
   "projects/mudiita-group-data-technology-energy-campus-plains-township-pa": {
-    "hash": "28e1f6ebbbbe6071",
-    "lastmod": "2026-12-15",
+    "hash": "ca5b3b4bcb94f1d8",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/muncy-twp-fishlips": {
-    "hash": "65da458c9a1c468a",
-    "lastmod": "2026-12-15",
+    "hash": "90fbb96aa9cfb6b8",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/ne-edge-waterford-ct": {
@@ -5940,28 +5945,28 @@
     "v": 2
   },
   "projects/nebius-independence-mo": {
-    "hash": "982180c7bedde8b9",
-    "lastmod": "2026-12-15",
+    "hash": "b831e1e0cf874cf7",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/nescopeck-valley-view-wood-data-center-nescopeck-township-pa": {
-    "hash": "0579efbc5f0c5911",
-    "lastmod": "2026-12-15",
+    "hash": "4ff6fe3641c839b3",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/newport-ridge-data-energy-center-newport-township-pa": {
-    "hash": "a327898b3ce09b9d",
-    "lastmod": "2026-12-15",
+    "hash": "5d52a2b123a58190",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/newport-township-data-center-newport-township-pa": {
-    "hash": "e51b39b1bf71310a",
-    "lastmod": "2026-12-15",
+    "hash": "2caa04dbe30e9196",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/nordson-campus-amherst-oh": {
-    "hash": "ea92c14eb33473d9",
-    "lastmod": "2026-12-15",
+    "hash": "75281503e6f1829f",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/ntt-gainesville-va": {
@@ -5980,7 +5985,7 @@
     "v": 2
   },
   "projects/openai-stargate-lordstown": {
-    "hash": "fd1bae298fcfd97a",
+    "hash": "f29bc935cf815f18",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6010,13 +6015,13 @@
     "v": 2
   },
   "projects/outrigger-data-center-mifflin-township-pa": {
-    "hash": "2c01a9fcf8245902",
-    "lastmod": "2026-12-15",
+    "hash": "104d13eb56de598b",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/pa-data-center-partners-cumberland-pa": {
-    "hash": "f602c9d13607b50c",
-    "lastmod": "2026-12-15",
+    "hash": "6cd4d8801e580363",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/pacifico-glass-mountains-brewster": {
@@ -6035,13 +6040,13 @@
     "v": 2
   },
   "projects/patrinely-provident-real-estate-data-center-archbald-borough-pa": {
-    "hash": "8b98fb7acce78bce",
-    "lastmod": "2026-12-15",
+    "hash": "2a72373e942ca30e",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/pittsburgh-international-race-complex-data-center-big-beaver-borough-pa": {
-    "hash": "f28b06755293c8c6",
-    "lastmod": "2026-12-15",
+    "hash": "cb4938368032a824",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/platte-county-wy-site-layer-4": {
@@ -6050,28 +6055,28 @@
     "v": 2
   },
   "projects/plaza-500-lincolnia-va": {
-    "hash": "9503b5f1655145e7",
-    "lastmod": "2026-12-15",
+    "hash": "9677d6cbfdbbfd3e",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/plymouth-township-conshohocken-road-pa": {
-    "hash": "8136c4d50936c5c1",
-    "lastmod": "2026-12-15",
+    "hash": "f69520f97df84ac8",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/pnk-valley-view-industrial-park-data-center-archbald-borough-pa": {
-    "hash": "b4da9c84fd783930",
-    "lastmod": "2026-12-15",
+    "hash": "9a1c35eaf2425941",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/pocono-manor-investors-unnamed-data-center-tobyhanna-township-pa": {
-    "hash": "31997ac4053fc9f5",
-    "lastmod": "2026-12-15",
+    "hash": "bebec3c0dbb0c492",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/posey-county-boberg-hoenert-in": {
-    "hash": "9ba1a63490f5eda7",
-    "lastmod": "2026-12-15",
+    "hash": "120a4fb066853af5",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/potomac-creek-stafford-va": {
@@ -6080,18 +6085,18 @@
     "v": 2
   },
   "projects/powder-mill-works-lawrence-pa": {
-    "hash": "d93e8e9e033c5556",
-    "lastmod": "2026-12-15",
+    "hash": "24ce1c69bc5ce007",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-atlas-south-whitehall-township-pa": {
-    "hash": "601880a82d511aed",
-    "lastmod": "2026-12-15",
+    "hash": "85079d58eab0bcbb",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-boson-highway-auto-data-center-archbald-borough-pa": {
-    "hash": "025397eacbe01e2b",
-    "lastmod": "2026-12-15",
+    "hash": "e55168722d104f52",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-flex-lyon-township-mi": {
@@ -6100,33 +6105,33 @@
     "v": 2
   },
   "projects/project-forge-data-center-east-whiteland-township-pa": {
-    "hash": "a92f10fda4404c63",
-    "lastmod": "2026-12-15",
+    "hash": "7d26f1bc5d0b36d4",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-gravity-archbald-borough-pa": {
-    "hash": "58cbdac27f5a3c95",
-    "lastmod": "2026-12-15",
+    "hash": "00e0ec6754e1d398",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-green-mountain-archbald-borough-pa": {
-    "hash": "1571ac4d3ad1996b",
-    "lastmod": "2026-12-15",
+    "hash": "c0c589501e6db67e",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-hazelnut-hazle-township-pa": {
-    "hash": "708c0995db3f13bc",
-    "lastmod": "2026-12-15",
+    "hash": "1c6067632598679c",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-hummingbird-monongahela-township-pa": {
-    "hash": "d763308d0f673793",
-    "lastmod": "2026-12-15",
+    "hash": "0bcc2141d7a547eb",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-iron-spur-rural-hall-nc": {
-    "hash": "fbff5bce2efe31f9",
-    "lastmod": "2026-12-15",
+    "hash": "8374fdf56ab38186",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-marvel-bessemer-al": {
@@ -6135,13 +6140,13 @@
     "v": 2
   },
   "projects/project-nova-caledonia-wi": {
-    "hash": "48eb1ffb633f2f50",
-    "lastmod": "2026-12-15",
+    "hash": "a0f8db44f9afd548",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-red-project-yellow-hood-county-tx": {
-    "hash": "a556340ee28d5860",
-    "lastmod": "2026-12-15",
+    "hash": "1cfbefda80de6428",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-riverjump-marion-in": {
@@ -6150,18 +6155,18 @@
     "v": 2
   },
   "projects/project-spero-spartanburg-sc": {
-    "hash": "1cb75142e0897966",
-    "lastmod": "2026-12-15",
+    "hash": "765b2e0128fc1591",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-tango-loxahatchee-fl": {
-    "hash": "d953e953cd3ea91b",
-    "lastmod": "2026-12-15",
+    "hash": "fef9feb38d75eb30",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-taurus-colorado-springs-co": {
-    "hash": "0b08803e50058e21",
-    "lastmod": "2026-12-15",
+    "hash": "19078b6bf715ff4b",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/project-zora-warrick-county-in": {
@@ -6170,8 +6175,8 @@
     "v": 2
   },
   "projects/pseg-100-jersey-ave-nj": {
-    "hash": "8c27d1cbc707924f",
-    "lastmod": "2026-12-15",
+    "hash": "690d0b405e5ef810",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/pw-digital-gateway-va": {
@@ -6180,7 +6185,7 @@
     "v": 2
   },
   "projects/qts-cedar-rapids-ia": {
-    "hash": "70ad459d882517c4",
+    "hash": "95233d8d3d38728f",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6200,23 +6205,23 @@
     "v": 2
   },
   "projects/qts-richmond-1": {
-    "hash": "a39d44581947daa9",
+    "hash": "6c11b95d7eb9909e",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/qts-richmond-2": {
-    "hash": "8827357528064689",
+    "hash": "6ff451a288d0c641",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/qts-richmond-3": {
-    "hash": "69f78011eab1a5b2",
+    "hash": "18f71b8f79941562",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/qts-salem-salem-township-pa": {
-    "hash": "2bc1d88419a79631",
-    "lastmod": "2026-12-15",
+    "hash": "c86341af3604a64c",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/qts-van-wert-oh": {
@@ -6235,8 +6240,8 @@
     "v": 2
   },
   "projects/red-ace-keyser-road-culpeper-va": {
-    "hash": "abe8c9806f7e2391",
-    "lastmod": "2026-12-15",
+    "hash": "5141f90c36aa3b37",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/red-oak-compass-campus": {
@@ -6245,18 +6250,18 @@
     "v": 2
   },
   "projects/river-pointe-data-center-upper-mount-bethel-township-pa": {
-    "hash": "c6a9fa4bf546c052",
-    "lastmod": "2026-12-15",
+    "hash": "2368d7af5e4f00c2",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/rockingham-old-cheraw-data-center": {
-    "hash": "ce55be3c5c64e932",
-    "lastmod": "2026-12-15",
+    "hash": "c973350a2cc4388e",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/sabey-decatur-township-in": {
-    "hash": "16f696df0082505c",
-    "lastmod": "2026-12-15",
+    "hash": "fb1d2ce24f4483f0",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/sarasota-county-moratorium-fl": {
@@ -6270,13 +6275,13 @@
     "v": 2
   },
   "projects/scranton-materials-data-center-ransom-township-pa": {
-    "hash": "d4315cf32a52e9ed",
-    "lastmod": "2026-12-15",
+    "hash": "956f3049da669783",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/sei-allegheny-findlay-township-pa": {
-    "hash": "a9014ffe51e4c2be",
-    "lastmod": "2026-12-15",
+    "hash": "b2c7de2b5847603d",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/sentinel-south-brunswick-nj": {
@@ -6285,18 +6290,18 @@
     "v": 2
   },
   "projects/sharon-data-center-project-city-of-sharon-pa": {
-    "hash": "c274df18033f555e",
-    "lastmod": "2026-12-15",
+    "hash": "662aeb5e365719d3",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/shaw-island-taylor-township-pa": {
-    "hash": "2139e9e2c7de7ac6",
-    "lastmod": "2026-12-15",
+    "hash": "457c93692451b2ee",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/smithfield-gateway-data-center": {
-    "hash": "de7464047034d8e5",
-    "lastmod": "2026-12-15",
+    "hash": "1938e2abf7b2bc9b",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/social-circle-data-center-complex-ga": {
@@ -6320,13 +6325,13 @@
     "v": 2
   },
   "projects/spring-mountain-quakake-tunnel-spring-mountain-packer-banks-townships-pa": {
-    "hash": "8e99d8dd1e423a69",
-    "lastmod": "2026-12-15",
+    "hash": "c1bfeb94a599b11e",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/springdale-data-center-springdale-borough-pa": {
-    "hash": "33131e20f6ce62ea",
-    "lastmod": "2026-12-15",
+    "hash": "dd74a950346100be",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/stack-berry-hill-pittsylvania-va": {
@@ -6335,7 +6340,7 @@
     "v": 2
   },
   "projects/stack-infrastructure-nva02": {
-    "hash": "99e8e8af2506421f",
+    "hash": "633c027776f9b137",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6345,12 +6350,12 @@
     "v": 2
   },
   "projects/stamp-double-reed-alabama-ny": {
-    "hash": "d29eaebd63d307e2",
-    "lastmod": "2026-12-15",
+    "hash": "90fa69eebdd28e7b",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/stargate-abilene-tx": {
-    "hash": "ac5e4f48812c0dec",
+    "hash": "a21b710ef7f71ea9",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6365,13 +6370,13 @@
     "v": 2
   },
   "projects/stream-phoenix": {
-    "hash": "091b7053c7efb1dd",
+    "hash": "48ff73fcc9cc2bb8",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/sunnyside-road-data-center-jessup-borough-pa": {
-    "hash": "7d39b44853e1f960",
-    "lastmod": "2026-12-15",
+    "hash": "85d01bf40fa9112d",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/t5-palmetto-ga": {
@@ -6385,13 +6390,13 @@
     "v": 2
   },
   "projects/tekpark-data-center-expansion-upper-macungie-township-pa": {
-    "hash": "dc76fe4d24758c92",
-    "lastmod": "2026-12-15",
+    "hash": "8bf03dbd95f4906a",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/terawulf-cayuga-lansing-ny": {
-    "hash": "111bde4309d72867",
-    "lastmod": "2026-12-15",
+    "hash": "b86f5c4b7711bb48",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/terawulf-justified-hawesville-ky": {
@@ -6405,18 +6410,18 @@
     "v": 2
   },
   "projects/tract-mountain-road-hanover-va": {
-    "hash": "ee631ad1d60ebeee",
-    "lastmod": "2026-12-15",
+    "hash": "cd9366b48317b000",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/triboro-industrial-park-data-center-jessup-olyphant-throop-boroughs-pa": {
-    "hash": "cabdf06c72bfbc60",
-    "lastmod": "2026-12-15",
+    "hash": "0fa20ac29466821d",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/trienergy-inc-stanton-farm-llc-south-huntingdon-township-pa": {
-    "hash": "bfaa7ab5f3770905",
-    "lastmod": "2026-12-15",
+    "hash": "9edc3c6ddf6349b6",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/tulare-county-moratorium-ca": {
@@ -6425,8 +6430,8 @@
     "v": 2
   },
   "projects/urbana-oh-thor-equities": {
-    "hash": "82cad51ba0ac28dc",
-    "lastmod": "2026-12-15",
+    "hash": "47bf29a920e026b8",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/valar-atomics-orangeville-ut": {
@@ -6445,7 +6450,7 @@
     "v": 2
   },
   "projects/vantage-tx1": {
-    "hash": "fe7f49b27d011a2d",
+    "hash": "342d14130ace9a98",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6455,8 +6460,8 @@
     "v": 2
   },
   "projects/verdantas-prologis-unnamed-data-center-allen-township-pa": {
-    "hash": "373d8d5fac8588e2",
-    "lastmod": "2026-12-15",
+    "hash": "6aad6da9a7d42a88",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/vermaland-la-osa-pinal-az": {
@@ -6465,13 +6470,13 @@
     "v": 2
   },
   "projects/west-hazelton-data-center-west-hazelton-borough-pa": {
-    "hash": "046d295f832945ee",
-    "lastmod": "2026-12-15",
+    "hash": "a8b58aed7b23bd68",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/wildcat-ridge-archbald-borough-pa": {
-    "hash": "746f0ee263ed417d",
-    "lastmod": "2026-12-15",
+    "hash": "b9f7823db2aeb177",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/wildwood-ranch-joplin-mo": {
@@ -6480,17 +6485,17 @@
     "v": 2
   },
   "projects/wyalusing-energy-center-wyalusing-township-pa": {
-    "hash": "9ecbf069b2d42249",
-    "lastmod": "2026-12-15",
+    "hash": "7df3a0d4893ffd3a",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/xai-colossus-memphis-tn": {
-    "hash": "a8c069737fad2c87",
+    "hash": "106716ff9acba65a",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "projects/xai-qts-atlanta": {
-    "hash": "929cd0f57424f45a",
+    "hash": "ec2c2f6783baa4f9",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6500,8 +6505,8 @@
     "v": 2
   },
   "projects/zediker-station-data-center-south-strabane-township-pa": {
-    "hash": "30512744502c2056",
-    "lastmod": "2026-12-15",
+    "hash": "a12c9cd11e98df43",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "puc": {
@@ -6540,12 +6545,12 @@
     "v": 2
   },
   "states/arizona": {
-    "hash": "cb77b3c680a589fb",
+    "hash": "53200bdc816d26b4",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "states/arkansas": {
-    "hash": "df5973df197d08fd",
+    "hash": "3b3342994831d5b6",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6575,12 +6580,12 @@
     "v": 2
   },
   "states/florida": {
-    "hash": "8e26ff4cb96f0a35",
-    "lastmod": "2026-12-15",
+    "hash": "d7e94bb9dae29683",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "states/georgia": {
-    "hash": "53cc97d83dd59a5f",
+    "hash": "0656b6cdf0d1358f",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6600,7 +6605,7 @@
     "v": 2
   },
   "states/indiana": {
-    "hash": "ba28074f796f4726",
+    "hash": "2fc843fcc68974d5",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6610,7 +6615,7 @@
     "v": 2
   },
   "states/kansas": {
-    "hash": "215574805bdb27d3",
+    "hash": "6127bf766abb248c",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6625,8 +6630,8 @@
     "v": 2
   },
   "states/maine": {
-    "hash": "acdfb71c11b80085",
-    "lastmod": "2026-12-15",
+    "hash": "e6d605a8c41c2ed1",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "states/maryland": {
@@ -6635,8 +6640,8 @@
     "v": 2
   },
   "states/massachusetts": {
-    "hash": "150e240c916602d1",
-    "lastmod": "2026-12-15",
+    "hash": "b28eb9a1ababcb66",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "states/michigan": {
@@ -6680,7 +6685,7 @@
     "v": 2
   },
   "states/new-jersey": {
-    "hash": "15c1f54be998118a",
+    "hash": "734018a12bb894f5",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6690,28 +6695,28 @@
     "v": 2
   },
   "states/new-york": {
-    "hash": "37a3abedcebeac1b",
+    "hash": "55fe97c16f1285f6",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "states/north-carolina": {
-    "hash": "249141f167b7a8d9",
+    "hash": "1eb1f0aed2deca82",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "states/north-dakota": {
-    "hash": "f1103ce341500ee7",
+    "hash": "cc42ccb2d6c6cde8",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "states/ohio": {
-    "hash": "a28b641bfe594e2d",
+    "hash": "de56303fef785fbc",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "states/oklahoma": {
-    "hash": "198ffcea53ca3795",
-    "lastmod": "2026-12-15",
+    "hash": "c08dd5d5f8f86999",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "states/oregon": {
@@ -6720,7 +6725,7 @@
     "v": 2
   },
   "states/pennsylvania": {
-    "hash": "c452ba829fe94009",
+    "hash": "98499027bfd55d0c",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6740,12 +6745,12 @@
     "v": 2
   },
   "states/tennessee": {
-    "hash": "49db11aaa8669796",
-    "lastmod": "2026-12-15",
+    "hash": "19a3ee385088a1fd",
+    "lastmod": "2026-12-16",
     "v": 2
   },
   "states/texas": {
-    "hash": "9b837345cd016b38",
+    "hash": "84396856fab7c533",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6760,17 +6765,17 @@
     "v": 2
   },
   "states/virginia": {
-    "hash": "5beb4ebbc77b5f9f",
+    "hash": "a69dfa52fb4d9457",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "states/washington": {
-    "hash": "1a188084529c0139",
+    "hash": "e3a13cd243bb9df0",
     "lastmod": "2026-12-16",
     "v": 2
   },
   "states/west-virginia": {
-    "hash": "de9ce9520890eb32",
+    "hash": "f047ef64e906d74c",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6785,7 +6790,7 @@
     "v": 2
   },
   "story-tracker": {
-    "hash": "375a4d6d4656cde3",
+    "hash": "a47526cc9d4be01c",
     "lastmod": "2026-12-16",
     "v": 2
   },
@@ -6795,7 +6800,7 @@
     "v": 2
   },
   "videos": {
-    "hash": "eb9bd9e0b0509e66",
+    "hash": "b5582ee75536ca6d",
     "lastmod": "2026-12-16",
     "v": 2
   }
