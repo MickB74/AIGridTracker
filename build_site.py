@@ -1383,7 +1383,9 @@ def _hero_search_json(news_only_communities=None):
         loc = str(m.locality)
         st = str(m.state)
         key = (loc, st)
-        if key in seen:
+        if key in seen or _mora_is_statewide(m):
+            # Statewide rows have no page of their own; the state page
+            # entries below cover them.
             continue
         seen.add(key)
         slug = _loc_slug(loc, st)
@@ -1734,7 +1736,7 @@ def _mora_map_svg():
     for m in rows:
         x, y = _xy(float(m.lat), float(m.lon))
         color = _MORA_STATUS_DOT.get(m.effective_status, "#9ca3af")
-        href = f"communities/{_loc_slug(m.locality, m.state)}.html"
+        href = _mora_href(m)
         title = f"{esc(str(m.locality))}, {esc(str(m.state))} — {esc(str(m.effective_status))}"
         dots.append(
             f'<a href="{href}"><circle cx="{x:.1f}" cy="{y:.1f}" r="4.4" '
@@ -2501,7 +2503,7 @@ def build_state(state, news_only=None):
     mora_html = ""
     if not moras.empty:
         rows = "\n".join(
-            f"<tr><td><a href=\"../communities/{_loc_slug(m.locality, m.state)}.html\">"
+            f"<tr><td><a href=\"{_mora_href(m, '../')}\">"
             f"{esc(str(m.locality))}</a></td><td>{esc(str(m.level))}</td>"
             f"<td>{_mora_status_cell(m)}</td>"
             f"<td>{cell(m.note, dash='')}</td>"
@@ -7368,7 +7370,7 @@ def build_moratorium_list():
         checked = _mora_human_date(m.as_of) or "—"
         rows.append(
             f'<tr data-state="{esc(str(m.state))}" data-status="{esc(status)}">'
-            f'<td><a href="communities/{_loc_slug(m.locality, m.state)}.html">'
+            f'<td><a href="{_mora_href(m)}">'
             f'{esc(str(m.locality))}</a></td>'
             f'<td>{esc(st_name)}</td>'
             f'<td>{esc(str(m.level))}</td>'
@@ -7651,7 +7653,7 @@ def build_moratoriums():
     _table_rows = [
         {"id": str(m.id), "state": str(m.state), "status": _row_status(m),
          "html": (
-            f"<td><a href=\"communities/{_loc_slug(m.locality, m.state)}.html\">"
+            f"<td><a href=\"{_mora_href(m)}\">"
             f"{esc(str(m.locality))}</a></td>"
             f"<td><a href=\"states/{slugify(STATE_PUCS_DF[STATE_PUCS_DF['abbrev'] == m.state].iloc[0]['state'])}.html\">"
             f"{esc(str(m.state))}</a></td>"
@@ -8156,6 +8158,32 @@ def _abbr_to_state():
     return dict(zip(STATE_PUCS_DF["abbrev"], STATE_PUCS_DF["state"]))
 
 
+def _state_mora_anchor(state_name):
+    """Id of the state page's moratorium table section. Section ids are made
+    from the h2 text ("Pushback already happening in <State>"), so build it
+    the same way."""
+    return "s-" + re.sub(r"[^a-z0-9]+", "-",
+                         f"pushback already happening in {state_name}".lower()).strip("-")
+
+
+def _mora_is_statewide(m):
+    """A statewide row (a bill, a governor's directive, a tax change) has no
+    town of its own. It lives on its state page's moratorium section, not on
+    a /communities/ page: a town-style page for "Kansas (SB 531)" duplicated
+    the state page and drew almost no clicks."""
+    return str(m.level) == "State"
+
+
+def _mora_href(m, prefix=""):
+    """Link to a moratorium row's page: its community briefing, or for a
+    statewide row its state page's moratorium section. `prefix` is the path
+    back to the site root ("" or "../")."""
+    if _mora_is_statewide(m):
+        name = _abbr_to_state().get(str(m.state), str(m.state))
+        return f"{prefix}states/{slugify(name)}.html#{_state_mora_anchor(name)}"
+    return f"{prefix}communities/{_loc_slug(m.locality, m.state)}.html"
+
+
 def _local_projects_section_html(locality, state):
     """"The project on the table" section — the tracked PROJECTS_DF rows for
     this (locality, state), with the derived stage, the key facts, the last
@@ -8620,7 +8648,10 @@ def build_community(m, news_group=None):
 
     # The rest of the state's fights — internal links between locality pages.
     sibs = MORATORIUMS_DF[(MORATORIUMS_DF["state"] == str(m.state))
-                          & (MORATORIUMS_DF["locality"] != loc)]
+                          & (MORATORIUMS_DF["locality"] != loc)
+                          # A statewide row sits at the capital's
+                          # coordinates, so it read as "0 mi" from there.
+                          & (MORATORIUMS_DF["level"] != "State")]
     sibs_html = ""
     if not sibs.empty:
         # Nearest eight by great-circle distance, not the whole state: New
@@ -8638,7 +8669,7 @@ def build_community(m, news_group=None):
             return 3959 * 2 * math.asin(math.sqrt(h))
         ranked = sorted(sibs.itertuples(), key=_dist)[:8]
         items = "\n".join(
-            f'<li><a href="{_loc_slug(s.locality, s.state)}.html">'
+            f'<li><a href="{_mora_href(s, "../")}">'
             f'{esc(str(s.locality))}</a>'
             + (f' <span class="muted">({int(round(_dist(s)))} mi)</span>'
                if _dist(s) < 1e8 else "")
@@ -8648,8 +8679,8 @@ def build_community(m, news_group=None):
 <section>
   <h2>Nearby in {esc(state_name)}</h2>
   <ul>{items}</ul>
-  <p class="muted">All {len(sibs) + 1} tracked actions in {esc(state_name)}
-  are on the <a href="../states/{state_slug}.html#s-moratoriums">state
+  <p class="muted">All {int((MORATORIUMS_DF["state"] == str(m.state)).sum())} tracked actions in {esc(state_name)}
+  are on the <a href="../states/{state_slug}.html#{_state_mora_anchor(state_name)}">state
   page</a>.</p>
 </section>"""
 
@@ -8807,6 +8838,13 @@ def build_locality_news_page(locality, state, group):
         f"documented moratorium on file for this locality.",
         body, f"{SITE_URL}/communities/{slug}", depth=1,
         og_image=_og_image(f"state-{state_slug}"),
+        # Kept out of Google: these pages carry only matched headlines, and
+        # the name match pulls in other places (South Bristol NY on Bristol
+        # IN, Hillsborough FL on Hillsborough NC). In the 28 days to
+        # 2026-12-15 the 62 of them drew 263 impressions and 2 clicks.
+        # "follow" keeps the links on them counting. They also stay out of
+        # sitemap.xml (see _NOINDEX_PATHS in main).
+        og_extra='<meta name="robots" content="noindex, follow">',
         jsonld=_breadcrumb(
             ("Home", SITE_URL),
             ("Communities", f"{SITE_URL}/communities/"),
@@ -8828,7 +8866,7 @@ def build_communities_index(news_only_groups=None):
                             key=lambda kv: abbr2name.get(kv[0], kv[0])):
         state_name = abbr2name.get(abbr, abbr)
         items = "\n".join(
-            f'<li><a href="{_loc_slug(m.locality, m.state)}.html">'
+            f'<li><a href="{_mora_href(m, "../")}">'
             f'{esc(str(m.locality))}</a> — {_mora_status_cell(m)}</li>'
             for m in grp.itertuples())
         sections += (
@@ -9957,7 +9995,7 @@ def build_project_page(p, news_group=None):
     m = _project_mora_match(p)
     if m is not None:
         mesh.append(
-            f'<li><a href="../communities/{_loc_slug(m.locality, m.state)}.html">'
+            f'<li><a href="{_mora_href(m, "../")}">'
             f'{esc(str(m.locality))} community briefing</a> — '
             f'{_mora_status_cell(m)}</li>')
     if state_link:
@@ -15023,7 +15061,7 @@ def build_state_feeds(story_archive):
             desc = note or f"Moratorium status: {status}"
             guid = f"mora-{slugify(loc)}-{abbr}".lower()
             items.append((pub_dt, title, desc, guid,
-                          f"{SITE_URL}/communities/{_loc_slug(loc, abbr)}"))
+                          SITE_URL + "/" + _mora_href(m).replace(".html", "")))
 
         stories = [s for s in story_archive
                    if s.get("state") == abbr and s.get("title")]
@@ -15373,7 +15411,8 @@ def build_changes_page():
     log = sorted(_MORA_CHANGES_LOG, key=lambda c: c["date"], reverse=True)
     _KIND = {"added": "New", "status_changed": "Status changed",
              "extended": "Extended", "shortened": "Shortened"}
-    _slugs = {_loc_slug(r.locality, r.state) for r in MORATORIUMS_DF.itertuples()}
+    _slugs = {_loc_slug(r.locality, r.state) for r in MORATORIUMS_DF.itertuples()
+              if not _mora_is_statewide(r)}
     weeks = {}
     for c in log:
         d = _dt.date.fromisoformat(c["date"])
@@ -15605,7 +15644,8 @@ def main():
                  if (loc, st) not in _mora_localities and g["count"] >= 4]
     _locality_slugs = {(story_tracker.clean_locality(str(_m.locality)), str(_m.state)):
                        _loc_slug(_m.locality, _m.state)
-                       for _m in MORATORIUMS_DF.itertuples()}
+                       for _m in MORATORIUMS_DF.itertuples()
+                       if not _mora_is_statewide(_m)}
     _locality_slugs.update({(loc, st): _loc_slug(loc, st) for loc, st, _ in _news_only})
 
     shutil.rmtree(WEB, ignore_errors=True)
@@ -15729,14 +15769,20 @@ def main():
         build_communities_index(_news_only), encoding="utf-8")
     _community_paths = []
     for _m in MORATORIUMS_DF.itertuples():
+        if _mora_is_statewide(_m):
+            # Covered on its state page. The retired-paths step below
+            # redirects the old /communities/ URL there.
+            continue
         _cslug = _loc_slug(_m.locality, _m.state)
         _news_group = _groups_by_locality.get(
             (story_tracker.clean_locality(str(_m.locality)), str(_m.state)))
         (WEB / "communities" / f"{_cslug}.html").write_text(
             build_community(_m, news_group=_news_group), encoding="utf-8")
         _community_paths.append(f"communities/{_cslug}")
+    _noindex_paths = set()
     for _loc, _st, _g in _news_only:
         _cslug = _loc_slug(_loc, _st)
+        _noindex_paths.add(f"communities/{_cslug}")
         (WEB / "communities" / f"{_cslug}.html").write_text(
             build_locality_news_page(_loc, _st, _g), encoding="utf-8")
         _community_paths.append(f"communities/{_cslug}")
@@ -15884,8 +15930,12 @@ def main():
     _hash_file.write_text(
         json.dumps(_hash_data, indent=2, sort_keys=True) + "\n",
         encoding="utf-8")
+    # Noindexed pages stay in `paths` (so they keep their hash and are not
+    # mistaken for retired URLs) but are left out of the sitemap, which
+    # should list only pages we ask Google to index.
     (WEB / "sitemap.xml").write_text(
-        build_sitemap(_sitemap_entries), encoding="utf-8")
+        build_sitemap([e for e in _sitemap_entries
+                       if e[0] not in _noindex_paths]), encoding="utf-8")
     (WEB / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
     (WEB / "robots.txt").write_text(
         "# All crawlers welcome\n"
