@@ -6054,7 +6054,7 @@ Progress-Index, as reported by Virginia Lawyers Weekly, said the
 administration's regulatory approach "supersedes any effort to block them
 from being developed," pointing to the new consumption tax and an SCC
 directive on transmission costs. No pause. The site's [state
-row](/communities/virginia-statewide-pause-request-va.html) records it as
+row](/states/virginia.html#s-pushback-already-happening-in-virginia) records it as
 rejected.
 
 ## What the state did instead
