@@ -64,6 +64,188 @@ cloud provider, data-center developer, or advocacy group.
 
 BLOG_STORIES = [
     {
+        "id": "december-moratorium-end-dates-extensions-2026",
+        "art": "moratorium",
+        "section": "stories",
+        "title": (
+            "Your Moratorium's End Date Is Probably Wrong: Five December "
+            "Deadlines, Four Extensions and One Lapse"
+        ),
+        "seo_title": "Data center moratoriums ending in December: check first",
+        "date": _dt.date(2026, 12, 16),
+        "author": "GridWatch AI",
+        "tags": ["moratorium", "North Carolina", "Oklahoma", "Maryland",
+                 "Tennessee", "zoning", "extension"],
+        "summary": (
+            "Fifty-three moratoriums in our tracker carry an end date in "
+            "December 2026. We checked five of them. Cumberland County, "
+            "Oklahoma City, Tulsa and Frederick County have all extended "
+            "theirs, two of them months ago, while Nashville's ran out on "
+            "Dec. 1 with no plan to renew. The date printed on a tracker, "
+            "including ours, is where you start checking, not the answer."
+        ),
+        "body": """
+Most of the data center moratoriums passed in the first half of 2026 were
+written for six months, and a six-month pause adopted in June runs out in
+December. Fifty-three entries in our
+[moratorium tracker](/moratoriums.html) record an end date somewhere in
+December 2026.
+
+We picked five of those places and checked what had actually happened. Four
+had extended their pause. One let it lapse. Three of the four extensions
+passed weeks or months ago, and our tracker still showed the old December
+end date for all four.
+
+That is the point of this post. If your town's moratorium is about to run
+out, the end date you have read on a tracker, in a news story from June, or
+on this site may already be out of date. The only answer that counts is the
+latest agenda and minutes of the body that passed it.
+
+---
+
+## Cumberland County, North Carolina: extended Monday, to June 15
+
+Cumberland County's six-month moratorium was due to end on Dec. 15. The day
+before, at a special meeting, the Board of Commissioners
+[unanimously approved an ordinance extending it six more months, through
+June 15, 2027](https://www.cumberlandcountync.gov/departments/public-information-group/public-information/news-releases/news-release-full-story/2026/12/15/cumberland-county-commissioners-dec.-14-special-meeting-wrap-up),
+according to the county's own release. CityView, which covered the meeting,
+[reports the vote as 7-0](https://www.cityviewnc.com/stories/cumberland-county-extends-data-center-moratorium/)
+and says the extension brings the pause to a full year.
+
+The county release describes the scope: the moratorium applies to
+development permits for data centers, data processing facilities,
+cryptocurrency mining operations and similar uses within the county's zoning
+jurisdiction. It does not cover land zoned by the cities and towns, which is
+why Fayetteville
+[passed its own 180-day moratorium the week before](/blog/week-in-review-2026-12-13.html).
+
+Per CityView, the commissioners are still working with staff on a proposed
+ordinance, and the board can end the moratorium before June 15 if those
+rules are adopted sooner. Three residents spoke at the hearing; all three
+supported the extension. Neither source gives a date for the draft
+ordinance.
+
+## Oklahoma City: extended in November, to the end of 2027
+
+Oklahoma City's pause was written to run through December 2026. On Nov. 10,
+the City Council
+[unanimously approved an ordinance extending it through Dec. 31, 2027](https://www.okc.gov/News-articles/Oklahoma-City-Council-extends-moratorium-on-new-data-centers),
+effective immediately, according to the city.
+
+It is narrower than many: it suspends new applications, rezoning requests and
+permits for construction or expansion of data centers with electrical loads
+over 75 megawatts. Smaller facilities are not covered. The city says it can
+lift the moratorium early if the council approves zoning-code amendments for
+data centers before the end date.
+
+Next door, [KGOU reported](https://www.kgou.org/energy/2026-11-11/central-oklahoma-cities-extend-pause-on-data-center-development)
+that Edmond is continuing its own pause until the end of next June, and that
+Edmond's covers all data centers rather than only large ones.
+
+## Tulsa: extended Dec. 2, to March 31
+
+Tulsa's moratorium, adopted in March at the request of Councilor Laura
+Bellis, was set to expire at the end of December,
+[per Public Radio Tulsa](https://www.publicradiotulsa.org/local-regional/2026-11-19/tulsa-councilors-likely-to-pass-data-center-moratorium-extension).
+On Dec. 2 the City Council
+[voted unanimously to extend it through March 31, 2027](https://www.newson6.com/tulsa-oklahoma-news/tulsa-data-center-moratorium-retail-pet-sale-ban);
+[KJRH notes](https://www.kjrh.com/news/local-news/council-extends-data-center-moratorium-oks-ordinance-that-would-effectively-close-tulsa-petland)
+that one councilor was absent.
+
+Tulsa's extension is short on purpose. According to the
+[Tulsa Flyer](https://tulsaflyer.org/2026/12/02/government/post/tulsa-data-center-moratorium-likely-extension-through-2027/),
+the pause lasts until new regulations are adopted or until March 31,
+whichever comes first. The Flyer describes the zoning changes the city's
+planning department recommended in October: a separate data center category
+split into three size classes, hyperscale facilities allowed only in
+moderate or heavy industrial districts, a 1,500-foot setback for buildings
+and outdoor equipment from agricultural or residential districts, and a
+500-foot landscape buffer around large sites. Those are recommendations, not
+law. Planning director Susan Miller told the Flyer the second reading would
+not come until January, and the rules take effect 30 days after the mayor
+signs and they are published.
+
+## Frederick County, Maryland: extended in September, and now in court
+
+Frederick County's pause on new data center applications began July 1 and
+was originally set to run through Dec. 31, 2026. On Sept. 14, County
+Executive Jessica Fitzwater extended it to July 1, 2027, the
+[Frederick News-Post reported](https://www.yahoo.com/news/politics/articles/updated-data-center-developer-sues-035900545.html),
+on the same day she rejected a proposed development rights and
+responsibilities agreement with the developer Catellus.
+
+In October, Quantum Maryland LLC, managed by Catellus, sued the county,
+Fitzwater and the Planning Commission in Frederick County Circuit Court,
+according to the same report. The complaint argues zoning authority belongs
+to the County Council, not the executive, and asks the court to overturn the
+moratorium and award damages. Fitzwater called the suit "rife with factual
+errors and outright lies" and said the county would fight it. We have not
+found a ruling.
+
+Anyone reading a December 2026 end date for Frederick County, on our tracker
+or elsewhere, is reading a date that was superseded three months ago.
+
+## Nashville: lapsed Dec. 1, not renewed
+
+Nashville is the counterexample. Metro Council adopted permanent data
+center regulations in July, and its temporary moratorium expired on Dec. 1.
+The
+[Nashville Banner reported](https://nashvillebanner.com/2026/11/25/nashville-data-center-moratorium-expiration-litigation/)
+the week before that no extension had been filed. A spokesperson for the
+mayor told the Banner there was "not currently a plan to extend" it.
+Councilmember Rollin Horton said it made sense to rely on the permanent rules
+instead.
+
+Community groups including Stand Up Nashville, the Nashville NAACP and the
+Sierra Club's Middle Tennessee Group
+[asked the council to extend it anyway](https://www.newschannel5.com/news/nashville-data-center-moratorium-ends-as-metro-council-advances-new-regulation),
+NewsChannel 5 reported, pointing to a mayor's impact assessment that
+identified 13 areas needing further evaluation. As the pause ended, the council
+passed the first of three readings of a bill that would require data center
+operators to submit and guarantee plans for decommissioning their
+facilities.
+
+Nashville shows what the end of a pause does and does not change. The July
+zoning rules stay in force. But the DC Blox project near the zoo, which was
+filed before them, is still being fought over in federal court and at the
+Board of Zoning Appeals, and Metro's zoning administrator told the Banner
+the filing is subject to the rules in effect when it was made. A moratorium
+that ends does not reopen anything already filed, and one that is extended
+does not close it.
+
+---
+
+## What to check if your pause is about to run out
+
+- **Pull the latest agenda and minutes, not the original story.** Cumberland
+  County voted the day before its deadline. Frederick County's extension was
+  an executive order in September. Neither would show up in a search for the
+  June news coverage.
+- **Read the new end date and the early-exit clause together.** Oklahoma
+  City, Tulsa and Cumberland County can all end their pauses early once
+  regulations pass. The real deadline is the vote on the rules.
+- **Check what the pause covers.** Oklahoma City's applies only above 75
+  megawatts. Cumberland County's stops at the county's zoning jurisdiction.
+- **Find out what's already filed.** In Nashville and elsewhere, projects
+  filed before a rule took effect are arguing that it does not apply to
+  them.
+- **Tell us when we're wrong.** Our entries for Oklahoma City, Tulsa,
+  Frederick County and Cumberland County still showed December end dates
+  when we started this post. Each entry links to its source and the date we
+  read it; if your locality's has moved on, the newer document is what we
+  need.
+
+**See also:** [Moratorium tracker](/moratoriums.html) ·
+[Cumberland County, NC](/communities/cumberland-county-nc.html) ·
+[Oklahoma City, OK](/communities/oklahoma-city-ok.html) ·
+[Tulsa, OK](/communities/tulsa-ok.html) ·
+[Edmond, OK](/communities/edmond-ok.html) ·
+[Frederick County, MD](/communities/frederick-county-md.html) ·
+[Nashville, TN](/communities/nashville-tn.html)
+""",
+    },
+    {
         "id": "week-in-review-2026-12-13",
         "art": "review",
         "section": "stories",

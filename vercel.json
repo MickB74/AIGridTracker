@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/december-moratorium-end-dates-extensions-2026",
+      "destination": "/blog/december-moratorium-end-dates-extensions-2026",
+      "permanent": true
+    },
+    {
       "source": "/week-in-review-2026-12-13",
       "destination": "/blog/week-in-review-2026-12-13",
       "permanent": true
