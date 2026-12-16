@@ -87,33 +87,33 @@
 
 <section id="site-view">
   <h2>Site view</h2>
-  <div class="note warn"><p><strong>Approximate location.</strong> We have not yet recorded this project's exact site, so the map is centred on the town or county, not the parcel. Distances, rings and nearby schools appear once a sourced site point is added.</p></div>
+  
   <div class="sv-controls" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 8px">
     <label>Compare with imagery from <select id="sv-then"><option value="3692">Nov 2026</option><option value="13192">Dec 2025</option><option value="16453" selected>Dec 2024</option><option value="56102">Dec 2023</option><option value="45134">Dec 2022</option><option value="26120">Dec 2021</option><option value="29260">Dec 2020</option><option value="4756">Dec 2019</option><option value="23448">Dec 2018</option><option value="25521">Nov 2017</option><option value="18966">Dec 2016</option><option value="28163">Dec 2015</option><option value="5844">Dec 2014</option></select></label>
     <label>Then <input type="range" id="sv-fade" min="0" max="100" value="100" aria-label="Fade between then and now"> Now</label>
   </div>
   <div id="sv-map" style="height:460px;border-radius:8px;background:#0f172a" role="img" aria-label="Satellite map of the site"></div>
   <noscript><p class="muted">The map needs JavaScript; the site points and school list below do not.</p></noscript>
-  
+  <p class="muted"><span style="color:#38bdf8">&#9679;</span> data center · <span style="color:#facc15">&#9679;</span> public school · dashed rings at ½, 1 and 2 miles</p>
   <p class="muted"><strong>How to read this:</strong> drag the slider toward
   <em>Then</em> to see the same ground in an older Esri imagery release — cleared
   land, new roofs and turbine pads show up as the difference. Release dates are
   when Esri published the mosaic; the photo itself may be older.</p>
-  
-  
+  <h3>Site points</h3><ul><li><strong>Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1</strong> — City of Lancaster (Lancaster County) · <a href="https://gis.dep.pa.gov/DataCenterPermitTracker/" rel="nofollow">source</a> <span class="muted">(Latitude/longitude PA DEP publishes for project 10000012 in its Data Center Permit Tracker)</span></li><li><strong>CoreWeave Lancaster Greenfield site</strong> — 216 Greenfield Rd, Lancaster, PA · <a href="https://epoch.ai/data/ai-data-centers" rel="nofollow">source</a> <span class="muted">(OpenStreetMap Nominatim address match (© OpenStreetMap contributors, ODbL), from the street address in Epoch AI&#x27;s &#x27;AI data centers&#x27; dataset (CC BY 4.0))</span></li></ul>
+  <h3>Public schools within 2 miles (7)</h3><div class="table-scroll"><table><thead><tr><th>School</th><th>Address</th><th>Miles</th><th>Nearest site point</th></tr></thead><tbody><tr><td>Burrowes El Sch</td><td>1001 E Orange St, Lancaster, PA</td><td style="text-align:right">1.34</td><td>Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1</td></tr><tr><td>Lincoln MS</td><td>1001 Lehigh Ave, Lancaster, PA</td><td style="text-align:right">1.39</td><td>Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1</td></tr><tr><td>Wickersham El Sch</td><td>401 N Reservoir St, Lancaster, PA</td><td style="text-align:right">1.64</td><td>Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1</td></tr><tr><td>McCaskey Campus</td><td>445 N Reservoir St, Lancaster, PA</td><td style="text-align:right">1.65</td><td>Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1</td></tr><tr><td>Schaeffer Sch</td><td>875 Pleasure Rd, Lancaster, PA</td><td style="text-align:right">1.83</td><td>Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1</td></tr><tr><td>Conestoga Valley SHS</td><td>2110 Horseshoe Rd, Lancaster, PA</td><td style="text-align:right">1.85</td><td>CoreWeave Lancaster Greenfield site</td></tr><tr><td>Gerald G Huesken MS</td><td>2114 Horseshoe Rd, Lancaster, PA</td><td style="text-align:right">1.99</td><td>CoreWeave Lancaster Greenfield site</td></tr></tbody></table></div><p class="muted">Straight-line distance from the nearest site point. Source: <a href="https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0" rel="nofollow">NCES EDGE public school locations, 2024-25</a>, read 2026-12-16. Public schools only — private schools, day cares and hospitals are not included.</p>
   <h3>Watch it yourself</h3>
   <ul>
-    <li><a href="https://worldview.earthdata.nasa.gov/?v=-76.609,39.699,-75.909,40.399&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
+    <li><a href="https://worldview.earthdata.nasa.gov/?v=-76.607,39.698,-75.907,40.398&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
     <span class="muted">(a viewer, not a measurement: hourly satellite readings
     you can step through by date; clouds and wind matter).</span></li>
-    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-76.25922%2C40.04868%2C16" rel="nofollow">Esri World Imagery Wayback</a>
+    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-76.25737%2C40.04795%2C16" rel="nofollow">Esri World Imagery Wayback</a>
     <span class="muted">— every archived imagery release, side by side.</span></li>
-    <li><a href="https://www.openstreetmap.org/#map=16/40.04868/-76.25922" rel="nofollow">OpenStreetMap</a>
+    <li><a href="https://www.openstreetmap.org/#map=16/40.04795/-76.25737" rel="nofollow">OpenStreetMap</a>
     <span class="muted">— street map, building footprints, addresses.</span></li>
   </ul>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script type="application/json" id="sv-data">{"center": [40.04868, -76.25922], "precise": false, "rings": [0.5, 1, 2], "sites": [{"label": "City of Lancaster (Lancaster County) (approximate)", "kind": "other", "address": "", "lat": 40.04868, "lon": -76.259216}], "schools": []}</script>
+  <script type="application/json" id="sv-data">{"center": [40.04795, -76.25737], "precise": true, "rings": [0.5, 1, 2], "sites": [{"label": "Lancaster AI Hub East [formerly referred to as 216 Greenfield Road (Chirisa Technology Parks)] - Phase 1", "kind": "data_center", "address": "City of Lancaster (Lancaster County)", "lat": 40.04868, "lon": -76.259216}, {"label": "CoreWeave Lancaster Greenfield site", "kind": "data_center", "address": "216 Greenfield Rd, Lancaster, PA", "lat": 40.04722, "lon": -76.255531}], "schools": [{"name": "Burrowes El Sch", "lat": 40.0423, "lon": -76.2831, "miles": 1.34}, {"name": "Lincoln MS", "lat": 40.04687, "lon": -76.2853, "miles": 1.39}, {"name": "Wickersham El Sch", "lat": 40.04652, "lon": -76.29006, "miles": 1.64}, {"name": "McCaskey Campus", "lat": 40.04808, "lon": -76.29047, "miles": 1.65}, {"name": "Schaeffer Sch", "lat": 40.0594, "lon": -76.2908, "miles": 1.83}, {"name": "Conestoga Valley SHS", "lat": 40.0503, "lon": -76.2208, "miles": 1.85}, {"name": "Gerald G Huesken MS", "lat": 40.04727, "lon": -76.21784, "miles": 1.99}]}</script>
   <script>
 (function(){
   var box=document.getElementById('sv-map'), raw=document.getElementById('sv-data');

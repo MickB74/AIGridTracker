@@ -18,14 +18,14 @@
 <meta property="og:url" content="https://aigridwatch.com/projects/sunnyside-road-data-center-jessup-borough-pa">
 <meta property="og:site_name" content="AI GridWatch">
 <meta property="og:locale" content="en_US">
-<meta property="article:modified_time" content="2026-12-15">
+<meta property="article:modified_time" content="2026-12-16">
 <meta property="og:image" content="https://aigridwatch.com/assets/og/state-pennsylvania.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aigridwatch.com/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://aigridwatch.com/projects"}, {"@type": "ListItem", "position": 3, "name": "Sunnyside Road Data Center", "item": "https://aigridwatch.com/projects/sunnyside-road-data-center-jessup-borough-pa"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://aigridwatch.com/projects/sunnyside-road-data-center-jessup-borough-pa", "name": "Sunnyside Road Data Center, PA: Rumored", "dateModified": "2026-12-15"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://aigridwatch.com/projects/sunnyside-road-data-center-jessup-borough-pa", "name": "Sunnyside Road Data Center, PA: Rumored", "dateModified": "2026-12-16"}</script>
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/logo.svg" as="image" type="image/svg+xml">
 <link rel="dns-prefetch" href="//gc.zgo.at">
@@ -73,20 +73,20 @@
 
 <section id="site-view">
   <h2>Site view</h2>
-  <div class="note warn"><p><strong>Approximate location.</strong> We have not yet recorded this project's exact site, so the map is centred on the town or county, not the parcel. Distances, rings and nearby schools appear once a sourced site point is added.</p></div>
+  
   <div class="sv-controls" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 8px">
     <label>Compare with imagery from <select id="sv-then"><option value="3692">Nov 2026</option><option value="13192">Dec 2025</option><option value="16453">Dec 2024</option><option value="56102">Dec 2023</option><option value="45134">Dec 2022</option><option value="26120">Dec 2021</option><option value="29260">Dec 2020</option><option value="4756">Dec 2019</option><option value="23448" selected>Dec 2018</option><option value="25521">Nov 2017</option><option value="18966">Dec 2016</option><option value="28163">Dec 2015</option><option value="5844">Dec 2014</option></select></label>
     <label>Then <input type="range" id="sv-fade" min="0" max="100" value="100" aria-label="Fade between then and now"> Now</label>
   </div>
   <div id="sv-map" style="height:460px;border-radius:8px;background:#0f172a" role="img" aria-label="Satellite map of the site"></div>
   <noscript><p class="muted">The map needs JavaScript; the site points and school list below do not.</p></noscript>
-  
+  <p class="muted"><span style="color:#38bdf8">&#9679;</span> data center · <span style="color:#facc15">&#9679;</span> public school · dashed rings at ½, 1 and 2 miles</p>
   <p class="muted"><strong>How to read this:</strong> drag the slider toward
   <em>Then</em> to see the same ground in an older Esri imagery release — cleared
   land, new roofs and turbine pads show up as the difference. Release dates are
   when Esri published the mosaic; the photo itself may be older.</p>
-  
-  
+  <h3>Site points</h3><ul><li><strong>Sunnyside Road Data Center (Sunnyside Road Associates LLC)</strong> — Jessup Borough (Lackawanna County) · <a href="https://gis.dep.pa.gov/DataCenterPermitTracker/" rel="nofollow">source</a> <span class="muted">(Latitude/longitude PA DEP publishes for project 10000039 in its Data Center Permit Tracker)</span></li></ul>
+  <h3>Public schools within 2 miles (1)</h3><div class="table-scroll"><table><thead><tr><th>School</th><th>Address</th><th>Miles</th><th>Nearest site point</th></tr></thead><tbody><tr><td>Valley View El Ctr</td><td>901 Main Street, Peckville, PA</td><td style="text-align:right">1.91</td><td>Sunnyside Road Data Center (Sunnyside Road Associates LLC)</td></tr></tbody></table></div><p class="muted">Straight-line distance from the nearest site point. Source: <a href="https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0" rel="nofollow">NCES EDGE public school locations, 2024-25</a>, read 2026-12-16. Public schools only — private schools, day cares and hospitals are not included.</p>
   <h3>Watch it yourself</h3>
   <ul>
     <li><a href="https://worldview.earthdata.nasa.gov/?v=-75.901,41.118,-75.201,41.818&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
@@ -99,7 +99,7 @@
   </ul>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script type="application/json" id="sv-data">{"center": [41.46819, -75.55066], "precise": false, "rings": [0.5, 1, 2], "sites": [{"label": "Jessup Borough (Lackawanna County) (approximate)", "kind": "other", "address": "", "lat": 41.468192, "lon": -75.550657}], "schools": []}</script>
+  <script type="application/json" id="sv-data">{"center": [41.46819, -75.55066], "precise": true, "rings": [0.5, 1, 2], "sites": [{"label": "Sunnyside Road Data Center (Sunnyside Road Associates LLC)", "kind": "data_center", "address": "Jessup Borough (Lackawanna County)", "lat": 41.468192, "lon": -75.550657}], "schools": [{"name": "Valley View El Ctr", "lat": 41.4784, "lon": -75.585, "miles": 1.91}]}</script>
   <script>
 (function(){
   var box=document.getElementById('sv-map'), raw=document.getElementById('sv-data');

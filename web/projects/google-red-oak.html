@@ -87,33 +87,33 @@
 
 <section id="site-view">
   <h2>Site view</h2>
-  <div class="note warn"><p><strong>Approximate location.</strong> We have not yet recorded this project's exact site, so the map is centred on the town or county, not the parcel. Distances, rings and nearby schools appear once a sourced site point is added.</p></div>
+  
   <div class="sv-controls" style="display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 8px">
     <label>Compare with imagery from <select id="sv-then"><option value="3692">Nov 2026</option><option value="13192">Dec 2025</option><option value="16453">Dec 2024</option><option value="56102">Dec 2023</option><option value="45134" selected>Dec 2022</option><option value="26120">Dec 2021</option><option value="29260">Dec 2020</option><option value="4756">Dec 2019</option><option value="23448">Dec 2018</option><option value="25521">Nov 2017</option><option value="18966">Dec 2016</option><option value="28163">Dec 2015</option><option value="5844">Dec 2014</option></select></label>
     <label>Then <input type="range" id="sv-fade" min="0" max="100" value="100" aria-label="Fade between then and now"> Now</label>
   </div>
   <div id="sv-map" style="height:460px;border-radius:8px;background:#0f172a" role="img" aria-label="Satellite map of the site"></div>
   <noscript><p class="muted">The map needs JavaScript; the site points and school list below do not.</p></noscript>
-  
+  <p class="muted"><span style="color:#38bdf8">&#9679;</span> data center · <span style="color:#facc15">&#9679;</span> public school · dashed rings at ½, 1 and 2 miles</p>
   <p class="muted"><strong>How to read this:</strong> drag the slider toward
   <em>Then</em> to see the same ground in an older Esri imagery release — cleared
   land, new roofs and turbine pads show up as the difference. Release dates are
   when Esri published the mosaic; the photo itself may be older.</p>
-  
-  
+  <h3>Site points</h3><ul><li><strong>Google Red Oak</strong> — 330 Austin Blvd, Red Oak, TX 75154 · <a href="https://epoch.ai/data/ai-data-centers" rel="nofollow">source</a> <span class="muted">(OpenStreetMap Nominatim address match (© OpenStreetMap contributors, ODbL), from the street address in Epoch AI&#x27;s &#x27;AI data centers&#x27; dataset (CC BY 4.0))</span></li></ul>
+  <h3>Public schools within 2 miles (3)</h3><div class="table-scroll"><table><thead><tr><th>School</th><th>Address</th><th>Miles</th><th>Nearest site point</th></tr></thead><tbody><tr><td>EASTRIDGE EL</td><td>725 E OVILLA RD, RED OAK, TX</td><td style="text-align:right">1.24</td><td>Google Red Oak</td></tr><tr><td>RED OAK EL</td><td>200 VALLEY RIDGE DR, RED OAK, TX</td><td style="text-align:right">1.29</td><td>Google Red Oak</td></tr><tr><td>RED OAK H S</td><td>220 S STATE HWY 342, RED OAK, TX</td><td style="text-align:right">1.93</td><td>Google Red Oak</td></tr></tbody></table></div><p class="muted">Straight-line distance from the nearest site point. Source: <a href="https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0" rel="nofollow">NCES EDGE public school locations, 2024-25</a>, read 2026-12-16. Public schools only — private schools, day cares and hospitals are not included.</p>
   <h3>Watch it yourself</h3>
   <ul>
-    <li><a href="https://worldview.earthdata.nasa.gov/?v=-97.150,32.170,-96.450,32.870&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
+    <li><a href="https://worldview.earthdata.nasa.gov/?v=-97.147,32.188,-96.447,32.888&amp;l=Reference_Labels_15m,Coastlines_15m,TEMPO_L3_NO2_Vertical_Column_Troposphere,VIIRS_NOAA20_CorrectedReflectance_TrueColor" rel="nofollow">NASA Worldview — TEMPO nitrogen dioxide over this area</a>
     <span class="muted">(a viewer, not a measurement: hourly satellite readings
     you can step through by date; clouds and wind matter).</span></li>
-    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-96.80000%2C32.52000%2C16" rel="nofollow">Esri World Imagery Wayback</a>
+    <li><a href="https://livingatlas.arcgis.com/wayback/#mapCenter=-96.79667%2C32.53763%2C16" rel="nofollow">Esri World Imagery Wayback</a>
     <span class="muted">— every archived imagery release, side by side.</span></li>
-    <li><a href="https://www.openstreetmap.org/#map=16/32.52000/-96.80000" rel="nofollow">OpenStreetMap</a>
+    <li><a href="https://www.openstreetmap.org/#map=16/32.53763/-96.79667" rel="nofollow">OpenStreetMap</a>
     <span class="muted">— street map, building footprints, addresses.</span></li>
   </ul>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script type="application/json" id="sv-data">{"center": [32.52, -96.8], "precise": false, "rings": [0.5, 1, 2], "sites": [{"label": "Red Oak (approximate)", "kind": "other", "address": "", "lat": 32.52, "lon": -96.8}], "schools": []}</script>
+  <script type="application/json" id="sv-data">{"center": [32.53763, -96.79667], "precise": true, "rings": [0.5, 1, 2], "sites": [{"label": "Google Red Oak", "kind": "data_center", "address": "330 Austin Blvd, Red Oak, TX 75154", "lat": 32.537627, "lon": -96.796675}], "schools": [{"name": "EASTRIDGE EL", "lat": 32.53007, "lon": -96.77734, "miles": 1.24}, {"name": "RED OAK EL", "lat": 32.51901, "lon": -96.79568, "miles": 1.29}, {"name": "RED OAK H S", "lat": 32.50984, "lon": -96.79996, "miles": 1.93}]}</script>
   <script>
 (function(){
   var box=document.getElementById('sv-map'), raw=document.getElementById('sv-data');
