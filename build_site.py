@@ -77,6 +77,7 @@ from src.pdf_pack import build_health_pdf
 from src.us_map_data import US_MAP_PATHS, US_MAP_LABELS, US_MAP_VIEWBOX
 from src import company_complaints, story_tracker
 from src import epoch_estimates
+from src import community_ledger
 
 # The live domain. Canonical tags and the sitemap are built from this, so it
 # must be the domain users actually reach — pointing them at the *.vercel.app
@@ -7492,6 +7493,132 @@ def build_moratorium_list():
         ])
 
 
+def build_community_ledger_page():
+    """One table of every operating Epoch-matched campus: Epoch's capital
+    cost beside the stated value of its tax breaks, the largest payments it
+    made or committed to its community, and the permanent jobs cited. Each
+    figure links its source; nothing is summed (see src/community_ledger.py)."""
+    cl = community_ledger
+    sites = COMMUNITY_LEDGER.get("sites", {})
+    by_id = {str(p.get("id")): p for p in PROJECTS}
+    names = _abbr_to_state()
+
+    def link(it, text_key):
+        src = it.get("source") or ""
+        t = esc(str(it.get(text_key) or it.get("text") or ""))
+        return (f'{t} <a href="{esc(src)}" rel="noopener" target="_blank">'
+                f'{esc(cl.source_name(src))}</a>')
+
+    rows, n_dollar, empty = [], 0, []
+    order = sorted(sites, key=lambda k: -((EPOCH_ESTIMATES.get(k) or {}).get("capex_bn") or 0))
+    for pid in order:
+        site, p = sites[pid], by_id.get(pid)
+        if p is None:
+            continue
+        e = EPOCH_ESTIMATES.get(pid) or {}
+        capex = e.get("capex_bn") or 0
+        brk = cl.break_values(site)[:2]
+        paid = cl.paid_items(site)[:3]
+        jobs = cl.permanent_jobs(site)
+        n_items = len(site.get("incentives", [])) + len(site.get("community", []))
+        if cl.has_dollar_figure(site):
+            n_dollar += 1
+        if not n_items:
+            empty.append(p)
+        none = '<span class="muted">None found</span>'
+        brk_html = "<br>".join(
+            f'{link(it, "estimated_value_text")}<br><span class="muted">'
+            f'{esc(str(it.get("text") or ""))}</span>' for it in brk) or (
+            f'<span class="muted">{len(site.get("incentives", []))} listed, no value stated</span>'
+            if site.get("incentives") else none)
+        paid_html = "<br>".join(link(it, "text") for it in paid) or none
+        jobs_html = (none if not jobs else
+                     f"{jobs[0]:,}" if jobs[0] == jobs[1] else f"{jobs[0]:,} to {jobs[1]:,}")
+        st = str(p.get("state", ""))
+        rows.append(
+            f"<tr><td data-k=\"{esc(str(p.get('name')).lower())}\">"
+            f"<a href=\"projects/{esc(pid)}.html#costs-and-community\">{esc(str(p.get('name')))}</a>"
+            f"<br><span class=\"muted\">{esc(str(p.get('locality') or ''))}, {esc(names.get(st, st))}</span></td>"
+            f"<td data-k=\"{capex:012.4f}\">{esc(epoch_estimates.fmt_bn(capex) or '—')}</td>"
+            f"<td>{brk_html}</td><td>{paid_html}</td>"
+            f"<td data-k=\"{(jobs[1] if jobs else 0):08d}\">{jobs_html}</td>"
+            f"<td data-k=\"{n_items:04d}\">{n_items}</td></tr>")
+    total = len(rows)
+    as_of = COMMUNITY_LEDGER.get("as_of") or BUILD_DATE
+    read = _mora_human_date(as_of) or as_of
+    empty_html = ", ".join(
+        f'<a href="projects/{esc(str(p["id"]))}.html">{esc(str(p["name"]))}</a>' for p in empty)
+    answer = (f"For {total} AI data center campuses that are already running, "
+              f"this table sets Epoch AI's capital cost estimate beside the tax "
+              f"breaks each received and what each paid or pledged to its community. "
+              f"{n_dollar} have at least one public dollar figure.")
+    body = f"""
+<header>
+  <div class="kicker">Projects · Costs and community payments</div>
+  <h1>AI data center costs, tax breaks and community payments</h1>
+  <p class="lede">{esc(answer)}</p>
+</header>
+<section>
+  <div class="note info">
+  <p style="margin:0 0 6px"><strong>How to read this table.</strong> Capital
+  cost is Epoch AI's estimate for the capacity running today. The tax break
+  column shows a value only where a government record or a news report states
+  one. Community payments are payments in lieu of taxes, guaranteed minimum
+  payments, fees, community benefit agreements, infrastructure the company
+  paid for, and donations; the three largest stated figures are shown, each
+  as its source words it (a total, a yearly amount or a projection). Figures
+  are not added together, because reports overlap and periods differ.
+  Projected tax revenue and taxes paid are on each campus page but not in
+  this table.</p>
+  <p class="muted" style="margin:0">Sources read {esc(read)}. Capital cost:
+  <a href="{epoch_estimates.HUB_URL}" rel="noopener" target="_blank">{esc(epoch_estimates.CITATION)}</a>, CC BY 4.0.</p>
+  </div>
+</section>
+<section>
+  <h2>All {total} operating campuses, by capital cost</h2>
+  <table class="sortable" id="ledgerTable">
+  <thead><tr><th data-col="0">Campus</th><th data-col="1" aria-sort="descending">Capital cost (Epoch)</th>
+  <th data-col="2">Stated value of tax breaks</th><th data-col="3">Largest stated payments to the community</th>
+  <th data-col="4">Permanent jobs cited</th><th data-col="5">Sourced items</th></tr></thead>
+  <tbody>{''.join(rows)}</tbody>
+  </table>
+  <script>
+  (function(){{
+    var t=document.getElementById('ledgerTable'), tb=t.tBodies[0];
+    var rows=Array.prototype.slice.call(tb.rows);
+    function key(r,c){{var td=r.cells[c];return td.getAttribute('data-k')||td.textContent.trim().toLowerCase();}}
+    Array.prototype.forEach.call(t.tHead.rows[0].cells,function(th){{
+      if(!th.hasAttribute('data-col')) return;
+      th.style.cursor='pointer';
+      th.addEventListener('click',function(){{
+        var c=+th.getAttribute('data-col'), asc=th.getAttribute('aria-sort')!=='ascending';
+        Array.prototype.forEach.call(t.tHead.rows[0].cells,function(h){{h.removeAttribute('aria-sort');}});
+        th.setAttribute('aria-sort',asc?'ascending':'descending');
+        rows.sort(function(x,y){{var p=key(x,c),q=key(y,c);
+          if(p===q) return 0; return (p<q?-1:1)*(asc?1:-1);}});
+        rows.forEach(function(r){{tb.appendChild(r);}});
+      }});
+    }});
+  }})();
+  </script>
+</section>
+<section>
+  <h2>Campuses with no public figure found</h2>
+  <p>{empty_html or "None."}</p>
+  <p class="muted">These were searched in news coverage, county and state
+  records and company announcements as of {esc(read)}. An empty row means no
+  figure was found, not that none exists.</p>
+</section>
+"""
+    url = f"{SITE_URL}/{LEDGER_PAGE}"
+    return page(
+        "AI data center costs vs. tax breaks and community payments",
+        answer, body, url, modified=BUILD_DATE,
+        jsonld=[_breadcrumb(("Home", SITE_URL),
+                            ("Projects", f"{SITE_URL}/projects"),
+                            ("Costs and community payments", url))])
+
+
 def build_moratoriums():
     total = len(MORATORIUMS_DF)
     n_states = MORATORIUMS_DF["state"].nunique()
@@ -9657,6 +9784,96 @@ def _epoch_estimate_html(pid):
 </section>"""
 
 
+# Incentives received and payments to the community, for operating campuses
+# Epoch covers. Read once; empty when data/community_ledger.json is absent.
+COMMUNITY_LEDGER = community_ledger.load()
+LEDGER_PAGE = "costs-and-community-payments"
+
+
+def _ledger_item_html(it, side, depth=1):
+    """One sourced line: the figure as the source words it, who granted or
+    received it, the year, and the link."""
+    cl = community_ledger
+    bits = [esc(str(it.get("text") or "").strip())]
+    if side == "incentive" and it.get("estimated_value_text"):
+        bits.append(f"value stated as {esc(str(it['estimated_value_text']))}")
+    who = it.get("granted_by") if side == "incentive" else it.get("recipient")
+    if has_value(who) and str(who).strip() and str(who) != "None":
+        bits.append(("Granted by " if side == "incentive" else "To ") + esc(str(who)))
+    yr = it.get("year")
+    if has_value(yr) and str(yr) not in ("None", ""):
+        bits.append(esc(str(yr)))
+    src = it.get("source") or ""
+    link = (f' <a href="{esc(src)}" rel="noopener" target="_blank">'
+            f'{esc(cl.source_name(src))}</a>') if src.startswith("http") else ""
+    scope = it.get("scope")
+    note = (f' <span class="muted">({esc(str(scope))})</span>'
+            if has_value(scope) and str(scope).strip() else "")
+    return f"<li>{'. '.join(bits)}.{link}{note}</li>"
+
+
+def _community_ledger_html(pid):
+    """Incentives and community payments beside Epoch's capital cost, on the
+    project page of an operating campus. Every line links its source; no
+    figures are added together."""
+    site = COMMUNITY_LEDGER.get("sites", {}).get(pid)
+    if site is None:
+        return ""
+    cl = community_ledger
+    e = EPOCH_ESTIMATES.get(pid) or {}
+    cost = epoch_estimates.fmt_bn(e.get("capex_bn")) if e.get("capex_bn") else None
+    lead = []
+    if cost:
+        lead.append(f"Epoch AI estimates the capital cost of the capacity "
+                    f"running today at {esc(cost)} (see the estimate above).")
+    inv = site.get("announced_investment") or []
+    if inv:
+        inv_bits = []
+        for it in inv:
+            src = it.get("source") or ""
+            yr = f" ({esc(str(it['year']))})" if has_value(it.get("year")) and str(it.get("year")) != "None" else ""
+            inv_bits.append(f'{esc(str(it.get("text")))}{yr}, <a href="{esc(src)}" rel="noopener" '
+                            f'target="_blank">{esc(cl.source_name(src))}</a>')
+        lead.append("Investment figures announced for this campus: "
+                    + "; ".join(inv_bits) + ".")
+    parts = [f"<p>{' '.join(lead)}</p>"] if lead else []
+
+    inc = site.get("incentives") or []
+    com = [it for it in site.get("community") or [] if it.get("category") not in cl.JOB_CATS]
+    jobs = [it for it in site.get("community") or [] if it.get("category") in cl.JOB_CATS]
+    if inc:
+        groups = "".join(
+            f"<h4>{esc(c)}</h4><ul>{''.join(_ledger_item_html(i, 'incentive') for i in its)}</ul>"
+            for c, its in cl.grouped(inc, cl.INCENTIVE_ORDER))
+        parts.append(f"<h3>Incentives the campus received</h3>{groups}")
+    else:
+        parts.append("<h3>Incentives the campus received</h3>"
+                     "<p class=\"muted\">No public figure found.</p>")
+    if com:
+        groups = "".join(
+            f"<h4>{esc(c)}</h4><ul>{''.join(_ledger_item_html(i, 'community') for i in its)}</ul>"
+            for c, its in cl.grouped(com, cl.COMMUNITY_ORDER))
+        parts.append(f"<h3>Payments and contributions to the community</h3>{groups}")
+    else:
+        parts.append("<h3>Payments and contributions to the community</h3>"
+                     "<p class=\"muted\">No public figure found.</p>")
+    if jobs:
+        parts.append("<h3>Jobs</h3><ul>"
+                     + "".join(_ledger_item_html(i, "community") for i in jobs) + "</ul>")
+    as_of = COMMUNITY_LEDGER.get("as_of")
+    read = f" Sources read {esc(_mora_human_date(as_of) or as_of)}." if as_of else ""
+    return f"""
+<section id="costs-and-community">
+  <h2>Cost, tax breaks and community payments</h2>
+  {''.join(parts)}
+  <p class="muted">Each figure is given as its source states it: a total, a
+  yearly amount or a projection, in the dollars of its year. Reports overlap,
+  so the figures are not added together. Incentives granted to an earlier
+  occupant of the site and statewide figures not tied to this campus are left
+  out.{read} <a href="../{LEDGER_PAGE}.html">Compare all operating campuses</a></p>
+</section>"""
+
+
 def build_project_page(p, news_group=None):
     """One crawlable page per tracked project — web/projects/<id>.html.
 
@@ -9772,7 +9989,7 @@ def build_project_page(p, news_group=None):
   <h2>Key facts</h2>
   <dl class="facts" style="display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 12px">{facts_html}</dl>
   <p>{_project_source_cell(p)}</p>
-</section>{_epoch_estimate_html(pid)}
+</section>{_epoch_estimate_html(pid)}{_community_ledger_html(pid)}
 {site_html}
 <section>
   <h2>What to do next</h2>
@@ -15442,6 +15659,8 @@ def main():
         build_moratorium_methodology(), encoding="utf-8")
     (WEB / "moratoriums-list.html").write_text(
         build_moratorium_list(), encoding="utf-8")
+    (WEB / f"{LEDGER_PAGE}.html").write_text(
+        build_community_ledger_page(), encoding="utf-8")
     (WEB / "embed").mkdir(parents=True, exist_ok=True)
     (WEB / "embed" / "moratoriums.html").write_text(
         build_moratorium_embed(), encoding="utf-8")
@@ -15560,6 +15779,7 @@ def main():
 
     paths = ["", "health-risks", "moratoriums",
              "moratoriums-methodology", "moratoriums-list", "story-tracker",
+             LEDGER_PAGE,
              "projects", "impact", "bills", "outlook",
              "learn", "puc", "executives", "about", "search",
              "data-centers", "environment", "studies", "complaints",
