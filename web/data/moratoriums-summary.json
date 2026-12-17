@@ -1,17 +1,17 @@
 {
   "name": "AI GridWatch moratorium tracker \u2014 summary",
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
   "count": 908,
   "states": 49,
-  "enacted": 703,
+  "enacted": 698,
   "proposed": 88,
   "official_sourced": 72,
   "by_state": {
     "CO": {
       "total": 19,
-      "enacted": 13,
+      "enacted": 12,
       "proposed": 5
     },
     "MD": {
@@ -61,7 +61,7 @@
     },
     "GA": {
       "total": 47,
-      "enacted": 32,
+      "enacted": 31,
       "proposed": 1
     },
     "NY": {
@@ -76,7 +76,7 @@
     },
     "MO": {
       "total": 18,
-      "enacted": 17,
+      "enacted": 16,
       "proposed": 0
     },
     "ME": {
@@ -96,7 +96,7 @@
     },
     "OH": {
       "total": 66,
-      "enacted": 56,
+      "enacted": 55,
       "proposed": 1
     },
     "TN": {
@@ -176,7 +176,7 @@
     },
     "AL": {
       "total": 15,
-      "enacted": 14,
+      "enacted": 13,
       "proposed": 0
     },
     "PA": {
@@ -265,7 +265,6 @@
       "colleton-county-sc",
       "coweta-county-ga",
       "jackson-county-mo",
-      "fort-payne-al",
       "st-charles-county-mo",
       "saline-mi",
       "northville-mi",
@@ -275,7 +274,6 @@
       "sedgwick-county-ks",
       "fluvanna-county-va",
       "luther-ok",
-      "butler-county-oh",
       "springfield-oh",
       "waterville-township-oh",
       "ashville-oh",
@@ -288,11 +286,9 @@
       "clinton-tn",
       "mitchell-county-ia",
       "independence-mo",
-      "archuleta-county-co",
       "galloway-township-nj",
       "haring-township-mi",
       "orion-township-mi",
-      "newton-county-ga",
       "loudon-county-tn",
       "bay-county-fl",
       "peosta-ia",
@@ -301,7 +297,6 @@
       "boyd-county-ky",
       "georgetown-ky",
       "shelby-county-ky",
-      "webster-county-mo",
       "pawhuska-ok",
       "cherry-county-ne"
     ],
@@ -323,11 +318,11 @@
       "sanford-me",
       "colleton-county-sc",
       "warrick-county-in",
+      "cobb-county-ga",
       "russellville-ar",
       "louisville-ky",
       "coweta-county-ga",
       "jackson-county-mo",
-      "fort-payne-al",
       "st-charles-county-mo",
       "saline-mi",
       "grand-blanc-township-mi",
@@ -349,7 +344,6 @@
       "fluvanna-county-va",
       "lyon-county-ks",
       "luther-ok",
-      "butler-county-oh",
       "cincinnati-oh",
       "maumee-oh",
       "springfield-oh",
@@ -369,7 +363,6 @@
       "independence-mo",
       "muncy-township-pa",
       "chester-county-sc",
-      "archuleta-county-co",
       "galloway-township-nj",
       "prichard-al",
       "savannah-ga",
@@ -382,7 +375,6 @@
       "orion-township-mi",
       "bannock-county-id",
       "yankton-county-sd",
-      "newton-county-ga",
       "loudon-county-tn",
       "bay-county-fl",
       "peosta-ia",
@@ -391,7 +383,6 @@
       "boyd-county-ky",
       "georgetown-ky",
       "shelby-county-ky",
-      "webster-county-mo",
       "nodaway-county-mo",
       "la-conner-wa",
       "bourbonnais-il",
@@ -427,7 +418,6 @@
       "coweta-county-ga",
       "jackson-county-mo",
       "springfield-mo",
-      "fort-payne-al",
       "st-charles-county-mo",
       "eagan-mn",
       "saline-mi",
@@ -455,11 +445,11 @@
       "eastport-me",
       "larimer-county-co",
       "anderson-county-sc",
+      "east-lansing-mi",
       "woodford-county-il",
       "fluvanna-county-va",
       "lyon-county-ks",
       "luther-ok",
-      "butler-county-oh",
       "cincinnati-oh",
       "lake-township-wood-co-oh",
       "maumee-oh",
@@ -488,7 +478,6 @@
       "independence-mo",
       "muncy-township-pa",
       "chester-county-sc",
-      "archuleta-county-co",
       "galloway-township-nj",
       "prichard-al",
       "savannah-ga",
@@ -504,7 +493,6 @@
       "orion-township-mi",
       "bannock-county-id",
       "yankton-county-sd",
-      "newton-county-ga",
       "loudon-county-tn",
       "bay-county-fl",
       "peosta-ia",
@@ -514,7 +502,6 @@
       "georgetown-ky",
       "shelby-county-ky",
       "orangetown-ny",
-      "webster-county-mo",
       "nodaway-county-mo",
       "la-conner-wa",
       "lincoln-county-wa",
