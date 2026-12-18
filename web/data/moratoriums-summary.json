@@ -1,11 +1,11 @@
 {
   "name": "AI GridWatch moratorium tracker \u2014 summary",
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
   "count": 908,
   "states": 49,
-  "enacted": 698,
+  "enacted": 695,
   "proposed": 88,
   "official_sourced": 72,
   "by_state": {
@@ -51,7 +51,7 @@
     },
     "MI": {
       "total": 66,
-      "enacted": 50,
+      "enacted": 49,
       "proposed": 3
     },
     "TX": {
@@ -86,7 +86,7 @@
     },
     "NC": {
       "total": 48,
-      "enacted": 40,
+      "enacted": 39,
       "proposed": 2
     },
     "FL": {
@@ -96,7 +96,7 @@
     },
     "OH": {
       "total": 66,
-      "enacted": 55,
+      "enacted": 54,
       "proposed": 1
     },
     "TN": {
@@ -257,7 +257,6 @@
   },
   "expiring_within_days": {
     "30": [
-      "gates-county-nc",
       "hays-county-tx",
       "baltimore-county-md",
       "paulding-county-ga",
@@ -275,11 +274,11 @@
       "fluvanna-county-va",
       "luther-ok",
       "springfield-oh",
-      "waterville-township-oh",
       "ashville-oh",
       "cache-county-ut",
       "logan-ut",
       "grand-county-ut",
+      "wayne-county-ut",
       "bulloch-county-ga",
       "clayton-county-ga",
       "marietta-ga",
@@ -288,7 +287,6 @@
       "independence-mo",
       "galloway-township-nj",
       "haring-township-mi",
-      "orion-township-mi",
       "loudon-county-tn",
       "bay-county-fl",
       "peosta-ia",
@@ -301,7 +299,6 @@
       "cherry-county-ne"
     ],
     "60": [
-      "gates-county-nc",
       "canton-nc",
       "chatham-county-nc",
       "rockford-il",
@@ -347,7 +344,6 @@
       "cincinnati-oh",
       "maumee-oh",
       "springfield-oh",
-      "waterville-township-oh",
       "ashville-oh",
       "monument-co",
       "cache-county-ut",
@@ -369,10 +365,10 @@
       "lansing-mi",
       "haring-township-mi",
       "mcdowell-county-nc",
+      "gregg-township-pa",
       "el-monte-ca",
       "benton-county-ar",
       "ellsworth-me",
-      "orion-township-mi",
       "bannock-county-id",
       "yankton-county-sd",
       "loudon-county-tn",
@@ -393,7 +389,6 @@
       "new-orleans-la"
     ],
     "90": [
-      "gates-county-nc",
       "canton-nc",
       "chatham-county-nc",
       "rockford-il",
@@ -459,7 +454,6 @@
       "scioto-township-oh",
       "sprigg-township-oh",
       "springfield-oh",
-      "waterville-township-oh",
       "williamsburg-oh",
       "ashville-oh",
       "calvert-county-md",
@@ -490,7 +484,6 @@
       "el-monte-ca",
       "benton-county-ar",
       "ellsworth-me",
-      "orion-township-mi",
       "bannock-county-id",
       "yankton-county-sd",
       "loudon-county-tn",
