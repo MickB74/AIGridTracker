@@ -64,6 +64,226 @@ cloud provider, data-center developer, or advocacy group.
 
 BLOG_STORIES = [
     {
+        "id": "newark-one-year-data-center-moratorium-six-month-law-2026",
+        "art": "moratorium",
+        "section": "stories",
+        "title": (
+            "Newark Passed a One-Year Data Center Moratorium. New Jersey's "
+            "Land Use Law Says Six Months."
+        ),
+        "seo_title": "Newark data center moratorium: one year, 5,000 sq ft",
+        "date": _dt.date(2026, 12, 19),
+        "author": "GridWatch AI",
+        "tags": ["moratorium", "New Jersey", "Newark", "zoning",
+                 "Municipal Land Use Law", "Fair Lawn"],
+        "summary": (
+            "Newark's council voted 8-0 on December 16 to stop taking data "
+            "center applications over 5,000 square feet for a year. The "
+            "adopted text is not posted yet, a councilman who voted yes "
+            "warned a developer could sue, and the state's land use law "
+            "limits development moratoriums to six months. Here is what "
+            "the record shows and what it does not."
+        ),
+        "body": """
+New Jersey's largest city has stopped taking applications for new data
+centers. On Wednesday, December 16, the Newark Municipal Council voted 8-0 to
+adopt a one-year moratorium on data centers larger than 5,000 square feet,
+[NJ.com reported](https://www.yahoo.com/news/us/articles/newark-hits-pause-data-centers-140112902.html),
+after advancing it 9-0 on first reading on December 2.
+
+Most New Jersey towns that have acted on data centers passed a ban: a zoning
+change that removes the use. Newark passed a pause with a clock on it. That
+choice matters, because New Jersey's land use law has a provision that speaks
+directly to how long a development moratorium can run. If you live in Newark,
+or in a town thinking of copying it, this is what the record shows so far.
+
+## What the council adopted
+
+The [council's December 16 agenda](https://legistar1.granicus.com/Newark/meetings/2026/12/302239_A_Municipal_Council_26-12-16_Meeting_Agenda.pdf)
+lists the measure as item 6PSF-h, file 26-1689, on public hearing, second
+reading and final passage: an ordinance amending Title 41, the city's zoning
+and land use code, "to establish a one year moratorium on the development of
+data centers in the City of Newark, and to amend the definition of 'data
+center.'"
+
+The adopted text was not on the city's legislative site when we looked on
+December 19. What follows comes from NJ.com's account of the final version:
+
+- While the moratorium is in effect, the city cannot accept or act on
+  applications, permits, licenses, conditional-use requests, rezoning
+  petitions or certificates of occupancy for data centers above 5,000 square
+  feet.
+- The Central Planning Board, the Environmental Commission and the city's
+  housing and economic development officials are to study the issue and
+  recommend zoning changes.
+- The Environmental Commission reports every six months, and the council
+  must hold a hearing before extending the pause.
+
+An earlier draft is public. In September, Patch
+[published the full text](https://patch.com/new-jersey/newarknj/proposed-data-center-ban-newark-moving-along-councilman-says)
+of the version South Ward Councilman Patrick Council introduced. That draft
+allowed "multiple extensions" and declared any permit issued in violation
+"null and void from the moment it is granted." We cannot tell you whether
+those clauses survived into the adopted ordinance. Do not quote the September
+draft at a hearing as if it were the law.
+
+## Why it took from September to December
+
+The same ordinance title first appeared in September as file 26-1273. The
+council's [legislative record](https://webapi.legistar.com/v1/newark/matters/1612265)
+shows it was "Returned to Administration" on September 9. Patch reported the
+reason Councilman Council gave: he first needed a resolution sending the
+ordinance to the planning board for review. The same night the council
+adopted a separate resolution, [file 26-1288](https://webapi.legistar.com/v1/newark/matters/1612280),
+sponsored by North Ward Councilman Anibal Ramos Jr., expressing support for a
+12-month moratorium. Patch described that resolution as non-binding.
+
+So for three months Newark had a statement of support and no moratorium.
+Headlines in September and October saying the city had "set" a moratorium
+were describing the resolution.
+
+## The procedural question a yes vote raised
+
+Ramos voted for the ordinance on December 16 and still questioned how it got
+there. According to NJ.com, he said he could not confirm the Planning Board
+ever reviewed it, and that the administration "stated on the record that they
+did not have an opportunity to comment." He told colleagues a developer could
+sue and "potentially stall this process." NJ.com also reported that
+Corporation Counsel Kenyatta Stewart initially advised against proceeding
+without a Planning Board review, then said the council had legal standing
+after members noted the board's window to respond had passed.
+
+The clerk's own files show the friction. A
+[council directive dated November 24](https://webapi.legistar.com/v1/newark/matters/1612767)
+records Council President Luis Quintana asking the clerk to send the Planning
+Board a letter "to fast track" the data center ordinance. The same entry ends:
+"The City Clerk will consult with the Planning Board regarding the premature
+actions of the Governing Body." The record does not explain what was
+premature.
+
+## What state law says about moratoriums
+
+None of the coverage we read mentions the statute that governs this, so here
+it is. New Jersey's Municipal Land Use Law, at N.J.S.A. 40:55D-90(b), reads:
+
+> No moratoria on applications for development or interim zoning ordinances
+> shall be permitted except in cases where the municipality demonstrates on
+> the basis of a written opinion by a qualified health professional that a
+> clear imminent danger to the health of the inhabitants of the municipality
+> exists, and in no case shall the moratorium or interim ordinance exceed a
+> six-month term.
+
+We are quoting it from a
+[2022 Appellate Division opinion](https://njcourts.gov/system/files/court-opinions/2022/a1826-18.pdf),
+388 Route 22 Readington Realty Holdings v. Township of Readington, decided
+February 8, 2022. In that case the court held the provision gives property
+owners a right "to develop their property free from an illegal development
+moratorium," and that a town's denial of that right can support a civil
+rights claim. The opinion is unpublished, which means it binds only the
+parties and is not precedent. The statute's text is the point here, not the
+ruling.
+
+Newark's ordinance runs one year. We do not know how the city squares that
+with a six-month limit, whether it obtained a health professional's written
+opinion, or whether its lawyers read the statute as not reaching this
+ordinance. Those answers would be in the adopted text and the hearing record,
+and neither is posted. No lawsuit has been reported. What we can say is that
+the statute exists, its words are plain, and a resident defending the
+moratorium should ask the city how it answers them before a developer does.
+
+## The other instrument: remove the use
+
+Jersey City did not pause anything. On August 19 it removed data centers as a
+permitted use in its industrial districts, a zoning amendment with no end
+date ([our Jersey City briefing](/communities/jersey-city-nj.html) has the
+ordinance). The night before Newark voted, Fair Lawn did something narrower still.
+[Patch reported](https://patch.com/new-jersey/fairlawn-saddlebrook/fair-lawn-approves-data-center-ban-former-nabisco-site)
+that the borough council voted 5-0 on Ordinance 2828-2026, which amends the
+redevelopment plan for the former Nabisco property at 22-11 Route 208 to
+prohibit data centers and detention facilities on that site only. Server
+rooms that support the main business are still allowed, capped at 5% of the
+building's floor area and one megawatt of peak demand.
+
+Newark used that tool too, the same night. NJ.com reported the council gave
+final approval to a redevelopment plan for the former Anheuser-Busch brewery
+site off Routes 1 and 9 that bars data centers there. The agenda lists a
+redevelopment plan ordinance for parcels on Routes 1 & 9 as file 26-1613.
+
+A use prohibition changes what the zoning allows. A moratorium is a refusal
+to process applications for a period. The statute quoted above is about the
+second.
+
+## What the pause does and does not reach
+
+Data centers are currently allowed in Newark's industrial, airport and
+port-area districts, according to both NJ.com and
+[TAPinto Newark](https://www.tapinto.net/towns/newark/sections/development/articles/newark-s-12-month-moratorium-on-data-center-proposals-comes-as-one-power-substation-goes-online-with-another-in-the-pipeline).
+The two outlets cite the same source, Data Center Map, for how many the city
+already has, and report different numbers: five and 14.
+
+Two sites are worth watching:
+
+- **375 McCarter Highway.** Paramount Assets brought a 14-megawatt substation
+  online there in September and is marketing about 50,000 square feet to data
+  center tenants. A principal, Maurice Levy, told TAPinto the property "has a
+  certificate of occupancy with data centers as one of its uses due to the
+  prior uses in the building and is grandfathered in." That is the owner's
+  position, not a city determination.
+- **2 City Dock Street.** Matrix Development Group has proposed RiverPark
+  Tech Connection, a roughly 150,000-square-foot colocation facility with up
+  to 20 megawatts of capacity. NJ.com wrote that it "was not immediately
+  clear whether the moratorium would affect the proposal."
+
+Both are well over 5,000 square feet. Whether either had an application on
+file before December 16, and how the ordinance treats pending applications,
+are questions the adopted text should answer.
+
+## The statewide picture
+
+The Climate Revolution Action Network says Newark makes at least 151 New
+Jersey municipalities that have banned data centers. That is the group's
+count. Our [moratorium tracker](/moratoriums.html) carries 79 New Jersey
+rows, 75 of them enacted, because we add a town when we have a source for its
+action. We explained in September
+[why these counts differ](/blog/new-jersey-ban-count-2026). Newark does not
+have a row yet; it gets one when we have read the adopted ordinance.
+
+Not every council is moving the same way. On the night Newark voted,
+[BINJE reported](https://binje.com/sectors/tech-ai/newark-passes-one-year-moratorium-on-new-data-centers/),
+Kenilworth's council approved a 30-year PILOT agreement for CoreWeave's data
+center on the former Merck campus, expected to bring the borough nearly
+$2.8 million a year.
+
+In Trenton, [Assembly bill A5482](https://pub.njleg.gov/Bills/2026/A5500/5482_I1.HTM),
+introduced September 14, would bar approvals, permits, subsidies and tax
+incentives for artificial intelligence data centers with electrical demand
+over 10 megawatts for six months and create a study commission. NJ.com
+reported it is in the Assembly State and Local Government Committee.
+
+## What to ask next
+
+- Ask the City Clerk for the adopted text of Ordinance 26-1689 and its
+  effective date. The one-year clock, and any six-month report, run from that
+  date.
+- Ask whether the Central Planning Board issued a report on the ordinance,
+  and when.
+- Ask how the city reads N.J.S.A. 40:55D-90(b).
+- If you live near McCarter Highway or City Dock Street, ask the zoning
+  office whether any data center application or permit was pending on
+  December 16.
+
+## See also
+
+- [New Jersey state page](/states/new-jersey.html): projects, moratoriums and
+  regulators in the state.
+- [Moratorium tracker](/moratoriums.html): every pause and ban we track, with
+  sources and expiry dates.
+- [Jersey City community briefing](/communities/jersey-city-nj.html) and
+  [Kenilworth community briefing](/communities/kenilworth-nj.html).
+- [Developers Are Suing Towns That Ban Data Centers. Here Is What the Cases Say.](/blog/data-center-developer-lawsuits-moratorium-bans-2026)
+""",
+    },
+    {
         "id": "december-moratorium-end-dates-extensions-2026",
         "art": "moratorium",
         "section": "stories",

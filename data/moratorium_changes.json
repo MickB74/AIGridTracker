@@ -1272,5 +1272,61 @@
     "locality": "Pitt County, NC",
     "kind": "added",
     "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "gates-county-nc",
+    "locality": "Gates County, NC",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fort-payne-al",
+    "locality": "Fort Payne, AL",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "butler-county-oh",
+    "locality": "Butler County, OH",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "waterville-township-oh",
+    "locality": "Waterville Township, OH",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "archuleta-county-co",
+    "locality": "Archuleta County, CO",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "orion-township-mi",
+    "locality": "Orion Township, MI",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "newton-county-ga",
+    "locality": "Newton County, GA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "webster-county-mo",
+    "locality": "Webster County, MO",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
   }
 ]
