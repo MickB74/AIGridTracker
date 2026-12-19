@@ -1,12 +1,12 @@
 {
   "name": "AI GridWatch data center story tracker",
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AI GridWatch (https://aigridwatch.com)",
   "source_page": "https://aigridwatch.com/story-tracker",
   "caveat": "Automated Google News aggregation, not human-verified — locality tags are regex-guessed from the headline and can be wrong. Treat as a lead to check, not a fact to cite.",
-  "count": 19804,
+  "count": 19856,
   "stories": [
     {
       "title": "Bell County passed a data center moratorium. Residents worry that work continues.",
@@ -18563,7 +18563,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New York hit pause on big data centers. Here’s what it means for construction.",
@@ -54478,7 +54478,7 @@
       "locality": "Merrillville",
       "state": "IN",
       "first_seen": "2026-05-28",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Merrillville council extends data center moratorium by 6 months",
@@ -54489,7 +54489,7 @@
       "locality": "Merrillville",
       "state": "IN",
       "first_seen": "2026-07-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Merrillville reschedules data center informational event for July 16",
@@ -54511,7 +54511,7 @@
       "locality": "Merrillville",
       "state": "IN",
       "first_seen": "2026-05-24",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Merrillville officials place one-year moratorium on data centers",
@@ -54522,7 +54522,7 @@
       "locality": "Merrillville",
       "state": "IN",
       "first_seen": "2026-05-27",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "$2B+ in Data Center Projects Planned for Merrillville, Ind.",
@@ -54533,7 +54533,7 @@
       "locality": "Merrillville",
       "state": "IN",
       "first_seen": "2024-11-25",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Developer looking to invest up to $900 million in Merrillville data center that would bring hundreds of jobs",
@@ -54544,7 +54544,7 @@
       "locality": "Merrillville",
       "state": "IN",
       "first_seen": "2024-09-10",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Proposed data center project could bring $600M investment to Merrillville",
@@ -54555,7 +54555,7 @@
       "locality": "Merrillville",
       "state": "IN",
       "first_seen": "2024-11-21",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Proposed Merrillville data center gets favorable recommendation from citizen advisory committee",
@@ -54610,7 +54610,7 @@
       "locality": "Merrillville",
       "state": "IN",
       "first_seen": "2025-03-19",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Jeffersonville passes year-long data center moratorium amid resident outcry and major utility disclosures",
@@ -54632,7 +54632,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2026-08-26",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Meta Platforms' $800M data center nears completion in Jeffersonville - Louisville Business First",
@@ -54643,7 +54643,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2026-06-26",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Lebanon, Jeffersonville expected to receive part of $1B Meta campaign",
@@ -54665,7 +54665,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2026-08-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Jeffersonville approves 1-year data center moratorium",
@@ -54676,7 +54676,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2026-08-04",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Jeffersonville City Council approves data center moratorium",
@@ -54698,7 +54698,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2026-05-29",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New developments at River Ridge could bring massive economic impact to southern Indiana",
@@ -54720,7 +54720,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2026-06-26",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "River Ridge Commerce Center hits 20 million square feet milestone",
@@ -54742,7 +54742,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2024-01-25",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Meta to develop data center campus in Jeffersonville, Indiana",
@@ -54753,7 +54753,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2024-01-26",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Jeffersonville City Council members consider 6-month data center moratorium",
@@ -54786,7 +54786,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2024-01-25",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "'Excited to welcome Meta' | $800 million data center campus coming to Jeffersonville",
@@ -54797,7 +54797,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2024-01-25",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Meta to Build $800M Data Center Campus in Jeffersonville, Indiana",
@@ -54808,7 +54808,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2025-07-04",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Meta signs 60MW solar deal in Indiana to support Jeffersonville data center",
@@ -54819,7 +54819,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2024-08-22",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Meta leader talks Jeffersonville data center - Louisville Business First",
@@ -54874,7 +54874,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2024-01-25",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "River Ridge analysis finds $3B economic impact in S. Indiana",
@@ -54907,7 +54907,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-08-11",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick county puts pause on data center development",
@@ -54918,7 +54918,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-08-11",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick County hosts data center public forum",
@@ -54962,7 +54962,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick County officials make a choice on data centers",
@@ -54973,7 +54973,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-08-11",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick County tables data center ordinance, moratorium possible",
@@ -54984,7 +54984,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-07-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick County fire fighters want to join conversation on data centers",
@@ -54995,7 +54995,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-08-13",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick County hosts data center public forum",
@@ -55017,7 +55017,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-07-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick County public hearing on data center ordinance set for Monday",
@@ -55028,7 +55028,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-07-10",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data Center Proposed for Warrick County",
@@ -55039,7 +55039,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2025-12-05",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Company looking to build data center in Warrick County; meeting set",
@@ -55050,7 +55050,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2025-12-04",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Hearing postponed on possible data center in Warrick County",
@@ -55094,7 +55094,7 @@
       "locality": "Boone County",
       "state": "IN",
       "first_seen": "2026-07-08",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Lebanon data center plan passes next hurdle",
@@ -55116,7 +55116,7 @@
       "locality": "Boone County",
       "state": "IN",
       "first_seen": "2025-08-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Looking back: Sudoku game known worldwide developed by Connersville's Howard Garns",
@@ -55138,7 +55138,7 @@
       "locality": "Starke County",
       "state": "IN",
       "first_seen": "2026-06-05",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Starke County Board of Commissioners approve 12-month ban on data center projects",
@@ -55149,7 +55149,7 @@
       "locality": "Starke County",
       "state": "IN",
       "first_seen": "2025-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Starke County Commissioners vote to pause data center projects as community voices concern",
@@ -55237,7 +55237,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-06-01",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cass County Planning Commission approves moratorium on data center development",
@@ -55248,7 +55248,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-07-13",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cass County urges more transparency in data center development with new resolution",
@@ -55259,7 +55259,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-01-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Oregon woman hospitalized after crashing into Indiana driver in Cass County",
@@ -55292,7 +55292,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-03-27",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cass County moves closer to moratorium on data centers",
@@ -55380,7 +55380,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2022-03-07",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Indiana man enters murder plea in 1977 Cass County cold case",
@@ -55402,7 +55402,7 @@
       "locality": "Putnam County",
       "state": "IN",
       "first_seen": "2026-07-01",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Search ends for missing Putnam County teen last seen in May",
@@ -55435,7 +55435,7 @@
       "locality": "White County",
       "state": "IN",
       "first_seen": "2026-07-09",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Traffic Alert: U.S. 35 south of Winamac set to close for seal coat operations",
@@ -55457,7 +55457,7 @@
       "locality": "Fulton County",
       "state": "IN",
       "first_seen": "2026-02-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "James “Jim” M. Zimmerman 64, of Akron, Indiana, longtime Mentone resident",
@@ -55490,7 +55490,7 @@
       "locality": "Fulton County",
       "state": "IN",
       "first_seen": "2022-06-28",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Upland Brewing purchases Floyd County Brewing Company in New Albany",
@@ -55643,8 +55643,8 @@
       "published_iso": "2026-02-12T08:00:00+00:00",
       "locality": "Jeffersonville",
       "state": "IN",
-      "first_seen": "2026-02-12",
-      "last_seen": "2026-12-18"
+      "first_seen": "1970-01-01",
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Starke County Planning Commission approves one-year data center moratorium",
@@ -55655,7 +55655,7 @@
       "locality": "Starke County",
       "state": "IN",
       "first_seen": "2025-12-04",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Starke County Planning Commission will hold meeting on proposed data center project",
@@ -55666,7 +55666,7 @@
       "locality": "Starke County",
       "state": "IN",
       "first_seen": "2025-11-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Orange County to weigh temporary moratorium on AI Data Center applications",
@@ -55952,7 +55952,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-08-24",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick county puts pause on data center development",
@@ -55974,7 +55974,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-07-30",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Community talks data centers in Warrick County",
@@ -55985,7 +55985,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-07-13",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Man injured in early morning rollover crash in Cass County",
@@ -56205,7 +56205,7 @@
       "locality": "Boone County",
       "state": "IN",
       "first_seen": "2026-02-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Feeling Pinched by Princeton Property Taxes? You Might Qualify for Some Relief",
@@ -56271,7 +56271,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-06-11",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cass County residents prepare to act on future data center proposals",
@@ -56711,7 +56711,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-07-29",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "‘That’s our right’; Ralls County residents hold meeting, demand transparency on possible data center",
@@ -56909,7 +56909,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-07-31",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick County officials make a choice on data centers",
@@ -57195,7 +57195,7 @@
       "locality": "Fayette County",
       "state": "IN",
       "first_seen": "2026-05-25",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Starke County police arrest 2 suspects in armed robbery at Marathon gas station",
@@ -57338,7 +57338,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-05-07",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cass County Board of Commissioners terminates administrator's contract",
@@ -57569,7 +57569,7 @@
       "locality": "Starke County",
       "state": "IN",
       "first_seen": "2026-06-02",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Prime Data Centers faces packed firehall as residents protest 1.7M-square-foot complex",
@@ -66578,7 +66578,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-06-08",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Search ends for Putnam County teen reported as last seen in May",
@@ -67018,7 +67018,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-09-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center ordinance meetings continue, at times contentiously",
@@ -67612,7 +67612,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Pasco residents push back on data centers, ask city to extend moratorium",
@@ -72166,7 +72166,7 @@
       "locality": "Putnam County",
       "state": "IN",
       "first_seen": "2026-04-29",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Inver Grove Heights exempts data center project from city moratorium",
@@ -75092,7 +75092,7 @@
       "locality": "Boone County",
       "state": "IN",
       "first_seen": "2026-09-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "House fire, 45-year-old dead in officer-involved shooting in Cass County",
@@ -83716,7 +83716,7 @@
       "locality": "Brewster County",
       "state": "TX",
       "first_seen": "2026-09-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas sheriffs, judges, ranchers oppose Big Bend border wall plans",
@@ -83738,7 +83738,7 @@
       "locality": "Brewster County",
       "state": "TX",
       "first_seen": "2021-04-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "MCFI builds modular data center for Big Bend Telephone in Texas",
@@ -88006,7 +88006,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "‘Game changer’: Incubator Kitchen and pavilion set to open soon in Cass County",
@@ -88897,7 +88897,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2025-10-04",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Pontiac's data center moratorium expires in January, and the city is racing to set rules",
@@ -89920,7 +89920,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-08-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "WARRICK COUNTY PUTS PAUSE ON DATA CENTER DEVELOPMENT",
@@ -98863,7 +98863,7 @@
       "locality": "Starke County",
       "state": "IN",
       "first_seen": "2024-12-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Two injured after rollover crash on State Road 10 in Starke County",
@@ -99303,7 +99303,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "McHenry County mulls data center moratorium",
@@ -103054,7 +103054,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2015-07-19",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Linn County needs Data Center Advisory Committee members. Here’s how residents can volunteer",
@@ -116892,7 +116892,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Sumter County weighs new regulations for data centers amid resident concerns over local impacts",
@@ -117035,7 +117035,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-10-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Minneapolis weighs new data center regulations, angering many residents",
@@ -122249,7 +122249,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Google data center wins final approval in Wayne County: What residents need to know",
@@ -122568,7 +122568,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick County Reviews Proposed Data Center",
@@ -123602,7 +123602,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Pitt County commissioners begin process for possible data center moratorium",
@@ -124449,7 +124449,7 @@
       "locality": "Brewster County",
       "state": "TX",
       "first_seen": "2024-06-06",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center proposal heard by Warrick County Commissioners",
@@ -124460,7 +124460,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Starke County approves ban on commercial data centers",
@@ -124471,7 +124471,7 @@
       "locality": "Starke County",
       "state": "IN",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Possible charges in shooting death of Cass County teen",
@@ -125692,7 +125692,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick County Commission to Consider Data Center Ordinance November 9th",
@@ -126781,7 +126781,7 @@
       "locality": "Starke County",
       "state": "IN",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Starke County 4-H Fair kicks off fair season",
@@ -127419,7 +127419,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center proposal heard by Warrick County Commissioners",
@@ -127892,7 +127892,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "One person injured after two-vehicle crash in Cass County",
@@ -128948,7 +128948,7 @@
       "locality": "Starke County",
       "state": "IN",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Fairfield County residents raise concerns about potential data centers near Jenkinsville",
@@ -133128,7 +133128,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-08-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Trumbull residents sought a data center moratorium. Officials said no.",
@@ -133612,7 +133612,7 @@
       "locality": "Fayette County",
       "state": "IN",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "One seriously injured in Cass County crash",
@@ -146251,7 +146251,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Two Licking County communities consider data center bans in November election",
@@ -155744,7 +155744,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center public hearing set for Warrick County",
@@ -156690,7 +156690,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Warrick County residents weigh in on data centers",
@@ -157735,7 +157735,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nutley Residents Raise Concerns Over Proposed Data Center",
@@ -158010,7 +158010,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data centers in MD: Where do county executive election winners stand?",
@@ -165127,7 +165127,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Piqua and Trenton voted to ban large data centers. What happens to projects already underway?",
@@ -176435,7 +176435,7 @@
       "locality": "Putnam County",
       "state": "IN",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Report details Illinois residents’ concerns about data centers",
@@ -177370,7 +177370,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cass County receives grant from Duke Energy Foundation",
@@ -177381,7 +177381,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cass County celebrates Veterans Day",
@@ -177986,7 +177986,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Protecting Ratepayers, Conserving Water, and Boosting Revenue: New PPI Toolkit Shows Local Governments How to Make Data Centers Pay Off for Residents",
@@ -179603,7 +179603,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Woman dead in Starke County house fire",
@@ -180582,7 +180582,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Colchester selectmen recommend data center moratorium amid resident concerns",
@@ -182595,7 +182595,7 @@
       "locality": "White County",
       "state": "IN",
       "first_seen": "2024-08-26",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Grayslake issues permit for 2nd building on mega data center campus while judge weighs residents' lawsuit to stop it",
@@ -193683,7 +193683,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Starke County Commissioners adopt data center moratorium",
@@ -193694,7 +193694,7 @@
       "locality": "Starke County",
       "state": "IN",
       "first_seen": "2026-01-21",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Vineland residents sue Microsoft over data center noise, reduced property values",
@@ -197566,7 +197566,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Vineland Data Center Lawsuit: 62 Generators, Microsoft Named",
@@ -197764,7 +197764,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "State Board of Accounts declares Cass County 'unauditable'",
@@ -198996,7 +198996,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Hearing on Luzerne County data center ordinance set for Tuesday",
@@ -200305,7 +200305,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Divided Fayetteville council approves long-sought data center pause",
@@ -202571,7 +202571,7 @@
       "locality": "Aurora",
       "state": "CO",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Blue Owl Sells $400 Million CMBS on Amazon-Leased Data Center",
@@ -203198,7 +203198,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nscale Pauses Construction of West Virginia Data Center for Anthropic",
@@ -205354,7 +205354,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "ERCOT releases audit results of hundreds of data center projects",
@@ -205563,7 +205563,7 @@
       "locality": "Brewster County",
       "state": "TX",
       "first_seen": "2022-10-02",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Residents turn up the noise over proposed Petersburg data centers",
@@ -206058,7 +206058,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise",
@@ -207972,7 +207972,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Vineland Selects DNA Sports Capital to Plan Women-First Youth Sports Complex",
@@ -207994,7 +207994,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nscale weighs sale of flagship data center following IPO delay, FT reports",
@@ -208082,7 +208082,7 @@
       "locality": null,
       "state": "NY",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Air pollution from data centers can travel far from where they’re built",
@@ -208126,7 +208126,7 @@
       "locality": "Holly Springs",
       "state": "NC",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Savannah Council Extends Data Center Moratorium by 60 Days to April 13, 2027",
@@ -208170,7 +208170,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas Passed Billions in Data Center Incentives. Corporations May Not Even Care.",
@@ -208456,7 +208456,7 @@
       "locality": null,
       "state": "WA",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center developer AVAIO says texts between Griffen and Pulaski County justice are grounds to dismiss ordinance",
@@ -208665,7 +208665,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Bucksport’s proposed data center ordinance undergoing legal review",
@@ -208819,7 +208819,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Study finds no evidence West Virginia data centers drove lasting job growth from 1997 to 2025",
@@ -208863,7 +208863,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Weekly Recap: Search and ad revenue up 12% and Cloud revenue up 103%",
@@ -208973,7 +208973,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "‘Damned if you do, damned if you don’t.’ Sutton’s fight against Kraft data center threatens relations with town’s top taxpayer.",
@@ -208984,7 +208984,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "SpaceXSI Plans 64-Foot Sound Wall Around Mississippi Data Center Power Plant: 10 outlets compared",
@@ -209149,7 +209149,7 @@
       "locality": null,
       "state": "MS",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New York's data center moratorium may not prevent higher energy bills, advocates warn",
@@ -209204,7 +209204,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Westminster looks to ban data centers from using water supply, even beyond city limits",
@@ -209215,7 +209215,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "AIB vs NorthMark: How the smaller data centers would differ from the massive project in Spartanburg",
@@ -209226,7 +209226,7 @@
       "locality": "Spartanburg County",
       "state": "SC",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Butte County Changes Data Center Ban Approved by Voters to Five-Year Moratorium",
@@ -209237,7 +209237,7 @@
       "locality": "Butte County",
       "state": "CA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data Center Ban Approved In Lacey",
@@ -209248,7 +209248,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Opinion: Towns have more power in battling data centers than they realize",
@@ -209259,7 +209259,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Virginia data center moratorium debate grows as tax and utility costs draw scrutiny",
@@ -209325,7 +209325,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Lee County residents weigh potential benefits, concerns as data center company presents Project Atlas",
@@ -209336,7 +209336,7 @@
       "locality": "Lee County",
       "state": "NC",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "SpaceXSI plans to build a 19-meter wall around its data center power plant to reduce noise following residents' complaints",
@@ -209358,7 +209358,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "The New York Times. . Natural gas turbines powering Elon Musk's massive artificial intelligence data center in Memphis generated a plume of pollution earlier this year that was so large it could be detected from space, according to a new study. Read more: https://nyti.ms/4gyzIlo",
@@ -209413,7 +209413,7 @@
       "locality": null,
       "state": "MA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Jacksonville city council receives recommendation for data center moratorium",
@@ -209435,7 +209435,7 @@
       "locality": null,
       "state": "NY",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "La Porte considers ordinance restricting where data centers can go within city",
@@ -209457,7 +209457,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Elk Grove to consider 18-month moratorium on data centers, nearly $500K AI police software contract",
@@ -209479,7 +209479,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cumberland County leaders extend data center moratorium to June 2027",
@@ -209490,7 +209490,7 @@
       "locality": "Cumberland County",
       "state": "NC",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center opponents, supporters comment on proposed Fayette ordinance",
@@ -209512,7 +209512,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Final vote on Petersburg data center moratorium expected today",
@@ -209567,7 +209567,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Sioux City City Council approves second reading of data center, crypto mining ordinance",
@@ -209600,7 +209600,7 @@
       "locality": "Salisbury",
       "state": "MD",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Elbert County commissioners approve proposal to rezone site of future data center",
@@ -209655,7 +209655,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Chelan County declines 6-month data center moratorium; to revisit regulations in 2027",
@@ -209831,7 +209831,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New Jersey town faces pushback over 2 more data centers after 5,500-gallon diesel spill",
@@ -209886,7 +209886,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Army Opens 9 Bases To Data Centers, Power Plants",
@@ -209963,7 +209963,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "US winter heating bills forecast to fall 5.7% for gas users but rise 12.6% for oil users",
@@ -209996,7 +209996,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nvidia in talks with Nscale on financing its West Virginia data center - NYT (NVDA)",
@@ -210007,7 +210007,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center development shines light on nondisclosure agreements",
@@ -210018,7 +210018,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Company halts work at Mason County data center",
@@ -210073,7 +210073,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New Northern Virginia Community College Courses Prepare Workers for Data Center Careers",
@@ -210128,7 +210128,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
@@ -210238,7 +210238,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Watch Sunday’s Georgia Gang here!",
@@ -210480,7 +210480,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
@@ -210491,7 +210491,7 @@
       "locality": "Austin",
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas officials weigh shifting more power grid costs to data centers, large electrical users",
@@ -210502,7 +210502,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "What Is Project Primrose? OpenAI Plans Major New Texas Data Center",
@@ -210513,7 +210513,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Needham says ERCOT audit de-risks Texas data centers, but financing costs are now the top concern",
@@ -210546,7 +210546,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas Permanent School Fund is betting on AI’s energy bottlenecks rather than data centers",
@@ -210579,7 +210579,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas Data Center Power Requests Exceed Grid Peak",
@@ -210755,7 +210755,7 @@
       "locality": null,
       "state": "ID",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Henrico Data Center Expansion Sparks Noise Complaints",
@@ -210777,7 +210777,7 @@
       "locality": "White County",
       "state": "IN",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Lee County holds public meeting on proposed $400 million data center",
@@ -210788,7 +210788,7 @@
       "locality": "Lee County",
       "state": "NC",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cumberland County commissioners extend data center moratorium",
@@ -210821,7 +210821,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Sen. Josh Hawley Introduces Bill Placing Moratorium On Data Centers",
@@ -210887,7 +210887,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Decatur Co. approves ordinance setting ground rules for future data centers",
@@ -210931,7 +210931,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Bottoms Builds Georgia Administration With Trusted Officials",
@@ -210953,7 +210953,7 @@
       "locality": "New Orleans",
       "state": "LA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Residents protest outside of Botetourt County Board of Supervisors meeting regarding data center",
@@ -210964,7 +210964,7 @@
       "locality": "Botetourt County",
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Disputes remain over San Jose’s data center standards",
@@ -210975,7 +210975,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Weymouth Town Council Continues Data Center Hearing to Dec. 21",
@@ -210986,7 +210986,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "NC residents question data center jobs and tax benefits",
@@ -211008,7 +211008,7 @@
       "locality": null,
       "state": "MS",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New Jersey residents say noise from a massive AI data center is disrupting their daily lives",
@@ -211019,7 +211019,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Houston city council member proposes ordinance to regulate data centers",
@@ -211030,7 +211030,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Arizona SpaceX AI data center: Zoning approved for $50B project",
@@ -211052,7 +211052,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nevada board delays data center vote after residents get 24 hours to review 137-page report",
@@ -211074,7 +211074,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "How much water will a new Weld County data center use? It depends where you look",
@@ -211085,7 +211085,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Goldwater Institute researcher proposes using data center tax revenue to cut residential property taxes",
@@ -211096,7 +211096,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "NC Residents Worried AI Will Drive Up Their Power Bills",
@@ -211107,7 +211107,7 @@
       "locality": null,
       "state": "NC",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Greensboro leaders vote to extend data center moratorium for another six months, including facilities of all sizes",
@@ -211129,7 +211129,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Eastland County commissioners approve OpenAI data center tax break after Dec. 14 meeting",
@@ -211140,7 +211140,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cumberland County buys more time to regulate data centers",
@@ -211151,7 +211151,7 @@
       "locality": "Cumberland County",
       "state": "NC",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Union residents urge council to pause Panattoni data center project",
@@ -211162,7 +211162,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "San Diego keeps data centers on hold as mayor warns of higher bills and pressure on water supply",
@@ -211184,7 +211184,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "SpaceX 64-foot noise wall planned for Mississippi plant",
@@ -211206,7 +211206,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Illinois Proposes Data Center Moratorium as Negotiations Continue on POWER Act Regulations",
@@ -211217,7 +211217,7 @@
       "locality": null,
       "state": "IL",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Missouri bill would halt data center construction statewide until 2030",
@@ -211239,7 +211239,7 @@
       "locality": null,
       "state": "ND",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Shelby County Board of Commissioners Advance Data Center Moratorium Ordinance to Final Reading",
@@ -211261,7 +211261,7 @@
       "locality": "Lansing",
       "state": "MI",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Greensboro City Council extends data center moratorium through August 2027",
@@ -211360,7 +211360,7 @@
       "locality": "Lowell Township",
       "state": "MI",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Bainbridge City Council approves data center ordinance intended to set ‘appropriate guardrails’",
@@ -211371,7 +211371,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New data center moratorium moves toward third reading",
@@ -211415,7 +211415,7 @@
       "locality": "Botetourt County",
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cromwell considers ban on tax incentives for data centers",
@@ -211536,7 +211536,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data Center Moratorium: 1 Year, 5 Conditions vs Chip Curbs",
@@ -211558,7 +211558,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Institute Releases Big Tech, Bigger Burden: Data Centers and Toxic Industries in New Jersey New Report is First Publication From Institute’s New Environmental Justice Program",
@@ -211569,7 +211569,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New Jersey town faces pushback over 2 more data centers after 5,500-gallon diesel spill",
@@ -211580,7 +211580,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Opinion | AI Has an Achilles Heel: Data Centers",
@@ -211624,7 +211624,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Our Top Environmental Victories of 2026",
@@ -211657,7 +211657,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Public nuisance lawsuits against data centers face steep legal hurdles",
@@ -211712,7 +211712,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center development shines light on nondisclosure agreements, more headlines",
@@ -211723,7 +211723,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New Analysis: States Could Raise $13.6 Billion Next Year by Taxing Data Centers",
@@ -211734,7 +211734,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nscale board considers selling off flagship West Virginia site",
@@ -211756,7 +211756,7 @@
       "locality": null,
       "state": "MD",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Virginia needs to do more to assess data center air pollution, environmental group says",
@@ -211767,7 +211767,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "The County With More Data Centers Than Anywhere On Earth",
@@ -211778,7 +211778,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "UK-Based Nscale Pauses AI Campus in US With Up to $9.5B in Spending Seen Ahead",
@@ -211789,7 +211789,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Study finds no evidence West Virginia data centers drove lasting job growth from 1997 to 2025",
@@ -211833,7 +211833,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "What a Russell County data center project tells us about the tension between nondisclosure agreements and open government laws",
@@ -211844,7 +211844,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues",
@@ -211877,7 +211877,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "OpenAI Data Center Wins Tax Break in Eastland County",
@@ -211888,7 +211888,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Association recommends changes to sales tax bills",
@@ -211921,7 +211921,7 @@
       "locality": "Columbia County",
       "state": "GA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Schneider Electric, Georgia Tech Team Up on U.S. Energy Innovation",
@@ -211987,7 +211987,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "CoreWeave Secures $4.3 Billion Loan for Meta AI Data Center",
@@ -211998,7 +211998,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Calhoun holds data center information session",
@@ -212042,7 +212042,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Majority of proposed data centres in Texas do not have customers",
@@ -212064,7 +212064,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule",
@@ -212075,7 +212075,7 @@
       "locality": "Abilene",
       "state": "TX",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas Data Center Boom Faces a Reality Check",
@@ -212086,7 +212086,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "ERCOT finds two-thirds of 429 planned Texas data centers lack customers",
@@ -212097,7 +212097,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas grid operator qualifies hundreds of data center projects to move forward",
@@ -212119,7 +212119,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "No more NDAs: Cities demand transparency as data center backlash grows",
@@ -212130,7 +212130,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Budding Protests Risk India’s Shot at Being AI Data Center Giant",
@@ -212229,7 +212229,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data centers could triple electricity use on Texas grid by 2032, ERCOT report finds",
@@ -212306,7 +212306,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Opelika Data Center Fight: 534.99 Acres at Stake",
@@ -212317,7 +212317,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Opelika residents voice concerns over proposed technology overlay district, possible data center",
@@ -212339,7 +212339,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Forsyth Township Planning Commission recommends data center ordinance",
@@ -212438,7 +212438,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nvidia's role as AI cash daddy is in doubt",
@@ -212471,7 +212471,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Dell shares slide as Nscale financing woes put AI data center project on hold",
@@ -212493,7 +212493,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data Center Ambitions Collide with Reality as Buildout Faces Mounting Headwinds",
@@ -212548,7 +212548,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "County residents push back against rumored North Liberty data center",
@@ -212559,7 +212559,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "SpaceXSI plans to build a 19-meter wall around its data center power plant to reduce noise following residents' complaints",
@@ -212603,7 +212603,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "As developer eyes Fridley for $4.8B data center, city backs 1-year moratorium",
@@ -212614,7 +212614,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Manitowoc County resident concerned over data center loopholes",
@@ -212636,7 +212636,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Florida residents demand answers on who will pay for data centers' massive energy needs",
@@ -212669,7 +212669,7 @@
       "locality": null,
       "state": "WA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Beaufort County Council advances data center moratorium",
@@ -212713,7 +212713,7 @@
       "locality": "Cumberland County",
       "state": "NC",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "UPDATED: Mandan residents vote to ban large data centers in the city",
@@ -212757,7 +212757,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Adams County Commissioners to vote on proposed moratorium on new data center development",
@@ -212779,7 +212779,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New Facility at Mercer County's Finn Casperson Rowing Center, Designed by Princeton Architect, Will Be Training Hub for 2028 Olympics",
@@ -212790,7 +212790,7 @@
       "locality": "Mercer County",
       "state": "KY",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Judge Upholds Urbana’s Rejection of Thor Equities Data Center Site Plan",
@@ -212845,7 +212845,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Is Virginia losing its grip on Data Center Alley? New research points to a shift",
@@ -212856,7 +212856,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Could Virginia’s data center boom cause the Rappahannock River’s bust?",
@@ -212878,7 +212878,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "A a Virginia Tech professor says AI is not going away - and U.S. needs to keep building data centers",
@@ -212889,7 +212889,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nvidia could provide financial backing for Nscale’s Mason County project",
@@ -212900,7 +212900,7 @@
       "locality": "Mason County",
       "state": "WV",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Virginia Senate Reviews Data Center Tax Policy Ahead of 2027",
@@ -212911,7 +212911,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Lawsuits challenge 'Project Sail' data center referendum in metro Atlanta",
@@ -212922,7 +212922,7 @@
       "locality": "Atlanta",
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Google announces $1.5 million investment to Georgia Forestry Foundation",
@@ -213032,7 +213032,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Public Land Is Your Land, Not Data Centers’ Land",
@@ -213065,7 +213065,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "OpenAI Eyes Two New $4B Data Centers on Land Owned by Texas Fracking Billionaires",
@@ -213098,7 +213098,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2026-01-11",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Redfield Road temporarily closed in Cass County",
@@ -213109,7 +213109,7 @@
       "locality": "Cass County",
       "state": "IN",
       "first_seen": "2023-03-28",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Champaign City Council approves one-year data center moratorium",
@@ -213120,7 +213120,7 @@
       "locality": "Champaign County",
       "state": "IL",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Anonymous Poll Tests Leon County Residents’ Support for Data Centers",
@@ -213131,7 +213131,7 @@
       "locality": "Leon County",
       "state": "FL",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "At final 2026 meeting, Greensboro council extends moratorium on AI data centers",
@@ -213153,7 +213153,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Letter To The Editor: Residents Have The Right To Question Data Centers",
@@ -213164,7 +213164,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Gov. Hochul: Don’t Gut the Data Center Moratorium",
@@ -213230,7 +213230,7 @@
       "locality": "Osawatomie",
       "state": "KS",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "SLC pitches a deal for power-hungry data centers: If you build one, you’ll need to find water for the Great Salt Lake",
@@ -213241,7 +213241,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Greensboro extends data center moratorium as council weighs water, energy and tech impacts",
@@ -213274,7 +213274,7 @@
       "locality": null,
       "state": "WA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Port: Mandan's data center vote and the ghost of prosperity yet to come",
@@ -213296,7 +213296,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nebius Group (NBIS) Secures Permits For 50 MW Spartanburg AI Data Center",
@@ -213307,7 +213307,7 @@
       "locality": "Spartanburg County",
       "state": "SC",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Booming data centers could fund property tax relief under new state plan, taxpayer advocates say",
@@ -213340,7 +213340,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nebius Stock (NBIS) Soars Despite Baird’s Rating Downgrade to “Hold”. Here’s Why",
@@ -213362,7 +213362,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nscale’s data center stall is the first crack in Nvidia’s AI financing machine. Wall Street is bracing for more",
@@ -213395,7 +213395,7 @@
       "locality": "Botetourt County",
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Botetourt will consider appealing judge’s ruling that stopped work on Google project",
@@ -213406,7 +213406,7 @@
       "locality": "Botetourt County",
       "state": "VA",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Georgia PSC orders large load customers to cover additional fuel costs",
@@ -213417,7 +213417,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Chamber opposes Coweta data center referendum, urges ‘no’ vote",
@@ -213428,7 +213428,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data centers must pay their fair share of fuel costs, Georgia PSC decides",
@@ -213439,7 +213439,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Why Google is investing in Georgia forestry. How $1.5M will be used",
@@ -213461,7 +213461,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "ERCOT CEO Pablo Vegas weighs in on the Texas data center boom, power demands",
@@ -213472,7 +213472,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Chevron wins Texas regulator permit approval for data center power plant",
@@ -213483,7 +213483,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas Approves Chevron Power Plant for Microsoft Data Center",
@@ -213494,7 +213494,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas Association of Business Urges Legislature to Keep Data Center Tax Break",
@@ -213505,7 +213505,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "TerraFlow pitches new blueprint for power-hungry AI data centers",
@@ -213538,7 +213538,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "City seeks protection from data centers",
@@ -213571,7 +213571,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center hum may be louder than official noise readings show",
@@ -213582,7 +213582,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center dispute drives debate over Chillicothe's development future",
@@ -213593,7 +213593,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "The Snohomish County Council approves 6-month extension of data center ban",
@@ -213615,7 +213615,7 @@
       "locality": "Snohomish County",
       "state": "WA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Why a data center legal battle could cost Chatham County millions",
@@ -213626,7 +213626,7 @@
       "locality": "Chatham County",
       "state": "NC",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Greensboro extends data center moratorium by 6 months and expands it to all sizes",
@@ -213659,7 +213659,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Gottheimer helps unveil House Democrats’ AI Bill of Rights",
@@ -213670,7 +213670,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Randolph Data Center Ban Heads To Final Vote: What To Know",
@@ -213681,7 +213681,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nebius Shares Jump Over 7% as Apple-Micron Deal Lifts AI Names, Even After Baird Cuts to Hold",
@@ -213692,7 +213692,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Baird Cut Nebius's Price Target by 45%: The Company May Face Financing Challenges",
@@ -213714,7 +213714,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "News | Why an Equinix data center in Virginia is lighting up for the holidays",
@@ -213725,7 +213725,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Feb. 1: Virginia General Assembly Holler from the Hollers: Data Centers and Energy",
@@ -213736,7 +213736,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Elsewhere, Data Centers Guarantee Upgrade Costs; PJM Differs",
@@ -213747,7 +213747,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Norfolk eyes data center restrictions: Here are the details",
@@ -213758,7 +213758,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says",
@@ -213780,7 +213780,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Why Google is investing in Georgia forestry. How $1.5M will be used",
@@ -213813,7 +213813,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas Permanent School Fund Bets on Energy Bottlenecks Rather Than Data Centers",
@@ -213835,7 +213835,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Chevron’s massive Microsoft data center power plant clears environmental hurdle",
@@ -213846,7 +213846,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas residents want TCEQ to pause data center, gas plant permits",
@@ -213857,7 +213857,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "ERCOT report: Texas data centers to get $214B in taxpayer money",
@@ -213901,7 +213901,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Communities Deserve a Say in Data Center Decisions",
@@ -213934,7 +213934,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "West Michigan town postpones data center meeting due to overcapacity",
@@ -213945,7 +213945,7 @@
       "locality": null,
       "state": "MI",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Town hall set for residents to weigh in on data center regulations",
@@ -213967,7 +213967,7 @@
       "locality": "St. Joseph",
       "state": "MO",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Residents of Hazelwood gathered to urge city council to approve 1-year moratorium on data center developments",
@@ -213978,7 +213978,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "The Data Center Dividend Act: Model Legislation for State Lawmakers",
@@ -214044,7 +214044,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Green group’s poll says New Mex. voters want data center guardrails, not a ban",
@@ -214077,7 +214077,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "N.O. data centers expected to see more restrictions following community feedback",
@@ -214121,7 +214121,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Report: New York limits on data centers cost money",
@@ -214143,7 +214143,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data Center Sued a Second Time",
@@ -214154,7 +214154,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data Centers Are Driving Up the Part of Your Electric Bill New Jersey Cannot Control",
@@ -214187,7 +214187,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nebius Stock: Delivery Timetables and a $40 Billion Funding Gap Take Center Stage",
@@ -214209,7 +214209,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Diamond Hill substation moves forward in Prince William Co.; project to fuel nearby data centers",
@@ -214220,7 +214220,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says",
@@ -214231,7 +214231,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data Centers Power Outages",
@@ -214253,7 +214253,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Next wave of Data Center development could look different",
@@ -214264,7 +214264,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Elon Musk says there's 'little hope' for neoclouds after Nscale pauses $45 billion Anthropic data center",
@@ -214297,7 +214297,7 @@
       "locality": "Fairfax County",
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Will this law lower your electricity bill?",
@@ -214330,7 +214330,7 @@
       "locality": "Henrico",
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "A Nvidia-backed firm's stalled $1.65B deal to save a data center site",
@@ -214352,7 +214352,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Georgia PSC Requires Data Centers To Pay For Fair Share of Fuel Costs",
@@ -214363,7 +214363,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Google pledges to use Georgia-grown timber in data center developments",
@@ -214385,7 +214385,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Georgia woman details her experience living next to a data center development",
@@ -214396,7 +214396,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Google pledges to use Georgia-grown timber in data center developments",
@@ -214407,7 +214407,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Georgia Forestry Foundation Receives Funding from Google.org to Support Working Forests",
@@ -214440,7 +214440,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas Grid Plans to Delay Data Center Reviews Until April",
@@ -214451,7 +214451,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "ERCOT report: Texas data centers to get $214B in taxpayer money",
@@ -214473,7 +214473,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data centers can drive up Texans’ electric bills. New state regulations could shield consumers",
@@ -214484,7 +214484,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "West Texas data center boom could bring more workers and squeeze housing markets",
@@ -214495,7 +214495,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "The deadly pollution behind American’s data center boom, in 4 charts",
@@ -214517,7 +214517,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Kingsville proposes restrictions on future data centers to protect residents and community resources",
@@ -214528,7 +214528,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Proposed $150M data center in eastern Upper Peninsula draws criticism",
@@ -214539,7 +214539,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "McDonald residents voice opinions on moratorium extension",
@@ -214550,7 +214550,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "SpaceX data center proposal could bring electric bill credits to Cochise County residents",
@@ -214572,7 +214572,7 @@
       "locality": "Hood County",
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Appomattox County approves $50 million data center agreement despite residents' concerns",
@@ -214594,7 +214594,7 @@
       "locality": null,
       "state": "NY",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Rep. David Thomas Votes to Regulate Data Centers",
@@ -214616,7 +214616,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Ohio lawmakers send sweeping data center bill to governor",
@@ -214627,7 +214627,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center proposed near Happy Cow Creamery faces roadblock",
@@ -214649,7 +214649,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Fair Lawn Bans Data Centers And Detention Centers At Former Nabisco Site",
@@ -214660,7 +214660,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Wharton’s Anax Power, GRC to build AI data centers on gas pipelines",
@@ -214671,7 +214671,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Monroe residents took the podium for hours to talk about data centers. Now officials are placing time limits.",
@@ -214682,7 +214682,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Residents discuss data center ordinance in Lowell Twp",
@@ -214715,7 +214715,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Virginia's Data Center Alley Faces Rivals in West Virginia and Texas as Growth Spreads",
@@ -214726,7 +214726,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Is Virginia losing its grip on Data Center Alley? And more state headlines",
@@ -214737,7 +214737,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus in Virginia",
@@ -214748,7 +214748,7 @@
       "locality": "Loudoun County",
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center construction stands at a crossroads",
@@ -214759,7 +214759,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Are casinos and data centers worth the bet for Virginia's former factory towns? | Jeff Bennett",
@@ -214770,7 +214770,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "West Virginia Astrophotographers Worry Data Center Will Threaten Dark Skies",
@@ -214781,7 +214781,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "APG Anchors Digital Realty’s Stabilized Hyperscale Data Center Strategy",
@@ -214814,7 +214814,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "What Amazon’s data center taxes mean for Loudoun County",
@@ -214825,7 +214825,7 @@
       "locality": "Loudoun County",
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Headlines from across Virginia: United Coal to close all operations, lay off all 309 employees in TN, VA, and WV; and more ...",
@@ -214836,7 +214836,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Botetourt County releases amended performance agreement for Google data center at Greenfield",
@@ -214869,7 +214869,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Growing together in Georgia",
@@ -214891,7 +214891,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Google to build Columbia County data center with Georgia-grown timber",
@@ -214902,7 +214902,7 @@
       "locality": "Columbia County",
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Georgia woman details her experience living next to a data center development",
@@ -214935,7 +214935,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nscale in Crisis? Nvidia-Backed AI Cloud Giant Pauses $45B Anthropic Data Center",
@@ -214957,7 +214957,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "See how water is used in a “closed-loop” data center",
@@ -214968,7 +214968,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas cities address data centers",
@@ -214979,7 +214979,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Shale Drillers See Lifeline for US Natural Gas in Texas Data Centers",
@@ -215001,7 +215001,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "We built a 3D model of a data center to illustrate how they use water",
@@ -215023,7 +215023,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Property Rights vs. Data Centers Headed for the 2027 Texas Legislature",
@@ -215034,7 +215034,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cass County crash leaves 11-year-old injured; Kentucky man facing OWI charges",
@@ -215056,7 +215056,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Elon Musk looking to offer solutions over noise complaints from data center",
@@ -215078,7 +215078,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Santa Clara to Consider Data Center Moratorium",
@@ -215133,7 +215133,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "West Virginia governor says he was disappointed by AI data center building pause",
@@ -215155,7 +215155,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Virginia Lawmakers Push Bill to Stop Officials Signing Secret Data-Center NDAs",
@@ -215166,7 +215166,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Prince William County advances 300 megawatt data center substation despite opposition from nearby residents",
@@ -215199,7 +215199,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Munters completes expansion of Virginia data center cooling campus",
@@ -215210,7 +215210,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "After the Year of Billion-Dollar Subsidy Costs, 2027 Could Be the Year States End Data Center Giveaways",
@@ -215221,7 +215221,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Four data centers are coming to this drought-prone Texas county. How much water will they need?",
@@ -215254,7 +215254,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
@@ -215265,7 +215265,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Most Pa. residents don’t want data centers, and $10K won’t change their minds, study says",
@@ -215276,7 +215276,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Newark imposes one-year moratorium on new data centers",
@@ -215287,7 +215287,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Wake Forest residents urge tighter data center rules or a mo...",
@@ -215298,7 +215298,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas residents press for answers as data center developers conceal water and power needs",
@@ -215331,7 +215331,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Briefs: Data center ban; Transgender bathroom ban overturned; Poplar pharmacy closes",
@@ -215353,7 +215353,7 @@
       "locality": "Beaufort County",
       "state": "NC",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Minneapolis City Council unanimously approves data center ordinance",
@@ -215364,7 +215364,7 @@
       "locality": "Minneapolis",
       "state": "MN",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Lansing’s data center ban was rescinded. Now town officials are reconsidering a moratorium.",
@@ -215375,7 +215375,7 @@
       "locality": "Lansing",
       "state": "MI",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Oregon Leaders Advance Three-Year Data Center Moratorium in the 2027 legislative season.",
@@ -215386,7 +215386,7 @@
       "locality": null,
       "state": "OR",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Ferndale Planning Commission recommends data center moratorium",
@@ -215397,7 +215397,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Marana Town Council clears major hurdle for controversial data center",
@@ -215408,7 +215408,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Bourne Planning Board Appoints Subcommittee On Data Center Policy",
@@ -215419,7 +215419,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Minneapolis council takes second shot at data center rules after Frey veto",
@@ -215430,7 +215430,7 @@
       "locality": "Minneapolis",
       "state": "MN",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Lansing Town Board reverses data center ban after landowners sign petition",
@@ -215441,7 +215441,7 @@
       "locality": "Lansing",
       "state": "MI",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Calvert County Votes To Extend Data Center Moratorium To August 2028",
@@ -215474,7 +215474,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Newark passes one-year ban on data centers with these restrictions",
@@ -215485,7 +215485,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "AI Could Displace NJ Workers. Here's What Sherrill Wants To Do About It",
@@ -215496,7 +215496,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Middlesex Borough Unanimously Approves Data Center Ban",
@@ -215507,7 +215507,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data centers and electric bills: PJM capacity at the cap three times; $29.37 billion",
@@ -215518,7 +215518,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "No data centers allowed: Fair Lawn adopts ban for former Nabisco property along Route 208",
@@ -215540,7 +215540,7 @@
       "locality": "Vineland",
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nscale weighs sale of flagship West Virginia data center: report",
@@ -215551,7 +215551,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Rising Concerns About Environmental Damage from Massive WV Data Center",
@@ -215562,7 +215562,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Virginia lawmakers weigh changes to data center taxes",
@@ -215573,7 +215573,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Associated Press: Cutting Power To A.I. Data Centers May Be The Only Way To Prevent Rolling Power Outages This Summer PJM Says",
@@ -215595,7 +215595,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Virginia lawmakers weigh changes to data center taxes",
@@ -215606,7 +215606,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "From gold rush to reality check: West Virginia town reels as AI data centre project stalls",
@@ -215628,7 +215628,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
@@ -215639,7 +215639,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "AI Data Centers Fuel Multibillion-Dollar Insurance Opportunity Amid Rising Risk",
@@ -215650,7 +215650,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Caterpillar Is Down More Than 35% Since Early June, but $1,000 From Five Years Ago Is Still Worth More Than $2,500",
@@ -215661,7 +215661,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Former NOVA Parks Director Paul Gilbert Announces Run For Virginia Senate",
@@ -215672,7 +215672,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Granville supervisors discuss data center, potential ordinance revisions",
@@ -215727,7 +215727,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Google pledges to use Georgia-grown timber in data center developments",
@@ -215771,7 +215771,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Chevron secures Texas regulatory approval for data center power plant",
@@ -215782,7 +215782,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "CleanSpark Clears Texas Grid Hurdle for Two Data Centers",
@@ -215793,7 +215793,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "St. Cloud Residents Can Weigh In Monday on Proposed Data Center Ban",
@@ -215804,7 +215804,7 @@
       "locality": "St. Cloud",
       "state": "MN",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center protestors celebrate a big win — with caution",
@@ -215815,7 +215815,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Louisville Metro Council approves data center regulations, ends moratorium",
@@ -215826,7 +215826,7 @@
       "locality": "Louisville",
       "state": "KY",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Rep. DeSana announces legislation giving residents a voice in data center development",
@@ -215848,7 +215848,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "West Richland passes new data center codes, residents react",
@@ -215859,7 +215859,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Streight unveils proposal to regulate data centers",
@@ -215870,7 +215870,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas residents press for answers as data center developers conceal water and power needs",
@@ -215881,7 +215881,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "‘Project Namor’ data center proposed in Augusta Township covers 1 million square feet",
@@ -215892,7 +215892,7 @@
       "locality": "Augusta",
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Ahwatukee neighbors raise concerns over proposed data center generators",
@@ -215925,7 +215925,7 @@
       "locality": "Augusta",
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Victorville Exploring 400-Megawatt Data Center on 140 Acres at Southern California Logistics Airport",
@@ -215947,7 +215947,7 @@
       "locality": null,
       "state": "IL",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
@@ -215958,7 +215958,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Plattsburgh officials seek public input ahead of data center moratorium vote",
@@ -215980,7 +215980,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Fresno Council Delays Data Center Ban to Create New Policy",
@@ -215991,7 +215991,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Plattsburgh officials pass data center moratorium",
@@ -216002,7 +216002,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Amid data center moratorium, Cromwell council votes not to give future facilities tax incentives",
@@ -216035,7 +216035,7 @@
       "locality": "Grand County",
       "state": "UT",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Article | Paxton says Texas county can’t impose data center moratorium",
@@ -216046,7 +216046,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "City of Springfield seeks public input on data center ban or regulations; shares possible plans",
@@ -216057,7 +216057,7 @@
       "locality": "Springfield",
       "state": "MO",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Duluth City Council to consider data center moratorium early next year",
@@ -216068,7 +216068,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Louisville Metro Council approves new data center regulations",
@@ -216079,7 +216079,7 @@
       "locality": "Louisville",
       "state": "KY",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New Orleans moves hyperscale data center ban forward",
@@ -216101,7 +216101,7 @@
       "locality": null,
       "state": "SC",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data centers face new regulations in Minneapolis following Council consensus",
@@ -216112,7 +216112,7 @@
       "locality": "Minneapolis",
       "state": "MN",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New Orleans City Council moves forward with ban on large-scale data centers",
@@ -216134,7 +216134,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Hochul Pushes to Weaken NY Data Center Bill Before Signing",
@@ -216145,7 +216145,7 @@
       "locality": null,
       "state": "NY",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "News & County Updates",
@@ -216167,7 +216167,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Rep. Newman Votes to Regulate Data Centers",
@@ -216178,7 +216178,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Adams County adopts a 9-month moratorium on data centers",
@@ -216189,7 +216189,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Plattsburgh officials pass data center moratorium",
@@ -216211,7 +216211,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "No data centers allowed: Fair Lawn adopts ban for former Nabisco property along Route 208",
@@ -216222,7 +216222,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Westfield Bans Data Centers In All Zoning Districts",
@@ -216233,7 +216233,7 @@
       "locality": "Westfield",
       "state": "MA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas approves data center grid cost rules in 5-0 vote",
@@ -216244,7 +216244,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "More people left the US than moved into it amid Trump’s immigration crackdown, census data show",
@@ -216255,7 +216255,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Fair Lawn Bans Data Centers and Detention Facilities at Former Nabisco Site on Route 208",
@@ -216266,7 +216266,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Virginia planners unanimously reject substation for data center near homes after 12-hour hearing",
@@ -216288,7 +216288,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Virginia Data Center Taxes: 4 Options on the Table",
@@ -216299,7 +216299,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cutting power to data centers may prevent rolling outages, grid agency says",
@@ -216321,7 +216321,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "WSAZ Investigates | Gov. Morrisey says Nscale told him data center pause is a ‘temporary blip’",
@@ -216332,7 +216332,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "West Virginia residents push for public vote on a 2-year pause in data center development",
@@ -216376,7 +216376,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Google to build Columbia County data center with Georgia-grown timber",
@@ -216387,7 +216387,7 @@
       "locality": "Columbia County",
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Georgia Power and PSC Pact Clarifies Revenue Allocations",
@@ -216398,7 +216398,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Google pledges to use Georgia-grown timber in data center developments",
@@ -216409,7 +216409,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Can Bottoms Win Medicaid Expansion With a Tighter Budget?",
@@ -216442,7 +216442,7 @@
       "locality": "Columbia County",
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Google to build Columbia County data center with Georgia-grown timber",
@@ -216453,7 +216453,7 @@
       "locality": "Columbia County",
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Waynesboro mayor, planning chair differ on data center project",
@@ -216508,7 +216508,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas regulators approve rule aimed at keeping data center costs off your electric bill",
@@ -216519,7 +216519,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas PUC approves plan to shift more power grid costs to data centers",
@@ -216530,7 +216530,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New Data Shows Texas Power Demand Could Triple by 2032",
@@ -216541,7 +216541,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Hood County data centers cannot be halted, Texas AG rules",
@@ -216552,7 +216552,7 @@
       "locality": "Hood County",
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Oracle stock rises on OpenAI data center gas pipeline approval",
@@ -216563,7 +216563,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "ERCOT report shows proposed Texas data centers could triple state’s power demand",
@@ -216574,7 +216574,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Wistron says Texas data center buildout will continue despite political shift",
@@ -216585,7 +216585,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "We built a 3D model of a data center to illustrate how they use water",
@@ -216596,7 +216596,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data centers could boost Texas energy consumption by 28% in 2027 — and triple it by 2032",
@@ -216607,7 +216607,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
@@ -216618,7 +216618,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Cipher Digital jumps 12% on major Texas data center power milestone",
@@ -216629,7 +216629,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Austin approves first phase of data center regulations",
@@ -216651,7 +216651,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Union council advances 180-day data center moratorium, sets charter vote timeline",
@@ -216662,7 +216662,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Head to Head: Are AI data centers beneficial to communities?",
@@ -216673,7 +216673,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center plan has rural residents southeast of Sacramento on edge",
@@ -216684,7 +216684,7 @@
       "locality": "Southeast",
       "state": "NY",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Memphis shouldn't pay the price for Elon Musk's AI data centers | Opinion",
@@ -216695,7 +216695,7 @@
       "locality": "Memphis",
       "state": "TN",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Monticello City Council votes to allow hyperscale data center to move forward",
@@ -216706,7 +216706,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Goochland planning commission OKs tweaked data center regulations at marathon meeting",
@@ -216717,7 +216717,7 @@
       "locality": "Goochland County",
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Ohio lawmakers approve data center bill with 50% tax break cap",
@@ -216728,7 +216728,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Metro Council passes data center rules. Critics say vote was rushed",
@@ -216739,7 +216739,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Meta data center town hall turns tense as residents press water, power officials",
@@ -216750,7 +216750,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Japan to clarify environmental rules for data centers",
@@ -216761,7 +216761,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Project developer spends $290,000 to oppose Mandan data center ban",
@@ -216772,7 +216772,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Union City considers data center ban via moratorium",
@@ -216783,7 +216783,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Plattsburgh officials pass data center moratorium",
@@ -216794,7 +216794,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Fresno City Council tables proposed 10-year data center ban until next year",
@@ -216805,7 +216805,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "New East Fishkill data center proposed despite town moratorium",
@@ -216816,7 +216816,7 @@
       "locality": "East Fishkill",
       "state": "NY",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Louisville Metro Council passes ordinance regulating data centers",
@@ -216827,7 +216827,7 @@
       "locality": "Louisville",
       "state": "KY",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Colorado lawmakers lay out plan for data center tax incentives",
@@ -216838,7 +216838,7 @@
       "locality": null,
       "state": "CO",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "City of Union passes temporary data center moratorium",
@@ -216860,7 +216860,7 @@
       "locality": "Louisville",
       "state": "KY",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "City of Fresno considers 10-year ban on data centers amid environmental concerns",
@@ -216871,7 +216871,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Montrose County extends data center moratorium 6 months to craft new regulations",
@@ -216882,7 +216882,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Plattsburgh town board unanimously votes in favor of moratorium on new data center proposals",
@@ -216915,7 +216915,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data centers added $29.4 billion to power costs in Ohio and 12 other states, watchdog says",
@@ -216926,7 +216926,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nebius Stock Faces Analyst Downgrade As Data Center Delays Raise Funding Risk",
@@ -216937,7 +216937,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Virginia lawmakers aim to join a nationwide push to limit or ban NDAs for data centers",
@@ -216948,7 +216948,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Maryland Is Paying for Virginia’s Data Centers",
@@ -216959,7 +216959,7 @@
       "locality": null,
       "state": "MD",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Nscale’s off-grid West Virginia AI campus plans to run on methane-emitting gas engines",
@@ -216992,7 +216992,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Week In Review: Bottoms reaffirms data center pause and Georgia won't enforce federal hemp ban",
@@ -217003,7 +217003,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Even the smallest data centers are girding for a fight",
@@ -217014,7 +217014,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "McCormick County sets midday special meeting for key data center votes",
@@ -217025,7 +217025,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Georgia woman details her experience living next to a data center development",
@@ -217036,7 +217036,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas' power use could triple by 2032 due to data centers, ERCOT audit finds",
@@ -217058,7 +217058,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Black Box Extends Rally on $140 Million Texas Data Center Order",
@@ -217069,7 +217069,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas data center boom: What it could mean for S.A.’s power grid",
@@ -217080,7 +217080,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Core Scientific Starts Work on Texas AI Data Center Campus for AMD",
@@ -217091,7 +217091,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Black Box Wins More Texas Data Center Work for AI and Cloud",
@@ -217102,7 +217102,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas is making big power users pay more. Will that affect your electric bill?",
@@ -217113,7 +217113,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Gas plants planned for US data centers could rival Canada’s emissions",
@@ -217124,7 +217124,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "OpenAI targets 3,500-acre West Texas ranch for multibillion-dollar data center campus",
@@ -217135,7 +217135,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Shale Drillers See Lifeline for US Natural Gas in Texas Data Centers",
@@ -217146,7 +217146,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Most Texas data center projects clientless, want more power than peak demand in 2026",
@@ -217157,7 +217157,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas power grid changes could impact data centers and electricity costs",
@@ -217168,7 +217168,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas commission approves Comanche Peak, Amazon agreement to power data center",
@@ -217190,7 +217190,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Canadian Solar opens high-tech River Ridge plant - Louisville Business First",
@@ -217201,7 +217201,7 @@
       "locality": "Jeffersonville",
       "state": "IN",
       "first_seen": "2026-07-24",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Who Should Pay for AI Expansion in U.S.?",
@@ -217212,7 +217212,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Yukon leaders to consider temporary pause on data center applications",
@@ -217223,7 +217223,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data Center Watch: Augusta Advances Moratorium, Weighs Limits on Development",
@@ -217245,7 +217245,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Fresno data center ban delayed after trade reps strongly oppose. ‘Digital age is here’",
@@ -217256,7 +217256,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Rep. Lorenz Votes to Regulate Data Centers",
@@ -217267,7 +217267,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Bow tweaks its data center pause ordinance to allow other development",
@@ -217278,7 +217278,7 @@
       "locality": "Bow",
       "state": "NH",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Rep. Deeter Votes to Regulate Data Centers",
@@ -217289,7 +217289,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Rep. Craig Votes to Regulate Data Centers",
@@ -217311,7 +217311,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Rep. Workman Helps Pass Historic Data Center Reforms",
@@ -217322,7 +217322,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Rep. Creech Votes to Regulate Data Centers",
@@ -217333,7 +217333,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Rep. Robb Blasdel Votes to Regulate Data Centers",
@@ -217344,7 +217344,7 @@
       "locality": null,
       "state": "OH",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Investigation: Reno data centers after a moratorium and a new mayor",
@@ -217355,7 +217355,7 @@
       "locality": "Reno",
       "state": "NV",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "How will new Georgia governor handle possible data center moratorium? Activists demand she fulfill...",
@@ -217366,7 +217366,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "City Council bans large data centers, eyeing citywide cap on facilities",
@@ -217377,7 +217377,7 @@
       "locality": null,
       "state": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Should Alexandria Families Be Paying for Virginia’s Data Center Boom?",
@@ -217388,7 +217388,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "US Grid Operators Eye Cutting Power to Data Centers Amid Blackout Fears—Map",
@@ -217410,7 +217410,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Trump Attends Army-Navy Football Game In NJ: Flyovers, Delays, Executive Order",
@@ -217421,7 +217421,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Argument Turns Deadly In Newark; Suspect Flees After Shooting 23-Year-Old: Authorities",
@@ -217443,7 +217443,7 @@
       "locality": "Mason County",
       "state": "WV",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Other states have adopted data center restrictions. What could West Virginia do?",
@@ -217454,7 +217454,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "How Virginia became the world's largest data center market",
@@ -217465,7 +217465,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data center",
@@ -217476,7 +217476,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "West Virginia Supreme Court appeal filed in gas plant charge",
@@ -217487,7 +217487,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Why data centers could cause power outages in the DC area",
@@ -217498,7 +217498,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Loudoun County Data Center Pause Faces First Legal Challenge",
@@ -217509,7 +217509,7 @@
       "locality": "Loudoun County",
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "West Virginia Locals Up In Arms Over $515 Million In Surcharges To Fund FirstEnergy’s $2.48 Billion “Vaporware” Data Center Power Plant",
@@ -217520,7 +217520,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Why data centers could cause power outages in the DC area",
@@ -217542,7 +217542,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Potential data center blackouts",
@@ -217564,7 +217564,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "PJM may cut power to data centers to prevent summer blackouts in DC area",
@@ -217575,7 +217575,7 @@
       "locality": null,
       "state": "VA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "A possible pause on new data centers encourages Georgia environmental groups",
@@ -217586,7 +217586,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "McCormick County cancels special meeting for key data center votes",
@@ -217597,7 +217597,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "OpenAI Releases First Impact Report, Reports More Than 1.2 Billion Weekly Users",
@@ -217619,7 +217619,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Most Texas data center projects clientless, want more power than peak demand in 2026",
@@ -217630,7 +217630,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas data centers to receive $6.6B sales tax break in 2027-2028",
@@ -217641,7 +217641,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "ERCOT pushes Texas data center grid connection study results back to October 2027",
@@ -217652,7 +217652,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model — off-site usage still offsets much of the benefit of the cooling system",
@@ -217663,7 +217663,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Public Utility Commission Takes Up Recent Data Center, Power Grid Reports",
@@ -217674,7 +217674,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas commission approves Comanche Peak, Amazon agreement to power data center",
@@ -217685,7 +217685,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "ERCOT Ends Review of Power Lines Tied to Data Centers",
@@ -217707,7 +217707,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales",
@@ -217729,7 +217729,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas regulators overhaul how data centers pay for power lines",
@@ -217740,7 +217740,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas Researchers Show AI Data Centers Can Cut Cooling Water Use to Nearly Zero, but There's a Catch",
@@ -217751,7 +217751,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas regulators to discuss the impact of data centers on the Texas grid",
@@ -217762,7 +217762,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Meet the Wilks family, the fracking billionaires tied to OpenAI’s Texas data center plans",
@@ -217773,7 +217773,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Data centers could boost Texas energy consumption by 28% in 2027 — and triple it by 2032",
@@ -217795,7 +217795,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "EDPR secures ERCOT baseload qualification for 390-MW Texas data centre",
@@ -217806,7 +217806,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "CleanSpark Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
@@ -217817,7 +217817,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus",
@@ -217828,7 +217828,7 @@
       "locality": "Taylor",
       "state": "MI",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Black Box secures $140 million Texas data centre order",
@@ -217839,7 +217839,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     {
       "title": "Texas approves data center grid cost rules in 5-0 vote",
@@ -217851,6 +217851,578 @@
       "state": "TX",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-18"
+    },
+    {
+      "title": "Yukon approves data center moratorium amid threat of legal action",
+      "outlet": "KOCO",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb3kyMkpBbVc4MkxseTVxc194NjRFbVJyS3NtYkZubnBLYUZCSHp0dXJZaXl2WTlpbkhIVWpfVDJ4OEp1aDhKSWRGZEhjcUtfZUxaLTdfcndmVXRvVFBkV25obEdJUEZ5M1NrTlpZZndpNUZJWlljQzlfWWdrX2k0czcwSWN4RmllYy1kb3k3QWY1ZTYtaHZ5NklJcVJ1d3M?oc=5",
+      "published": "Sat, 19 Dec 2026 00:16:03 GMT",
+      "published_iso": "2026-12-19T00:16:03+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Town of Plattsburgh considers moratorium on data centers",
+      "outlet": "WAMC",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZW9zRWZUSmtWeU1XX3NwNHhoUk5fdllELW9SZjIzMk92Y2Y4bXpjRjl4UU4yX3pBaTV0b2VOdzhDaWhTMmQ2ZERQR1RvdmtLYWZMbzVQc2NMcklKcUtfdmdHZ3F1azZmbzFxcnM5c0d0cmljc1NETEZXNGotazJudlFteFhOYklvaGxTc0tkUGJRR3ZQUWZ2Tg?oc=5",
+      "published": "Fri, 18 Dec 2026 18:05:00 GMT",
+      "published_iso": "2026-12-18T18:05:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Solon Township residents demand fewer acres, wider setbacks for data centers",
+      "outlet": "MLive.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUkJVc2dDZ1JIN042Um1ISlVpY0ZvVS1XcTRhRkxQSUVqNzhpd1A0elluVWNvTU5xSjRWZVJ6T0huMzFXQkdwNXhOTHIzNEx3dzM2REJtMUsyN0YwY0kwU3d1WlhiVnlRT0ZtUWNOeGR4cVphWW1FS0tXYnBpamdHVjljQ0N5Y1dzYnI1VGxuZ1dXMnNDR194cEszOGZwTjNoU0dOcVFPNHdhaUYyUlNDMEFyMXktNHFzMzlhdVYwUGFhb3BIMGM0?oc=5",
+      "published": "Sat, 19 Dec 2026 03:37:00 GMT",
+      "published_iso": "2026-12-19T03:37:00+00:00",
+      "locality": "Solon Township",
+      "state": "MI",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Neighbors challenge air permit for power facility serving Guadalupe County data center",
+      "outlet": "KSAT",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3Bpd01hY3JxNVBFbkxxTUNlZmR5Mnl4NFZOdnhieFRPQ0lUYVNpTDNVZU0zQk5iWjBFZUhVTy1OOGtka2laWGx6MVZNakJxRWZFRERYVmdXbUNNalFRZ2FsSzJRdERPeDI2SU8zem1XdUZvUWtnY3UyUVdPb01PVk5zbGx5a0thYy1jbjA4ZVQtcWJCS0ZYczQtZ0lhWnpZeXlWNkE2enZSQ1NVRXR4QlZoV1ZnYU44V1QtOFFjUWVzUjBJd3Mtdnh3?oc=5",
+      "published": "Sat, 19 Dec 2026 00:47:10 GMT",
+      "published_iso": "2026-12-19T00:47:10+00:00",
+      "locality": "Guadalupe County",
+      "state": "TX",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Plattsburgh Town officials approve 1-year data center moratorium",
+      "outlet": "WWNY",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkJGNGNENjdXVDRTQVBDLXNZOEoxU2VmWkZYb2xXdzdhMFVWQU02eUZkUWltdmlLdUp4NGhrT2lLMi15T0lwc2U1THRiWWc3N0dVeDZBVnVMSlhpdmtJS3ZyY2Q1OWlVZ3hvbG1xUEJqLUxMM0NETjVpYWhpeUVrdk1CXy1IX2dFdGVuSdIBoAFBVV95cUxNVVRlc3hvYlFMZ0ZDbC1PdTNRRTNqX084dFkxb0owTzRCRmtDYVdMOVA2VXB3MmdVS09WR19YMWVPa3J2MTBIUklfNnNHc3Z2S3UtRjhpMFB0Z3lndGVDZE1CTzVyZk8wakJxT2Nlb2FBZHR1bnpSRkZjdFRxLWZlYnByT2xkbEtWdXhSSGdLdWhQOHZmd0F1YmEwN1FsNG5R?oc=5",
+      "published": "Thu, 17 Dec 2026 22:29:00 GMT",
+      "published_iso": "2026-12-17T22:29:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Mississippi man says data center power plant noise drove him to vote for the first time",
+      "outlet": "The Cool Down",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLURyRXo0THp2bzBEQkRLaXVDSHYxYktpX2RfejlWd3hZZEV3dlk4RWVtRUladm9SdlVKeGVIVm9mVmpydURIWjF4amlNRlFMVUh0ZEthN0Nfc1VzRHBpVE1vZlFTM21nMTRkOFBrai1xQ2dYQzRCSlpkUDAyOXRRbEU4Wm51RV9F?oc=5",
+      "published": "Fri, 18 Dec 2026 23:59:00 GMT",
+      "published_iso": "2026-12-18T23:59:00+00:00",
+      "locality": null,
+      "state": "MS",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "New York's data center moratorium may not prevent higher energy bills, advocates warn",
+      "outlet": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0s4aTZPNFJTTWhLZ19mV3gyTVRCOC1RVkVBUmFQS3JCS0RhbTdNRDk0Wno4TEZDRTAwT09oQjYxckduYm56NFhXY2pzcm9SM3NkYlF1ZTd0ZnhGS2E0Rnc2MVFVdGZXY1U2STVwY1ZxQ1BSMDZPcThnSk1ETE1JaF83WWpiNHhlS3huV2Exbw?oc=5",
+      "published": "Tue, 15 Dec 2026 03:52:00 GMT",
+      "published_iso": "2026-12-15T03:52:00+00:00",
+      "locality": null,
+      "state": "NY",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Solon Township residents demand transparency on data center ordinance during rescheduled public hearing",
+      "outlet": "WZZM13.com",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPOGlHcXdoYXo4eEo3OUpqYzlfSk12dkMxUjllMl9aMFZaWXZHUXlfa2lncWlhS3hKM0I5azVuZ2ZEVGY4MVpOWlV6b0QwT2lvRlJzdmMtR3E3d0U2MzFYVVRUQkJRYkc1YTM5MnBfSkp4VkVSTVZxeDl5M1VqcEhSVUdlR3llckhJYU0xUlBNeENKSWpQc0k5cUNrWkR5TWdZdjFlTkxGNTc1TEpsMkNMNXUzeXN3YS1ESzFQNkdvOC0wdjRtaHczcGFpckFYRllrc0FSS2VPMVJvalpGdHgtU3l4cGZQUFhpUC14SEVCTW1aQUt4SjlScGVvcUdvamxFLWFvN0pTUzNuNnB1b1hRMzB3Z2VNU3lE?oc=5",
+      "published": "Sat, 19 Dec 2026 03:52:00 GMT",
+      "published_iso": "2026-12-19T03:52:00+00:00",
+      "locality": "Solon Township",
+      "state": "MI",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Victorville Exploring 400-Megawatt Data Center on 140 Acres at Southern California Logistics Airport The City of Victorville is exploring the development of a 400-megawatt data center on 140 acres within the proposed SCLA Technology Center, an approximat",
+      "outlet": "Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wem9wUDVvUUlnejd3UVkxRkRGZ3BnVmpMRW0yMXJYd24zdTVjVk9Tb2ljeS1KQW9INjdyMmFtX3BOQWtGTUlBejhER1RrN1FrVFE?oc=5",
+      "published": "Fri, 18 Dec 2026 01:35:14 GMT",
+      "published_iso": "2026-12-18T01:35:14+00:00",
+      "locality": null,
+      "state": "CA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "St. Cloud Data Center Moratorium Hearing Set for Dec. 21",
+      "outlet": "Hoodline",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRy1rVHJTRXRQeGtmTGtwbjBfT0JXZVBjdTk4bkZkTUhBUGdEUHpqUnY1ekRybk1VTnUtbEVFVkVWd2R3Q1pha2FQdXNNY0pfcmUzaFZKMFFFSWR6a2E3YlNHQmxFTlZmVkl2bGwwTUVGN19ybDNmUUhISmxkUnZpeGdMZlpSN01RWWE1aEtRWk9VcThESnlnV3FUcnpYWnZKaTBhUVNjVQ?oc=5",
+      "published": "Fri, 18 Dec 2026 18:01:03 GMT",
+      "published_iso": "2026-12-18T18:01:03+00:00",
+      "locality": "St. Cloud",
+      "state": "MN",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Georgia advocates say data center moratorium isn’t enough",
+      "outlet": "95.5 WSB",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ0ZEdk13azVjYzNSVVh2SktlMkExZ3RoS2NVdjg4N2hpRXI5WnNoMWo1ZDc2N21HQ0IxNHdMMF85QTB4STZYMUMtNk04UHItcVVhcmlfYS13aGRBRW5Na1RaUkxhLWZXY2NDUnpHcERuemxKS1o1d0FXQ1RXZGhMY1QtRFNFdWN2X29DZVBOcFNWWEMzRVNDTVJmdWNFSmFFRFhFUFM4UVlUeXBPQktDeFZrYTFBZFhuOWpWaNIB0AFBVV95cUxQeUp0bmJSZUhyVGRmeUFhY2VsWjZodjBtMTdJT1FaWThzQl9JNWw2VVRIUWoxX0tXcFJNZjRpNFdEYnJHQ1VtUFVDMjlJRTNGT2xQRE41WXF5aFhoR0p1TEhUTEtYQ0g5X284YnhOdHZsVHFDMldsYzd0eXFZYjFvMFBGWTRlQWdIZWZMRXNtWW5OMTBJTlBCVlB4RzFUQk91Z3R6OUJuanhJbnBaNFR5Z1pkVHdsQXc5ZnVkeFpYdjZ3MENZcVdQYmRYQkpBdnZX?oc=5",
+      "published": "Fri, 18 Dec 2026 23:11:28 GMT",
+      "published_iso": "2026-12-18T23:11:28+00:00",
+      "locality": null,
+      "state": "GA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "News Release: Data Center Moratorium Postponed Until January 5 Following Failed Vote",
+      "outlet": "County of San Luis Obispo (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPUkVLQzc0ZGdqVkE5VzlzVWtlQVIxd2hVT1dkanBUcFV4ZXhTanRjMUpGWmV5ODgxelRHdlhRRmVFMTZsY3NCazNNTm1nS1dnSDRDbWdBY01KLUx3ZXFIS0hvMDBtcERxQTBkYzJzREZMMDd0Y2d3enBtT1hESTlqWTc3Y3JFcllHaW9Rd1lXcjIySHI0MHlwQldWcE1BZzg0YWFiSTUzOFVaVE1QRl9GZE9TV1BkdGRad19nSFUwOFhqbU9mTHFIMC1xVGYyZWkwZ1lVbWhNWl9qRUxEOU5yaldsLUlFLXpsQkw4YXJoTHBnOFpCSG9WVlRpWmRiMmQ4MEM2dExpNzFGeHdsOVhiQllNdXlnZU50X2o1MkJUQjV2VjJh?oc=5",
+      "published": "Sat, 19 Dec 2026 02:47:12 GMT",
+      "published_iso": "2026-12-19T02:47:12+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Beaufort County Council advances data center moratorium",
+      "outlet": "WSAV-TV",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMkh4dnZITXE5U3NCY3NjWktoT1dQUGpDZUltSW5SRXo5ZFowc0hYM01yX3RibGhpOEJiemdmU3ZQUUdWRmJOMGpsSVBjR2pSTEVfNDczbTYtcWI3SURvTHQtWTIwZ0dZWmVSU2tzRUZWdS00cHhCdW1jcmdEODRzX2FUbXdpYm1XUW9hZVV3TnM2VVEwX2toUDV30gGfAUFVX3lxTE9xNHFDdjlBcE9VQVdPM1p4dmpjVGxuNVBaUHZVUlRheHRIU2tIUU8wUlNEd01RMkNYUVFBcW5GdlgzQy1OTl9uWnk0MFhUTTNGV0ppV2NvVHJ1UTdMb19Dejd4TzF5SkQ2MDBTMEVhS2JhUDhEekFiVU9MOU9Eazh6TTdzNUdHbDMxYzd1VHFPSC1QUjBwa1R4QmNZUzh3Yw?oc=5",
+      "published": "Wed, 16 Dec 2026 00:24:23 GMT",
+      "published_iso": "2026-12-16T00:24:23+00:00",
+      "locality": "Beaufort County",
+      "state": "NC",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Petersburg Borough Assembly adopts temporary data center moratorium",
+      "outlet": "KFSK",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzZmMTFRSnRsR3V2NEZEN1l1eC1iUU1mbzZCbC0xZUVsTlQwZGlyaFZJZ0xoWmoyMFdjbU9MbWFud1pwcXFpX3BqYjdubE1TRnRDdld2VXhmNWFjSExUanZvWEt1UXZQSHV4aWVHQlViTVhKbHFiLWRfaWEyYzlFVVBtZldLOFI3Z3Y5R29rQmpPcVcxOWFtalJIV09mZkVrZ1E?oc=5",
+      "published": "Sat, 19 Dec 2026 03:34:17 GMT",
+      "published_iso": "2026-12-19T03:34:17+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "UPDATE: SLO County supervisors fail to pass emergency data center moratorium",
+      "outlet": "KSBY News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWRRbHlrajRtQmdmTU9VUzVuY0k4YnBYU2MtMkRJR0E3VEN3b3dBU1FVTmpZNGRKSXJLVVFwNEMxTzRqVmcwNTNMX2YzNVpLeXFOVWlpYUJZbFdQQXR6T21mWWFiQlhPTE5NbVlyMTA1R3J4Um5rdU9NYWRSbElmN2txQ19PQXU1VDgzZXlMOUMtTzA4VmZjcHdUSFpTSDZFZFBfZmxqNTJoazdhS1hfd2FR?oc=5",
+      "published": "Fri, 18 Dec 2026 20:25:23 GMT",
+      "published_iso": "2026-12-18T20:25:23+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "New Orleans moves hyperscale data center ban forward",
+      "outlet": "Axios",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDhLaVBxWjcyMUg2N241ejU3X3ZpLW1jQVQxcW9MZS13VTdCY3g1OUIteDN6bnVEaG5XZHZBUFQzb3kxSVg0cXFYUklDSnhERHJoRVVnblNRUkE5TDczZUpxVFhodVZZY2FEVU5YQi1UVXpoX2ZOdndBOXdFMy1zeVZUOVViS1RNWWVqUEt0NlYzdi1pTlE?oc=5",
+      "published": "Thu, 17 Dec 2026 20:28:59 GMT",
+      "published_iso": "2026-12-17T20:28:59+00:00",
+      "locality": "New Orleans",
+      "state": "LA",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Board tried to temporarily ban AI data centers in SLO County. Here’s why it failed",
+      "outlet": "San Luis Obispo Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaURoOVBacTZ1d281S0VTUEktSlhKVm00Z2w5UlktTmZRR0tZY2VaYkNIUWc3SnJxYUxqbjJxcXNqemdfTk45aC1lbzNuSE5uSkhlSlhpMjU2b0pBd3V2Z0ZDcjFBWjFxRDVMMTAwU2YxTUpxY1Jtcmg0d29UaGd6aEV30gGCAUFVX3lxTE9tRzY4Z0R6ODgyMU5xZUJXYVItdVhfRlJReGw2ZTZwMHZPUkZKX0hmTjhiNjF5VEpCYUlkU3ZNdDFfYTFvRXZLbDM1cmlTUG9GcjdfLW1yU3huY0RBeWladHUtTzFlbGh3T01FNUtRdV9mQ0czY1hKaURsRVpVdk9EWWc?oc=5",
+      "published": "Fri, 18 Dec 2026 22:20:00 GMT",
+      "published_iso": "2026-12-18T22:20:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Rep. Craig Votes to Regulate Data Centers",
+      "outlet": "Ohio House of Representatives (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNXI1b2lFVWFJOXhwaG9RNmlOQnN4NTRIUWlsV2k5N0FHeXZNMmI1UTIyLTFRaEhHMzJoaWk2SXlsZEhVWVFNaHNsRDQtUDhHdFVIcHNNb0JhaDJaMUFDZ0VSLUh5TWpQbU9vdEo0SDEzZUZIRU1sa0VfVmdXZ3RXbVJyc09BUEIyRm5xNVk5M3BkRHRhMGlvbkQxOVhuQQ?oc=5",
+      "published": "Fri, 18 Dec 2026 19:04:16 GMT",
+      "published_iso": "2026-12-18T19:04:16+00:00",
+      "locality": null,
+      "state": "OH",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "St. Cloud Weighs A One Year Pause On Data Centers",
+      "outlet": "WJON",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kdDU4LVI1WnhzMWFyUTdrTHNuX1VXdmlzYmFVS2JqSGQzSjdNTWMwdDNDLXc2ejRTeHB6TzVrOS1TRy00OWEwRjZKb0JNRVpaUnYweUprWEtIU3BiNXc?oc=5",
+      "published": "Fri, 18 Dec 2026 12:25:25 GMT",
+      "published_iso": "2026-12-18T12:25:25+00:00",
+      "locality": "St. Cloud",
+      "state": "MN",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "San Luis Obispo County supervisors reject temporary data center ban",
+      "outlet": "KSBY News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3R0TmkxbUZJS1oyT3piZkVzWi15cWxBclZXYy1odThhSm5hOFZDekN2NVEzbnlKVlRWWE5iSS1hc3RxS1V4M1doR01WcExUcFkyYkVEZmgwRlc2eHNwdWJZalU0UDR6bTFsOU5PZkp0a2xWUjJ0OWRhTER6NVJXT2NNN0dvMVVJY0tzLS0tUGU3d3UyZGE5eTBCdTQ2dV9rdnFaLU5sQQ?oc=5",
+      "published": "Sat, 19 Dec 2026 01:03:18 GMT",
+      "published_iso": "2026-12-19T01:03:18+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Peoria City Council approves new data center zoning rules",
+      "outlet": "ABC15 Arizona",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeDltOGRubFhmY0szSUMzM2ZFcGtZQ09TR3MwTzdrM3BPZHNQZ3BQMkt0NmVTdnUxS1pOSFhjMkJPeFRNcnhtOHN4TFdfRFBtS2ZGM1JIc3ltS3RJTDBXZ0RDUU1EUnVaQUdacVZ0Z19zMFM1SFFtcEVyendYeGtjYmRMWjFDN3AzT1hKeG1rdWMtcVpzM01lV3V2NlhKd05BdVZaT2ZJdTJmcV9sb05F?oc=5",
+      "published": "Wed, 16 Dec 2026 04:18:00 GMT",
+      "published_iso": "2026-12-16T04:18:00+00:00",
+      "locality": null,
+      "state": "AZ",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Data centers barred at Fair Lawn's old Nabisco site as NJ towns push back",
+      "outlet": "New Jersey 101.5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BZUdWSTlaRld2WjZRbkZyU2swOTh1b1VBbzd4LS0ya1lJTlBxcDk0OWZBLS1LQ1BFZ2kzeF9CbHBkaFIzcUdtbmp5clhZNXhqcWx1NVlLcGtqRnNJTWNkVFF3?oc=5",
+      "published": "Fri, 18 Dec 2026 23:37:08 GMT",
+      "published_iso": "2026-12-18T23:37:08+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Report from NJBIA Energy & Environment Policy Committee Meeting",
+      "outlet": "New Jersey Business & Industry Association",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQlpTQWh3QmtydHA3UjNBU1RaV0dQdWE3cnFXLVlZejdlc3dCRXNiRGdwZDNYRGFDNUZySzVlUmlXaDJmSXAxTzRRVGJQSWtlLTZWM0JobVJHcjNZdTBzZE9TbFFORWcxYkZfbmhqd3RFbkd0eVdMNGxaZTdpUmRKcElPQUgwbm8?oc=5",
+      "published": "Sat, 19 Dec 2026 01:07:56 GMT",
+      "published_iso": "2026-12-19T01:07:56+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "13 states take PJM governance fight to FERC as data center demand grows",
+      "outlet": "TechTarget",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbE1aQkFJNGpnaXdUcVB3U3AydXVFcVVOTFZNejlZcllocjdFQUdRcWg5RXRqNFhSQjktMmRmenNKek5LZFZzS1A1MnllS1BycFdQNHRUTGNMU1YyYWUyb3ppdWpoSEt5WVhYSjIwTUh3N1VhMHppeG9oOWFMSnBmYVZTTDdyZFVwdDdfQ0E4ZThueDUyX1ZGMFBiLTJLdGlVeFQtTTJXSlQ4SFBC?oc=5",
+      "published": "Fri, 18 Dec 2026 22:05:48 GMT",
+      "published_iso": "2026-12-18T22:05:48+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Trusted by Patients, Honored by BusinessRate: Center for Advanced Urology Wins Best Urologist in New Jersey 2026",
+      "outlet": "Detroit Free Press",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdWhoNzZDRmotVy1rS3VRRjd3S0R6SjZ3eU9vMHdiNlh1cG5VSHBSa09IWTBuYTl3ZXB2dmZXeklhYmE2Mm5taFNTOFV5eFFtbjh4T2ZzQ2tJMXl1UWV6V1hMYXB0bl9pWFR3djhwb1hRdzdiRXN1Z2lRandwV0dlekF3cTk3TTRRaXpzRGgwZFlyQW1VVzVxaDdYaUNVNUh6QmdqOTBTVVJTY3lZTTQ3TkZsNEVLbHhBRW9xeExKOENOakJqUnZocFVUTEFfcTBEN2M5QjJEd3p3c2JwVXdoa19MNEZ0M0kxM2pEZklhVTVfUQ?oc=5",
+      "published": "Wed, 16 Dec 2026 16:56:48 GMT",
+      "published_iso": "2026-12-16T16:56:48+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "IREN Wins Batch Zero Base Load Status for 3.2 GW in Texas — US Data Center Projects",
+      "outlet": "Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5KUzdzT3FCNjBYV19PbXk4MWpXeHJyWUJSUE1XZmlHUjZuVWs1bE1NU2szaUFqS3U1QzYw?oc=5",
+      "published": "Fri, 18 Dec 2026 20:11:38 GMT",
+      "published_iso": "2026-12-18T20:11:38+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Data centers barred at Fair Lawn's old Nabisco site as NJ towns push back",
+      "outlet": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc0VMX1J3VF80TFk4bndQc0NsNm1mWXJoN3BsUzZmVVRCVkdBVnVzeUNULXRtSTQ4SWlTaXdfMzRKVHl5b25DUTUxSi05RngxRjZQcko4dEJUUnk5cmVLenpSTko0cWRpT0VhTDl2Mzh1ZmpOT2REaGdNY1F4MU1xaFJPWTc2bzZDYVk2MDBFYnZxNHBYenYzb2toWWVmU3VxbVhrX1BrLVJUUk4xT3NiWDExRkxXeHg4ZTBXVUYzaDhIOG03aU5XWF91NlpGS1RMbjdZ?oc=5",
+      "published": "Fri, 18 Dec 2026 23:37:59 GMT",
+      "published_iso": "2026-12-18T23:37:59+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Panel Sends Data Center Recommendations to Virginia General Assembly for Next Session",
+      "outlet": "The Daily Signal",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTi1XQ282S2RLaXc5QWhYdi1wTzRYdzdXR1RWY2VZeHdJZ1dvTFRsSFZxVEpaa2tEVUNjVUxzTkx5QVFwejMyMmVYWDJWRTB0cUxHdjk0WjVLZ2JSbDlOVkF3dkdFcUoyYmZpdFgxX21PRUFueGxsM3NNZkYzSHJHVHBzWUc0NkMyWjhYMmQ2RQ?oc=5",
+      "published": "Fri, 18 Dec 2026 22:20:00 GMT",
+      "published_iso": "2026-12-18T22:20:00+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Virginia Democrats still divided over whether to scrap controversial data center tax exemption",
+      "outlet": "WRIC ABC 8News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcm9uVTFOMmVtcFZaLXB0TjByZFJxQnRjRy1sUWFYWkpNYWMwYlZLUnBXTkZtdGgtM0FUUDBNTV9ibmwtbFZGTG1wSUVrRjR0ZGMxNmRBSFlsbkZicjBNV3o2ZkRTMWMxSFhYMjA0TVpMaG9FYS1vN3JtZnZOYzVzUmdEaHBmbjBIX3pwWng1Qm1GRXp1RDd6Z9IBngFBVV95cUxPLVV2aG0xXzVyMFFCRGNsQmZiSDhRVExPMlEwN1BjaUFZRGNHQXIzNTJJWDJ5VlZJOUktUUVHcndFb1VRcDRSVDlOeFlkbWMtRUFuOExPOTlxc1dLTXdDTURQZUJVYUJ0WXBOcmh6ODAyWTB5d2tXMm8xaXdtY2k0NEVJQTFDbDRkQzh6aWFZV1JBdkxHY1BZc3ViTHg0Zw?oc=5",
+      "published": "Fri, 18 Dec 2026 23:13:06 GMT",
+      "published_iso": "2026-12-18T23:13:06+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Data Center Power Tax Could Raise $13.6 Billion Nationwide",
+      "outlet": "Uprise RI",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdnc1MEZZX1BWc0pQWXB0V0lIbzVqdmh5NGlIazZtcGtULUg0MGVkeU9NbllMdWxtTkFSQkR1X3NmVjJBRjVGRThZUm9QNGtlTFdZN0NhOE0yT1BqN1FSMDJqYWxmUmZvNTRjSnVrOFpxTEtVOHJQNFVUcDlNeVN0MFRkUTk5OGRfeGpRX0F2YjU4SFl2NklsLWtGRVN2T28?oc=5",
+      "published": "Fri, 18 Dec 2026 20:29:15 GMT",
+      "published_iso": "2026-12-18T20:29:15+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Hyperscale Data Centers Need Hyperscale Green Roofs",
+      "outlet": "Living Architecture Monitor",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVNtdjN1UmpUVjlsblc3MlpndVJ4UXQ3bU1scHJkelFVQW5JZ1JMQ0FYUjV3blNjajBxSGdlR1A5QmtYVlllUjFGZmhtY3lYMHp5bFlWMFFkQS1OMUxuZTkweHpoQTg5Q1BMODUxM0NfSGZqZGFpZTAyUVZBY0JzaDVrTmVrUm5IRFFnX3JUU2dYYms0aWtrRVNNVGIwT2c?oc=5",
+      "published": "Fri, 18 Dec 2026 17:00:12 GMT",
+      "published_iso": "2026-12-18T17:00:12+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Roanoke board affirms decision to sell Wood Haven land to Google",
+      "outlet": "WVTF",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2xlY3ItWFlhSk5SOWtldFlHUzBKMW1DUVVZX2xMbE9zVUhvNHAyT2c2cDZmc2llSmc0OGJ0Mi03NFM0OUlVY05fSmJpUFNRcXBUaHUxSDBaSjA3cElQX1k4MnEyb2l3aldzelRXTGVNWnpzM25GRHg5UVIwbFZXOVpxYkV2MkptYWgzbDI4WnpRRlNWcTh3ZjhvRm55bjhSOXhZ?oc=5",
+      "published": "Fri, 18 Dec 2026 19:28:00 GMT",
+      "published_iso": "2026-12-18T19:28:00+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Regional authority reaffirms Roanoke County site sale deal with Google",
+      "outlet": "Virginia Business",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGxjck5PMy1iMVFVekxHNGtCVUtyd2NxMHBjVzZGRmc1VG1HaW1HOHF5cWx0ZG5IaC1TbDM4OFlIbHpaZzNqWmk3TjJYVG42ZjJhM0lWcGpnSXJvVHBTVll2YktpckFZNVVxT2p6YmV6ajVuSkV4N3NPRXpQTkxVSFFpaU5zZGM3?oc=5",
+      "published": "Fri, 18 Dec 2026 21:38:41 GMT",
+      "published_iso": "2026-12-18T21:38:41+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Data Centers Power Outages",
+      "outlet": "yoursun.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkFITnNvbTF6RTFRc2ZRTjZiSk5udGs0bDduRDlramtmakxJMXNRZXNuN2lZSGdiZjViY1BfSU1JVUptZExkLUlHeUt4YUc0OHB2RzdjdkMwdHF4ZzV5RnA0WmxwSzktalRmM19ndEZKS0N1VzdKZzF3SDZzZXZpN1p1Njc0a0VTTHJyOG5OVjR2MEN6eDU1YmJrSXgyZG5MUGFWQ1BhazZVUVVXOFJn?oc=5",
+      "published": "Wed, 16 Dec 2026 21:57:32 GMT",
+      "published_iso": "2026-12-16T21:57:32+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "WVRIFA Board reaffirms Wood Haven agreement with Google subsidiary as residents raise concerns",
+      "outlet": "WSLS",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WdGFRaVY1ZmpocHdHZUxNcEI5NGxNcHlPQk9LbnQ0ZFBSaXB6ekdzOGhmdGJMSEc5emRacmRLZlZ0ZUJ1SmlLZ1BlS05SbGdTX1NGWUtYWW5uYkJuY2lJTENWbGFfLTRhSlJKZTVZZjdwREJ3?oc=5",
+      "published": "Fri, 18 Dec 2026 22:16:56 GMT",
+      "published_iso": "2026-12-18T22:16:56+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Georgia Power customers could see lower bills as data centers take on more fuel costs",
+      "outlet": "95.5 WSB",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOGNDekNrUi03VVgzNWJhUVFFNkFrbmozQmYzdWVhcWFCNnpKVmJUNnNhRGFwM19fMy1JLWFkVHlPUlZXVVZuaTBoQk5aanpoN0dsbzJKTnZXNERTYjdOeWNuWTk1WHVfeEwtejE5QVBNckxrbmR0aF9EQTB4ZmVZUXREMExpVzNnaVlaZTJILVJaSmhKV1lOUHFrS1gtX0kyRnFrdS11eDVHQlE5dnVZUDBFa2ZSNVVhd1QwTVV4dExQbDdkQ1JTWHZGd0tiZUdoM21NajRzR3BBdDjSAe8BQVVfeXFMT1JTaUJvZXVKVEpJTk15WDVJLU5qcFZVMmxuNDByU2xJeEhBVzJtMFJydWFCRzRKVzU1Mk9OVDkxVWZLSHI3QTE0M0tiZ0tUbTIyOWtDbWhkaUhrd2d2S1ZQM3A4dUp3ZjhXaUJScmpaZ0E2VXZwWHFIVF9fUUc2bzlxNGh2TGxaM3N6NUkwVlhMSnBNbzA2bUhoS0xBQVZqc0NHcTEydWdNVnZUY0Z2Q2ViOS1JNVZIM3UtRWdtanhqRGl5SlFWdG00TTRCMWpMMWJjSU5uLUZuUDhJcDByVU04cXlwZEl5TTZ4SlZsSHc?oc=5",
+      "published": "Fri, 18 Dec 2026 21:02:44 GMT",
+      "published_iso": "2026-12-18T21:02:44+00:00",
+      "locality": null,
+      "state": "GA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Gordon County to host data center ordinance town hall meetings",
+      "outlet": "The Rome News-Tribune",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObmltXzJ3MklpNy00Q2c4MkZ1cXVYOHJsa2x4WkRQbGpxQWQzbS1KaFJDRGJHazFYLVhWQ1ZfMU96RXZiOWFlVUgtdVBTR2pCWlRFR0M0QWpoZV9GRGtNMkhvYnpVMUhieDBfN0dGWGNSYVczNS1nX3hDNWs5Nkc0Q0d1N2pMRlF5dDl4ZHRxZHBtNGdYcm1iNl9PVDRDOGxKV0ctLVVxbHFRVVhpVTlwVkNKSlRmdXRLZkpBX3puWFhXQXhVS05WVEVOWkRMRHdSTk9qbHhmelVOQUpnRFpaYXNiUHRjSWd2bHBKTkRQSzZPNDZILUpKcU0yZG04ZEdJQzRBbw?oc=5",
+      "published": "Fri, 18 Dec 2026 21:53:00 GMT",
+      "published_iso": "2026-12-18T21:53:00+00:00",
+      "locality": "Gordon County",
+      "state": "GA",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Why Google is investing in Georgia forestry. How $1.5M will be used",
+      "outlet": "AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYlplelNOQXpPbzZQaG5MTVNZRVlsWDZScTdXSG00a0d3VWh2RUNXbzhqQUpEYUxQMFVQY0JsX1RDcEczY3JtX0tJN3VnOHIxQU9lVGFIVE0yNmNXWXQ2RC1uSTR3WDc1ZllXX3NneTU4ckJfdzYzX0w1cWl0NXRXa0diVkw4Rnc4?oc=5",
+      "published": "Wed, 16 Dec 2026 16:33:48 GMT",
+      "published_iso": "2026-12-16T16:33:48+00:00",
+      "locality": null,
+      "state": "GA",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Georgia Power and Public Service Commission Agreement Adds Clarity to Revenue Allocations",
+      "outlet": "tippinsights",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMmg3cTcycER1MElEZ1RzSDFYa0R5WVc4QmRWcWk1Z3UwbF83SS1fVG5jbS1lN1huWnVReEhWUk5QLUFISkROOWZnX0ZEU3ZtWVV4Q3ZyTVlvRF9EUllaaGpkUzJvd3o3dENfTjBhRUw5UnJhRzRlUmlsVUdfUHdqaUVzYWpxOEVvMDRObEZLaWlLS0hldV9zb1dLZ0g3Tmk2Ukpnd0haYmRfcEx1bjJfdHZ6M2t4Zw?oc=5",
+      "published": "Sat, 19 Dec 2026 01:33:06 GMT",
+      "published_iso": "2026-12-19T01:33:06+00:00",
+      "locality": null,
+      "state": "GA",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Sales tax breaks to Texas data centers could reach $15.7B by 2032, eclipsing earlier estimates",
+      "outlet": "Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVF9WU1dEWFF5YklPLXpRY3FtZ280T0tuRmoyVEhSVmI3Vm5UaUF0OEJjekV4TGZNS1c2S2JVYjNUUXZuZmRKdGZVTU1uTWNIVjdqdXZCNUNqazZoZ19pTnI3eHJNOWJGem9kNG00Z1FfSUlJRmJDdV94SmExNVNBSV9jdzBMVWw2RVFIOF9vTENjUnhfRjA1cmVmczg4NXBYc0xFWmxMTW9jVE5FbWo0LWpyeUJ2SG8?oc=5",
+      "published": "Fri, 18 Dec 2026 22:18:48 GMT",
+      "published_iso": "2026-12-18T22:18:48+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Texas data centers will receive $6.6 billion in sales tax breaks over the next two years",
+      "outlet": "Denton Record-Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMTBKc1ZuQVd2M3NRbG1iS2NiLThiNmtFZnlhUFVkU2xxZmQ2OFJ0dHBtUGt6U0tFaTZCZUdIeldVRUxSbm5sdV9sQTgxekc4dC1IVkxobzhiVDBVQnl0UGZ1TE1sbkVxeUh5RjNsWTRTbElWSllLblFHRjVkVGk0WmpfcWRvQ05wbGN3cW5Sbm44TS1TZDZ0czhaYXJxZ0p5aF8zYl9OVzJWVnZtcF9rTmRmeHc5Ql9WanEwYm42QWhSc19tVW9kdFJLSDY4SElMSk9aLS13RFdVR1hpeW4xTFAxT0dIbzN2dWREc0dwOHU?oc=5",
+      "published": "Fri, 18 Dec 2026 21:02:00 GMT",
+      "published_iso": "2026-12-18T21:02:00+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Sales tax breaks to Texas data centers could reach $15.7B by 2032, eclipsing earlier estimates",
+      "outlet": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbTRYdzI4Ui1kNDBtWDhpbndXQ2Z1SGtUNjhIQkt3R2x1Zk8xLVhvR3AxNm5SeWMwU09pd0hqMmpLYUJHd3RvcTZ1bU1RYVAwc3ZTWjRYVndjNDNTdUt5NGE0NzlScGdvWDFlQzRYZlZFZWFiWjZYMFNwT2RRNTdNVHhvRnZ6NDAwZlVpa2s0Zmtlem5EVndn?oc=5",
+      "published": "Fri, 18 Dec 2026 23:11:38 GMT",
+      "published_iso": "2026-12-18T23:11:38+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Data centers are fueling a boom in off-grid gas plants. Here’s where.",
+      "outlet": "Canary Media",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUV5OHE3MkFubEFqalNibEt3bjdxZE5MNEo1Sk14d1FNU3ZuU21UNm85ZXZ5NFNxdnBabGd0TEpVV1JtcVZGaGZEN2RrYmZSOTJUcVZFSk9RdDFrT05CYlZRU0tzOWFEVkJKUTVQQTUtNHRLTmYwZmlsSW04UEFrUmJR?oc=5",
+      "published": "Fri, 18 Dec 2026 08:30:00 GMT",
+      "published_iso": "2026-12-18T08:30:00+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Red Oak data center supporters point to tax revenues as neighbors push back",
+      "outlet": "WFAA",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVHBTc2tSdHloSGVFUlNzVVo1b0V5TVI5ejVqM3pOOTJzZDBucXFhU01pWGFuQ3RzUDd2bEY4Vm9fY29yUDIzTklCOGhGTTlvVzc3SHZaSURqekh2UzRRREVlVmROZ1NfMmhNaUtiVWI1MHJxVjlld1lneXN6RlVXNzd4Z0MwOE5iTl9wdl9YWlY2cjB5d04xSWFIaTZjVk0zb1E2Ty1kU2dVVGJNd0doa0Z0ZzN2RDNvV1JBOHJPWVN4NnFaQlhPVGRKN2V0OXFrSXZUc0NLTmpMbVVSdUpkdXRBTmdCSUR3ZVpPOWZORmZYdw?oc=5",
+      "published": "Thu, 17 Dec 2026 11:09:35 GMT",
+      "published_iso": "2026-12-17T11:09:35+00:00",
+      "locality": "Red Oak",
+      "state": "TX",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Big Tech Wants 130 Fracked Gas Plants to Feed AI Data Centers",
+      "outlet": "Truthout",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUGg4M0tEUlhoQk16UEZSSGtPS1h2WDBDZWlGV0hGNE1RS0FSOUU3WnExYVNHcG9CRmpLM3pNOUN2UjRoc3hraG5pM0FZa0M3YllIemU4Q3RjNk9TTmpLR2NPa0gtNnJOTkFYSlhPZTZHSTFta3h4RmZjcE81U2hIYkFxelUxZmdZSGJHOEdxeEZRSGtJUnAw?oc=5",
+      "published": "Fri, 18 Dec 2026 19:35:08 GMT",
+      "published_iso": "2026-12-18T19:35:08+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Data Center Tax Breaks Face Repeal Amid Voter Anger",
+      "outlet": "GovTech",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPem91ODhTbXBZeHlsNE1qMHBnV21DQXBYdGh2M09kRkl0OXpDenlCYTc4ME0wUlJTTmdLTGRxeWE3eDhiYnZ4TUxDeC1GMUM0NHBoSWNKanFXSWxDYVdpQVZ0cXNybllpcjVrNmNKZWhSOWRBQm01d3pvUVlMd2RGVFlrYXc3S1Y2UHc?oc=5",
+      "published": "Fri, 18 Dec 2026 19:17:20 GMT",
+      "published_iso": "2026-12-18T19:17:20+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Korea commits to additional $7.6B for Texas power plant ahead of Lee-Trump summit",
+      "outlet": "Korea JoongAng Daily",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb2JBRmFILVc4cTFpMm00bnhnQXNCNnp3eWZIOTRsOEFBUl80clB3U3BaSkR6cnVSTGZlcjU4U2Rqa3BzNEYxVDZ5TGRjMU9qenR4VGdUVkMzSmFOd1VlMzMxMjNNMmNfczN0ZGdKQm1qRnpFNFFodk5ZaUNUc0RQY1h0SThjVnNnVDNGZDdZUmcwaTQ4dllmTzZfSXk5dklOR0NBejl5ekhVcFUyTHhyNWNLZHJGNHBWc1lMaV92dFI3dXZXMHBR?oc=5",
+      "published": "Fri, 18 Dec 2026 08:46:12 GMT",
+      "published_iso": "2026-12-18T08:46:12+00:00",
+      "locality": "Summit",
+      "state": "NJ",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Data center construction conference coming to Midland March 2-3",
+      "outlet": "myfoxzone.com",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdC1fMU9XOUtvY2FzbG9PWXlDdHJlREZ0RW5NdVdVWHRqUkp4MXdHajF1SXRqTWtqZEEyRkMxaWJQQ0lVY2pEMUlBd1FlQTVXV3JFV1BHcTJFeVpkX0lhRXpXcDZ1YmdHQ3ZEbXNiOUNobGdSSG9uS2NEY1hsZ2JWd2pxTlpzanYwQUUtTXN2cEYxRThwN2ZNOHFtNE04eEtoZEoxRHBKZ1A3dW9wejI3NDhMX3NxVnlvUEZ2RWhvSFhYQUp5eWRINlBXLWVibnlUWW5Qc0wxWG9NSEh1dGtJYXpSUGpmZ1BEUEFtcUg1ZS1HUXM?oc=5",
+      "published": "Sat, 19 Dec 2026 00:30:16 GMT",
+      "published_iso": "2026-12-19T00:30:16+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "ERCOT report finds low data center water use in Texas, but questions remain",
+      "outlet": "KXAN Austin",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3dSeTQ2cVFCSk1teHNPV3hmUXh2Z2xNeVpwdzE4NjJ3THpHOFVLVklvT1M2WVpOb0VnZExkYVNKMldGejNFRlZGNXhacVFiVXh2TnNrRFJUYzBjQmJ5dkFBYXVMV2NFeFhSUTdKenF3ak5nX1M0YUwtSWU5SkNla21FRjFKeFNfMC04NEYxUERHbW9uZ2VzNjZuczBrcjF5N1BhY0pSUnZTLV9lMmlIRg?oc=5",
+      "published": "Fri, 18 Dec 2026 00:07:33 GMT",
+      "published_iso": "2026-12-18T00:07:33+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales",
+      "outlet": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbkdlR3U3NEtEcThZZ0pkbFdpZjlNUUg3cWhJZWpLaEUwMmdJcDdQVXNERWMwOS1fUkJzV2JEUUwtUGptOTBQV0FqWVRKTTFtSk43UVUwb3JreE1kdzlZT3pscmdQRjJrdDBWOGpUU1Y4dVRDV3BpdHFFNmhNcDhYYXNMLS05MmRUOUhjbjVoQ1hfMV82bU9wNGpCMkQ?oc=5",
+      "published": "Fri, 18 Dec 2026 14:06:00 GMT",
+      "published_iso": "2026-12-18T14:06:00+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Texas Researchers Show AI Data Centers Can Cut Cooling Water Use to Nearly Zero, but There’s a Catch",
+      "outlet": "Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGdxUlY3eDh5V0NDR0dvSGFLcG4zaW9Bb045aTZNbXlKZjZwNnpXOUVYa213TXJrcVBEVDJJSktLM2wzQkNOYU9oZXdjTkpCcjU3WllCMHdTSEh4bFZ0Vnhtc3B4SnZxSENxS283VFh4M196aG15cHNmblJjM2lBMDFZRUdlb1gzMkVZcm1R?oc=5",
+      "published": "Fri, 18 Dec 2026 18:15:05 GMT",
+      "published_iso": "2026-12-18T18:15:05+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "title": "Marshall County Blueberry Festival marks 60 years as thousands head to Plymouth",
+      "outlet": "WSBT",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWGlEU1dGVU1sRDd3NUVvNWExS2laa0gtbTA5S3BKNGhEUUNCOE9rck1ZdnU5d3BYYnI2SFBiTVR1cUZHRHVmVXRmUmNiT1VMNzF5YmFxc3NvY2N5Vi13STR4bFdxcFVManZEcHlzX1oyc01zTHhtZkVUVzVzZENhQzFTU2ZMSW1FTzU4ZXctT3lvSm1hOGxzWU5CcVV5eW93MjJNS2pjV2RWb3MxWGt4WTJPTmFrTFpRYnpVQUwtNEFXVjVvc3B0Q0wzMGZhX3ROYTE0blRzakx1bUNyT29qWm1JRm12MDRudXZfSUVXQk4wSlpCX1hpZVV3Wkt0ajdUZFlj?oc=5",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "published_iso": "2026-09-03T07:00:00+00:00",
+      "locality": "Marshall County",
+      "state": "IN",
+      "first_seen": "2026-09-03",
+      "last_seen": "2026-12-19"
     }
   ]
 }
