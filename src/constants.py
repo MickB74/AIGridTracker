@@ -1531,24 +1531,30 @@ MORATORIUMS = [
      "note": "Responsible Data Center Development Act: 1-year moratorium on state "
              "permits for 20+ MW facilities, plus a dedicated utility rate class, a "
              "DEC impact study, and a host-community benefit program. Passed the "
-             "Senate 43-17. Per the Senate's own record it had not been delivered to "
-             "the Governor as of Aug 4, 2026 — Hochul acted by executive order "
-             "(EO 62, 50 MW floor) instead. Still live, and stricter than the EO",
-     "lat": 42.65, "lon": -73.76, "expires": None, "as_of": "2026-08-04",
-     "source": "https://www.nysenate.gov/legislation/bills/2025/S10642"},
+             "Senate 43-17. Delivered to the Governor Dec 11, 2026; the "
+             "Assembly's bill page showed no signature or veto as of Dec 19, "
+             "2026. Not law unless signed. Separate from Executive Order 62 "
+             "(50 MW floor), which is already in effect",
+     "lat": 42.65, "lon": -73.76, "expires": None, "as_of": "2026-12-19",
+     "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y"},
     {"locality": "Texas (Abbott directive)", "state": "TX", "level": "State",
      "status": "Enacted", "when": "Aug 3, 2026",
-     "note": "Governor directed ERCOT and PUC to freeze all data center "
-             "interconnection progress pending a comprehensive audit. ERCOT "
-             "halted 'Batch Zero' large-load study and suspended Aug 7 "
-             "classification notifications. Queue holds ~474 GW (~90%% data "
-             "centers) — 5x Texas's record peak demand. Audit scope: tax "
-             "incentives, water, community impacts, on-site generation, "
-             "ownership. Excludes projects with on-site generation and areas "
-             "outside ERCOT. PUCT open meeting Aug 20. No end date — treat "
-             "as a hold on the queue, not a construction ban",
-     "lat": 30.27, "lon": -97.74, "expires": None, "as_of": "2026-08-13",
-     "source": "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/",
+     "note": "Governor directed the PUC and ERCOT on Aug 3, 2026 to audit "
+             "data center projects seeking a grid connection. ERCOT filed "
+             "its audit of the Batch Zero large-load study on Dec 10, 2026: "
+             "of 362 loads of 75 MW or more (194.3 GW), 344 qualified "
+             "(180,072 MW) and 18 were disqualified (11,237 MW). At the "
+             "PUC's Dec 17, 2026 open meeting ERCOT said the energization "
+             "process resumes for loads classified as Base Load that meet "
+             "its Planning Guide conditions and have completed its "
+             "checklist. Loads in the study group still wait: ERCOT plans "
+             "to post the study report Oct 8, 2027, which needs a PUC "
+             "exception to the April 9, 2027 deadline. This is ERCOT's "
+             "statement of its process; the filing records no PUC order "
+             "lifting the directive. A hold on grid connections, not a "
+             "construction ban",
+     "lat": 30.27, "lon": -97.74, "expires": None, "as_of": "2026-12-19",
+     "source": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
      "term": "until_event"},
     {"locality": "Oregon (statewide)", "state": "OR", "level": "State",
      "status": "Proposed", "when": "Aug 4, 2026",
@@ -1640,9 +1646,14 @@ MORATORIUMS = [
      "status": "Enacted", "when": "Jun 24, 2026",
      "note": "6-month emergency zoning moratorium on new data-center "
              "development in unincorporated Snohomish County, adopted "
-             "unanimously so the council can craft a permanent policy.",
-     "lat": 48.03, "lon": -122.13, "expires": "2026-12-24", "as_of": "2026-08-12",
-     "source": "https://www.heraldnet.com/2026/06/25/snohomish-county-council-approves-emergency-data-center-moratorium/"},
+             "unanimously in June 2026. On Dec 16, 2026 the council "
+             "unanimously extended it six months while it writes permanent "
+             "rules; a council member is proposing a ban on data centers of "
+             "20 MW or more. The end date here is six months after the "
+             "original Dec 24, 2026 end; the extension ordinance itself was "
+             "not read.",
+     "lat": 48.03, "lon": -122.13, "expires": "2027-06-24", "as_of": "2026-12-19",
+     "source": "https://www.heraldnet.com/2026/12/16/the-snohomish-county-council-approves-6-month-extension-of-data-center-ban/"},
     {"locality": "Taylor County", "state": "FL", "level": "Local",
      "status": "Rejected", "when": "Jul 7, 2026",
      "note": "Motion to impose a data-center moratorium failed at the "
@@ -4250,14 +4261,16 @@ MORATORIUMS = [
     # -- Promoted from the news-scan queue, 2026-08-30 ---------------------
     {"locality": "Calvert County", "state": "MD", "level": "Local",
      "status": "Enacted", "when": "Aug 18, 2026",
-     "note": "Six-month pause on data center site plan applications, "
-             "unanimous; effective Aug 28, 2026. No site plan applications "
-             "are accepted during the pause while the commissioners consider "
-             "whether to change the zoning ordinance's treatment of data "
-             "centers as a permitted use. Follows Amazon's withdrawal from a "
+     "note": "Pause on data center site plan applications, adopted "
+             "unanimously as a six-month measure effective Aug 28, 2026. On "
+             "Dec 15, 2026 the commissioners extended it by voice vote to "
+             "Aug 28, 2028. No site plan applications are accepted or "
+             "reviewed during the pause. A separate text amendment that "
+             "would prohibit data centers in every zoning district is before "
+             "the Planning Commission. Follows Amazon's withdrawal from a "
              "build at the Calvert Cliffs nuclear plant",
-     "lat": 38.54, "lon": -76.58, "expires": "2027-02-28", "as_of": "2026-08-30",
-     "source": "https://www.calvertcountymd.gov/m/newsflash/home/detail/3201"},
+     "lat": 38.54, "lon": -76.58, "expires": "2028-08-28", "as_of": "2026-12-19",
+     "source": "https://southernmarylandchronicle.com/2026/12/16/calvert-extends-data-center-moratorium-august-2028/"},
     {"locality": "Carlton County", "state": "MN", "level": "Local",
      "status": "Enacted", "when": "Aug 24, 2026",
      "note": "One-year interim ordinance, unanimous, effective immediately; "
@@ -9786,6 +9799,18 @@ REGISTRY_PROVENANCE = {
             "but no verification date is recorded. The linked site is "
             "authoritative if a URL has moved."),
     },
+    "DC_STATE_LAWS": {
+        "label": "State laws and bills on data center energy and water use",
+        "as_of": "2026-12-19",
+        "source": None,
+        "churn": "high",
+        "caveat": (
+            "Compiled December 2026 by reading each bill's official page; "
+            "per-row source + as_of. Bill status changes daily in session, "
+            "and bills filed after the read date are not here. A bill that "
+            "could not be confirmed on an official page is left out."
+        ),
+    },
     "DC_CLEAN_ENERGY_LAWS_DF": {
         "label": "Data center clean energy laws & requirements",
         "as_of": "2026-10-02",
@@ -14808,21 +14833,25 @@ DC_CLEAN_ENERGY_LAWS = [
     },
     {
         "jurisdiction": "New York",
-        "law": "S6394A / Responsible Data Center Development Act",
-        "status": "Enacted",
+        "law": "A11560 / S10642 (Responsible Data Center Development Act)",
+        "status": "Proposed",
         "year": 2026,
         "requirement": (
-            "Data centers with 5+ MW peak load must derive 33% of electricity from "
-            "renewable energy 2030-2034, 67% from 2035-2039, and 90% by 2040 and "
-            "after. Must derive as much energy as feasible from on-site renewable "
-            "generation. Prohibits incentives for fossil fuel PPAs. Governor also "
-            "issued executive order for 1-year moratorium on hyperscale DCs (50+ MW)."
+            "Passed both houses June 4, 2026 and was delivered to the governor "
+            "December 11, 2026; not signed or vetoed as of December 19. Data "
+            "centers with a peak load of 5 MW or more would have to source one "
+            "third of their electricity from renewables in 2030-2034, two thirds "
+            "in 2035-2039 and 90 percent from 2040. Also a one-year pause on "
+            "state permits for data centers of 20 MW or more and a separate "
+            "utility service class. An earlier version of this row called the "
+            "bill enacted under the number S6394A; S6394 is a separate "
+            "disclosure bill that stayed in committee."
         ),
-        "requirement_type": "mandate",
+        "requirement_type": "proposed",
         "scope": "dc_specific",
         "threshold_mw": 5,
-        "source": "https://www.nysenate.gov/legislation/bills/2025/S6394/amendment/A",
-        "as_of": "2026-10-02",
+        "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+        "as_of": "2026-12-19",
     },
     # ── Enacted: incentive-tied ──
     {
@@ -14964,19 +14993,21 @@ DC_CLEAN_ENERGY_LAWS = [
     {
         "jurisdiction": "Connecticut",
         "law": "HB 5469",
-        "status": "Proposed",
+        "status": "Failed",
         "year": 2026,
         "requirement": (
-            "Any electric customer with 50+ MW peak demand must either contract "
-            "with a colocated electric supplier or demonstrate it can supply its "
-            "full anticipated load from a new generation source (bring your own "
-            "power)."
+            "Would have required any electric customer with 50+ MW peak demand "
+            "to contract with a colocated electric supplier or show it can "
+            "supply its full anticipated load from a new generation source "
+            "(bring your own power). Reported favorably by the Energy and "
+            "Technology Committee and tabled for the House calendar April 7, "
+            "2026; the bill page shows no floor vote and no later action."
         ),
-        "requirement_type": "proposed",
+        "requirement_type": "failed",
         "scope": "large_load",
         "threshold_mw": 50,
-        "source": "https://hartfordbusiness.com/article/legislation-would-codify-bring-your-own-power-mandate-for-data-centers-large-power-users/",
-        "as_of": "2026-10-02",
+        "source": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5469",
+        "as_of": "2026-12-19",
     },
     {
         "jurisdiction": "New Jersey",
@@ -14998,17 +15029,20 @@ DC_CLEAN_ENERGY_LAWS = [
     {
         "jurisdiction": "South Carolina",
         "law": "H. 4583",
-        "status": "Proposed",
+        "status": "Failed",
         "year": 2026,
         "requirement": (
-            "Would revoke all tax incentives and exemptions for incoming data "
-            "centers and require data centers to be entirely energy independent."
+            "Would have required data centers to generate all of their own "
+            "power on site with no grid connection and to use closed-loop "
+            "cooling with no net water withdrawal. Referred to House Labor, "
+            "Commerce and Industry and never taken up; the 2025-2026 session "
+            "has ended."
         ),
-        "requirement_type": "proposed",
+        "requirement_type": "failed",
         "scope": "dc_specific",
         "threshold_mw": None,
-        "source": "https://www.ncelenviro.org/articles/states-act-to-align-data-center-energy-demand-with-climate-goals/",
-        "as_of": "2026-10-02",
+        "source": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4583&session=126&summary=B",
+        "as_of": "2026-12-19",
     },
     # ── Failed ──
     {

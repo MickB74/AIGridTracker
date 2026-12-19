@@ -1328,5 +1328,19 @@
     "locality": "Webster County, MO",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "snohomish-county-wa",
+    "locality": "Snohomish County, WA",
+    "kind": "extended",
+    "detail": "Now runs to 2027-06-24"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "calvert-county-md",
+    "locality": "Calvert County, MD",
+    "kind": "extended",
+    "detail": "Now runs to 2028-08-28"
   }
 ]

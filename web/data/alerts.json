@@ -4,7 +4,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AI GridWatch (https://aigridwatch.com)",
-  "count": 156,
+  "count": 154,
   "alerts": [
     {
       "id": "mora-IN-white-county-2026-10-20",
@@ -550,19 +550,6 @@
       "title": "Coweta County, GA: data center moratorium expires in 4 days",
       "body": "The documented term ends 2026-12-23. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
       "source": "https://www.times-herald.com/news/commissioners-approve-180-day-data-center-moratorium/article_29dd50b8-88fb-4424-98d9-9d87abfb4588.html",
-      "verified": true
-    },
-    {
-      "id": "mora-WA-snohomish-county-2026-12-24",
-      "kind": "moratorium-expiry",
-      "severity": "urgent",
-      "locality": "Snohomish County",
-      "state": "WA",
-      "expires": "2026-12-24",
-      "days_left": 5,
-      "title": "Snohomish County, WA: data center moratorium expires in 5 days",
-      "body": "The documented term ends 2026-12-24. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
-      "source": "https://www.heraldnet.com/2026/06/25/snohomish-county-council-approves-emergency-data-center-moratorium/",
       "verified": true
     },
     {
@@ -1863,19 +1850,6 @@
       "title": "Dougherty County, GA: data center moratorium expires in 70 days",
       "body": "The documented term ends 2027-02-27. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
       "source": "https://www.dougherty.ga.us/Government/News/DOUGHERTY-COUNTY-EXTENDS-REVIEW-PERIOD-FOR-LARGE-SCALE-DATA-CENTER-DEVELOPMENT",
-      "verified": true
-    },
-    {
-      "id": "mora-MD-calvert-county-2027-02-28",
-      "kind": "moratorium-expiry",
-      "severity": "upcoming",
-      "locality": "Calvert County",
-      "state": "MD",
-      "expires": "2027-02-28",
-      "days_left": 71,
-      "title": "Calvert County, MD: data center moratorium expires in 71 days",
-      "body": "The documented term ends 2027-02-28. If your community wants it extended, that decision usually has to reach a meeting agenda weeks beforehand \u2014 check when the board next meets.",
-      "source": "https://www.calvertcountymd.gov/m/newsflash/home/detail/3201",
       "verified": true
     },
     {

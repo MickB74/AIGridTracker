@@ -841,6 +841,7 @@ NAV_GROUPS = [
         # ("Legislation tracker", "legislation.html"),  # unlinked until
         # data/legislation_cache.json exists: run scripts/fetch_legislation.py
         # with LEGISCAN_API_KEY, else the page renders a placeholder.
+        ("Energy & water laws", "data-center-laws.html"),
         ("Clean energy laws", "clean-energy-laws.html"),
     ]),
     ("The facts", [
@@ -2726,6 +2727,7 @@ def build_state(state, news_only=None):
     senate_html = _state_senate_race_html(state, abbrev)
     house_html = _state_house_races_html(state, abbrev)
     study_html = _state_study_html(state)
+    laws_html = _state_laws_html(state, abbrev)
     briefings_html = _state_briefings_html(state, abbrev, news_only)
 
     # Grouped so the jump nav reads as a map, not a 16-item list: what is
@@ -2736,8 +2738,8 @@ def build_state(state, news_only=None):
          projects_html + mora_html + briefings_html),
         ("Already built",
          sites_html + dcmap_html),
-        ("Agreements, studies & regulators",
-         cba_html + outcome_html + study_html + puc_html + trail_html),
+        ("Laws, agreements & regulators",
+         laws_html + cba_html + outcome_html + study_html + puc_html + trail_html),
         ("Elected officials",
          officials_html + delegation_html + senate_html + house_html),
         ("Stay informed",
@@ -4846,6 +4848,7 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
                     "Latest community-impact data center news, updated regularly.",
                     body, f"{SITE_URL}/news/", depth=1)
 
+    import datetime as _dt
     covered = sorted({st for it in (theme_items + items)
                       for st in it.get("states", [])})
     state_options = '<option value="">All states</option>' + "".join(
@@ -4858,7 +4861,6 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
         if not iso:
             return ""
         try:
-            import datetime as _dt
             d = _dt.datetime.fromisoformat(iso)
             return d.strftime("%b %-d, %Y")
         except Exception:                                         # noqa: BLE001
@@ -4872,6 +4874,15 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
         if age_days == 1:
             return "yesterday"
         return f"{age_days} days ago"
+
+    # The ranked cards used to carry a stock sentence chosen by keyword
+    # ("Neighbors say the new load is pushing up their power bills."), which
+    # read as a summary of an article nobody had summarised. Show only what
+    # is known: the search theme the headline came from and the states the
+    # headline names.
+    def _top_filed(s):
+        bits = [b for b in [s.get("theme")] + list(s.get("states") or []) if b]
+        return (f'<p class="blurb">{esc(" · ".join(bits))}</p>' if bits else "")
 
     # ── Top stories block ─────────────────────────────────────────────────── #
     top_html = ""
@@ -4888,7 +4899,7 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
                 '<div class="top-body">'
                 f'<h3><a href="{esc(s.get("link", ""))}" rel="nofollow noopener" '
                 f'target="_blank">{esc(s.get("title", ""))}</a></h3>'
-                f'<p class="blurb">{esc(s.get("angle_blurb", ""))}</p>'
+                f'{_top_filed(s)}'
                 f'<p class="meta">{esc(meta)}{badge}</p>'
                 '</div></li>')
         top_html = (
@@ -4916,8 +4927,20 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
                        key=lambda r: r.get("published_iso") or "",
                        reverse=True)
 
+    def _day_label(iso):
+        try:
+            d = _dt.datetime.fromisoformat(iso).date()
+        except Exception:                                         # noqa: BLE001
+            return "Undated"
+        return d.strftime("%A, %b %-d")
+
     li_html = ""
+    _last_day = None
     for it in feed_rows:
+        _day = _day_label(it.get("published_iso") or "")
+        if _day != _last_day:
+            li_html += f'<li class="day-h" data-day="1">{esc(_day)}</li>\n'
+            _last_day = _day
         states = it.get("states", [])
         item_themes = it.get("themes", [])
         data_states = esc("|".join(states)) if states else ""
@@ -4950,7 +4973,6 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
                     if _source_tier(r) in NEWS_REPUTABLE_TIERS)
     reputable_js = json.dumps(list(NEWS_REPUTABLE_TIERS))
 
-    import datetime as _dt
     try:
         fetched_display = _dt.datetime.fromisoformat(fetched_at).strftime("%b %-d, %Y %H:%M UTC")
     except Exception:                                             # noqa: BLE001
@@ -5010,6 +5032,10 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
   border:1px solid rgba(45,212,191,.28); }}
 .src-toggle {{ cursor:pointer; }}
 .src-toggle input {{ accent-color:var(--teal); }}
+#newsList .day-h {{ list-style:none; font-size:12.5px; font-weight:700;
+  letter-spacing:.06em; text-transform:uppercase; color:var(--muted);
+  padding:18px 0 6px; border:0; background:none; }}
+#newsMore {{ margin:14px 0 0; }}
 </style>
 
 {top_html}
@@ -5042,7 +5068,12 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
   </div>
 
   <ul class="blog-list" id="newsList">{li_html}</ul>
+  <button id="newsMore" class="btn ghost" type="button" style="display:none">Show more headlines</button>
   <p id="noResults" class="muted" style="display:none">No stories match those filters. Try a broader theme or clear the keyword.</p>
+  <p class="muted" style="font-size:13.5px;margin-top:14px">This feed holds
+  the latest search results only. <a id="archiveLink" href="../search.html">Search 30 days
+  of archived headlines</a>, along with the site's moratoriums, projects and
+  state laws.</p>
 </section>
 
 {videos_link}
@@ -5076,7 +5107,11 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
   var count = document.getElementById('filterCount');
   var none = document.getElementById('noResults');
   var reset = document.getElementById('resetFilters');
-  var items = Array.prototype.slice.call(list.querySelectorAll('li'));
+  var rows = Array.prototype.slice.call(list.children);
+  var items = rows.filter(function(li) {{ return !li.hasAttribute('data-day'); }});
+  var more = document.getElementById('newsMore');
+  var archive = document.getElementById('archiveLink');
+  var PAGE = 30, limit = PAGE;
 
   var repOnly = document.getElementById('reputableOnly');
   var REPUTABLE = {reputable_js};
@@ -5086,8 +5121,13 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
     var state = stateSel.value;
     var kwVal = (kw.value || '').trim().toLowerCase();
     var repVal = repOnly.checked;
-    var shown = 0;
-    items.forEach(function(li) {{
+    var shown = 0, head = null, headUsed = false;
+    rows.forEach(function(li) {{
+      if (li.hasAttribute('data-day')) {{
+        if (head && !headUsed) head.style.display = 'none';
+        head = li; headUsed = false; li.style.display = '';
+        return;
+      }}
       var states = (li.getAttribute('data-states') || '').split('|').filter(Boolean);
       var themes = (li.getAttribute('data-themes') || '').split('|').filter(Boolean);
       var text = li.textContent.toLowerCase();
@@ -5095,9 +5135,15 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
                 && (!state || states.indexOf(state) !== -1)
                 && (!repVal || REPUTABLE.indexOf(li.getAttribute('data-tier')) !== -1)
                 && (!kwVal || text.indexOf(kwVal) !== -1);
-      li.style.display = match ? '' : 'none';
       if (match) shown++;
+      var vis = match && shown <= limit;
+      li.style.display = vis ? '' : 'none';
+      if (vis) headUsed = true;
     }});
+    if (head && !headUsed) head.style.display = 'none';
+    more.style.display = shown > limit ? '' : 'none';
+    more.textContent = 'Show more headlines (' + (shown - limit) + ' left)';
+    archive.href = '../search' + (kwVal ? '?q=' + encodeURIComponent(kwVal) : '');
     var parts = [];
     if (theme || state || kwVal || repVal) {{
       parts.push(shown + ' stor' + (shown === 1 ? 'y' : 'ies'));
@@ -5120,10 +5166,12 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
     history.replaceState(null, '', qStr ? ('?' + qStr) : location.pathname);
   }}
 
-  themeSel.addEventListener('change', apply);
-  stateSel.addEventListener('change', apply);
-  repOnly.addEventListener('change', apply);
-  kw.addEventListener('input', apply);
+  function fresh() {{ limit = PAGE; apply(); }}
+  themeSel.addEventListener('change', fresh);
+  stateSel.addEventListener('change', fresh);
+  repOnly.addEventListener('change', fresh);
+  kw.addEventListener('input', fresh);
+  more.addEventListener('click', function() {{ limit += PAGE; apply(); }});
 
   // Click a chip to filter by that theme/state. Only sets the filter if the
   // value is a real <select> option (theme/state chips always are).
@@ -5143,7 +5191,7 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
       changed = setSelect(stateSel, btn.getAttribute('data-filter-state'));
     }}
     if (changed) {{
-      apply();
+      fresh();
       var browse = document.getElementById('browse');
       if (browse) browse.scrollIntoView({{ behavior: 'smooth', block: 'start' }});
     }}
@@ -5153,7 +5201,7 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
     stateSel.value = '';
     repOnly.checked = false;
     kw.value = '';
-    apply();
+    fresh();
   }});
 
   // Restore filters from URL (?theme=…&state=…&q=…)
@@ -12486,6 +12534,245 @@ made fossil-powered operation artificially cheap.</p>
             ("Clean energy laws", f"{SITE_URL}/clean-energy-laws")))
 
 
+# ── State laws on data center energy & water use ────────────────────────────
+# Registry: data/state_laws.json via src/state_laws.py. The older
+# DC_CLEAN_ENERGY_LAWS table is NOT folded in: it mixes PUC orders and
+# news-sourced rows with bills, and three of its statuses contradicted the
+# legislatures' own pages when this registry was read (December 2026).
+
+_LAW_BADGE = {
+    "Enacted": "#2a9d4e", "Passed both chambers": "#3a86a8",
+    "Passed one chamber": "#3a86a8", "Pending": "#4361ee",
+    "Session ended": "#777", "Vetoed": "#b45309", "Failed": "#d62828",
+}
+_STATE_LAWS_CACHE = None
+
+
+def _state_laws():
+    """Every law row with its derived status, loaded and validated once."""
+    global _STATE_LAWS_CACHE
+    if _STATE_LAWS_CACHE is None:
+        from src import state_laws as sl
+        rows = sl.load_laws()
+        bad = sl.validate(rows, set(_ABBREV.values()))
+        if bad:
+            raise SystemExit("state_laws.json failed validation:\n  "
+                             + "\n  ".join(bad[:40]))
+        _STATE_LAWS_CACHE = rows
+    return _STATE_LAWS_CACHE
+
+
+def _law_bucket(r):
+    """Filter bucket: enacted, inplay, or dead."""
+    if r["effective_status"] == "Enacted":
+        return "enacted"
+    return "inplay" if r["in_play"] else "dead"
+
+
+def _law_card(r, heading="h3"):
+    from src import state_laws as sl
+    eff = r["effective_status"]
+    badge = (f'<span class="badge" style="background:{_LAW_BADGE.get(eff, "#999")};'
+             f'color:#fff">{esc(eff)}</span>')
+    topics = " ".join(
+        f'<span class="tag">{esc(sl.TOPICS[t])}</span>' for t in r["topics"])
+    meta = []
+    if has_value(r.get("status_detail")):
+        meta.append(esc(str(r["status_detail"])))
+    if has_value(r.get("status_date")):
+        meta.append(f'last action {esc(str(r["status_date"]))}')
+    if has_value(r.get("effective")):
+        meta.append(f'effective {esc(str(r["effective"]))}')
+    if has_value(r.get("threshold")):
+        meta.append(f'applies at {esc(str(r["threshold"]))}')
+    stale = (' <strong>Status not re-read in over '
+             f'{sl.STALE_AFTER_DAYS} days: check the bill page before citing.'
+             '</strong>' if r["stale"] else "")
+    kind = sl.SOURCE_KINDS.get(r.get("source_kind"))
+    name = esc(str(r["bill"]))
+    if has_value(r.get("session")) and str(r["session"]) not in str(r["bill"]):
+        name += f' <span class="muted">({esc(str(r["session"]))})</span>'
+    title = (f'<p style="margin:2px 0" class="muted">{esc(str(r["title"]))}</p>'
+             if has_value(r.get("title")) else "")
+    text = " ".join(str(r.get(k) or "") for k in ("bill", "title", "summary")).lower()
+    return (
+        f'<div class="card lw" style="margin-bottom:12px" data-st="{esc(r["state"])}" '
+        f'data-topics="{esc(" ".join(r["topics"]))}" data-b="{_law_bucket(r)}" '
+        f'data-text="{esc(text)}">'
+        f'<{heading} style="margin:0 0 6px">{name}</{heading}>{title}'
+        f'<p style="margin:4px 0">{badge} {topics}</p>'
+        f'<p style="margin:6px 0">{esc(str(r["summary"]))}</p>'
+        + (f'<p class="muted" style="font-size:13px;margin:4px 0">{" · ".join(meta)}</p>'
+           if meta else "")
+        + f'<p class="src" style="margin:4px 0"><a href="{esc(r["source"])}" '
+        f'rel="nofollow noopener">{esc("Source: " + kind if kind else "Source")}</a> · read '
+        f'{esc(str(r["as_of"]))}.{stale}</p></div>')
+
+
+def _state_laws_html(state, abbrev):
+    """State-page section: laws in force and bills in play, from the registry."""
+    rows = [r for r in _state_laws() if r["state"] == abbrev]
+    if not rows:
+        return ""
+    live = [r for r in rows if _law_bucket(r) != "dead"]
+    dead = len(rows) - len(live)
+    n_law = sum(1 for r in live if _law_bucket(r) == "enacted")
+    n_bill = len(live) - n_law
+    if live:
+        parts = []
+        if n_law:
+            parts.append(f'{n_law} enacted law{"s" if n_law != 1 else ""}')
+        if n_bill:
+            parts.append(f'{n_bill} bill{"s" if n_bill != 1 else ""} still in play')
+        intro = (f'<p>{esc(state)} has {" and ".join(parts)} on file covering '
+                 f'how data centers use and pay for electricity and water.</p>')
+    else:
+        intro = (f'<p>No enacted law or live bill on data center energy or '
+                 f'water use is on file for {esc(state)}.</p>')
+    tail = ""
+    if dead:
+        tail = (f'<p class="muted">{dead} more bill{"s" if dead != 1 else ""} '
+                f'failed, {"were" if dead != 1 else "was"} vetoed or ran out of '
+                f'session.</p>')
+    return (
+        f'<section id="laws"><h2>Energy and water laws in {esc(state)}</h2>'
+        f'{intro}{"".join(_law_card(r) for r in live)}{tail}'
+        f'<p><a class="btn ghost" href="../data-center-laws.html#st-{abbrev.lower()}">'
+        f'Every {esc(state)} bill, with the ones that failed &rarr;</a></p></section>')
+
+
+def build_state_laws():
+    """data-center-laws.html: every state law and bill on energy and water."""
+    from src import state_laws as sl
+    rows = _state_laws()
+    names = {v: k for k, v in _ABBREV.items()}
+    n_enacted = sum(1 for r in rows if _law_bucket(r) == "enacted")
+    n_inplay = sum(1 for r in rows if _law_bucket(r) == "inplay")
+    n_dead = len(rows) - n_enacted - n_inplay
+    n_water = sum(1 for r in rows if "water" in r["topics"])
+    states = sorted({r["state"] for r in rows}, key=lambda a: names.get(a, a))
+    n_law_states = len({r["state"] for r in rows if _law_bucket(r) == "enacted"})
+
+    sections = []
+    for ab in states:
+        srows = [r for r in rows if r["state"] == ab]
+        sections.append(
+            f'<section class="lw-state" id="st-{ab.lower()}">'
+            f'<h2>{esc(names.get(ab, ab))}</h2>'
+            f'{"".join(_law_card(r) for r in srows)}'
+            f'<p class="muted"><a href="states/{slugify(names.get(ab, ab))}.html">'
+            f'{esc(names.get(ab, ab))} state briefing &rarr;</a></p></section>')
+
+    st_opts = "".join(f'<option value="{ab}">{esc(names.get(ab, ab))}</option>'
+                      for ab in states)
+    tp_opts = "".join(f'<option value="{k}">{esc(v)}</option>'
+                      for k, v in sl.TOPICS.items())
+    body = f"""
+<header>
+  <div class="kicker">Policy tracker</div>
+  <h1>Data center energy and water laws, state by state</h1>
+  <p class="lede">{n_enacted} enacted laws in {n_law_states} states and
+  {n_inplay} bills still in play set rules for how data centers use and pay
+  for electricity and water. Each one links to the official page it was read
+  from.</p>
+  <p class="sub">Covers rates and cost allocation, grid connection, clean
+  energy requirements, water use, and energy and water reporting. Zoning
+  pauses are on the <a href="moratoriums.html">moratorium tracker</a>.</p>
+</header>
+<div class="stat-bar">
+  <div class="stat"><b>{n_enacted}</b><span>Enacted</span></div>
+  <div class="stat"><b>{n_inplay}</b><span>Bills in play</span></div>
+  <div class="stat"><b>{n_water}</b><span>Cover water</span></div>
+  <div class="stat"><b>{len(states)}</b><span>States with a bill on file</span></div>
+  <div class="stat"><b>{n_dead}</b><span>Failed, vetoed or lapsed</span></div>
+</div>
+{provenance_html("DC_STATE_LAWS")}
+<style>.lw[hidden],.lw-state[hidden]{{display:none!important}}
+#lw-filters label{{display:inline-block;margin:0 14px 8px 0}}</style>
+<div class="card" id="lw-filters" style="margin:16px 0">
+  <label>State <select id="lw-st"><option value="">All states</option>{st_opts}</select></label>
+  <label>Topic <select id="lw-tp"><option value="">All topics</option>{tp_opts}</select></label>
+  <label>Status <select id="lw-b">
+    <option value="live">Enacted and in play</option>
+    <option value="enacted">Enacted only</option>
+    <option value="inplay">In play only</option>
+    <option value="dead">Failed, vetoed or lapsed</option>
+    <option value="">Everything</option></select></label>
+  <label>Search <input id="lw-q" type="search" placeholder="bill number or keyword"></label>
+  <p class="muted" id="lw-count" style="margin:8px 0 0"></p>
+</div>
+{"".join(sections)}
+<section>
+<h2>How to read this list</h2>
+<p><strong>Enacted</strong> means signed into law or allowed to become law.
+<strong>In play</strong> means introduced, or passed by one or both chambers,
+in a session that had not ended when the bill page was read. A bill's status
+can change in a day, so each row shows the date it was read: check the linked
+page before citing a bill that is not yet law.</p>
+<p>A bill is listed only after its official page was opened and read. Bills
+that could not be confirmed that way are left out, so a state with nothing
+listed has nothing confirmed, which is not the same as nothing filed.</p>
+<p>Download the list: <a href="data/state-laws.csv">CSV</a> ·
+<a href="data/state-laws.json">JSON</a>.</p>
+<p class="muted">See also: <a href="clean-energy-laws.html">Clean energy laws,
+with federal bills</a> | <a href="puc.html">State utility commissions</a> |
+<a href="moratoriums.html">Moratorium tracker</a></p>
+</section>
+<script>
+(function(){{
+  var st=document.getElementById('lw-st'),tp=document.getElementById('lw-tp'),
+      b=document.getElementById('lw-b'),q=document.getElementById('lw-q'),
+      out=document.getElementById('lw-count'),
+      cards=[].slice.call(document.querySelectorAll('.lw')),
+      secs=[].slice.call(document.querySelectorAll('.lw-state'));
+  function run(){{
+    var s=st.value,t=tp.value,k=b.value,w=q.value.trim().toLowerCase(),n=0;
+    cards.forEach(function(c){{
+      var d=c.dataset,ok=(!s||d.st===s)&&(!t||(' '+d.topics+' ').indexOf(' '+t+' ')>-1)
+        &&(!k||(k==='live'?d.b!=='dead':d.b===k))&&(!w||d.text.indexOf(w)>-1);
+      c.hidden=!ok; if(ok)n++;
+    }});
+    secs.forEach(function(x){{x.hidden=!x.querySelector('.lw:not([hidden])');}});
+    out.textContent=n+' of '+cards.length+' shown';
+  }}
+  var h=location.hash.match(/^#st-([a-z]{{2}})$/);
+  if(h){{st.value=h[1].toUpperCase();b.value='';}}
+  [st,tp,b].forEach(function(e){{e.addEventListener('change',run);}});
+  q.addEventListener('input',run); run();
+}})();
+</script>
+"""
+    return page(
+        "Data Center Energy & Water Laws by State — AI GridWatch",
+        f"{n_enacted} enacted state laws and {n_inplay} live bills on data "
+        f"center electricity rates, grid connection, clean energy and water "
+        f"use, each linked to the official bill page.",
+        body, f"{SITE_URL}/data-center-laws",
+        og_image=_og_image("data-center-laws") or _og_image("clean-energy-laws"),
+        jsonld=_breadcrumb(
+            ("Home", SITE_URL),
+            ("Energy and water laws", f"{SITE_URL}/data-center-laws")))
+
+
+def publish_state_laws():
+    """Open-data copies of the law registry, with the derived status."""
+    import csv as _csv
+    rows = _state_laws()
+    cols = ["state", "bill", "session", "title", "effective_status",
+            "status_detail", "status_date", "effective", "topics", "summary",
+            "threshold", "source", "source_kind", "as_of"]
+    out = [{c: r.get(c) for c in cols} for r in rows]
+    (WEB / "data").mkdir(exist_ok=True)
+    (WEB / "data" / "state-laws.json").write_text(
+        json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
+    with open(WEB / "data" / "state-laws.csv", "w", newline="", encoding="utf-8") as f:
+        w = _csv.DictWriter(f, fieldnames=cols)
+        w.writeheader()
+        for r in out:
+            w.writerow({**r, "topics": ";".join(r["topics"])})
+    return len(out)
+
+
 _GRADE_COLORS = {"A": "#16a34a", "B": "#65a30d", "C": "#d97706",
                  "D": "#ea580c", "F": "#dc2626"}
 
@@ -14408,6 +14695,36 @@ def build_about():
         jsonld=_breadcrumb(("Home", SITE_URL), ("About", f"{SITE_URL}/about")))
 
 
+_SEARCH_NEWS_DAYS = 30
+
+
+def _search_news_index():
+    """Compact headline index for the search page, lazy-loaded on request.
+
+    The full archive is 13 MB; this is the last 30 days with the fields a
+    result row needs. Headlines are automated and unverified, and the search
+    page says so next to the checkbox.
+    """
+    f = ROOT / "data" / "story_candidates.json"
+    if not f.exists():
+        return []
+    import datetime as _d
+    cutoff = (_d.date.today() - _d.timedelta(days=_SEARCH_NEWS_DAYS)).isoformat()
+    out, seen = [], set()
+    for s in json.loads(f.read_text(encoding="utf-8")).get("stories", []):
+        day = str(s.get("published_iso") or s.get("first_seen") or "")[:10]
+        title = str(s.get("title") or "").strip()
+        if day < cutoff or not title or title.lower() in seen:
+            continue
+        seen.add(title.lower())
+        where = ", ".join(x for x in (s.get("locality"), s.get("state")) if x)
+        out.append({"t": title, "k": "news",
+                    "d": " · ".join(x for x in (str(s.get("outlet") or ""), day, where) if x),
+                    "u": str(s.get("link") or "story-tracker")})
+    out.sort(key=lambda r: r["d"].split(" · ")[1] if " · " in r["d"] else "", reverse=True)
+    return out
+
+
 def build_search():
     import json
     index = []
@@ -14417,7 +14734,7 @@ def build_search():
         _mark = "" if m.verified else " · unverified"
         index.append({"t": str(m.locality), "k": "moratorium",
                        "d": f"{m.state} · {m.effective_status}{_mark}",
-                       "u": "moratoriums"})
+                       "u": f"communities/{_loc_slug(m.locality, m.state)}"})
     for _, r in OPERATORS_DF.iterrows():
         index.append({"t": r["operator"], "k": "operator",
                        "d": f"{r['tier']} · {r['model']}",
@@ -14427,16 +14744,17 @@ def build_search():
         index.append({"t": r["name"], "k": "executive",
                        "d": f"{r['company']} · {r['title']}{suffix}",
                        "u": "executives"})
+    _ab2st = _abbr_to_state()
     for _, r in DC_SITES_DF.iterrows():
         loc = str(r.get("location", ""))
         st = str(r.get("state", ""))
         index.append({"t": f"{r['operator']} — {loc}",
                        "k": "site",
                        "d": f"{st} · {cell(r.get('tenant'))}",
-                       "u": f"states/{slugify(STATE_PUCS_DF[STATE_PUCS_DF['abbrev'] == st].iloc[0]['state'])}" if not STATE_PUCS_DF[STATE_PUCS_DF['abbrev'] == st].empty else "states"})
+                       "u": f"states/{slugify(_ab2st[st])}" if st in _ab2st else "data-centers"})
     for s in sorted(STATE_GRID_PROFILES):
         index.append({"t": s, "k": "state",
-                       "d": f"State briefing",
+                       "d": f"State briefing · {_ABBREV.get(s, '')}",
                        "u": f"states/{slugify(s)}"})
     for s in _sorted_posts():
         title_clean = s["title"].replace("\\$", "$")
@@ -14456,64 +14774,160 @@ def build_search():
                        "d": f"{_p.get('locality')}, {_p.get('state')} · "
                             f"{project_status(_p)['stage']}",
                        "u": f"projects/{_p['id']}"})
-    index_json = json.dumps(index)
+    from src import state_laws as _sl
+    for r in _state_laws():
+        _name = f'{_ab2st.get(r["state"], r["state"])} {r["bill"]}'
+        if has_value(r.get("title")):
+            _name += f' — {r["title"]}'
+        index.append({"t": _name, "k": "law",
+                       "d": f'{r["effective_status"]} · '
+                            + ", ".join(_sl.TOPICS[t] for t in r["topics"]),
+                       "u": f'data-center-laws#st-{r["state"].lower()}'})
+    for _, r in STATE_PUCS_DF.iterrows():
+        index.append({"t": str(r["name"]), "k": "regulator",
+                       "d": f'{r["state"]} utility commission',
+                       "u": f'states/{slugify(r["state"])}'})
+    _sen_file = ROOT / "data" / "senators.json"
+    if _sen_file.exists():
+        _sens = json.loads(_sen_file.read_text(encoding="utf-8"))
+        for s in (_sens.get("senators", []) if isinstance(_sens, dict) else _sens):
+            index.append({"t": f'Sen. {s["name"]}', "k": "senator",
+                           "d": f'{s["state"]} · {s["party"]}',
+                           "u": f'senators#sen-{str(s["bioguide"]).lower()}'})
+    index_json = json.dumps(index, ensure_ascii=False).replace("</", "<\\/")
+
+    news = _search_news_index()
+    (WEB / "data").mkdir(parents=True, exist_ok=True)
+    (WEB / "data" / "search-news.json").write_text(
+        json.dumps(news, ensure_ascii=False), encoding="utf-8")
 
     body = f"""
 <header>
   <div class="kicker">Search</div>
   <h1>Find anything</h1>
-  <p class="sub">Search across moratoriums, operators, executives, data
-  center sites, states, and blog posts.</p>
+  <p class="sub">Search moratoriums, projects, state laws, data center sites,
+  companies, executives, senators, regulators, states and blog posts.</p>
 </header>
 <section>
-  <input type="text" id="q" placeholder="Type to search..."
-         autofocus autocomplete="off"
+  <input type="search" id="q" placeholder="Town, county, company, bill number..."
+         autofocus autocomplete="off" aria-label="Search the site"
          style="width:100%;background:var(--card);color:var(--ink);
          border:1px solid var(--rule);border-radius:10px;padding:12px 16px;
-         font-size:16px;margin-bottom:14px">
+         font-size:16px;margin-bottom:10px">
+  <div id="kinds" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px"></div>
+  <label class="muted" style="display:block;margin-bottom:12px;font-size:14px">
+    <input type="checkbox" id="news"> Also search news headlines from the last
+    {_SEARCH_NEWS_DAYS} days ({len(news):,} headlines, collected automatically
+    and not verified)</label>
   <div id="results"></div>
   <p class="muted" id="count"></p>
+  <p><button class="btn ghost" id="more" style="display:none">Show more results</button></p>
 </section>
 <script>
 (function() {{
   var IX = {index_json};
-  var q = document.getElementById('q');
-  var box = document.getElementById('results');
-  var ct = document.getElementById('count');
-  var kinds = {{moratorium:'#ef4444', operator:'#3b82f6', executive:'#a855f7',
+  var q = document.getElementById('q'), box = document.getElementById('results'),
+      ct = document.getElementById('count'), kb = document.getElementById('kinds'),
+      nb = document.getElementById('news'), mb = document.getElementById('more');
+  var colors = {{moratorium:'#ef4444', operator:'#3b82f6', executive:'#a855f7',
                 site:'#f59e0b', state:'#2dd4bf', blog:'#6366f1',
-                company:'#f472b6', project:'#22c55e'}};
-  function render(items) {{
-    if (!q.value.trim()) {{ box.innerHTML = ''; ct.textContent = IX.length + ' items indexed'; return; }}
-    if (!items.length) {{ box.innerHTML = '<p style="color:var(--muted)">No results.</p>'; ct.textContent = ''; return; }}
-    box.innerHTML = items.slice(0, 40).map(function(it) {{
-      var c = kinds[it.k] || 'var(--muted)';
-      return '<div style="padding:10px 0;border-bottom:1px solid var(--rule)">'
-        + '<a href="' + it.u + '" style="text-decoration:none">'
-        + '<span class="badge" style="background:' + c + '22;color:' + c + '">' + it.k + '</span> '
-        + '<strong>' + it.t + '</strong></a>'
-        + '<div class="muted" style="font-size:13px">' + it.d + '</div></div>';
-    }}).join('');
-    ct.textContent = items.length + ' result' + (items.length === 1 ? '' : 's');
+                company:'#f472b6', project:'#22c55e', law:'#0ea5e9',
+                regulator:'#94a3b8', senator:'#eab308', news:'#64748b'}};
+  var PAGE = 40, shown = PAGE, kind = '', newsLoaded = false;
+  function esc(s) {{
+    return String(s).replace(/[&<>"']/g, function(c) {{
+      return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]; }});
   }}
-  q.addEventListener('input', function() {{
+  function score(it, words, phrase) {{
+    var t = it.t.toLowerCase(), d = it.d.toLowerCase(), s = 0;
+    for (var i = 0; i < words.length; i++) {{
+      var w = words[i], inT = t.indexOf(w), inD = d.indexOf(w);
+      if (inT < 0 && inD < 0 && it.k.indexOf(w) < 0) return 0;
+      if (inT === 0) s += 6;
+      else if (inT > 0 && /[^a-z0-9]/.test(t.charAt(inT - 1))) s += 4;
+      else if (inT > 0) s += 2;
+      else s += 1;
+    }}
+    if (t === phrase) s += 20; else if (t.indexOf(phrase) === 0) s += 8;
+    else if (t.indexOf(phrase) > 0) s += 4;
+    if (it.k === 'news') s -= 3;
+    return s;
+  }}
+  function search() {{
     var v = q.value.toLowerCase().trim();
-    if (!v) {{ render([]); return; }}
-    var words = v.split(/\\s+/);
-    var hits = IX.filter(function(it) {{
-      var hay = (it.t + ' ' + it.d + ' ' + it.k).toLowerCase();
-      return words.every(function(w) {{ return hay.indexOf(w) >= 0; }});
-    }});
-    render(hits);
+    if (!v) return null;
+    var words = v.split(/\\s+/), hits = [];
+    for (var i = 0; i < IX.length; i++) {{
+      if (IX[i].k === 'news' && !nb.checked) continue;
+      var s = score(IX[i], words, v);
+      if (s > 0) hits.push([s, i]);
+    }}
+    hits.sort(function(a, b) {{ return b[0] - a[0] || a[1] - b[1]; }});
+    return hits.map(function(h) {{ return IX[h[1]]; }});
+  }}
+  function render() {{
+    var all = search();
+    if (!all) {{
+      box.innerHTML = ''; kb.innerHTML = ''; mb.style.display = 'none';
+      ct.textContent = IX.length.toLocaleString() + ' items indexed';
+      return;
+    }}
+    var counts = {{}};
+    all.forEach(function(it) {{ counts[it.k] = (counts[it.k] || 0) + 1; }});
+    if (kind && !counts[kind]) kind = '';
+    kb.innerHTML = [['', 'All', all.length]].concat(Object.keys(counts).sort().map(
+      function(k) {{ return [k, k, counts[k]]; }})).map(function(c) {{
+        var on = c[0] === kind;
+        return '<button type="button" data-k="' + c[0] + '" class="badge" style="cursor:pointer;border:1px solid var(--rule);'
+          + 'background:' + (on ? 'var(--ink)' : 'var(--card)') + ';color:' + (on ? 'var(--card)' : 'var(--ink)')
+          + '" aria-pressed="' + on + '">' + esc(c[1]) + ' ' + c[2] + '</button>';
+      }}).join('');
+    var items = kind ? all.filter(function(it) {{ return it.k === kind; }}) : all;
+    if (!items.length) {{
+      box.innerHTML = '<p style="color:var(--muted)">No results. Try a town or county name, a company, or a bill number'
+        + (nb.checked ? '' : ', or tick the box to include news headlines') + '.</p>';
+      ct.textContent = ''; mb.style.display = 'none'; return;
+    }}
+    box.innerHTML = items.slice(0, shown).map(function(it) {{
+      var c = colors[it.k] || 'var(--muted)', ext = /^https?:/.test(it.u);
+      return '<div style="padding:10px 0;border-bottom:1px solid var(--rule)">'
+        + '<a href="' + esc(it.u) + '"' + (ext ? ' rel="nofollow noopener" target="_blank"' : '')
+        + ' style="text-decoration:none">'
+        + '<span class="badge" style="background:' + c + '22;color:' + c + '">' + esc(it.k) + '</span> '
+        + '<strong>' + esc(it.t) + '</strong></a>'
+        + '<div class="muted" style="font-size:13px">' + esc(it.d) + '</div></div>';
+    }}).join('');
+    ct.textContent = items.length.toLocaleString() + ' result' + (items.length === 1 ? '' : 's')
+      + (items.length > shown ? ', showing the first ' + shown : '');
+    mb.style.display = items.length > shown ? '' : 'none';
+  }}
+  function sync() {{
+    var v = q.value.trim();
+    try {{ history.replaceState(null, '', v ? '?q=' + encodeURIComponent(v) : location.pathname); }} catch (e) {{}}
+  }}
+  q.addEventListener('input', function() {{ shown = PAGE; sync(); render(); }});
+  kb.addEventListener('click', function(e) {{
+    var b = e.target.closest('button'); if (!b) return;
+    kind = b.dataset.k; shown = PAGE; render();
   }});
-  render([]);
+  mb.addEventListener('click', function() {{ shown += PAGE; render(); }});
+  nb.addEventListener('change', function() {{
+    if (!nb.checked || newsLoaded) {{ render(); return; }}
+    ct.textContent = 'Loading headlines...';
+    fetch('data/search-news.json').then(function(r) {{ return r.json(); }}).then(function(n) {{
+      IX = IX.concat(n); newsLoaded = true; render();
+    }}).catch(function() {{ nb.checked = false; ct.textContent = 'Headlines could not be loaded.'; }});
+  }});
+  var m = location.search.match(/[?&]q=([^&]*)/);
+  if (m) {{ try {{ q.value = decodeURIComponent(m[1].replace(/\\+/g, ' ')); }} catch (e) {{}} }}
+  render();
 }})();
 </script>
 """
     return page(
         "Search — AI GridWatch",
-        "Search data center moratoriums, operators, executives, sites, and "
-        "state briefings.",
+        "Search data center moratoriums, projects, state laws, operators, "
+        "executives, sites, senators and state briefings.",
         body, f"{SITE_URL}/search",
         jsonld=_breadcrumb(("Home", SITE_URL), ("Search", f"{SITE_URL}/search")))
 
@@ -14632,6 +15046,9 @@ Full text version with current counts, definitions and latest analysis:
   sourced claim by claim.
 - [2026 House races]({SITE_URL}/house-races): every House candidate's
   documented position on AI data centers.
+- [Data center energy and water laws by state]({SITE_URL}/data-center-laws):
+  enacted state laws and live bills on rates, grid connection, clean energy,
+  water use and reporting, each linked to the official bill page.
 - [Clean energy laws and bills]({SITE_URL}/clean-energy-laws): enacted
   mandates, incentive programs, proposed bills, and failed attempts requiring
   data centers to buy clean energy.
@@ -15750,6 +16167,8 @@ def main():
     # footer link and sitemap entry.
     (WEB / "studies.html").write_text(build_studies(), encoding="utf-8")
     (WEB / "clean-energy-laws.html").write_text(build_clean_energy_laws(), encoding="utf-8")
+    (WEB / "data-center-laws.html").write_text(build_state_laws(), encoding="utf-8")
+    print(f"  [data] published {publish_state_laws()} state energy/water law rows")
     (WEB / "officials.html").write_text(build_officials(), encoding="utf-8")
     (WEB / "scorecard.html").write_text(build_official_scorecard(), encoding="utf-8")
     _n_records = publish_candidate_records()
@@ -15835,7 +16254,7 @@ def main():
              "projects", "impact", "bills", "outlook",
              "learn", "puc", "executives", "about", "search",
              "data-centers", "environment", "studies", "complaints",
-             "clean-energy-laws", "officials",
+             "clean-energy-laws", "data-center-laws", "officials",
              "open-data", "senate-winners", "senators", "house-races",
              "glossary",
              "companies/", "states/", "blog/", "news/", "videos", "map",
