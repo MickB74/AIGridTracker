@@ -512,6 +512,14 @@ published pages are static files.
   but moves no `lastmod`. Before this, adding one menu item on 2026-11-28
   marked 1,344 of 1,345 URLs as modified. Records carry `"v": 2`; an older
   record without it is compared against the whole-file hash once.
+- **Statewide rows have no community page; news-only pages are noindexed.**
+  A moratorium row with `level == "State"` (a bill, a directive, a tax
+  change) is shown on its state page's "Pushback already happening" table;
+  link to it with `_mora_href(m)`, never a hand-built `communities/` path.
+  News-only locality pages carry `noindex, follow` and stay out of
+  sitemap.xml (`_noindex_paths`) but remain in `paths`, so they are not
+  retired. Both changed 2026-12-16 after Search Console showed the 28
+  statewide pages and 62 news-only pages drawing almost no clicks.
 - **Search snippets are built from data, not boilerplate.** Project pages:
   `_project_title()` keeps the stage ahead of a repeated place name, and
   `_project_description()` ends with the newest dated event instead of the
