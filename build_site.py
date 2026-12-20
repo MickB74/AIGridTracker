@@ -4056,8 +4056,16 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
                 g["videos"] = []
         else:
             g["videos"] = []
-    n_localized = sum(1 for g in groups if g["locality"])
-    patterns = [g for g in groups if g["summary"]]
+    def _kind(g):
+        if g["locality"] or g.get("auto_place"):
+            return "place"
+        return "state" if g["state"] else "national"
+
+    n_localized = sum(1 for g in groups if _kind(g) == "place")
+    # "Patterns to watch" is about places. The state and national topic
+    # buckets all clear four headlines, so letting them in would bury the
+    # towns under "TX — Electric bills & the grid".
+    patterns = [g for g in groups if g["summary"] and _kind(g) == "place"]
     states_covered = sorted({g["state"] for g in groups if g["state"]})
 
     state_options = '<option value="">All states</option>' + "".join(
@@ -4131,15 +4139,20 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
             'keywords, not written by a person.</p>'
             f'<ol class="top-stories-list">{"".join(rows)}</ol></section>')
 
-    def _headline_li(s):
+    def _headline_li(pair):
+        s, others = pair
         emoji, blurb = story_tracker.classify_angle(s.get("title", ""))
+        also = ""
+        if others:
+            also = (f' <span class="also" title="{esc(", ".join(others))}">'
+                    f'+{len(others)} more outlet{"s" if len(others) != 1 else ""}</span>')
         return (
             f'<li><a href="{esc(s.get("link", ""))}" rel="nofollow noopener" '
             f'target="_blank">{esc(s.get("title", ""))}</a>'
             f'<span class="meta"><span class="tag" title="{esc(blurb)}">'
             f'{emoji}</span> {esc(s.get("outlet", ""))}'
             f'{" · " + _fmt_date(s.get("first_seen")) if s.get("first_seen") else ""}'
-            f'{_source_badge_html(s.get("outlet", ""))}</span></li>')
+            f'{_source_badge_html(s.get("outlet", ""))}{also}</span></li>')
 
     _topic_order = [label for _, label, _ in story_tracker.STORY_TOPICS]
     _topic_order.append("Other coverage")
@@ -4147,11 +4160,15 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     cards = []
     for g in groups:
         headline_rows = []
-        if g["count"] >= 10:
+        # One wire story run by forty mastheads is listed once.
+        unique = story_tracker.collapse_duplicates(g["stories"])
+        # A state or national bucket is already one topic; sub-heading it by
+        # topic again would print a single redundant heading.
+        if g["count"] >= 10 and _kind(g) == "place":
             by_topic = {}
-            for s in g["stories"]:
-                _, tlabel = story_tracker.classify_topic(s.get("title", ""))
-                by_topic.setdefault(tlabel, []).append(s)
+            for pair in unique:
+                _, tlabel = story_tracker.classify_topic(pair[0].get("title", ""))
+                by_topic.setdefault(tlabel, []).append(pair)
             for tlabel in _topic_order:
                 bucket = by_topic.get(tlabel)
                 if not bucket:
@@ -4159,9 +4176,13 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
                 headline_rows.append(
                     f'<li class="topic-sub">{esc(tlabel)} '
                     f'<span class="count">({len(bucket)})</span></li>')
-                headline_rows.extend(_headline_li(s) for s in bucket)
+                headline_rows.extend(_headline_li(pair) for pair in bucket)
         else:
-            headline_rows.extend(_headline_li(s) for s in g["stories"])
+            headline_rows.extend(_headline_li(pair) for pair in unique)
+        n_unique = len(unique)
+        auto_badge = (' <span class="badge badge-auto" title="This place was read '
+                      'off the headlines, not matched to a tracked locality.">'
+                      'From headlines</span>' if g.get("auto_place") else "")
         summary_html = (f'<p class="summary">{esc(g["summary"])}</p>'
                         if g["summary"] else "")
         pattern_badge = (' <span class="badge badge-pattern">Recurring pattern</span>'
@@ -4179,7 +4200,7 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
                 f'video{"s" if len(gv) != 1 else ""}</summary>'
                 f'<ul class="story-list">{vid_rows}</ul></details>')
         last_active = _fmt_date(_latest_iso(g), fmt="%b %-d")
-        search_blob = esc(" ".join([g["label"]] + [s.get("title", "") for s in g["stories"]]))
+        search_blob = esc(" ".join([g["label"]] + [p_[0].get("title", "") for p_ in unique]))
         slug = _story_group_slug(g["label"])
         # Link the heading to the community page when one exists, else anchor.
         _page_slug = locality_slugs.get((g["locality"], g["state"])) if g["locality"] else None
@@ -4200,7 +4221,8 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
                           f'data-filter-state="{esc(g["state"])}">{esc(g["state"])}</button>')
         heading_href = f"communities/{_page_slug}" if _page_slug else f"#{slug}"
         cards.append(
-            f'<article class="story-group" id="{slug}" data-state="{esc(g["state"] or "")}" '
+            f'<article class="story-group" id="{slug}" data-kind="{_kind(g)}" '
+            f'data-state="{esc(g["state"] or "")}" '
             f'data-count="{g["count"]}" data-latest="{esc(_latest_iso(g))}" '
             f'data-pattern="{"1" if g["summary"] else "0"}" '
             f'data-search="{search_blob.lower()}">'
@@ -4208,14 +4230,16 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
             f'<div class="sg-title-row">'
             f'<h3><a href="{heading_href}" class="anchor">{esc(g["label"])}</a></h3>'
             f'<span class="sg-count">{g["count"]}</span></div>'
-            f'<div class="sg-meta-row">{state_chip}{pattern_badge}'
+            f'<div class="sg-meta-row">{state_chip}{pattern_badge}{auto_badge}'
             f'{_maps_link(g)}'
             f'{f"<span class=\"sg-activity\">Active {last_active}</span>" if last_active else ""}'
             f'</div></div>'
             f'{summary_html}'
             f'{latest_html}'
             f'<details{" open" if g["count"] <= 3 else ""}>'
-            f'<summary>{"All " if g["count"] > 1 else ""}{g["count"]} headline{"s" if g["count"] != 1 else ""}</summary>'
+            f'<summary>{"All " if n_unique > 1 else ""}{n_unique} headline{"s" if n_unique != 1 else ""}'
+            f'{f" ({g["count"] - n_unique} repeats in other outlets folded in)" if g["count"] > n_unique else ""}'
+            f'</summary>'
             f'<ul class="story-list">{"".join(headline_rows)}</ul></details>'
             f'{videos_html}</article>')
 
@@ -4241,8 +4265,8 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 </header>
 <div class="stats">
   <div class="stat"><b>{len(stories)}</b><span>headlines archived</span></div>
-  <div class="stat"><b>{len(groups)}</b><span>places tracked</span></div>
-  <div class="stat"><b>{n_localized}</b><span>with a named locality</span></div>
+  <div class="stat"><b>{n_localized}</b><span>towns and counties</span></div>
+  <div class="stat"><b>{len(groups) - n_localized}</b><span>state and national topics</span></div>
   <div class="stat"><b>{len(patterns)}</b><span>recurring patterns (4+ stories)</span></div>
 </div>
 {heat_html}
@@ -4256,6 +4280,14 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
       </label>
       <label style="flex:1">Search
         <input id="keywordFilter" type="search" placeholder="e.g. Grayslake, Meta, lawsuit">
+      </label>
+      <label>Show
+        <select id="kindFilter">
+          <option value="">Everything</option>
+          <option value="place">Towns and counties</option>
+          <option value="state">State-level topics</option>
+          <option value="national">National and international</option>
+        </select>
       </label>
       <label>Sort
         <select id="sortOrder">
@@ -4339,6 +4371,10 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 .badge-pattern {{ font-size:11px; font-weight:600; padding:2px 8px;
   border-radius:999px; background:rgba(45,212,191,.14); color:var(--teal);
   border:1px solid rgba(45,212,191,.28); }}
+.badge-auto {{ font-size:11px; padding:2px 8px; border-radius:999px;
+  border:1px dashed var(--rule); color:var(--muted); cursor:help; }}
+.story-list .also {{ color:var(--muted); cursor:help; white-space:nowrap; }}
+.story-list .also::before {{ content:"· "; }}
 .story-group .summary {{ font-size:13.5px; color:var(--ink); margin:0 0 10px;
   line-height:1.5; }}
 .story-group details summary {{ cursor:pointer; font-size:13px;
@@ -4366,8 +4402,22 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 .top-story .blurb {{ font-size:13.5px; color:var(--ink); margin:0 0 4px; }}
 .top-story .meta {{ font-size:12.5px; color:var(--muted); margin:0; }}
 .top-story .meta a {{ color:var(--muted); }}
-.sticky-filters {{ position:sticky; top:60px; z-index:90;
-  backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); }}
+/* Solid, not blurred-translucent: card text scrolling underneath showed
+   through the filter bar and made both unreadable. The control styles are
+   repeated here because .feed-controls is otherwise only defined in the
+   news page's own style block. */
+.sticky-filters {{ position:sticky; top:60px; z-index:90; display:grid;
+  gap:10px; margin:14px 0 18px; padding:14px 16px; background:var(--bg);
+  border:1px solid var(--rule); border-radius:12px;
+  box-shadow:0 6px 14px -8px rgba(0,0,0,.45); }}
+.sticky-filters .row {{ display:flex; gap:14px; flex-wrap:wrap;
+  align-items:center; }}
+.sticky-filters label {{ font-size:13.5px; color:var(--muted); display:flex;
+  align-items:center; gap:8px; }}
+.sticky-filters select, .sticky-filters input[type=search] {{
+  background:var(--card); color:var(--ink); border:1px solid var(--rule);
+  border-radius:8px; padding:7px 10px; font:inherit; font-size:14px; }}
+.sticky-filters input[type=search] {{ flex:1; min-width:160px; }}
 .cb-label {{ display:flex; align-items:center; gap:6px;
   font-size:13.5px; color:var(--muted); cursor:pointer; }}
 .active-chips {{ display:flex; gap:6px; flex-wrap:wrap; padding-top:8px;
@@ -4390,6 +4440,8 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
   var stateSel = document.getElementById('stateFilter');
   var kw = document.getElementById('keywordFilter');
   var sortSel = document.getElementById('sortOrder');
+  var kindSel = document.getElementById('kindFilter');
+  var KIND_RANK = {{place: 0, state: 1, national: 2}};
   var patternsOnly = document.getElementById('patternsOnly');
   var wrap = document.getElementById('storyGroups');
   var count = document.getElementById('filterCount');
@@ -4408,18 +4460,23 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
       if (byRecent) {{
         return (b.getAttribute('data-latest') || '').localeCompare(a.getAttribute('data-latest') || '');
       }}
+      // Towns and counties first: the state and national topic buckets
+      // are always the biggest and would otherwise fill the first screen.
+      var ka = KIND_RANK[a.getAttribute('data-kind')], kb = KIND_RANK[b.getAttribute('data-kind')];
+      if (ka !== kb) return ka - kb;
       return parseInt(b.getAttribute('data-count'), 10) - parseInt(a.getAttribute('data-count'), 10);
     }});
     sorted.forEach(function(el) {{ wrap.appendChild(el); }});
   }}
 
   function hasFilters() {{
-    return stateSel.value || (kw.value || '').trim() || patternsOnly.checked;
+    return stateSel.value || kindSel.value || (kw.value || '').trim() || patternsOnly.checked;
   }}
 
   function updateChips() {{
     var parts = [];
     if (stateSel.value) parts.push({{label: stateSel.value, clear: function() {{ stateSel.value = ''; }}}});
+    if (kindSel.value) parts.push({{label: kindSel.options[kindSel.selectedIndex].text, clear: function() {{ kindSel.value = ''; }}}});
     var kwVal = (kw.value || '').trim();
     if (kwVal) parts.push({{label: '"' + kwVal + '"', clear: function() {{ kw.value = ''; }}}});
     if (patternsOnly.checked) parts.push({{label: 'Recurring only', clear: function() {{ patternsOnly.checked = false; }}}});
@@ -4441,11 +4498,13 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     var state = stateSel.value;
     var kwVal = (kw.value || '').trim().toLowerCase();
     var onlyPatterns = patternsOnly.checked;
-    var filtering = !!(state || kwVal || onlyPatterns);
+    var kind = kindSel.value;
+    var filtering = !!(state || kind || kwVal || onlyPatterns);
     var shown = 0;
     var visIdx = 0;
     cards.forEach(function(el) {{
       var match = (!state || el.getAttribute('data-state') === state)
+                && (!kind || el.getAttribute('data-kind') === kind)
                 && (!onlyPatterns || el.getAttribute('data-pattern') === '1')
                 && (!kwVal || (el.getAttribute('data-search') || '').indexOf(kwVal) !== -1);
       if (match) {{
@@ -4459,8 +4518,8 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     }});
     var totalMatch = filtering ? visIdx : total;
     count.textContent = filtering
-      ? shown + ' of ' + total + ' places'
-      : (showAll ? total + ' places' : 'Showing ' + Math.min(PAGE_SIZE, total) + ' of ' + total);
+      ? shown + ' of ' + total + ' groups'
+      : (showAll ? total + ' groups' : 'Showing ' + Math.min(PAGE_SIZE, total) + ' of ' + total);
     none.style.display = (filtering && visIdx === 0) ? '' : 'none';
     showMoreBtn.style.display = (!filtering && !showAll && total > PAGE_SIZE) ? '' : 'none';
     if (!filtering && !showAll && total > PAGE_SIZE) {{
@@ -4469,6 +4528,7 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     updateChips();
     var qs = new URLSearchParams();
     if (state) qs.set('state', state);
+    if (kind) qs.set('show', kind);
     if (kwVal) qs.set('q', kwVal);
     if (onlyPatterns) qs.set('patterns', '1');
     if (sortSel.value !== 'count') qs.set('sort', sortSel.value);
@@ -4492,11 +4552,13 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
   }});
 
   stateSel.addEventListener('change', apply);
+  kindSel.addEventListener('change', apply);
   kw.addEventListener('input', apply);
   patternsOnly.addEventListener('change', apply);
   sortSel.addEventListener('change', function() {{ sortCards(); apply(); }});
   reset.addEventListener('click', function() {{
     stateSel.value = '';
+    kindSel.value = '';
     kw.value = '';
     patternsOnly.checked = false;
     sortSel.value = 'count';
@@ -4507,7 +4569,7 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 
   var q = new URLSearchParams(location.search);
   if (q.get('state')) stateSel.value = q.get('state');
-  if (q.get('sources') === 'reputable') repOnly.checked = true;
+  if (q.get('show')) kindSel.value = q.get('show');
   if (q.get('q')) kw.value = q.get('q');
   if (q.get('patterns')) patternsOnly.checked = true;
   if (q.get('sort')) {{ sortSel.value = q.get('sort'); sortCards(); }}
