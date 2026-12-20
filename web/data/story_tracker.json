@@ -6,7 +6,7 @@
   "attribution": "AI GridWatch (https://aigridwatch.com)",
   "source_page": "https://aigridwatch.com/story-tracker",
   "caveat": "Automated Google News aggregation, not human-verified — locality tags are regex-guessed from the headline and can be wrong. Treat as a lead to check, not a fact to cite.",
-  "count": 19971,
+  "count": 19978,
   "stories": [
     {
       "title": "Bell County passed a data center moratorium. Residents worry that work continues.",
@@ -55490,7 +55490,7 @@
       "locality": "Fulton County",
       "state": "IN",
       "first_seen": "2022-06-28",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "title": "Upland Brewing purchases Floyd County Brewing Company in New Albany",
@@ -213054,7 +213054,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-20"
     },
     {
       "title": "Texas lawmakers push to pause Chevron plant amid pollution concerns",
@@ -213560,7 +213560,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-20"
     },
     {
       "title": "Petition · Pause the Monticello Data Center Vote Until Residents Are Heard - United States",
@@ -213945,7 +213945,7 @@
       "locality": null,
       "state": "MI",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "title": "Town hall set for residents to weigh in on data center regulations",
@@ -214374,7 +214374,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-20"
     },
     {
       "title": "$3.5B data center proposed for Eatonton",
@@ -214913,7 +214913,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-20"
     },
     {
       "title": "AI needs more power. Tennessee families fear losing their land",
@@ -217597,7 +217597,7 @@
       "locality": null,
       "state": "GA",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "title": "OpenAI Releases First Impact Report, Reports More Than 1.2 Billion Weekly Users",
@@ -218323,7 +218323,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "title": "Red Oak data center supporters point to tax revenues as neighbors push back",
@@ -219687,6 +219687,83 @@
       "locality": "Grant County",
       "state": "IN",
       "first_seen": "2016-10-17",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "title": "Residents launch door-to-door campaign against proposed data center",
+      "outlet": "WCVB",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTXdJY2NGODNRSlB5OTlKZWR0cU9ES1NmT180TlZ2aEY1d1lPRXdrOUZiWEkwMzdFQTltT0lBWVFuMDBCdU9uOFd6dHEwY1IyLUtwc0U5cUdXZldMemhIWHd0MkdZSENfTVlVN1VfZWd1QTJlQW11bGpIYTc3d0xaNlRnNA?oc=5",
+      "published": "Sun, 20 Dec 2026 20:27:00 GMT",
+      "published_iso": "2026-12-20T20:27:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "title": "County Residents Push Back Against Rumored North Liberty Data Center",
+      "outlet": "InkFreeNews.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEg2SzRNX3RqWDAwRzI5SVc1TUxiZld6bnFZbzhOX2ttYnBfRTVlX1lfTW5JTDZSbUVHLXFLRTRCR1FEdExId005X2w3TWUzNHFVc3F5UHFTVlJwUGNYX3laclgtMk5GNDZUUFh6RDE2cjFrZVhyRkFpSVZVdVpoYTVMUTUxaDExNHVmTmJkZHQxOGhqeFJxaVBZZEZGdC1yMnVhMEZWQ0xRMmVh?oc=5",
+      "published": "Thu, 17 Dec 2026 21:30:00 GMT",
+      "published_iso": "2026-12-17T21:30:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "title": "Ohio bill that regulates data centers, locks in tax breaks off to DeWine",
+      "outlet": "The Statehouse News Bureau",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN2tRV214RDIwWUZmWWpUbWw2c1IxNlcyanprRDZhbWUtYmpmY05INHFSSll1MkE2cDB0dXZzSGlsUFR4QXM3dWRxZmFLb3ZIeFhjdGNMWDJMNUY3S0w1a2VlbWJLemdMQldQS0RpeWxLLXdqTlhDY2p2RUFDYmppVERNdW8tcHJMVi1rRU5OWm5nRVE5Xzc1a19pRGxNcnRhaGNuVWtTbzR3U2lPTm55LWQwaXZsZDVzSy12QThrRE1jWmQwNDBZ?oc=5",
+      "published": "Thu, 17 Dec 2026 09:52:00 GMT",
+      "published_iso": "2026-12-17T09:52:00+00:00",
+      "locality": null,
+      "state": "OH",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "title": "Fayette commissioners approve data center ordinance",
+      "outlet": "Observer-Reporter",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX3RmSHN6djRuR3phZkYyR0ZBdzNHZkkxLWdVcFFTY05lb3JXdHRMY1pJSlUxR25WV3U3UmZ2MTh4NnZJTDZ2dE80QkRjTkxoTDNBYjJyUnE3UUhMaVpHbEFfX2JLTEZXM3JJU3BSZGhDUVk4dUJWYl9nZnVMOFV4eC1EZkdtcmJqN2ZJZ3RIZUJjRXVGWHdwMGZjOWUzeU9NXzJnMFdxSkpkdExZdTZRcW4zX0M?oc=5",
+      "published": "Sat, 19 Dec 2026 07:35:26 GMT",
+      "published_iso": "2026-12-19T07:35:26+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "title": "Setting boundaries: City Council rules for data centers still spur skepticism",
+      "outlet": "Austin Free Press",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xSWI5MVZZU0hiSXpWZEpfLTExa0Z0NXdpaktycUhFRmlmSTZSaEpzeTdwRW1OdDFZOXdvTDEtMFljRW5NUUh2cHo0ckl0WGlQUXlSYUFoM0tMYkk?oc=5",
+      "published": "Fri, 18 Dec 2026 16:03:49 GMT",
+      "published_iso": "2026-12-18T16:03:49+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "title": "Ghassali seeks ‘one source’ for data center facts",
+      "outlet": "thepressgroup.net",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WLWRVZFFXcXJjTWstS1hXWVhQUkgxaDRCZ0NGMHVLUEh4d0o1VEFNYWxwY0VVdFp6aHo4SGhzaVVaMGM1QjVSeDRkVUxOUTZjRlB5d2VyNUJISGxWRTNvS0hqRUNNaWtEZFdBN2ZjVmpwM3JRZ0lxODZjUDBFQkU?oc=5",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "published_iso": "2026-12-18T08:00:00+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-20"
+    },
+    {
+      "title": "Henrico is building three new schools with data center money. One school board member has voiced opposition. • Church to establish new grandparents’ ministry",
+      "outlet": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOcDEwQ2htX2ZDeHJ4dmVVUllpN01WYWVOT1VodEFsT1JaZU1qa2Y3TnF2ZEFoMzdaQUtGTlp6OVZDcnZPNDNqN20yQmtqd05aaW8yb0ZOaENiYXFrY2xrQVB6OVhRYVRVbG0wYzB6UmsyZXVwTFVQYk11ODZLSVh4ZFFMOVpwdmthakVXa2wwZWdYMEVWMzBpa3ZUT0VoOUxxVmZwVUNxMWNMTXF5UGJyZXFjVUlnTU5nb0I1MzhzeC0tb2cyQ1dDaEdGT09aNmpUWGJTbWJ6dVhMdjVfZjhjOTVaemVueFpTUTVCN1VmYUpocTlWcVUzbS1PS3lCcGpnTlJ5dFZtSXU1ZWt1dVc5VldyMm9YeHFTbFNreUN2M2E3czcwNURVcjVTOTRDc0xjMDlGQmU2eTcxc3c?oc=5",
+      "published": "Thu, 17 Dec 2026 21:45:32 GMT",
+      "published_iso": "2026-12-17T21:45:32+00:00",
+      "locality": "Henrico",
+      "state": "VA",
+      "first_seen": "2026-12-17",
       "last_seen": "2026-12-20"
     }
   ]
