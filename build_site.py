@@ -14834,7 +14834,7 @@ def build_search():
         _mark = "" if m.verified else " · unverified"
         index.append({"t": str(m.locality), "k": "moratorium",
                        "d": f"{m.state} · {m.effective_status}{_mark}",
-                       "u": f"communities/{_loc_slug(m.locality, m.state)}"})
+                       "u": _mora_href(m).replace(".html", "")})
     for _, r in OPERATORS_DF.iterrows():
         index.append({"t": r["operator"], "k": "operator",
                        "d": f"{r['tier']} · {r['model']}",
