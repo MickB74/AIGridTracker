@@ -6,6 +6,13 @@
   <description>Analysis and explainers on data center development, grid impact, and community advocacy.</description>
   <atom:link href="https://aigridwatch.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Week in Review: A Landowner Petition Undoes Lansing&#x27;s Data Center Ban, Louisville Trades Its Moratorium for a Size Cap, and Botetourt Moves to Appeal the Ruling That Forced a Do-Over Hearing</title>
+      <link>https://aigridwatch.com/blog/week-in-review-2026-12-20</link>
+      <guid>https://aigridwatch.com/blog/week-in-review-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A landowner protest petition forced Lansing, New York to undo the data center ban its town board had passed three weeks earlier, once officials determined the petition raised the vote the ban needed from a simple majority to a supermajority it never had. Louisville let its six-month moratorium lapse into a permanent size cap instead, and Botetourt County, Virginia is now trying to appeal the same court ruling that ordered it to redo its vote on Google&#x27;s data center deal. Plus: New Orleans advances its own hyperscale ban, four more Southern counties move at four different speeds on their own pauses, and a $31 billion West Virginia campus&#x27;s financing pause collides with its first public hearings.</description>
+    </item>
+    <item>
       <title>Texas Audited Its Data Center Queue Project by Project. No Other Grid Operator We Checked Does.</title>
       <link>https://aigridwatch.com/blog/ercot-audit-large-load-screening-other-states-2026</link>
       <guid>https://aigridwatch.com/blog/ercot-audit-large-load-screening-other-states-2026</guid>
@@ -137,13 +144,6 @@
       <guid>https://aigridwatch.com/blog/week-in-review-2026-11-15</guid>
       <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
       <description>Eight cities and counties landed in eight different places on the spectrum from outright ban to negotiated settlement this week. Minneapolis passed new data center rules but not the ban some residents wanted; Oakland extended its moratorium through 2027; Springfield, Missouri&#x27;s moratorium survived a developer&#x27;s court challenge; and a third lawsuit, this one alleging racketeering, hit OpenAI&#x27;s Project Camellia in Effingham County, Georgia. In North Texas, Fort Worth is still weighing a 90-day pause while neighboring Westlake already settled its way to a cleared project. Plus: a 800-signature petition in Bow, New Hampshire, a second failed moratorium vote in Aurora, Colorado, and a push to block an air permit in South Brunswick, New Jersey.</description>
-    </item>
-    <item>
-      <title>Week in Review: Data Centers Lose Nearly Every Ballot Measure Nationwide, Georgia Flips Its Utility Board, and OpenAI Launches a Post-Election Charm Offensive</title>
-      <link>https://aigridwatch.com/blog/week-in-review-2026-11-08</link>
-      <guid>https://aigridwatch.com/blog/week-in-review-2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
-      <description>In Tuesday&#x27;s elections, voters decided data-center ballot measures in roughly ten states and 41 local contests — the industry won one. Ohio&#x27;s wave of local bans swept through Election Day and cost Vantage Data Centers a project in Oregon, Ohio; Georgia voters flipped control of the state&#x27;s Public Service Commission; and Texas elected a governor who says she&#x27;ll keep the state&#x27;s data center moratorium going. OpenAI responded with a new policy framework promising more local input and a pledge to cover its own power costs. Plus: Bernie Sanders wants a national moratorium, and fresh bans in Maine, Connecticut and New Jersey.</description>
     </item>
 </channel>
 </rss>

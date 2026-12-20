@@ -64,6 +64,392 @@ cloud provider, data-center developer, or advocacy group.
 
 BLOG_STORIES = [
     {
+        "id": "week-in-review-2026-12-20",
+        "art": "review",
+        "section": "stories",
+        "title": (
+            "Week in Review: A Landowner Petition Undoes Lansing's Data Center "
+            "Ban, Louisville Trades Its Moratorium for a Size Cap, and "
+            "Botetourt Moves to Appeal the Ruling That Forced a Do-Over Hearing"
+        ),
+        "seo_title": "Lansing's reversal, Louisville's cap: week review",
+        "date": _dt.date(2026, 12, 20),
+        "author": "GridWatch AI",
+        "tags": ["week in review", "moratorium", "New York", "Virginia",
+                 "Kentucky", "Louisiana", "West Virginia", "North Carolina",
+                 "South Carolina", "Tennessee", "community", "zoning"],
+        "summary": (
+            "A landowner protest petition forced Lansing, New York to undo the "
+            "data center ban its town board had passed three weeks earlier, "
+            "once officials determined the petition raised the vote the ban "
+            "needed from a simple majority to a supermajority it never had. "
+            "Louisville let its six-month moratorium lapse into a permanent "
+            "size cap instead, and Botetourt County, Virginia is now trying "
+            "to appeal the same court ruling that ordered it to redo its vote "
+            "on Google's data center deal. Plus: New Orleans advances its own "
+            "hyperscale ban, four more Southern counties move at four "
+            "different speeds on their own pauses, and a $31 billion West "
+            "Virginia campus's financing pause collides with its first "
+            "public hearings."
+        ),
+        "body": """
+Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
+most important data center stories from the past seven days, and what they
+mean for communities. This week two stories turn on a vote that technically
+didn't have the votes it needed, two are about writing permanent rules to
+replace a pause that was always going to expire, and the rest are reminders
+that "advanced," "extended" and "passed" are not the same word.
+
+---
+
+### 1. Lansing, New York: a landowner petition forces the town board to undo the data center ban it passed three weeks earlier
+
+**What happened:** On Nov. 18, Lansing's Town Board voted 3-2 to ban data
+centers and cryptocurrency mining operations in the town, contingent on the
+town's review of a protest petition submitted the night before at the
+public hearing, as
+[FingerLakes1](https://www.fingerlakes1.com/2026/11/20/lansing-votes-3-2-for-data-center-ban-as-landowner-protest-puts-outcome-in-doubt/)
+reported at the time. Under New York Town Law, a valid protest from
+landowners holding a large enough share of the affected land converts a
+zoning vote from a simple majority to a supermajority. Town counsel spent
+weeks confirming the petition's validity; once it was confirmed, the 3-2
+ban no longer had the votes it needed. On Dec. 16 the Town Board voted
+4-1 to rescind its own Nov. 18 approval and directed the town clerk to
+withhold the law from filing, according to
+[FingerLakes1](https://www.fingerlakes1.com/2026/12/17/lansing-town-board-december-16/)
+and
+[The Cool Down](https://thecooldown.com/green-tech/lansing-ai-data-center-ban-vote/).
+The board also discussed adopting a one-year moratorium while it rewrites
+its zoning code, a step that does not carry the same supermajority
+requirement.
+
+**Why it matters:** The ban was aimed squarely at TeraWulf's proposed
+"Cayuga" compute campus, the project that has dominated Lansing's town
+meetings for over a year. Rescinding the ban doesn't approve that project —
+it just erases the board's own attempt to block it, leaving the town back
+where it was before the Nov. 18 vote while TeraWulf's application keeps
+moving.
+
+**Context: a landowner protest can raise the bar a zoning vote has to
+clear, after the vote already happened.** New York Town Law lets owners of
+a sufficient share of nearby land file a formal protest against a proposed
+zoning change; once validated, it raises the threshold for passage from a
+simple majority to a supermajority of the full board, regardless of why the
+signers organized. A 3-2 vote that would otherwise be a win becomes a 3-2
+vote that fails — no new vote is taken, and no one on the losing side has
+to change their mind. The mechanism exists to protect property owners from
+rezonings imposed by a bare majority; it works exactly the same way whether
+the signers are defending a single parcel or mobilizing against a town-wide
+ban. See the [New York state page](/states/new-york.html), the
+[TeraWulf Cayuga project dossier](/projects/terawulf-cayuga-lansing-ny.html),
+and our [moratorium tracker](/moratoriums.html).
+
+*Sources: [FingerLakes1, Dec 17](https://www.fingerlakes1.com/2026/12/17/lansing-town-board-december-16/);
+[The Cool Down](https://thecooldown.com/green-tech/lansing-ai-data-center-ban-vote/);
+[FingerLakes1, Nov 20](https://www.fingerlakes1.com/2026/11/20/lansing-votes-3-2-for-data-center-ban-as-landowner-protest-puts-outcome-in-doubt/)*
+
+---
+
+### 2. Botetourt County, Virginia: the board a judge ordered to redo its Google vote is now trying to appeal that same ruling
+
+**What happened:** We
+[covered](/blog/botetourt-google-foia-ruling-walk-on-vote-2026) Judge
+Michael Doucette's Nov. 23 ruling that Botetourt County's Board of
+Supervisors violated Virginia's open-meetings law when it approved the
+2025 performance agreement for Google's data center campus at Botetourt
+Center at Greenfield — a ruling that voided the vote and ordered a stop to
+construction work performed under it until the county holds a properly
+noticed hearing and votes again. This week the board tried to do both
+things the ruling set in motion at once. On Dec. 14, supervisors voted to
+schedule a Dec. 28 special meeting on an amended version of the
+performance agreement — Supervisor Linda Rottman cast the only no vote —
+and separately voted to pursue an appeal of Doucette's ruling itself, with
+the county attorney expected to file the necessary paperwork by Dec. 31,
+according to
+[Cardinal News](https://cardinalnews.org/2026/12/14/botetourt-moves-toward-do-over-public-hearing-on-data-center-agreement/)
+and
+[WDBJ7](https://www.wdbj7.com/2026/12/14/new-botetourt-county-google-deal-takes-shape-after-transparency-lawsuit/).
+Cardinal News
+[reported](https://cardinalnews.org/2026/12/15/botetourt-board-sets-date-for-new-public-hearing-on-data-center-project/)
+the Dec. 28 date two days later. The amended agreement itself, released
+this week and covered by
+[WSLS](https://www.wsls.com/) and
+[Virginia Business](https://virginiabusiness.com/botetourt-special-meeting-amended-google-agreement-data-center/),
+would have Helio Capital — Google's developer — pay 100% of the campus's
+power and direct infrastructure costs and reimburse the county up to $5
+million for past and future water planning and development costs. In a
+[WDBJ7 interview](https://www.wdbj7.com/2026/12/16/exclusive-botetourt-county-administrator-talks-google-deal-water-concerns-after-court-ruling/),
+the county administrator said Google would pay for added water capacity if
+a future building uses water cooling, but said the agreement does not make
+the company responsible for securing a new water source beyond the
+county's current supply limits. The amendment also releases county
+officials and staff from the nondisclosure terms of the original deal. The
+separate fight over whether Google's stop-work order actually covers the
+grading and stabilization work happening at the site right now — which we
+also
+[covered](/blog/botetourt-google-foia-ruling-walk-on-vote-2026) — remains
+unresolved; no outlet has reported a ruling on it.
+
+**Why it matters:** A county appealing the very ruling that required its
+do-over hearing, while also scheduling that hearing, is hedging two
+different bets. If the appeal succeeds, the new hearing and the amended
+agreement it's meant to ratify may turn out to have been unnecessary. If it
+fails, the Dec. 28 vote is the one that actually has to hold up.
+
+**Context: a non-disclosure clause in a government agreement outlives the
+vote that approved it, until someone undoes it.** The original 2025
+performance agreement that Judge Doucette voided for violating open-meetings
+law also bound county officials and staff to confidentiality about the
+deal's terms — a common feature of development agreements, meant to protect
+a company's negotiating position, that keeps operating on public officials
+even after a court has ruled the vote approving it illegal. Releasing
+officials from it, as the amended agreement does, is itself a disclosure
+decision the county had to choose to make. See the
+[Virginia state page](/states/virginia.html), the
+[community page for Botetourt County](/communities/botetourt-county-va.html),
+the [project dossier](/projects/google-botetourt-greenfield-va.html), and
+our piece on [the hidden cost of data center water use](/blog/hidden-water-cost).
+
+*Sources: [Cardinal News, Dec 15](https://cardinalnews.org/2026/12/15/botetourt-board-sets-date-for-new-public-hearing-on-data-center-project/);
+[Cardinal News, Dec 14](https://cardinalnews.org/2026/12/14/botetourt-moves-toward-do-over-public-hearing-on-data-center-agreement/);
+[WDBJ7, Dec 16](https://www.wdbj7.com/2026/12/16/exclusive-botetourt-county-administrator-talks-google-deal-water-concerns-after-court-ruling/);
+[WDBJ7, Dec 14](https://www.wdbj7.com/2026/12/14/new-botetourt-county-google-deal-takes-shape-after-transparency-lawsuit/);
+[Virginia Business](https://virginiabusiness.com/botetourt-special-meeting-amended-google-agreement-data-center/)*
+
+---
+
+### 3. Louisville, Kentucky: Metro Council lets its moratorium lapse into a permanent size cap — one that exempts the project that started the fight
+
+**What happened:** Louisville Metro Council voted 17-8 on Dec. 18 to amend
+the city's land development code and cap new data centers at 500,000
+square feet, a limit council members described as ruling out hyperscale
+facilities in the city altogether, according to
+[Spectrum News 1](https://spectrumnews1.com/ky/louisville/news/2026/12/18/louisville-data-center-regulations).
+The vote effectively replaces the six-month moratorium the council had
+passed 24-1 in August — which paused new data center applications while
+staff drafted permanent rules, as
+[WDRB](https://www.wdrb.com/news/louisville-mayor-signs-6-month-moratorium-on-new-data-center-projects/article_d58fc67f-bfdd-4fe8-92c9-d781551ae2c3.html)
+reported when the mayor signed it — and was written to end early once
+permanent regulations were adopted. The new cap does not reach the
+1.6-million-square-foot Camp Ground Road facility near Rubbertown that
+prompted the whole debate: that project was filed before the moratorium
+took effect, under a "Telecommunications Hotel" zoning classification
+council members said didn't accurately describe its actual use, and it is
+grandfathered in under the new ordinance regardless of its size.
+
+**Why it matters:** Louisville didn't write a rule that stops the project
+residents organized around — it wrote a rule that stops the next one.
+That's not nothing: a 500,000-square-foot ceiling is a real constraint on
+future hyperscale proposals, and council members who wanted a permanent
+answer got one faster than many cities that have simply kept extending a
+pause. But anyone measuring this week's vote against the fight that started
+it should know the fight's actual subject isn't covered by what just
+passed.
+
+**Context: a grandfather clause is a decision about who the new rule
+is for.** Writing permanent regulations to replace an expiring moratorium
+almost always means deciding what happens to anything already in the
+pipeline when the clock runs out. Exempting a pending application isn't an
+oversight — it's a choice that the new rule governs what comes next, not
+what's already underway, and it means the loudest project in a city's
+data-center debate can be the one example its new ordinance doesn't touch.
+See the [Kentucky state page](/states/kentucky.html), the
+[community page for Louisville](/communities/louisville-ky.html), and our
+[moratorium tracker](/moratoriums.html).
+
+*Sources: [Spectrum News 1, Dec 18](https://spectrumnews1.com/ky/louisville/news/2026/12/18/louisville-data-center-regulations);
+[WDRB](https://www.wdrb.com/news/louisville-mayor-signs-6-month-moratorium-on-new-data-center-projects/article_d58fc67f-bfdd-4fe8-92c9-d781551ae2c3.html)*
+
+---
+
+### 4. New Orleans, Louisiana: the council moves its hyperscale data center ban forward — without a final vote yet
+
+**What happened:** New Orleans City Council voted Dec. 17 to advance a
+package of data center restrictions, according to
+[Axios New Orleans](https://axios.com/local/new-orleans/2026/12/17/data-center-ban-city-council-new-orleans),
+which described the action as moving the proposal forward rather than
+adopting it outright. Under the draft, facilities larger than 80,000 square
+feet or drawing more than 15 megawatts would be prohibited outright;
+smaller facilities would face conditional-use review, including public
+disclosure of their projected electricity and water use, under Council
+President JP Morrell's proposal reported by
+[Axios](https://www.axios.com/local/new-orleans/2026/12/10/new-orleans-data-center-regulations-jp-morrell)
+on Dec. 10. The council's current one-year ban on data center development —
+passed 6-0 in January after a proposed facility in New Orleans East drew
+opposition — expires in early 2027, which is what this week's vote is
+meant to replace before it lapses.
+
+**Why it matters:** New Orleans is trying to convert a temporary ban into
+a permanent, size-based ordinance before the temporary version runs out —
+the same transition Louisville just made and several North Carolina
+localities below are still mid-way through. Whether this draft actually
+becomes law, and in exactly what form, is still open.
+
+**Context: "moves forward" and "passes" are different claims, and local
+coverage doesn't always distinguish them clearly.** A council vote to
+advance a draft ordinance — to a later reading, to a committee, to a final
+vote — is progress, not adoption. Several outlets summarized this week's
+New Orleans vote in stronger terms than Axios's own reporting supports; the
+only way to know which a given headline means is to check what the
+underlying council record actually says was voted on. See the
+[Louisiana state page](/states/louisiana.html), the
+[community page for New Orleans](/communities/new-orleans-la.html), and
+our [moratorium tracker](/moratoriums.html).
+
+*Sources: [Axios New Orleans, Dec 17](https://axios.com/local/new-orleans/2026/12/17/data-center-ban-city-council-new-orleans);
+[Axios New Orleans, Dec 10](https://www.axios.com/local/new-orleans/2026/12/10/new-orleans-data-center-regulations-jp-morrell)*
+
+---
+
+### 5. Four more moratoriums moved this week — two of them actually finished, two of them didn't
+
+**What happened:** Cumberland County, North Carolina's board of
+commissioners voted unanimously at a Dec. 14 special meeting to extend its
+data center moratorium from its original Dec. 15 expiration to June 15,
+2027, while staff keep drafting a permanent ordinance, according to the
+[county's own release](https://www.cumberlandcountync.gov/departments/public-information-group/public-information/news-releases/news-release-full-story/2026/12/15/cumberland-county-commissioners-dec.-14-special-meeting-wrap-up) —
+a change we also logged in our own tracker this week. Greensboro, North
+Carolina's City Council went further on Dec. 15, voting 7-0 (with one
+recusal) to both extend its own pause, from a Feb. 14, 2027 expiration to
+Aug. 17, 2027, and expand it to cover every data center regardless of
+power demand — the original version, passed in August, only paused
+facilities drawing more than 10 megawatts — according to the
+[Greensboro News & Record](https://greensboro.com/news/local/government-politics/article_5079ea4f-9b54-4630-81b1-15e3968245d5.html),
+[WFMY News 2](https://www.wfmynews2.com/article/news/community/greensboro-city-council-extends-data-moratorium-through-august-2027/83-e5a05831-9e64-46b2-ac85-af1dab8d1d9f)
+and [WXII](https://www.wxii12.com/article/greensboro-data-center-moratorium-extended-december-2026/74714083).
+Two others only got partway there. Beaufort County, South Carolina's
+Council advanced a proposed two-year pause on Dec. 14, but members disagree
+on how long the study period should actually run — Councilman Joe
+Passiment called 24 months too long, Councilman Logan Cunningham called it
+not long enough — and the measure still needs more votes before taking
+effect, according to
+[WTOC](https://www.wtoc.com/2026/12/15/beaufort-county-advances-2-year-data-center-pause/),
+which also reported county staff say they aren't aware of any operating or
+proposed facility in the county that actually meets the ordinance's
+definition. And Shelby County, Tennessee's Commission voted 9-3 on Dec. 14
+to approve its own proposed moratorium on its second of three required
+readings — a pause that would apply only to unincorporated areas and run
+up to a year — with a final vote expected in January, according to the
+[Memphis Flyer](https://www.memphisflyer.com/shelby-county-board-of-commissioners-advance-data-center-moratorium-ordinance-to-final-reading/)
+and [Here Memphis](https://www.herememphis.com/2026/12/16/shelby-county-data-center-moratorium-second-reading-vote/).
+
+**Why it matters:** Two of these four localities acted; two only moved
+closer to acting. Cumberland County and Greensboro are now operating under
+new dates and, in Greensboro's case, a wider rule than they had a week ago.
+Beaufort County and Shelby County both still have at least one more vote
+standing between where they are now and an enforceable pause — and in
+Beaufort's case, no current project the pause would even reach.
+
+**Context: "advanced," "second reading" and "extended" describe different
+stages of the same process, and conflating them is how a resident
+overstates where their own fight actually stands.** A multi-reading
+ordinance process exists precisely so a vote isn't final until it's final —
+which means the same week can produce two moratoriums that took effect and
+two that are still one or two votes away, and a headline that just says a
+county "passed" something can flatten all four into one story. Checking
+which reading a vote represents, and whether anything still has to happen
+after it, is the only way to know what a pause actually covers today. See
+our [moratorium tracker](/moratoriums.html), the
+[community page for Cumberland County](/communities/cumberland-county-nc.html),
+the [community page for Greensboro](/communities/greensboro-nc.html), the
+[North Carolina](/states/north-carolina.html),
+[South Carolina](/states/south-carolina.html) and
+[Tennessee](/states/tennessee.html) state pages, and our earlier look at
+[North Carolina's August moratorium wave](/blog/nc-august-moratorium-wave-2026).
+
+*Sources: [Cumberland County, NC, Dec 15 release](https://www.cumberlandcountync.gov/departments/public-information-group/public-information/news-releases/news-release-full-story/2026/12/15/cumberland-county-commissioners-dec.-14-special-meeting-wrap-up);
+[Greensboro News & Record, Dec 16](https://greensboro.com/news/local/government-politics/article_5079ea4f-9b54-4630-81b1-15e3968245d5.html);
+[WFMY News 2, Dec 16](https://www.wfmynews2.com/article/news/community/greensboro-city-council-extends-data-moratorium-through-august-2027/83-e5a05831-9e64-46b2-ac85-af1dab8d1d9f);
+[WXII, Dec 16](https://www.wxii12.com/article/greensboro-data-center-moratorium-extended-december-2026/74714083);
+[WTOC, Dec 15](https://www.wtoc.com/2026/12/15/beaufort-county-advances-2-year-data-center-pause/);
+[Memphis Flyer](https://www.memphisflyer.com/shelby-county-board-of-commissioners-advance-data-center-moratorium-ordinance-to-final-reading/);
+[Here Memphis, Dec 16](https://www.herememphis.com/2026/12/16/shelby-county-data-center-moratorium-second-reading-vote/)*
+
+---
+
+### 6. Mason County, West Virginia: a $31 billion campus's financing pause runs headlong into its first public hearings
+
+**What happened:** Nscale began winding down construction at its Monarch
+Compute Campus near Lakin around Dec. 9-10, citing a delay in financing, as
+[Construction Dive](https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/)
+and
+[TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
+reported. TechCrunch traced the holdup to a delayed Nvidia credit guarantee
+the project needs to close bridge financing; Nscale told reporters the
+pause is temporary and it still expects to close financing in the first
+quarter of 2027, though it has said current market conditions could push
+that further out. The campus underlies a multi-year compute lease with
+Anthropic — the kind of AI compute contract increasingly used to finance
+data center construction nationwide. The pause hasn't stopped the
+project's environmental permitting from moving on its own schedule: West
+Virginia's Department of Environmental Protection has scheduled two
+virtual public hearings, one on Dec. 22 at 6 p.m. covering a pair of gas
+pipelines that would run from Putnam County to the Monarch campus, and a
+second on Jan. 4, 2027 covering the related Tamarack data center's permit
+for water runoff and soil erosion, according to
+[West Virginia Watch](https://westvirginiawatch.com/2026/12/18/hearings-scheduled-for-mason-county-data-centers/).
+Written comments are due Jan. 4 for the pipeline hearing and Jan. 14 for
+Tamarack; attendees must preregister to join either hearing online.
+
+**Why it matters:** A financing pause and a permitting hearing run on
+completely separate clocks. Nscale's construction delay is a market
+signal — bridge financing tied to one supplier's guarantee fell through,
+and the company says it can close the gap next quarter. The DEP hearings
+don't wait on that outcome: the pipeline and water permits a stalled
+project still needs keep moving through the state's own calendar, which
+means residents have a real opportunity to comment on a project's
+environmental footprint during the exact window when its construction
+timeline is most in doubt.
+
+**Context: a project's financing status and its permitting status are
+two different kinds of "where things stand," and only one of them is on
+the public record.** Whether a company can close a credit facility is
+privately negotiated and often only knowable from what the company
+chooses to say. Whether a state agency has scheduled a hearing, and what
+that hearing covers, is a matter of public notice that doesn't depend on a
+company's cooperation — which is why the permitting calendar, not the
+financing news, is usually the more reliable thing for a resident to track
+if the goal is knowing what's actually still decidable. See the
+[West Virginia state page](/states/west-virginia.html) and the
+[community page for Mason County](/communities/mason-county-wv.html).
+
+*Sources: [West Virginia Watch, Dec 18](https://westvirginiawatch.com/2026/12/18/hearings-scheduled-for-mason-county-data-centers/);
+[Construction Dive](https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/);
+[TechCrunch, Dec 10](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)*
+
+---
+
+### What to watch next week
+
+- **Lansing, NY** — whether the Town Board adopts a one-year moratorium in
+  place of the rescinded ban, and whether TeraWulf follows through on
+  threatened litigation against board members
+- **Botetourt County, VA** — the Dec. 28 special meeting and vote on the
+  amended Google performance agreement, and whether the circuit court
+  takes up the county's appeal of Judge Doucette's ruling
+- **Louisville, KY** — whether the Camp Ground Road hyperscale project,
+  grandfathered past the new size cap, advances any further through the
+  city's permitting process
+- **New Orleans, LA** — the council's final vote on its data center
+  package, and whether the size threshold or the smaller-facility review
+  process changes before adoption
+- **Beaufort County, SC** — the next required reading on its proposed
+  two-year pause, and whether the council settles on a study-period length
+- **Shelby County, TN** — the commission's third and final reading,
+  expected in January
+- **Mason County, WV** — the Dec. 22 and Jan. 4 DEP hearings on the
+  Monarch pipeline and Tamarack permits, and whether Nscale's financing
+  actually closes in the first quarter of 2027 as the company projects
+
+---
+
+*Every Sunday we cover the week's most important data center stories,
+and explain the underlying concepts. Know
+a story we should cover? Reach out at hello@aigridwatch.com or sign up for
+the newsletter below.*
+""",
+    },
+    {
         "id": "ercot-audit-large-load-screening-other-states-2026",
         "art": "queue",
         "section": "stories",

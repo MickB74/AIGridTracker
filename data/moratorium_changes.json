@@ -1,54 +1,5 @@
 [
   {
-    "date": "2026-09-20",
-    "id": "augusta-ga",
-    "locality": "Augusta, GA",
-    "kind": "status_changed",
-    "detail": "Enacted \u2192 Expired"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "augusta-richmond-county-ga",
-    "locality": "Augusta-Richmond County, GA",
-    "kind": "status_changed",
-    "detail": "Enacted \u2192 Expired"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "sauk-county-wi",
-    "locality": "Sauk County, WI",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "sawyer-county-wi",
-    "locality": "Sawyer County, WI",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "milwaukee-wi",
-    "locality": "Milwaukee, WI",
-    "kind": "added",
-    "detail": "Added as Proposed"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "manchester-township-nj",
-    "locality": "Manchester Township, NJ",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "shawnee-township-oh",
-    "locality": "Shawnee Township, OH",
-    "kind": "shortened",
-    "detail": "Now runs to 2027-10-13"
-  },
-  {
     "date": "2026-09-22",
     "id": "roswell-ga",
     "locality": "Roswell, GA",
@@ -1342,5 +1293,12 @@
     "locality": "Calvert County, MD",
     "kind": "extended",
     "detail": "Now runs to 2028-08-28"
+  },
+  {
+    "date": "2026-12-20",
+    "id": "jackson-county-mo",
+    "locality": "Jackson County, MO",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
   }
 ]
