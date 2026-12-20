@@ -64,6 +64,212 @@ cloud provider, data-center developer, or advocacy group.
 
 BLOG_STORIES = [
     {
+        "id": "ercot-audit-large-load-screening-other-states-2026",
+        "art": "queue",
+        "section": "stories",
+        "title": (
+            "Texas Audited Its Data Center Queue Project by Project. No Other "
+            "Grid Operator We Checked Does."
+        ),
+        "seo_title": "Data center queue audits: Texas vs. other states",
+        "date": _dt.date(2026, 12, 19),
+        "author": "GridWatch AI",
+        "tags": ["ERCOT", "Texas", "interconnection", "PJM", "SPP", "MISO",
+                 "Georgia", "Ohio", "Virginia", "Pennsylvania", "FERC"],
+        "summary": (
+            "ERCOT checked 252 proposed large loads against documents and "
+            "disqualified 18 of them. We read how SPP, MISO, PJM and five "
+            "states screen the same kind of request. Most rely on fees, "
+            "contracts and utility attestations, and none publishes project "
+            "names."
+        ),
+        "body": """
+On December 10, the Texas grid operator published something no other grid
+operator we could find has published: a project-by-project check of whether
+the data centers in its queue were what they claimed to be.
+
+ERCOT's
+[audit report](https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf)
+covers "Batch Zero", its one-time study of loads of 75 MW or more. Of 362
+loads totaling 194.3 GW, 344 qualified (180,072 MW) and 18 were disqualified
+(11,237 MW). ERCOT did not audit 110 loads that were already energized, so
+the document check covered 252 projects. The report names almost none of
+them.
+
+If you live near a proposed data center outside Texas, the useful question
+is what your own grid operator or utility checks before it counts a project
+as real, and what it tells the public. We read the orders, tariffs and
+filings for three other grid operators and five states. The short version:
+most screen with money and contracts rather than an audit, the applicant is
+usually the utility and not the data center, and the public gets totals, not
+names.
+
+## What Texas did, and what it did not
+
+The audit followed Governor Abbott's August 3 directive to the Public
+Utility Commission and ERCOT. At the PUC's December 17 open meeting,
+[ERCOT said](https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF)
+the energization process resumes for loads classified as "Base Load" that
+meet its Planning Guide conditions and have completed its checklist. Loads
+in the study group wait for the study, which ERCOT now plans to post on
+October 8, 2027. That date needs a PUC exception to an April 9, 2027
+deadline.
+
+Two limits are worth knowing. This is ERCOT describing its process; the
+filing records no commission order. And the audit tested eligibility for a
+study, not whether a project will be built.
+
+Project-level detail may follow. According to
+[Community Impact's account of the meeting](https://communityimpact.com/central-austin/texas-legislature/live-updates-ercot-presents-data-center-audit-to-state-regulators/),
+more than 160 of 429 data center developers agreed to let ERCOT publish
+identifying information with county-level location. We have not seen that
+list.
+
+## Southwest Power Pool: fees and engineering data
+
+SPP's "High Impact Large Load" process has been in effect since January 15,
+2026, under a
+[FERC order](https://www.wrightlaw.com/wp-content/uploads/2026/01/ER26-247-Order-High-Impact-Large-Load.pdf)
+in Docket ER26-247. It applies to new or increased load of 10 MW or more at
+69 kV or below, and 50 MW or more above 69 kV. The utility applies, not the
+data center. It pays a $10,000 non-refundable fee and a $100,000 study
+deposit.
+
+We found no requirement in the order or in SPP's
+[one-page summary](https://www.spp.org/Documents/75365/one%20pager%20-%20high%20impact%20large%20load%20process.docx)
+that
+the load itself prove site control or readiness. Those requirements apply to
+generators paired with a load.
+
+The only public count we found is in a
+[November 19 SPP presentation](https://www.spp.org/documents/78411/SPP%20Large%20Load%20Presentation%20November%202026.pptx):
+12 studies completed, averaging 111 days against a 90-day target. It gives
+no megawatts and no list.
+
+## MISO: a proposal built on attestation
+
+MISO has no approved large-load process yet. Its
+[Large Load Project Review](https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261116-5323)
+was filed with FERC on November 16 in Docket ER27-526, with a requested
+effective date of February 14, 2027. FERC had not ruled as of December 19.
+
+The proposal covers loads of 50 MW or more. Again only the utility may
+apply. It would pay a $250,000 non-refundable fee and a $100,000 study
+deposit, and attest that it has a commercial agreement with the load and no
+duplicate requests pending. That is an attestation, not a document audit.
+MISO proposes a public dashboard of aggregate megawatts by pricing zone,
+which it describes as still in development.
+
+## PJM: a registry that does not disqualify anyone
+
+FERC
+[accepted PJM's Large Load Registry](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9207/20261009-er26-3515-000.pdf)
+on October 9, 2026, effective October 12, and rejected most of the rest of
+that filing. Utilities must report loads with a cumulative peak of 50 MW at
+one site, including location, ramp schedule, backup generation and
+contracts. PJM committed to post "only aggregated data". Its
+[draft manual](https://www.pjm.com/-/media/DotCom/committees-groups/committees/mrc/2026/20261216/20261216-item-01---manual-xx---large-load-registry.pdf)
+says PJM "will not post any information related to an individual Large
+Load", and sets a March 1, 2027 deadline for existing loads.
+
+The screening in PJM happens in the load forecast. Under the PJM Board's
+[January 16 decision](https://www.pjm.com/-/media/DotCom/about-pjm/who-we-are/public-disclosures/2026/20260116-pjm-board-letter-re-results-of-the-cifp-process-large-load-additions.pdf),
+near-term load needs a contract and a "meaningful/verifiable financial
+commitment" to be counted.
+
+Dominion Energy's
+[September filing with PJM](https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2026/20260929/20260929-item-5ai---dominion_energy.pdf)
+shows what that does to the numbers. As of July 2026 Dominion held 11,997 MW
+of electric service agreements, 9,356 MW of construction letters and 32,473
+MW of engineering letters. It left 19,044 MW of the engineering-stage load,
+59%, out of the forecast it sent to PJM.
+
+## Ohio and Virginia: make the customer commit
+
+Ohio and Virginia screen through the tariff. A project that will not sign a
+long contract with minimum payments drops out.
+
+AEP Ohio's
+[data center tariff](https://www.aepohio.com/company/about/rates/data-center-tariff)
+applies at 25 MW. It sets minimum demand of up to 85% of contracted
+capacity, a ramp of up to four years plus an eight-year term, and an exit
+fee. The Public Utilities Commission of Ohio's chair
+[told a House committee](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_data_centers_1/meetings/cmte_h_data_centers_1_2026-05-27-1000_1337/submissions/pucochairfrenchcommentsbeforetheselectcommitteeondatacenters%282%2905.27.2026.pdf)
+in May that AEP Ohio had reported requests for more than 30,000 MW in 2024
+and had signed 5,642 MW under the new tariff. In between, AEP Ohio's
+[November 2025 letter](https://www.aepohio.com/lib/docs/ratesandtariffs/ohio/AEP-Ohio_DCT_Load_Study_Letter_25.11.7.pdf)
+says 36 sites totaling 13,022.7 MW paid for a formal study. Those are three
+different measures, so the drop is not a like-for-like count.
+
+Virginia's State Corporation Commission
+[approved a new rate class](https://www.scc.virginia.gov/docketsearch/DOCS/89g601!.PDF),
+GS-5, in November 2025. It takes effect January 1, 2027 for customers of 25
+MW or more with a load factor of at least 75%. It requires a 14-year
+contract and minimum charges of 85% for transmission and distribution and
+60% for generation.
+
+## Georgia: the closest thing to a public pipeline
+
+Georgia Power files a quarterly large-load report with the state Public
+Service Commission. The
+[first-quarter 2026 report](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226607/107887)
+shows 12,400 MW committed across 31 customers and 73,100 MW of large-load
+projects in the pipeline, sorted into three stages. In the quarter, 12,600
+MW entered the pipeline and 2,900 MW left.
+
+It lists projects row by row with size, stage and in-service quarter. The
+name, city, county and coordinates of each are redacted. The report exists
+because of a stipulation in a planning case, not a commission rule.
+
+## Pennsylvania, New York, Arizona
+
+Pennsylvania's Public Utility Commission issued a
+[model large-load tariff](https://www.puc.pa.gov/pcdocs/1929842.pdf) in May
+2026 for loads of 50 MW or more. It is guidance, not a requirement. It
+suggests utilities post applications by zip code, date, size and stage
+without identifying the customer. The commission declined to adopt reporting
+requirements.
+
+New York's Public Service Commission opened a proceeding on large-load
+interconnection in February 2026, Case 26-E-0045. It has required nothing of
+large loads so far.
+
+Arizona's Corporation Commission has an open inquiry and held a
+[workshop in April 2026](https://www.azcc.gov/news/home/2026/04/20/acc-large-load-data-center-workshop-highlights).
+No utility there publishes a standing queue.
+
+## What federal regulators have asked for
+
+On June 18, 2026, FERC issued show-cause orders to six grid operators. The
+[order to SPP](https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260618-3110)
+asks whether its tariff is reasonable without public, searchable posting of
+aggregate proposed large-load additions by pricing zone, plus the upgrades
+and cost estimates for each request. The findings are preliminary. The
+orders also note that wholesale sales within ERCOT are outside FERC's
+jurisdiction, which is why Texas could act on its own.
+
+Even if FERC gets everything it asked for, the public would see zone totals
+and upgrade costs. It would not see which projects passed a check.
+
+## What to ask where you live
+
+- **Who vouches for the project?** In SPP and MISO it is the utility. Ask
+  your utility what it required before it filed.
+- **Is the project in the forecast?** In PJM, ask whether the load is under
+  a signed service agreement or only an engineering letter.
+- **What has the developer committed to pay?** Minimum charges, collateral
+  and exit fees are in public tariffs in Ohio and Virginia.
+- **Is there a public count?** Georgia's quarterly report and PJM's forecast
+  documents are public, even though the names are not.
+
+**See also:** [Texas](/states/texas.html) ·
+[Data center energy and water laws by state](/data-center-laws.html) ·
+[Project tracker](/projects.html) ·
+[Inside ERCOT's data center queue](/blog/ercot-queue-explainer.html) ·
+[Texas froze 474 GW of interconnections](/blog/texas-ercot-queue-freeze-2026.html)
+""",
+    },
+    {
         "id": "newark-one-year-data-center-moratorium-six-month-law-2026",
         "art": "moratorium",
         "section": "stories",

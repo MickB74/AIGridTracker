@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/ercot-audit-large-load-screening-other-states-2026",
+      "destination": "/blog/ercot-audit-large-load-screening-other-states-2026",
+      "permanent": true
+    },
+    {
       "source": "/newark-one-year-data-center-moratorium-six-month-law-2026",
       "destination": "/blog/newark-one-year-data-center-moratorium-six-month-law-2026",
       "permanent": true

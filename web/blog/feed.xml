@@ -6,6 +6,13 @@
   <description>Analysis and explainers on data center development, grid impact, and community advocacy.</description>
   <atom:link href="https://aigridwatch.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Texas Audited Its Data Center Queue Project by Project. No Other Grid Operator We Checked Does.</title>
+      <link>https://aigridwatch.com/blog/ercot-audit-large-load-screening-other-states-2026</link>
+      <guid>https://aigridwatch.com/blog/ercot-audit-large-load-screening-other-states-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>ERCOT checked 252 proposed large loads against documents and disqualified 18 of them. We read how SPP, MISO, PJM and five states screen the same kind of request. Most rely on fees, contracts and utility attestations, and none publishes project names.</description>
+    </item>
+    <item>
       <title>Newark Passed a One-Year Data Center Moratorium. New Jersey&#x27;s Land Use Law Says Six Months.</title>
       <link>https://aigridwatch.com/blog/newark-one-year-data-center-moratorium-six-month-law-2026</link>
       <guid>https://aigridwatch.com/blog/newark-one-year-data-center-moratorium-six-month-law-2026</guid>
@@ -137,13 +144,6 @@
       <guid>https://aigridwatch.com/blog/week-in-review-2026-11-08</guid>
       <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
       <description>In Tuesday&#x27;s elections, voters decided data-center ballot measures in roughly ten states and 41 local contests — the industry won one. Ohio&#x27;s wave of local bans swept through Election Day and cost Vantage Data Centers a project in Oregon, Ohio; Georgia voters flipped control of the state&#x27;s Public Service Commission; and Texas elected a governor who says she&#x27;ll keep the state&#x27;s data center moratorium going. OpenAI responded with a new policy framework promising more local input and a pledge to cover its own power costs. Plus: Bernie Sanders wants a national moratorium, and fresh bans in Maine, Connecticut and New Jersey.</description>
-    </item>
-    <item>
-      <title>Week in Review: Charlotte Extends Its Data Center Pause to 2027, Aurora Fails to Ban Them Twice, and a Federal Judge Keeps a Pollution Suit Against Elon Musk&#x27;s xAI Alive</title>
-      <link>https://aigridwatch.com/blog/week-in-review-2026-11-01</link>
-      <guid>https://aigridwatch.com/blog/week-in-review-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Charlotte&#x27;s City Council unanimously extended its data center moratorium by 11 months, to October 2027, while Aurora, Colorado failed for the second time in two weeks to even bring a moratorium up for a vote, falling short of the supermajority its own rules require. Davidson County, North Carolina and San Antonio, Texas both rejected moratoriums in favor of permanent rules and case-by-case council approval instead, Pittsburg, California adopted a 45-day pause with a disputed scope, and Oklahoma City approved a rezoning under its own moratorium because the application beat the deadline. Plus: a federal judge refuses to let the Trump administration dismiss the NAACP&#x27;s Clean Air Act lawsuit against Elon Musk&#x27;s xAI, and three more fights move in Pennsylvania, Virginia and Iowa.</description>
     </item>
 </channel>
 </rss>
