@@ -4,6 +4,26 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/week-in-review-2026-12-20",
+      "destination": "/blog/week-in-review-2026-12-20",
+      "permanent": true
+    },
+    {
+      "source": "/ercot-audit-large-load-screening-other-states-2026",
+      "destination": "/blog/ercot-audit-large-load-screening-other-states-2026",
+      "permanent": true
+    },
+    {
+      "source": "/newark-one-year-data-center-moratorium-six-month-law-2026",
+      "destination": "/blog/newark-one-year-data-center-moratorium-six-month-law-2026",
+      "permanent": true
+    },
+    {
+      "source": "/december-moratorium-end-dates-extensions-2026",
+      "destination": "/blog/december-moratorium-end-dates-extensions-2026",
+      "permanent": true
+    },
+    {
       "source": "/week-in-review-2026-12-13",
       "destination": "/blog/week-in-review-2026-12-13",
       "permanent": true
@@ -249,11 +269,6 @@
       "permanent": true
     },
     {
-      "source": "/negotiation-patterns-all-operators-2026",
-      "destination": "/blog/negotiation-patterns-all-operators-2026",
-      "permanent": true
-    },
-    {
       "source": "/week-in-review-2026-08-16",
       "destination": "/blog/week-in-review-2026-08-16",
       "permanent": true
@@ -279,11 +294,6 @@
       "permanent": true
     },
     {
-      "source": "/unmask-data-center-llc-2026",
-      "destination": "/blog/unmask-data-center-llc-2026",
-      "permanent": true
-    },
-    {
       "source": "/data-center-jobs-2026",
       "destination": "/blog/data-center-jobs-2026",
       "permanent": true
@@ -296,11 +306,6 @@
     {
       "source": "/data-center-tax-break-blowouts-2026",
       "destination": "/blog/data-center-tax-break-blowouts-2026",
-      "permanent": true
-    },
-    {
-      "source": "/questions-to-ask-data-center-checklist-2026",
-      "destination": "/blog/questions-to-ask-data-center-checklist-2026",
       "permanent": true
     },
     {
@@ -321,11 +326,6 @@
     {
       "source": "/doe-transmission-needs-2026",
       "destination": "/blog/doe-transmission-needs-2026",
-      "permanent": true
-    },
-    {
-      "source": "/resource-extraction-precedent-2026",
-      "destination": "/blog/resource-extraction-precedent-2026",
       "permanent": true
     },
     {

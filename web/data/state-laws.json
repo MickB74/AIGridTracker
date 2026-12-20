@@ -1,0 +1,3010 @@
+[
+ {
+  "state": "AL",
+  "bill": "SB 270 (Act 2026-610)",
+  "session": "2026",
+  "title": "Electric utilities; review by Public Service Commission of certain contracts with large load data centers (adds Code of Alabama 37-4-22.1)",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by Governor; Act 2026-610, approved 4-16-2026",
+  "status_date": "2026-04-16",
+  "effective": "2026-10-01",
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "A retail electric service contract between a utility and a large load data center customer is consistent with the public interest where the Public Service Commission determines its pricing and terms are expected to recover the incremental costs of serving that customer from that customer and to promote positive benefits to the utility's other retail customers. Benefit considerations include whether the contract could lower costs for other customers, improve system efficiency, or contribute to local economic growth.",
+  "threshold": "Expected total peak demand of 150 MW or greater on one or more contiguous parcels",
+  "source": "https://arc-sos.state.al.us/cgi/actdetail.mbr/detail?page=act&year=2026&act=610",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "AR",
+  "bill": "SB 11",
+  "session": "2027 (prefiled)",
+  "title": "To create the Data Centers Pay Their Way Act; to require owners and operators of computational loads to pay the cost of providing utility service to a data center facility; to prohibit utilities from passing data center costs on to others",
+  "effective_status": "Pending",
+  "status_detail": "Prefiled for the 2027 regular session; filed in the Senate",
+  "status_date": "2026-12-02",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "As described in its title: would require owners and operators of computational loads to pay the cost of providing utility service to a data center facility and bar utilities from passing data center costs on to other customers.",
+  "threshold": null,
+  "source": "https://arkleg.state.ar.us/Bills/Detail?id=SB11&ddBienniumSession=2027%2F2027R",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "AZ",
+  "bill": "HB 2738",
+  "session": "2026 Second Regular Session (57th Legislature)",
+  "title": "cost responsibility agreements; data centers",
+  "effective_status": "Failed",
+  "status_detail": "Final disposition: Held in Committees (withdrawn from House Commerce; no action in other committees; second read 2026-01-21)",
+  "status_date": null,
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would have conditioned the computer data center tax relief (A.R.S. 41-1519) on filing a cost responsibility agreement with the serving electric utility that requires the owner or operator to pay all costs of dedicated upgrades needed to serve the data center.",
+  "threshold": null,
+  "source": "https://apps.azleg.gov/BillStatus/BillOverview?billnumber=HB2738&Sessionid=130",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "AZ",
+  "bill": "HB 2949",
+  "session": "2026 Second Regular Session (57th Legislature)",
+  "title": "energy costs; large data centers",
+  "effective_status": "Failed",
+  "status_detail": "Final disposition: Held in Committees (House committees took no action; second read 2026-02-05)",
+  "status_date": null,
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would have required public power entities and the Corporation Commission to make large data centers pay the energy costs related to their operation, including fuel, generation and transmission costs, and barred passing those costs to other customers.",
+  "threshold": "Peak demand of at least 100 MW",
+  "source": "https://apps.azleg.gov/BillStatus/BillOverview?billnumber=HB2949&Sessionid=130",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "AZ",
+  "bill": "HB 4097",
+  "session": "2026 Second Regular Session (57th Legislature)",
+  "title": "large customer energy supply",
+  "effective_status": "Failed",
+  "status_detail": "Final disposition: Held in Committees (House committees took no action; second read 2026-02-16)",
+  "status_date": null,
+  "effective": null,
+  "topics": [
+   "grid"
+  ],
+  "summary": "Would have let a large customer obtain electricity through dedicated generation and self-supply over private lines, serving only itself, affiliated load on the same campus, and colocation tenants under bundled service, without creating general retail choice.",
+  "threshold": "Demonstrated or planned peak demand of at least 25 MW at a single site (or another threshold, per the text)",
+  "source": "https://apps.azleg.gov/BillStatus/BillOverview?billnumber=HB4097&Sessionid=130",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "AZ",
+  "bill": "SB 1380",
+  "session": "2026 Second Regular Session (57th Legislature)",
+  "title": "large load customers; energy costs",
+  "effective_status": "Failed",
+  "status_detail": "Final disposition: Held in Committees (Senate Natural Resources and Rules took no action; second read 2026-01-27)",
+  "status_date": null,
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would have required public power entities and the Corporation Commission to make large load customers, including data centers, pay the energy costs (fuel, generation, transmission) that would not have been incurred but for their demand, and barred passing those costs to other customers.",
+  "threshold": "At least 50 MW at a single site during peak demand",
+  "source": "https://apps.azleg.gov/BillStatus/BillOverview?billnumber=SB1380&Sessionid=130",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "AB 1577",
+  "session": "2025-2026",
+  "title": "Data centers: reporting.",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor; Chapter 434, Statutes of 2026",
+  "status_date": "2026-09-21",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "grid"
+  ],
+  "summary": "Requires the California Energy Commission to set up a process for data center owners or operators to submit information including location and size, power usage effectiveness, and fuel consumed by onsite generators, and to publish it annually in anonymized, aggregated form. Requires the Energy Commission to assess data center electrical load trends starting with the 2029 integrated energy policy report. Applicants for a discretionary permit must give the local agency expected annual energy consumption and expected sound levels.",
+  "threshold": "Excludes facilities with an electrical capacity under 10 MW",
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1577",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "AB 2383",
+  "session": "2025-2026",
+  "title": "Electricity: data centers.",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor; Chapter 435, Statutes of 2026",
+  "status_date": "2026-09-21",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Requires the PUC, in a new or existing proceeding, to require each electrical corporation to file a transmission and distribution service tariff and a generation service tariff for data center customers meeting specified requirements. Requires each community choice aggregator and electric service provider to adopt a generation service tariff for data centers by January 1, 2028.",
+  "threshold": "Minimum peak-demand threshold set by the PUC (or the CCA/ESP), which may not exceed 25 MW",
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2383",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "AB 2469",
+  "session": "2025-2026",
+  "title": "Data centers: water use disclosures.",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor; Chapter 436, Statutes of 2026",
+  "status_date": "2026-09-21",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Bars a city or county from approving a permit or entitlement for construction of a data center, or an expansion that raises its maximum peak water use, unless the applicant provides prescribed information including a water scarcity plan and a water supply assessment. The applicant must also assume the full cost of water conveyance, treatment, storage or distribution improvements needed to serve the project, as determined by the water supplier.",
+  "threshold": null,
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2469",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "AB 2619",
+  "session": "2025-2026",
+  "title": "Water resources: data centers.",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor; Chapter 437, Statutes of 2026",
+  "status_date": "2026-09-21",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Requires a data center owner or operator, before applying for an initial city or county business license or permit, to give its water supplier a good-faith estimate of expected water use, the anticipated water source, and projected maximum-day, maximum-month and average-year volumes, and to report the same on the application under penalty of perjury. On renewal, the operator must report the prior calendar year's annual water use. Urban water suppliers' annual supply-and-demand assessments must include data center demand.",
+  "threshold": null,
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2619",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "SB 1168",
+  "session": "2025-2026",
+  "title": "Data centers: rate structures.",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor; Chapter 440, Statutes of 2026",
+  "status_date": "2026-09-21",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Requires the PUC to assess opportunities for rate structures that ensure data centers pay a reasonable share of transmission and distribution costs and their proportionate share of load increases and procurement needed to serve them reliably, and that alleviate cost pressures on residential ratepayers.",
+  "threshold": null,
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1168",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "SB 57",
+  "session": "2025-2026",
+  "title": "Electrical corporations: data centers: report.",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor; Chapter 647, Statutes of 2025",
+  "status_date": "2025-10-11",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "reporting"
+  ],
+  "summary": "Authorizes the PUC to assess the extent to which electrical corporation costs from new data center loads shift costs to other customers. An assessment done under that authority must be sent to the Legislature and posted on the PUC website by January 1, 2027.",
+  "threshold": null,
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB57",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "SB 886",
+  "session": "2025-2026",
+  "title": "California Technology Innovation and Ratepayer Protection Act.",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor; Chapter 438, Statutes of 2026",
+  "status_date": "2026-09-21",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Requires the PUC by January 1, 2028 to establish new tariffs or update electric rules for interconnecting and serving participating data center customers, ensuring the tariffs prevent stranded costs for, or cost shifts to, nonparticipating customers. Requires a PUC tariff for transmission-level interconnection, lets participating customers join a new demand response program, and lets utilities seek approval of individual contracts with data centers seeking transmission-level service after January 1, 2027 until the tariff is approved.",
+  "threshold": null,
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB886",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "SB 887",
+  "session": "2025-2026",
+  "title": "California Environmental Quality Act: environmental leadership development projects: data centers: geothermal powerplant projects.",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor; Chapter 439, Statutes of 2026",
+  "status_date": "2026-09-21",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "clean_energy",
+   "water",
+   "grid"
+  ],
+  "summary": "Bars CEQA categorical exemptions for data center projects. Lets the Governor certify a data center for CEQA streamlining as an environmental leadership development project only if the lead agency certifies conditions including advance payment of full interconnection cost, zero-carbon energy storage used for demand response, and use of recycled water with water-efficient or waterless cooling.",
+  "threshold": null,
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB887",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "AB 93",
+  "session": "2025-2026",
+  "title": "Water resources: data centers.",
+  "effective_status": "Vetoed",
+  "status_detail": "Vetoed by Governor 2025-10-11; consideration of veto stricken from file 2026-01-22",
+  "status_date": "2026-01-22",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Would have required data center owners or operators to give their water supplier an estimate of expected water use before applying for a business license, and to self-certify on renewal that annual water use had been reported to the supplier. Would have let the Department of Water Resources set tiered efficiency standards for data centers.",
+  "threshold": null,
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB93",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "AB 1095",
+  "session": "2025-2026",
+  "title": "Data centers: waste heat energy.",
+  "effective_status": "Failed",
+  "status_detail": "Bulk data current status: Died (last version: Amended Assembly)",
+  "status_date": null,
+  "effective": null,
+  "topics": [
+   "clean_energy"
+  ],
+  "summary": "Would have made data center waste-heat capture projects eligible for I-Bank climate catalyst financing and made qualifying data center waste heat energy eligible for renewable energy credits under the Renewables Portfolio Standard.",
+  "threshold": null,
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1095",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "AB 222",
+  "session": "2025-2026",
+  "title": "Data centers: power usage effectiveness: cost shifts.",
+  "effective_status": "Failed",
+  "status_detail": "Passed Assembly; held under submission in Senate Appropriations 2025-08-29; no later action before the 2025-26 session ended",
+  "status_date": "2025-08-29",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "energy_cost"
+  ],
+  "summary": "As last amended (2025-07-07), would have required data center owners to report power usage effectiveness to the Energy Commission, required a data center load-trend assessment in the 2027 integrated energy policy report, and required the PUC to assess cost shifts from new data center loads.",
+  "threshold": null,
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB222",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CA",
+  "bill": "SB 978",
+  "session": "2025-2026",
+  "title": "Data centers: labor: electricity rates.",
+  "effective_status": "Failed",
+  "status_detail": "Held in Senate Appropriations and under submission 2026-05-14; no later action before the 2025-26 session ended",
+  "status_date": "2026-05-14",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "clean_energy"
+  ],
+  "summary": "Would have required the PUC to set a special rate structure for data centers taking transmission-level service, barring cost shifts to other customers and making data centers pay upfront for needed transmission or distribution upgrades, with labor requirements for construction.",
+  "threshold": "Estimated peak demand of at least 75 MW",
+  "source": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB978",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CO",
+  "bill": "HB26-1030",
+  "session": "2026 Regular Session",
+  "title": "Data Center & Utility Modernization",
+  "effective_status": "Failed",
+  "status_detail": "House Committee on Energy & Environment Postpone Indefinitely (11-2); final status Lost",
+  "status_date": "2026-05-07",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "water",
+   "reporting"
+  ],
+  "summary": "As introduced, would have created a Colorado data center development authority and a 20-year state sales and use tax exemption for certified data centers, conditioned on commitments including an energy efficiency standard, backup generation requirements, water stewardship strategies and annual compliance reports. Would also have let regulated utilities file targeted resource acquisition applications with the PUC for large-load customers.",
+  "threshold": "$250 million infrastructure investment within 5 years (no MW threshold on the bill page)",
+  "source": "https://leg.colorado.gov/bills/hb26-1030",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CO",
+  "bill": "SB26-102",
+  "session": "2026 Regular Session",
+  "title": "Large-Load Data Centers (Concerning measures to ensure accountability for large-load data centers)",
+  "effective_status": "Failed",
+  "status_detail": "Senate Committee on Transportation & Energy Postpone Indefinitely (9-0); final status Lost",
+  "status_date": "2026-05-11",
+  "effective": null,
+  "topics": [
+   "clean_energy",
+   "energy_cost",
+   "water",
+   "reporting"
+  ],
+  "summary": "As introduced, would have required large-load data center operators to obtain renewable electricity equal to 100% of annual consumption from January 1, 2031, sign utility contracts of at least 15 years, meet operational water management requirements, and report annual electricity and water consumption to the Department of Public Health and Environment starting June 30, 2028.",
+  "threshold": "new data center with peak load over 30 MW, or multiple with combined peak load over 60 MW (also expansions adding those amounts)",
+  "source": "https://leg.colorado.gov/bills/sb26-102",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "CT",
+  "bill": "HB 5469",
+  "session": "2026",
+  "title": "An Act Concerning Colocated Electric Suppliers and Large Electric Load Customers",
+  "effective_status": "Failed",
+  "status_detail": "Joint Favorable from Energy and Technology (3/19/2026); File No. 421, tabled for the House calendar 4/7/2026; no later action on the bill status page, no floor vote, no Public Act number",
+  "status_date": "2026-04-07",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "reporting"
+  ],
+  "summary": "Per the OLR bill analysis of File 421, would have required co-located (behind-the-meter or off-grid) electric suppliers serving large load customers to be licensed by PURA, and required Eversource and United Illuminating to create tariffs for large load customers interconnecting after October 1, 2026. Those tariffs would require the customer to contract with new generation for its full anticipated load plus a reserve margin and to provide financial guarantees covering at least 85% of requested service for at least 10 years.",
+  "threshold": "peak demand of at least 50 megawatts",
+  "source": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5469",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "DE",
+  "bill": "HB 445",
+  "session": "153rd General Assembly (2025-2026)",
+  "title": "An Act to amend Title 26 and Title 29 of the Delaware Code relating to large energy use facilities",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by Governor 8/26/26; 85 Del. Laws ch. 442. Passed with HA 1 and SA 3 (Senate 21-0 on 2026-06-30; House 26-8 on 2026-07-01).",
+  "status_date": "2026-08-26",
+  "effective": "2026-08-26",
+  "topics": [
+   "clean_energy",
+   "grid"
+  ],
+  "summary": "A large energy use facility may not operate in Delaware unless it produces or procures generation meeting 100% of its annual energy needs from clean sources (renewable-portfolio-eligible generation, nuclear, or storage) in Delaware or the nearby PJM zones, or files a plan to reach 100% within 10 years, during which it is curtailable and must join PJM demand response. Before connecting to the grid it must have at least 25% of that generation and 25% clean backup power energized and sign a 15-year binding contract backed by an insurance bond.",
+  "threshold": "Any of: monthly maximum demand of 75 MW or greater at a load factor of 85% or greater; monthly maximum instantaneous demand of 100 MW or greater; or 30 MW or greater if primarily engaged in a NAICS 518210 service. Petroleum storage/refining facilities excluded.",
+  "source": "https://legis.delaware.gov/BillDetail?LegislationId=143386",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "DE",
+  "bill": "HS 1 for HB 233",
+  "session": "153rd General Assembly (2025-2026)",
+  "title": "An Act to amend Title 26 of the Delaware Code relating to large energy use facilities",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by Governor 8/26/26; 85 Del. Laws ch. 440. HS 1 replaced HB 233 on 2026-05-21 and passed with HA 1, HA 1 to HA 1, HA 3 and SA 2 (Senate 15-6 on 2026-06-30; House concurrence 27-8 on 2026-07-01).",
+  "status_date": "2026-08-26",
+  "effective": "2026-08-26",
+  "topics": [
+   "energy_cost",
+   "grid",
+   "clean_energy"
+  ],
+  "summary": "Requires Commission-regulated electric utilities to set up a separate rate class and tariff for large energy use facilities, with costs directly assigned to those facilities where possible, and requires a PSC-approved Electric Service Agreement before a facility is interconnected. Facilities must accept enforceable curtailment and interruptibility obligations, with an exemption route for those that bring new generation matching their demand, and must contribute to the low-income and green energy funds at higher rates and to renewable portfolio standard costs.",
+  "threshold": "Any of: monthly maximum demand of 75 MW or greater at a load factor of 85% or greater; monthly maximum instantaneous demand of 100 MW or greater; or 30 MW or greater if primarily engaged in a NAICS 518210 service (data processing/hosting). Multiple facilities may be aggregated.",
+  "source": "https://legis.delaware.gov/BillDetail?LegislationId=143381",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "FL",
+  "bill": "CS/CS/SB 484",
+  "session": "2026",
+  "title": "Data Centers",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor 5/7/2026; Chapter No. 2026-65",
+  "status_date": "2026-05-08",
+  "effective": "2026-07-01",
+  "topics": [
+   "energy_cost",
+   "grid",
+   "water"
+  ],
+  "summary": "Requires public utility tariffs to make each large load customer pay its full cost of service so costs are not shifted to other ratepayers, bars load-splitting, and forbids any tariff or contract from hindering curtailment for grid stability; utilities must file compliant tariffs by October 1, 2026. Bars a water management district or DEP from issuing a consumptive use permit to a large-scale data center if the use is harmful to the area's water resources or prohibited by local zoning or the comprehensive plan, and requires reclaimed water where feasible. Directs OPPAGA to commission a study of large-scale data centers.",
+  "threshold": "Anticipated monthly peak load of 50 MW or more at a single location",
+  "source": "https://www.flsenate.gov/Session/Bill/2026/484",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "GA",
+  "bill": "HB 1323",
+  "session": "2025-2026",
+  "title": "Electrical service; require new data centers to operate as hybrid power data centers",
+  "effective_status": "Failed",
+  "status_detail": "House Second Readers 02/19/2026; no further action; 2025-2026 regular session has ended",
+  "status_date": "2026-02-19",
+  "effective": null,
+  "topics": [
+   "grid"
+  ],
+  "summary": "Would require new data centers to operate as hybrid power data centers, with certification by the Public Service Commission, enforcement and rules.",
+  "threshold": null,
+  "source": "https://www.legis.ga.gov/legislation/73252",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "GA",
+  "bill": "SB 34",
+  "session": "2025-2026",
+  "title": "Public Service Commission; costs incurred by an electric utility as a result of providing electric services to commercial data centers from being included in any rates; prohibit",
+  "effective_status": "Failed",
+  "status_detail": "Senate committee favorably reported by substitute 02/25/2026; no floor vote recorded; 2025-2026 regular session has ended",
+  "status_date": "2026-02-25",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would prohibit certain costs an electric utility incurs from serving commercial data centers from being included in rates unless the rates are designed to recover those costs solely or substantially from the commercial data centers.",
+  "threshold": null,
+  "source": "https://www.legis.ga.gov/legislation/69551",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "IA",
+  "bill": "HF 2690 (formerly HF 2447)",
+  "session": "2026 (91st GA)",
+  "title": "A bill for an act relating to water and energy use for data centers, including reporting and tariff requirements, and including effective date provisions",
+  "effective_status": "Failed",
+  "status_detail": "Reported by House Commerce 23-0 and placed on House calendar 2026-02-23; amendments filed 2026-03-11 and 03-12; no floor vote recorded",
+  "status_date": "2026-03-12",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting",
+   "energy_cost"
+  ],
+  "summary": "Would have required data center owners or operators to file quarterly water usage reports with the Department of Natural Resources and energy usage reports with the Iowa Utilities Commission, both posted online within 30 days. Would have required the Commission to create a separate electric service classification and tariff for data centers that assigns or proportionally allocates their costs and limits risk to other customers.",
+  "threshold": null,
+  "source": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF2690&ga=91",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "ID",
+  "bill": "H 895",
+  "session": "2026",
+  "title": "Data centers - limitations on consumptive use of water for cooling (Idaho Code 42-252)",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by Governor; Session Law Chapter 291",
+  "status_date": "2026-04-02",
+  "effective": "2026-07-01",
+  "topics": [
+   "water"
+  ],
+  "summary": "Data centers that begin construction on or after July 1, 2026 may not use water for cooling as a consumptive use unless the water is supplied by a municipal, water district, or water and sewer district system. Legislative findings state that data center water demand conflicts with the local public interest and water conservation, for the Department of Water Resources to consider in water-right applications and transfers.",
+  "threshold": "Data centers as defined in Idaho Code 63-3622VV that begin construction on or after 2026-07-01",
+  "source": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0895/",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "ID",
+  "bill": "H 911",
+  "session": "2026",
+  "title": "Public utilities - new large loads (Idaho Code 61-335, New Large Load and Ratepayer Protection)",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by Governor; Session Law Chapter 335",
+  "status_date": "2026-04-10",
+  "effective": "2026-07-01",
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "A public utility may serve a new large load only under a service contract approved by the Public Utilities Commission, filed with a 'no harm test' of the effect on existing customers' rates. The commission must find the load funds its full cost of service, including generation, transmission, substation and distribution investments made for it; approval is conditioned on financial security against stranded costs, and load-splitting to avoid the threshold is barred.",
+  "threshold": "Increase of 50 MW or more at a service entrance in any consecutive 60-month period, under a contract entered on or after 2026-07-01",
+  "source": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0911/",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "IL",
+  "bill": "HB 5513",
+  "session": "2025-2026 (104th GA)",
+  "title": "Hyperscale Data Centers",
+  "effective_status": "Pending",
+  "status_detail": "Re-referred to House Rules Committee under Rule 19(a) on 2026-03-27; co-sponsors still being added (latest 2026-11-23)",
+  "status_date": "2026-11-23",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting",
+   "clean_energy",
+   "energy_cost"
+  ],
+  "summary": "House companion with the same as-introduced synopsis as SB 4016: cumulative impact assessments, community benefits agreements, Water Impact Permits, quarterly water reporting, annual energy and water reporting to the Illinois Commerce Commission, peak-demand-based fees and a hyperscale data center self-direct program.",
+  "threshold": null,
+  "source": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5513&GAID=18&DocTypeID=HB&SessionID=114",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "IL",
+  "bill": "SB 2181",
+  "session": "2025-2026 (104th GA)",
+  "title": "Data Center Reporting (Illinois Data Center Energy and Water Reporting Act)",
+  "effective_status": "Pending",
+  "status_detail": "Re-referred to Senate Assignments under Rule 3-9(a) after missing committee deadline; no action since",
+  "status_date": "2026-05-22",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "water",
+   "energy_cost"
+  ],
+  "summary": "As introduced, would require all data centers in Illinois to report annual energy and water consumption to the Illinois Power Agency by March 31 each year, with confidentiality, public-access, enforcement and penalty provisions. Would also require the Agency to study the impact of data centers on rate-paying customers and report within 12 months.",
+  "threshold": null,
+  "source": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2181&GAID=18&DocTypeID=SB&SessionID=114",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "IL",
+  "bill": "SB 3120",
+  "session": "2025-2026 (104th GA)",
+  "title": "DCEO-Data Centers",
+  "effective_status": "Pending",
+  "status_detail": "Re-referred to Senate Assignments under Rule 3-9(a); no action since",
+  "status_date": "2026-05-22",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "As introduced, a data center would qualify for the state data center incentive only if its application details its water stewardship strategy, and DCEO's annual data center investment report would have to describe each recipient's water stewardship strategy.",
+  "threshold": null,
+  "source": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3120&GAID=18&DocTypeID=SB&SessionID=114",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "IL",
+  "bill": "SB 3761",
+  "session": "2025-2026 (104th GA)",
+  "title": "Data Centers-Various",
+  "effective_status": "Pending",
+  "status_detail": "Re-referred to Senate Assignments under Rule 3-9(a); no action since",
+  "status_date": "2026-05-22",
+  "effective": null,
+  "topics": [
+   "clean_energy",
+   "energy_cost",
+   "water",
+   "reporting"
+  ],
+  "summary": "As introduced, would create a data center self-direct program reducing renewable-procurement charges for data center tariff customers that bring new additive clean generation; require a data center disclosure to the Illinois Commerce Commission at least 180 days before construction (from January 1, 2027); require annual water-usage disclosures to the Department of Natural Resources with fines up to $10,000 per violation; and require a specified electric utility to file revenue-neutral tariff changes within 90 days.",
+  "threshold": null,
+  "source": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3761&GAID=18&DocTypeID=SB&SessionID=114",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "IL",
+  "bill": "SB 3830",
+  "session": "2025-2026 (104th GA)",
+  "title": "Data Centers-Various",
+  "effective_status": "Pending",
+  "status_detail": "Bill and Committee Amendments 1 and 2 re-referred to Senate Assignments under Rule 3-9(a); no action since",
+  "status_date": "2026-05-22",
+  "effective": null,
+  "topics": [
+   "clean_energy",
+   "energy_cost",
+   "water",
+   "reporting"
+  ],
+  "summary": "As introduced, would create a data center self-direct clean energy program; from January 1, 2027 require data centers discharging to a wastewater treatment plant to identify and monitor likely pollutants, and all data centers to disclose annual water usage to the Department of Natural Resources (fines up to $10,000 per violation); require a specified utility to file revenue-neutral tariff changes; and amend the Water Use Act of 1983 on water conflict resolution and groundwater emergency restrictions.",
+  "threshold": null,
+  "source": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3830&GAID=18&DocTypeID=SB&SessionID=114",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "IL",
+  "bill": "SB 4004",
+  "session": "2025-2026 (104th GA)",
+  "title": "Aquifer Protection Act (Data Center Water Transparency and Aquifer Protection Act)",
+  "effective_status": "Pending",
+  "status_detail": "Re-referred to Senate Assignments under Rule 3-9(a) on 2026-05-22; only co-sponsor additions since (latest 2026-09-02)",
+  "status_date": "2026-09-02",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "As introduced, would bar data centers from using Mahomet Aquifer water beginning January 1, 2027, prohibit state permits for such withdrawals, and require existing data centers to cease Mahomet withdrawals by January 1, 2028. Would also bar local governments from nondisclosure agreements that restrict disclosure of a data center's water use.",
+  "threshold": null,
+  "source": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4004&GAID=18&DocTypeID=SB&SessionID=114",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "IL",
+  "bill": "SB 4016",
+  "session": "2025-2026 (104th GA)",
+  "title": "Hyperscale Data Centers (POWER Act)",
+  "effective_status": "Pending",
+  "status_detail": "Re-referred to Senate Assignments under Rule 3-9(a) on 2026-05-22; co-sponsors still being added (latest 2026-11-18)",
+  "status_date": "2026-11-18",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting",
+   "clean_energy",
+   "energy_cost"
+  ],
+  "summary": "As introduced, would set environmental, water and energy rules for hyperscale data centers: cumulative impact assessments, public notice, community benefits agreements, a ban on nondisclosure agreements, and two funds paid by annual fees based on peak demand. Would mandate quarterly water-usage reporting, water scarcity plans, Water Impact Permits renewed every 5 years, annual energy and water reporting to the Illinois Commerce Commission, and a hyperscale data center self-direct program.",
+  "threshold": null,
+  "source": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4016&GAID=18&DocTypeID=SB&SessionID=114",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "IN",
+  "bill": "HB 1406 (HEA 1406)",
+  "session": "2026",
+  "title": "Tax and fiscal matters",
+  "effective_status": "Enacted",
+  "status_detail": "Received by Governor 2026-03-06; signed 2026-03-12",
+  "status_date": "2026-03-12",
+  "effective": "2026-03-12",
+  "topics": [
+   "water",
+   "energy_cost"
+  ],
+  "summary": "Section 27 of this omnibus tax act directs the Indiana Finance Authority, with the Indiana Economic Development Corporation, to study data center tax incentives, the impact of data centers on utility costs and water supply for local governments and consumers, and local and regional environmental impacts, and to report with recommendations to the interim study committee on fiscal policy by November 1, 2026. The study section expires July 1, 2027.",
+  "threshold": null,
+  "source": "https://www.in.gov/gov/newsroom/2026-bill-watch/",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "KS",
+  "bill": "SB 92",
+  "session": "2025-2026",
+  "title": "Extending the expiration date for provisions that authorize an electric utility to not offer parallel generation service to certain large load customers and exempt certain large load customers from the determination of the utility's peak demand",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor 2026-04-09 after conference committee report adopted (House 114-10, Senate 39-0)",
+  "status_date": "2026-04-09",
+  "effective": null,
+  "topics": [
+   "grid"
+  ],
+  "summary": "Extends from July 1, 2026 to July 1, 2027 the provisions under which a utility need not offer parallel generation service to new or expanded facilities taking service at 34.5 kV or higher on or after July 1, 2025, and under which such industrial, commercial or data center load is excluded from the utility's historic peak demand for the aggregate export capacity calculation.",
+  "threshold": "New or expanded facilities served at 34.5 kilovolts or higher, starting service on or after 2025-07-01",
+  "source": "https://www.kslegislature.gov/li/b2025_26/measures/sb92/",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "KS",
+  "bill": "SB 531",
+  "session": "2025-2026",
+  "title": "Prohibiting the development or operation of any new large load data center in a county that has had a drought emergency declared for such county pursuant to the Kansas emergency management act within the preceding three years",
+  "effective_status": "Failed",
+  "status_detail": "Introduced 2026-03-09; referred to Senate Utilities; died in committee",
+  "status_date": "2026-04-10",
+  "effective": null,
+  "topics": [
+   "water"
+  ],
+  "summary": "Would have prohibited developing or operating any new large load data center in a county where a drought emergency had been declared within the preceding three years.",
+  "threshold": null,
+  "source": "https://www.kslegislature.gov/li/b2025_26/measures/sb531/",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "KY",
+  "bill": "HB 593",
+  "session": "2026 RS",
+  "title": "AN ACT relating to data centers",
+  "effective_status": "Failed",
+  "status_detail": "Passed House 90-8 on 03/04/26; last action 03/31/26 returned to Senate Economic Development, Tourism, & Labor; 2026 regular session has ended",
+  "status_date": "2026-03-31",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "As introduced, would have allowed electric service to a data center only through a contract meeting the Act's requirements, required municipal and PSC-regulated utilities to issue or file a tariff setting out the data center application process with a nonrefundable application fee and service studies, set minimum contract terms, and barred allocating the cost of serving data centers to other customers.",
+  "threshold": null,
+  "source": "https://apps.legislature.ky.gov/record/26rs/hb593.html",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MD",
+  "bill": "HB 1532",
+  "session": "2026",
+  "title": "Utility RELIEF (Reducing Energy Load Inflation for Everyday Families) Act",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor - Chapter 353 (conference committee report adopted by both chambers 2026-04-13)",
+  "status_date": "2026-05-12",
+  "effective": "2026-05-12",
+  "topics": [
+   "energy_cost",
+   "grid",
+   "clean_energy",
+   "water",
+   "reporting"
+  ],
+  "summary": "Lowers the large load customer threshold for mandatory large-load rate schedules from 100 MW to 25 MW (load factor above 60%) and directs the PSC to weigh whether those schedules allocate to the customer the costs it causes. Requires the PSC to set up a large load customer registry by July 1, 2027, with a fee of at least $1,000 per MW of peak load and disclosure of duplicative interconnection requests, power supply plans, backup generation, and estimated monthly water use and water source; from July 1, 2027 a utility may not submit a large load adjustment to PJM for an unregistered customer. Also creates a voluntary clean capacity rating program and bars data center construction in Baltimore City tax increment financing districts, with one exception.",
+  "threshold": "Aggregate monthly demand of at least 25 MW and load factor above 60% (water/sewer companies, manufacturing, hospitals, district energy and agricultural facilities excluded)",
+  "source": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1532?ys=2026RS",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MD",
+  "bill": "SB 116 / HB 270",
+  "session": "2025",
+  "title": "Data Center Impact Analysis and Report",
+  "effective_status": "Enacted",
+  "status_detail": "Vetoed by the Governor (Policy) 2025-05-16; veto overridden 2025-12-16; became law per Maryland Constitution, Chapter 10 of 2025 Special Session (SB 116)",
+  "status_date": "2025-12-16",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "water",
+   "grid"
+  ],
+  "summary": "Requires the Department of the Environment, the Maryland Energy Administration and the University of Maryland School of Business to analyze the likely environmental, energy and economic impacts of data center development in Maryland, including air and water quality and costs paid by ratepayers, with a final report coordinated by the Department of Legislative Services due to the Governor and General Assembly by September 1, 2026.",
+  "threshold": null,
+  "source": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0116?ys=2025RS",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MD",
+  "bill": "SB 937 / HB 1035",
+  "session": "2025",
+  "title": "Next Generation Energy Act (Electricity and Gas - Emissions Reductions, Rate Regulation, Cost Recovery, Infrastructure, Planning, Renewable Energy Portfolio Standard, and Energy Assistance Programs)",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor - Chapter 625 (SB 937); cross-file HB 1035 is Chapter 626",
+  "status_date": "2025-05-20",
+  "effective": "2025-06-01",
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Declared that residential customers should not bear the financial risks of large load customers and required each investor-owned utility and electric cooperative to file a specific large-load rate schedule with the PSC by September 1, 2026, with the PSC weighing whether the customer covers transmission and distribution buildout costs and whether other customers are left subsidizing it. A large load customer must request and pay for a load study before signing a service contract.",
+  "threshold": "As enacted in 2025: aggregate monthly demand of at least 100 MW and load factor over 80% (since lowered by 2026 HB 1532)",
+  "source": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0937?ys=2025RS",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MD",
+  "bill": "HB 1082",
+  "session": "2026",
+  "title": "Large Load Customers - Data Centers and Rate Schedule Requirements",
+  "effective_status": "Failed",
+  "status_detail": "In the House - Hearing 3/03 at 1:00 p.m.; no committee report",
+  "status_date": "2026-03-03",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would have applied the large-load rate schedule requirements to certain data centers and moved the utilities' deadline to file those rate schedules with the PSC from September 1, 2026 to January 1, 2027.",
+  "threshold": null,
+  "source": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1082?ys=2026RS",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MD",
+  "bill": "HB 799",
+  "session": "2026",
+  "title": "Maryland Co-Location Energy Innovation and Reliability Act",
+  "effective_status": "Failed",
+  "status_detail": "In the House - Hearing 2/24 at 1:00 p.m.; no committee report",
+  "status_date": "2026-02-24",
+  "effective": null,
+  "topics": [
+   "grid"
+  ],
+  "summary": "Would have required the PSC to adopt regulations on building a generating station that is co-located with a data center but not interconnected with the transmission or distribution system.",
+  "threshold": null,
+  "source": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0799?ys=2026RS",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MD",
+  "bill": "HB 940 / SB 596",
+  "session": "2026",
+  "title": "Large Load Customers - Electric System Interconnection and Demand Response Program",
+  "effective_status": "Failed",
+  "status_detail": "In the House - Hearing 2/24 at 1:00 p.m. (SB 596: In the Senate - Hearing 3/05); no committee report",
+  "status_date": "2026-02-24",
+  "effective": null,
+  "topics": [
+   "grid"
+  ],
+  "summary": "Would have required the PSC to set an interconnection process for large load customers with requirements to interconnect and contract for service, exempted certain large load customers from certificate of public convenience and necessity requirements, and let certain large load customers receive prioritization.",
+  "threshold": null,
+  "source": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0940?ys=2026RS",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MD",
+  "bill": "SB 992",
+  "session": "2026",
+  "title": "Public Utilities - Large Load Customers - Registration and Demand Response Program",
+  "effective_status": "Failed",
+  "status_detail": "In the Senate - Hearing 3/12 at 1:00 p.m.; no committee report",
+  "status_date": "2026-03-12",
+  "effective": null,
+  "topics": [
+   "grid",
+   "reporting"
+  ],
+  "summary": "Would have required certain large load customers to register with the PSC before interconnecting, required the PSC to take certain curtailment actions and to establish a demand response program for large load customers.",
+  "threshold": null,
+  "source": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0992?ys=2026RS",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "ME",
+  "bill": "LD 912 (SP 402)",
+  "session": "132nd Legislature (2025)",
+  "title": "An Act to Limit the Amount of Electricity That May Be Provided to Data Centers on a Certain Commercial or Industrial Site",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by the Governor as an emergency measure May 23, 2025; Public Law 2025, Chapter 85",
+  "status_date": "2025-05-23",
+  "effective": "2025-05-23",
+  "topics": [
+   "grid"
+  ],
+  "summary": "Amends the Title 35-A definition of transmission and distribution utility (35-A MRSA 102(20-B)). An exception for an entity serving commercial or industrial consumers on a site in a municipality north of the Town of Chester does not apply if more than 25% of the entity's nameplate capacity is used to serve data centers on that site.",
+  "threshold": "more than 25% of the entity's nameplate capacity serving data centers",
+  "source": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0402&item=3&snum=132",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "ME",
+  "bill": "LD 307 (HP 207)",
+  "session": "132nd Legislature (2025-2026)",
+  "title": "An Act to Establish the Maine Data Center Coordination Council and Place a Temporary Limitation on Certain Data Centers",
+  "effective_status": "Vetoed",
+  "status_detail": "Passed to be enacted by both chambers; vetoed by Governor Apr 24, 2026; House override vote failed 72-65 on Apr 29, 2026; veto sustained, placed in legislative files (dead)",
+  "status_date": "2026-04-29",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "water",
+   "reporting"
+  ],
+  "summary": "As amended by Committee Amendment A, would have barred municipalities and state agencies from accepting applications or issuing approvals for a data center with a load of 20 megawatts or more before November 1, 2027. Would have created a Maine Data Center Coordination Council to evaluate ratepayer protection, grid reliability, water use and data-sharing, with a strategy report due February 1, 2027.",
+  "threshold": "load of 20 megawatts or more",
+  "source": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=307&snum=132",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "HB 4906 (2024 PA 207)",
+  "session": "2023-2024",
+  "title": "Sales tax: exemptions; data center exemption (amends MCL 205.54ee)",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor 2025-01-17; filed with Secretary of State 2025-01-17; assigned PA 207'24",
+  "status_date": "2025-01-17",
+  "effective": "2025-04-17",
+  "topics": [
+   "clean_energy",
+   "water",
+   "energy_cost"
+  ],
+  "summary": "Extends the data center sales-tax exemption through 2050 (2065 for certain sites) and creates an 'enterprise data center' tier. To qualify, the facility must use municipal water from a system with available capacity, procure clean energy equal to 90% of its forecasted annual electricity use (by on-site renewable self-supply, a long-term utility contract that ensures no costs to serve it are passed to other customers, or a voluntary green pricing program), attain a green building certification within 3 years, and not take service under a rate that causes residential customers to subsidize its electric costs.",
+  "threshold": "Enterprise data center: aggregate capital investment of at least $250,000,000",
+  "source": "https://www.legislature.mi.gov/documents/2023-2024/publicact/htm/2024-PA-0207.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "SB 237 (2024 PA 181)",
+  "session": "2023-2024",
+  "title": "Use tax: exemptions; data center exemption (amends MCL 205.94cc)",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor and filed with Secretary of State 2024-12-30; Public Act 181 of 2024",
+  "status_date": "2024-12-30",
+  "effective": null,
+  "topics": [
+   "clean_energy",
+   "water",
+   "energy_cost"
+  ],
+  "summary": "Extends the data center use-tax exemption through 2050 (2065 for certain sites) and creates an 'enterprise data center' tier. To qualify, an enterprise data center must use municipal water from a system with available capacity, procure clean energy equal to 90% of forecasted annual electricity use, attain a green building certification within 3 years, and not take electric service under a rate that causes residential customers to subsidize its costs.",
+  "threshold": "Enterprise data center: aggregate capital investment of at least $250,000,000",
+  "source": "https://www.legislature.mi.gov/documents/2023-2024/publicact/htm/2024-PA-0181.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "HB 5595",
+  "session": "2025-2026",
+  "title": "Public service commission; moratorium on approvals by the Michigan public service commission of any new enterprise data centers",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Committee on Government Operations; no action since introduction",
+  "status_date": "2026-03-03",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Adds MCL 460.10ii: from the act's effective date until April 1, 2027, the Michigan Public Service Commission may not approve any contract, tariff, discount, or rate between an electric utility and a qualified data center.",
+  "threshold": null,
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5595.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "HB 5982",
+  "session": "2025-2026",
+  "title": "Public utilities: other; contracts to service data centers; require to be treated as a contested case (adds MCL 460.6bb)",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Committee on Government Operations",
+  "status_date": "2026-05-19",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "If a utility enters a contract, tariff or rate giving a large-load data center preferential or individualized terms that materially deviate from generally applicable tariffs, the MPSC must review it as a contested case; it may not be approved ex parte and has no effect until a final order approves it. Demand is aggregated across affiliated facilities. The bill states it is procedural only.",
+  "threshold": "Coincident peak electric demand of 100 MW or more projected within 36 months of beginning service",
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5982.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "HB 6135",
+  "session": "2025-2026",
+  "title": "Public utilities: rates; large load commercial rates for data centers; establish (adds MCL 460.10ii)",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Committee on Government Operations",
+  "status_date": "2026-06-30",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Within 180 days the MPSC must establish large-load commercial rates for data centers that require a contract of at least 15 years, a minimum monthly bill based on at least 60% of contracted demand, an exit fee equal to that charge times the remaining months, collateral of at least 24 months of the maximum monthly nonfuel bill, and that all generation, transmission or distribution costs caused by the data center be paid by the data center and not existing customers.",
+  "threshold": null,
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-6135.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "HB 6138",
+  "session": "2025-2026",
+  "title": "Businesses: other; data center water usage requirements (data center water regulation act)",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Committee on Government Operations",
+  "status_date": "2026-06-30",
+  "effective": null,
+  "topics": [
+   "water"
+  ],
+  "summary": "A person may not begin construction or operation of a data center unless it uses a closed-loop cooling system or uses only water sourced from a municipal water system; a new data center operating in violation, including by using groundwater or surface water, must cease operation. Civil fine of up to $1,000,000 per day of violation.",
+  "threshold": null,
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-6138.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "HB 6251",
+  "session": "2025-2026",
+  "title": "Businesses: other; energy infrastructure and thermal management evaluation requirements for certain data centers",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Committee on Government Operations",
+  "status_date": "2026-08-27",
+  "effective": null,
+  "topics": [
+   "grid",
+   "reporting",
+   "water"
+  ],
+  "summary": "No one may begin construction, expansion or material modification of a large-scale data center until the MPSC issues a certificate of completeness for an energy infrastructure and thermal management evaluation, filed at least 120 days beforehand. The evaluation must cover total electrical demand, peak demand, load ramp schedule, water use, cooling and backup power systems, and new or expanded electric, water and wastewater infrastructure the project is expected to need. A certificate expires after 24 months.",
+  "threshold": "Aggregate critical IT load of 25 MW or more, or total electrical demand of 50 MW or more (including phased projects)",
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-6251.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "HB 6264",
+  "session": "2025-2026",
+  "title": "Businesses: other; clean and renewable energy requirements for data centers (data center energy standards act)",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Committee on Government Operations",
+  "status_date": "2026-08-27",
+  "effective": null,
+  "topics": [
+   "clean_energy"
+  ],
+  "summary": "By January 1, 2040, the owner or operator of a data center must procure clean or renewable energy equal to 100% of the data center's annual energy use, through on-site generation, power purchase agreements, or other instruments approved by the MPSC. Civil fine of up to $10,000 per day of violation.",
+  "threshold": null,
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-6264.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "HB 6265",
+  "session": "2025-2026",
+  "title": "Businesses: other; water and electricity usage reporting requirements for data centers (data center reporting act)",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Committee on Government Operations",
+  "status_date": "2026-08-27",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "water"
+  ],
+  "summary": "Beginning March 1, 2028 and each March 1 after, the owner or operator of a data center must report to the MPSC its total water consumption, water sources, total electricity consumption, and the share of electricity from renewable sources for the preceding year. Civil fine of up to $10,000 per day of violation.",
+  "threshold": null,
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-6265.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "HB 6509",
+  "session": "2025-2026",
+  "title": "Businesses: other; data center accountability and citizen protections act",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Committee on Government Operations",
+  "status_date": "2026-12-15",
+  "effective": null,
+  "topics": [
+   "water"
+  ],
+  "summary": "Largely a siting bill (data centers only in a local data center district and only after voter approval), but it also bars a new data center from operating unless any water cooling is closed-loop and all wastewater is treated on site before discharge; existing data centers must treat all wastewater on site and use best available technology for air emissions within 18 months.",
+  "threshold": "Maximum aggregate demand of 1 MW or more",
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-6509.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "SB 1020",
+  "session": "2025-2026",
+  "title": "Public service commission; moratorium on approvals by the Michigan public service commission of any new enterprise data centers",
+  "effective_status": "Pending",
+  "status_detail": "Referred to Senate Committee on Government Operations",
+  "status_date": "2026-06-04",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Senate version of HB 5595 with identical text: adds MCL 460.10ii so that until April 1, 2027 the MPSC may not approve any contract, tariff, discount, or rate between an electric utility and a qualified data center.",
+  "threshold": null,
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/Senate/htm/2026-SIB-1020.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "SB 1046",
+  "session": "2025-2026",
+  "title": "Water supply: conservation; permit for water used for consumptive use purposes (amends MCL 324.32705 et seq., adds sec. 32723a)",
+  "effective_status": "Pending",
+  "status_detail": "Referred to Senate Committee on Energy and Environment; co-sponsors added through 2026-09-10; no committee action",
+  "status_date": "2026-09-10",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Beginning July 1, 2027, a person that uses or expects to use 550,000 gallons of water or more per day for consumptive use (yearly average) could not withdraw from the waters of the state, would have to partner with a permitted community water supply and obtain a new state permit, and could not use more than 2,000,000 gallons per day for consumptive use. Also requires the department to publish each July 1 the total water used by each data center in each public water supply's service area. Agricultural users and community supplies are exempt.",
+  "threshold": "550,000 gallons per day consumptive use (yearly average); cap of 2,000,000 gallons per day",
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/Senate/htm/2026-SIB-1046.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "SB 1047",
+  "session": "2025-2026",
+  "title": "Public utilities: rates; separate rate class for large-load customers; require (adds MCL 460.10ii)",
+  "effective_status": "Pending",
+  "status_detail": "Referred to Senate Committee on Energy and Environment; co-sponsors added through 2026-09-10; no committee action",
+  "status_date": "2026-09-10",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "clean_energy"
+  ],
+  "summary": "Within 180 days, each electric utility (investor-owned, municipal or cooperative) must submit a tariff or contract for new or expanding data centers and other large energy users. It may be approved only if it requires a contract of at least 20 years, a minimum monthly bill based on at least 90% of contracted demand, an exit fee and collateral, recovery of all costs caused by the facility from the facility and not existing customers, curtailment during energy emergencies, demand response equal to at least 25% of maximum demand without fossil-fired backup generation, procurement of clean energy equal to 90% of forecasted annual use, and payment of decommissioning costs.",
+  "threshold": "Maximum aggregate demand of 20 MW or more (single site or aggregated in a utility's territory)",
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/Senate/htm/2026-SIB-1047.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "SB 1179",
+  "session": "2025-2026",
+  "title": "Energy: other; reporting requirements for data centers (data center transparency and accountability act)",
+  "effective_status": "Pending",
+  "status_detail": "Referred to Senate Committee on Energy and Environment",
+  "status_date": "2026-09-10",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "energy_cost",
+   "water"
+  ],
+  "summary": "Before starting a new or expanded data center that needs local land use approval or a building permit, the developer must file a disclosure and impact statement with the local government giving projected peak and annual electric demand, projected daily water withdrawal or consumptive use, incentives, jobs, and which utility costs will be paid by the data center, the utility, or other ratepayers. The local government must post it at least 60 days before any land use decision. A materially false statement carries a civil fine of $10,000,000, 1% of capital investment, or 3 times incentives received, whichever is greater.",
+  "threshold": null,
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/Senate/htm/2026-SIB-1179.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MI",
+  "bill": "SB 762",
+  "session": "2025-2026",
+  "title": "Energy: other; energy and water usage report requirements for data centers (amends MCL 460.5a)",
+  "effective_status": "Pending",
+  "status_detail": "Referred to Senate Committee on Energy and Environment; co-sponsors added 2026-06-24 and 2026-07-01; no committee action",
+  "status_date": "2026-07-01",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "water"
+  ],
+  "summary": "Requires the Michigan Public Service Commission to publish by July 1, 2027 and each July 1 after a report of the total water used by each data center in each public water supply's service area and the total energy used by each data center for the preceding year. Public water supplies must submit the water data to the commission by June 1 each year.",
+  "threshold": null,
+  "source": "https://www.legislature.mi.gov/documents/2025-2026/billintroduced/Senate/htm/2025-SIB-0762.htm",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MN",
+  "bill": "HF 16 (2025 1st Special Session), Chapter 12",
+  "session": "2025 1st Special Session",
+  "title": "Data center regulatory bill",
+  "effective_status": "Enacted",
+  "status_detail": "Governor approval 06/14/2025; 2025 1st Special Session Laws Chapter 12 (House 85-43, Senate 40-26)",
+  "status_date": "2025-06-14",
+  "effective": null,
+  "topics": [
+   "water",
+   "energy_cost",
+   "clean_energy",
+   "grid"
+  ],
+  "summary": "Requires heightened water-permit review for data centers whose consumptive use exceeds 100 million gallons per year, including preapplication evaluation and permit conditions. Directs the Public Utilities Commission to establish by order, by December 15, 2026, a very large customer class with costs assigned to that class and stranded-cost protections, and requires utilities to offer an optional clean energy and capacity tariff. Imposes an annual fee of $2 million to $5 million on qualified large-scale data centers based on peak demand, and modifies the data center sales tax exemption.",
+  "threshold": "Data center defined as load of 100 MW or more (Minn. Stat. 216B.02); water provisions apply above 100,000,000 gallons/year consumptive use",
+  "source": "https://www.revisor.mn.gov/laws/2025/1/Session+Law/Chapter/12/",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MO",
+  "bill": "SB 4",
+  "session": "2025",
+  "title": "Modifies provisions relating to utilities (SS#2 SB 4)",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by Governor Mike Kehoe 2025-04-09",
+  "status_date": "2025-04-09",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Among many utility provisions, requires each electrical corporation with more than 250,000 customers to submit tariff schedules for customers projected to have annual peak demand of 100 MW or more (50 MW for smaller utilities). The schedules should reasonably ensure such customers' rates reflect their representative share of the cost to serve them and keep unjust or unreasonable costs off other customer classes.",
+  "threshold": "Projected annual peak demand of 100 MW or more (50 MW or more for electrical corporations with 250,000 or fewer customers)",
+  "source": "https://governor.mo.gov/legislation/sb-4",
+  "source_kind": "official_other",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "MS",
+  "bill": "SB 3410",
+  "session": "2026",
+  "title": "City of Brandon and West Rankin Utility Authority; authorize to enter agreements with data center for water and wastewater infrastructure",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor 04/08/2026; Chapter 936 (local and private law)",
+  "status_date": "2026-04-08",
+  "effective": "2026-04-08",
+  "topics": [
+   "water"
+  ],
+  "summary": "Local and private law letting the City of Brandon and the West Rankin Utility Authority contract with a data center developer or operator for water and wastewater infrastructure, with the developer reimbursing costs on a progress-payment basis. Covers reclaimed water delivery, wastewater collection, rates and charges, and terms of up to 30 years with renewal options.",
+  "threshold": null,
+  "source": "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB3410.xml",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NC",
+  "bill": "HB 1002",
+  "session": "2025-2026",
+  "title": "Rate Payer Protection Act",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Rules, Calendar, and Operations 4/14/2025; no action since. The 2025-2026 biennium ends when the 2027 General Assembly convenes; the bill will die then if not acted on.",
+  "status_date": "2025-04-14",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Would bar a public utility from including in rates any costs (fuel, generation, grid upgrades) related to and reasonably attributable to serving commercial data centers, unless the charges fall solely on commercial data centers or are prorated by demand. Would also create a 14-member Special Commission for Data Center Planning to review grid and energy supply.",
+  "threshold": "Commercial data center with peak demand of 100 MW or greater",
+  "source": "https://www.ncleg.gov/BillLookUp/2025/H1002",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NC",
+  "bill": "HB 1063",
+  "session": "2025-2026",
+  "title": "Ratepayer and Resource Protection Act",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Rules, Calendar, and Operations 4/28/2026; no further action shown",
+  "status_date": "2026-04-28",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "clean_energy",
+   "water",
+   "reporting"
+  ],
+  "summary": "Would require a preconstruction disclosure of projected electricity and water use for any new data center and a Utilities Commission certificate of operation for large data centers, conditioned on on-site clean generation offsetting at least 25% of projected demand, compliance with DEQ water use standards favoring closed-loop or reclaimed water, and paying the infrastructure costs of electric, water and sewer service. Requires annual reports of actual energy and water use and bars large data centers from economic development incentives.",
+  "threshold": "Large data center: projected peak demand of 40 MW or greater, or projected annual water consumption over one billion liters",
+  "source": "https://www.ncleg.gov/BillLookUp/2025/H1063",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NC",
+  "bill": "HB 1180",
+  "session": "2025-2026",
+  "title": "Data Center Amendments",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Rules, Calendar, and Operations 5/4/2026; no further action shown",
+  "status_date": "2026-05-04",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would require each electric public utility to file a tariff for large-load data centers designed to make them responsible for the entire cost of serving them, with a minimum 10-year contract term, a take-or-pay minimum of 85% of requested service for at least 10 years, financial assurance against stranded costs, and advance notice of demand reductions. Also amends tax law relating to data centers.",
+  "threshold": "Aggregate demand of more than 20 MW",
+  "source": "https://www.ncleg.gov/BillLookUp/2025/H1180",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NC",
+  "bill": "HB 638",
+  "session": "2025-2026",
+  "title": "Equitable Escalation of Electricity Demand Act",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Energy and Public Utilities (then Finance, then Rules) 4/2/2025; no action since. The 2025-2026 biennium ends when the 2027 General Assembly convenes.",
+  "status_date": "2025-04-02",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Would make new data centers requiring dispatchable power responsible for providing it, by contracting with the local utility for new dispatchable generation or submitting their own plan to the Utilities Commission, with safeguards so cost overruns are not borne by ratepayers generally. Data centers receiving economic incentives would sign a memorandum of understanding, with recoupment of incentives on failure. Also places a fee on new EV charging stations and EVs.",
+  "threshold": null,
+  "source": "https://www.ncleg.gov/BillLookUp/2025/H638",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NC",
+  "bill": "SB 844",
+  "session": "2025-2026",
+  "title": "Affordable Energy Omnibus",
+  "effective_status": "Pending",
+  "status_detail": "Re-referred to Senate Appropriations/Base Budget, then Rules and Operations, 4/28/2026; no further action shown",
+  "status_date": "2026-04-28",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Part I (large-load cost allocation) would require a Utilities Commission certificate of operation before building or operating a large-load facility, with an environmental document and noise mitigation; for large-load data centers the local government would have to consent by local referendum.",
+  "threshold": "Large-load facility: actual or projected peak demand of 50 MW or greater",
+  "source": "https://www.ncleg.gov/BillLookUp/2025/S844",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "ND",
+  "bill": "HB 1579",
+  "session": "2025 (69th Legislative Assembly)",
+  "title": "AN ACT to provide for a legislative management study relating to the impact of large energy consumers on the state's electrical grid",
+  "effective_status": "Enacted",
+  "status_detail": "Passed both chambers; Governor signed 04/29; filed with Secretary of State 04/28 (dates as shown on overview page)",
+  "status_date": "2025-04-29",
+  "effective": null,
+  "topics": [
+   "grid"
+  ],
+  "summary": "Provides for a Legislative Management study of the impact of large energy consumers on the state's electrical grid.",
+  "threshold": null,
+  "source": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1579.html",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NE",
+  "bill": "LB 1010",
+  "session": "2026 (109th Legislature, 2nd Session)",
+  "title": "Adopt the Large Load Customer Regulation Act, provide for eminent domain relating to energy storage and regulation and taxation of energy storage resources, and change provisions relating to cryptocurrency mining operations and data centers",
+  "effective_status": "Enacted",
+  "status_detail": "Passed on Final Reading 49-0-0 on 2026-04-10; approved by Governor April 14, 2026",
+  "status_date": "2026-04-14",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "reporting",
+   "water"
+  ],
+  "summary": "Requires public power suppliers to set interconnection standards for large load customers (disclosures, a study fee of $50,000 or $1,000 per MW, site control, financial commitments), lets them set rates that fairly allocate system costs, and requires procedures for demand response and curtailment during grid emergencies. Data centers must file an annual report by September 30 covering electricity demand, water usage, incentives, efficiency measures and renewable commitments, bear all decommissioning costs, and enter a community benefit agreement with affected communities.",
+  "threshold": "Large load customer: new or expanded load over 20 MW at a single site; data center: peak demand of 10 MW or more",
+  "source": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=63217",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NE",
+  "bill": "LB 1261",
+  "session": "2026 (109th Legislature, 2nd Session)",
+  "title": "Prohibit the use of eminent domain to acquire certain privately owned electric generation facilities",
+  "effective_status": "Enacted",
+  "status_detail": "Passed on Final Reading 33-16-0 on 2026-04-10; approved by Governor April 14, 2026",
+  "status_date": "2026-04-14",
+  "effective": null,
+  "topics": [
+   "grid",
+   "energy_cost"
+  ],
+  "summary": "Bars consumer-owned utilities from using eminent domain to take a privately owned generation facility built to serve a single-site industrial customer with new load above 1,000 MW, if the facility is co-located, approved by the Nebraska Power Review Board and under a long-term contract with the utility. The industrial customer must pay all costs and system upgrade costs its project causes the utilities; applies to contracts entered on or before December 31, 2031.",
+  "threshold": "Industrial customer at a single site with new electric load greater than 1,000 MW",
+  "source": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=62918",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "A5466 / S4318",
+  "session": "2024-2025",
+  "title": "Requires BPU to study effects of data centers on electricity costs",
+  "effective_status": "Enacted",
+  "status_detail": "Approved P.L.2025, c.98",
+  "status_date": "2025-07-08",
+  "effective": "2025-07-08",
+  "topics": [
+   "energy_cost",
+   "reporting"
+  ],
+  "summary": "Requires BPU, within one year, to study the effect of data center electricity use on electricity costs in New Jersey, including whether other customers unreasonably subsidize data centers and whether a special data center tariff could mitigate rate increases, and to report to the Governor and Legislature within 15 months.",
+  "threshold": null,
+  "source": "https://www.njleg.state.nj.us/bill-search/2024/A5466",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "A796 / S731",
+  "session": "2026-2027",
+  "title": "Requires electric public utilities to develop and apply special rules for certain data centers to protect non-data center customers from increased costs",
+  "effective_status": "Enacted",
+  "status_detail": "Approved P.L.2026, c.32 (C.48:7-6.2)",
+  "status_date": "2026-07-07",
+  "effective": "2026-07-07",
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Requires BPU, within 12 months, to set standards for utility service to large data center customers so that other customers do not subsidize them or bear stranded costs; each utility must then petition for a large data center rate class and tariff within 180 days. Requires financial guarantees to pay for at least 85 percent of requested supply for 10 years, deposits or security, and priority curtailment of large data centers before residential customers in system emergencies.",
+  "threshold": "Set by BPU per utility; minimum size designation may not be greater than 50 MW",
+  "source": "https://www.njleg.state.nj.us/bill-search/2026/A796",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "S3379 / A4096",
+  "session": "2026-2027",
+  "title": "Requires data center owners and operators to submit semi-annual water and energy usage reports to BPU",
+  "effective_status": "Enacted",
+  "status_detail": "Approved P.L.2026, c.75 (C.48:3-87.15)",
+  "status_date": "2026-08-27",
+  "effective": "2026-08-27",
+  "topics": [
+   "reporting",
+   "water"
+  ],
+  "summary": "Requires the owner or operator of every data center in the state to file a water and energy usage report with BPU within six months (three months for data centers operating at least a year), then semi-annually for three years; BPU publishes the reports online within 30 days. Data centers receiving a state financial incentive must also report PUE, WUE, renewable energy factor and waste-heat metrics, which are kept confidential except in anonymized aggregate.",
+  "threshold": "None - applies to all data centers; excludes health care facilities' internal-use data centers",
+  "source": "https://www.njleg.state.nj.us/bill-search/2026/S3379",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "A3966 / S4400",
+  "session": "2026-2027",
+  "title": "Requires DEP to conduct study of short and long term effects of water use by large-scale data centers",
+  "effective_status": "Passed one chamber",
+  "status_detail": "A3966 (1R) passed Assembly 76-0-1 on 2026-10-29; received in Senate and referred to Senate Budget and Appropriations Committee. Companion S4400 also in Senate Budget and Appropriations (reported from Senate Environment and Energy 2026-10-08)",
+  "status_date": "2026-11-23",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Would require DEP, within one year, to evaluate the effects of water use by large-scale data centers on drinking water systems, wastewater systems and the environment, and report to the Governor and Legislature within 15 months. DEP may require data center owners and water utilities to submit water-use data for the study.",
+  "threshold": "Thresholds to be set by DEP in consultation with BPU",
+  "source": "https://www.njleg.state.nj.us/bill-search/2026/A3966",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "A2770",
+  "session": "2026-2027",
+  "title": "Establishes surcharge for electric public utility service to certain data centers during certain periods; establishes \"Grid Modernization Fund\" in BPU",
+  "effective_status": "Pending",
+  "status_detail": "In Assembly Telecommunications and Utilities Committee since introduction; no further action",
+  "status_date": "2026-01-13",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Would require each electric utility serving a large load data center to set a BPU-approved surcharge paid during periods of peak grid demand, with the money deposited in a Grid Modernization Fund used only for grid modernization.",
+  "threshold": "Monthly demand of at least 50 MW",
+  "source": "https://www.njleg.state.nj.us/bill-search/2026/A2770",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "A4696 / S2274",
+  "session": "2026-2027",
+  "title": "Requires owner or operator of data center to submit water and energy usage report to BPU",
+  "effective_status": "Pending",
+  "status_detail": "A4696 in Assembly Telecommunications and Utilities Committee; S2274 in Senate Environment and Energy Committee; no action since introduction",
+  "status_date": "2026-03-16",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "water"
+  ],
+  "summary": "Would require data center owners or operators to file quarterly water and energy usage reports with BPU, including PUE, WUE, renewable energy factor and energy reuse factor, with BPU publishing the information online within 30 days.",
+  "threshold": null,
+  "source": "https://www.njleg.state.nj.us/bill-search/2026/A4696",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "A4710",
+  "session": "2026-2027",
+  "title": "\"Clean Energy AI Incentivization Act\"; directs BPU to incentivize artificial intelligence centers to bring their own self-sufficient, clean energy",
+  "effective_status": "Pending",
+  "status_detail": "In Assembly Science, Innovation and Technology Committee since introduction",
+  "status_date": "2026-03-16",
+  "effective": null,
+  "topics": [
+   "clean_energy",
+   "grid"
+  ],
+  "summary": "Would direct BPU to set responsible infrastructure development standards for AI data centers and an incentive program (including tax credits) for those meeting them. Standards must require owners to build or be responsible for generation meeting the data center's energy needs and to include energy storage allowing operation without grid power in emergencies.",
+  "threshold": null,
+  "source": "https://www.njleg.state.nj.us/bill-search/2026/A4710",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "A4769",
+  "session": "2026-2027",
+  "title": "Requires certain State agencies to establish expedited approval and permitting procedures for artificial intelligence data centers powered by small modular nuclear reactors",
+  "effective_status": "Pending",
+  "status_detail": "In Assembly Telecommunications and Utilities Committee since introduction",
+  "status_date": "2026-03-19",
+  "effective": null,
+  "topics": [
+   "grid",
+   "clean_energy"
+  ],
+  "summary": "Would require BPU, DCA and DEP to adopt rules within 12 months creating expedited approval and permitting for AI data centers powered by on-site small modular reactors, including model expedited processes for local governments.",
+  "threshold": null,
+  "source": "https://www.njleg.state.nj.us/bill-search/2026/A4769",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "A5294 / S4402",
+  "session": "2026-2027",
+  "title": "\"Responsible Data Center Development and Resource Protection Act\"; establishes Statewide framework concerning siting, land use approval, energy sourcing, water use, and environmental impacts of large load data center development",
+  "effective_status": "Pending",
+  "status_detail": "A5294 in Assembly Science, Innovation and Technology Committee; S4402 in Senate Community and Urban Affairs Committee; no action since introduction",
+  "status_date": "2026-06-18",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "clean_energy",
+   "water",
+   "reporting"
+  ],
+  "summary": "Would require a large load data center developer, before applying for local site plan approval, to file a Data Center Resource Impact Statement (electricity, water use, environmental and economic information) with the State Planning Commission, BPU, DEP, EDA and the host municipality, and to show the project can support alternative electricity generation offsetting a substantial portion of its demand as determined by BPU.",
+  "threshold": "Peak electrical load of at least 25 MW",
+  "source": "https://www.njleg.state.nj.us/bill-search/2026/A5294",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "S680 / A1170",
+  "session": "2026-2027",
+  "title": "Requires energy usage plan for proposed artificial intelligence data centers and cryptocurrency mining facilities; requires all electricity for artificial intelligence data centers and cryptocurrency mining facilities to be derived from new clean energy sources",
+  "effective_status": "Pending",
+  "status_detail": "S680 reported from Senate Environment and Energy Committee and referred to Senate Budget and Appropriations Committee; A1170 in Assembly Telecommunications and Utilities Committee",
+  "status_date": "2026-03-16",
+  "effective": null,
+  "topics": [
+   "clean_energy",
+   "grid",
+   "water"
+  ],
+  "summary": "Once BPU finds that a majority of PJM states have similar rules, would require all electricity supplied to new AI data centers and cryptocurrency mining facilities, measured hourly, to come from new Class I renewable energy or newly built nuclear plants, and require a BPU-approved energy usage plan (covering cooling efficiency, water sourcing and heat reuse) before connecting to the grid.",
+  "threshold": null,
+  "source": "https://www.njleg.state.nj.us/bill-search/2026/S680",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NJ",
+  "bill": "A5462 / S4307",
+  "session": "2024-2025",
+  "title": "Requires electric public utilities to develop and apply special rules for large load customers to protect non-large load customers from increased costs",
+  "effective_status": "Vetoed",
+  "status_detail": "Passed both houses 2026-01-12; pocket veto - not acted on by Governor before end of session",
+  "status_date": "2026-01-20",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would have required each electric utility to file a BPU tariff for large load customers assigning them all attributable costs, protecting other customers from stranded costs, and requiring financial guarantees to pay for at least 85 percent of requested service for at least 10 years.",
+  "threshold": "Aggregate monthly demand of more than 100 MW",
+  "source": "https://www.njleg.state.nj.us/bill-search/2024/A5462",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NM",
+  "bill": "HB 93",
+  "session": "2025 Regular Session",
+  "title": "Advanced Grid Technology Plans",
+  "effective_status": "Enacted",
+  "status_detail": "Passed House 52-8 (03/05/2025) and Senate 37-4 (03/21/2025); signed by Governor April 8; Chapter 93",
+  "status_date": "2025-04-08",
+  "effective": "2025-07-01",
+  "topics": [
+   "grid",
+   "clean_energy",
+   "reporting"
+  ],
+  "summary": "Section 6 permits self-sourced power: a person may take electricity service from a 'qualified microgrid' under an electric service agreement with a utility. Energy from a qualified microgrid's self-source generation is not counted as retail sales under three cited statutes until 2035; by 2045 all energy it generates and sells must be from net-zero carbon resources, and operators must file compliance reports as the Public Regulation Commission requires.",
+  "threshold": "self-source generation resource capable of generating not less than twenty megawatts",
+  "source": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legType=B&legNo=93&year=25",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NM",
+  "bill": "SB 235",
+  "session": "2026 Regular Session",
+  "title": "Microgrid Oversight Act",
+  "effective_status": "Failed",
+  "status_detail": "Passed the Senate 22-20 on 02/14/2026; House Judiciary Committee action postponed indefinitely; current location 'Died (API.)'",
+  "status_date": "2026-02-15",
+  "effective": null,
+  "topics": [
+   "clean_energy",
+   "energy_cost",
+   "water",
+   "reporting",
+   "grid"
+  ],
+  "summary": "The Senate Conservation Committee substitute would have set renewable generation requirements for microgrids (40% rising to zero-carbon for 100% of generation by January 1, 2045), required annual reports to the Public Regulation Commission including total water use for generation and for cooling facilities the microgrid serves, and barred utility rate increases to cover microgrid infrastructure costs.",
+  "threshold": "microgrid capable of generating not less than twenty megawatts",
+  "source": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legType=B&legNo=235&year=26",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NY",
+  "bill": "A11560 / S10642",
+  "session": "2025-2026",
+  "title": "\"Responsible data center development act\" - Places a one year moratorium on the issuance of data center permits; requires utilities to establish an independent classification of service for large data centers; sets energy efficiency goals for data centers; provides for benefits for host communities; sets labor standards",
+  "effective_status": "Passed both chambers",
+  "status_detail": "Passed Assembly and Senate 2026-06-04 (A11560 substituted for S10642); delivered to governor 2026-12-11; no signature or veto shown on the legislature's page as of 2026-12-19",
+  "status_date": "2026-12-11",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "clean_energy",
+   "water",
+   "reporting"
+  ],
+  "summary": "Would bar DEC from issuing permits to large data centers for one year after the effective date, require a public hearing in the host community at least three months before any DEC permit, and require a DEC environmental impact report on data center electricity and water use. Would require electric, gas and water utilities to create a separate service classification for large energy use facilities, and require data centers with a peak load of 5 MW or more to source one third of electricity from renewables in 2030-2034, two thirds in 2035-2039 and 90 percent from 2040.",
+  "threshold": "Moratorium and hearing: peak demand of 20 MW or more ('large data center'); 'data center' defined at 1 MW; renewable sourcing at 5 MW peak load",
+  "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NY",
+  "bill": "A9107",
+  "session": "2025-2026",
+  "title": "Directs the public service commission to provide a class of service for facilities that use large amounts of energy",
+  "effective_status": "Pending",
+  "status_detail": "In Assembly Energy Committee; no action since re-referral at start of 2026 session",
+  "status_date": "2026-01-07",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would direct the PSC to create a separate class of service for large energy use facilities and require the electric company to enter into a contract with such a customer covering the electricity service.",
+  "threshold": "Uses or is able to use 20 MW or more (NAICS 518210 services)",
+  "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A9107&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NY",
+  "bill": "A9136",
+  "session": "2025-2026",
+  "title": "Requires new data centers to submit a thermal energy network feasibility assessment and to capture and reuse waste heat through a thermal energy network",
+  "effective_status": "Pending",
+  "status_detail": "In Assembly Energy Committee; no action since re-referral",
+  "status_date": "2026-01-07",
+  "effective": null,
+  "topics": [
+   "grid",
+   "clean_energy",
+   "reporting"
+  ],
+  "summary": "Would require the owner or operator of a new data center to file with the PSC a thermal energy network feasibility assessment identifying off-site thermal loads within one mile, and to design, build and operate the facility to capture and reuse waste heat through a thermal energy network.",
+  "threshold": "Aggregate IT load greater than 1 MW",
+  "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A9136&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NY",
+  "bill": "S6394B / A9086B",
+  "session": "2025-2026",
+  "title": "New York state sustainable data centers act - Regulates energy consumption by data centers; requires annual disclosure reporting; prohibits incentives in fossil fuel power purchase agreements with utilities",
+  "effective_status": "Pending",
+  "status_detail": "S6394B in Senate Energy and Telecommunications Committee (amended and recommitted 2026-05-30); A9086B in Assembly Energy Committee (amended and recommitted 2026-06-01)",
+  "status_date": "2026-06-01",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "clean_energy",
+   "water",
+   "energy_cost"
+  ],
+  "summary": "Would require operators of proposed regulated data centers to file a disclosure report with the PSC (projected energy use, energy sources, emissions, waste heat) and hold at least two public hearings, then file annual reports on energy consumption and water use that the PSC posts online. Official summary also says it prohibits incentives in fossil fuel power purchase agreements with utilities.",
+  "threshold": "Projected energy usage capacity of 20 MW or more ('regulated data center')",
+  "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A9086&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NY",
+  "bill": "S8037",
+  "session": "2025-2026",
+  "title": "Establishes a datacenter utility rate classification, providing targeted congestion management incentives for upstate New York, and regulating off-grid power connections for datacenter operations",
+  "effective_status": "Pending",
+  "status_detail": "In Senate Energy and Telecommunications Committee; no action since re-referral",
+  "status_date": "2026-01-07",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Would require utilities to file a tariff creating a special rate classification for commercial datacenter operations, provide congestion management incentives in eligible NYISO zones, and regulate off-grid power connections for datacenters.",
+  "threshold": "Owner/operator with aggregate statewide demand of 1 MW or greater must take the datacenter tariff; datacenters under 400 kW peak demand exempt",
+  "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S8037&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NY",
+  "bill": "S8536 / A9064",
+  "session": "2025-2026",
+  "title": "Prohibits electric corporations and gas corporations from passing along costs or increasing charges to ratepayers due to the building or operation of a data center or semiconductor fabrication plant, except to ratepayers associated with such facility",
+  "effective_status": "Pending",
+  "status_detail": "S8536 in Senate Energy and Telecommunications Committee; A9064 in Assembly Energy Committee; no action since re-referral",
+  "status_date": "2026-01-07",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would bar electric and gas utilities from passing along costs or raising charges resulting from the building or operation of a data center or semiconductor fabrication plant, except to the ratepayers involved with that facility.",
+  "threshold": null,
+  "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A9064&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NY",
+  "bill": "S8540A / A9039B",
+  "session": "2025-2026",
+  "title": "\"Accountability of costs for data centers act\" - requires each electric corporation, gas corporation and municipality to establish an independent classification of service for large energy use facilities; authorizes DPS to develop financial surety requirements",
+  "effective_status": "Pending",
+  "status_detail": "A9039B on Assembly third reading calendar (cal. 223), amended on third reading 2026-06-01, no floor vote recorded; S8540A in Senate Energy and Telecommunications Committee (amended and recommitted 2026-05-29)",
+  "status_date": "2026-06-01",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would require each electric corporation, gas corporation and municipal utility to set up a separate service classification for large energy use facilities, and authorize the Department of Public Service to develop financial surety requirements.",
+  "threshold": "Peak demand of 20 MW or more used for computing infrastructure, data processing, web hosting and similar services",
+  "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A9039&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NY",
+  "bill": "S8546 / A10049",
+  "session": "2025-2026",
+  "title": "Requires the public service commission to establish a grid modernization surcharge for the energy use of data centers and high-intensity data centers; establishes the grid modernization fund",
+  "effective_status": "Pending",
+  "status_detail": "S8546 in Senate Energy and Telecommunications Committee; A10049 in Assembly Energy Committee since 2026-01-30",
+  "status_date": "2026-01-30",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "clean_energy"
+  ],
+  "summary": "Would direct the PSC to set a grid modernization surcharge, collected by each electric corporation as a separate line item from covered data center accounts, with revenue going to a grid modernization fund for reliability, capacity expansion and clean energy integration.",
+  "threshold": "IT load exceeding 10 MW of electrical demand ('data center'); separate 'high-intensity data center' tier not read",
+  "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A10049&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NY",
+  "bill": "S8645",
+  "session": "2025-2026",
+  "title": "Authorizes ORES to issue siting permits for battery energy storage systems for use by data centers; requires data centers to submit carbon reduction plans",
+  "effective_status": "Pending",
+  "status_detail": "In Senate Energy and Telecommunications Committee since referral",
+  "status_date": "2026-01-07",
+  "effective": null,
+  "topics": [
+   "clean_energy",
+   "grid"
+  ],
+  "summary": "Would let the Office of Renewable Energy Siting issue siting permits for battery energy storage systems used by data centers regardless of capacity or co-location with renewables, and require data centers to submit carbon reduction plans.",
+  "threshold": "Anticipated IT load of at least 1 MW",
+  "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S8645&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "NY",
+  "bill": "S9144A / A10141A",
+  "session": "2025-2026",
+  "title": "Imposes a moratorium on the issuance of permits for new data centers; requires the public service commission to issue orders to minimize the impact of new data centers on electricity and gas rates",
+  "effective_status": "Pending",
+  "status_detail": "S9144A in Senate Environmental Conservation Committee; A10141A in Assembly Environmental Conservation Committee; both amended and recommitted 2026-05-12",
+  "status_date": "2026-05-12",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "water",
+   "reporting"
+  ],
+  "summary": "Would bar any state or local permit for siting, building or starting operation of a new data center until 90 days after DEC issues regulations and the PSC completes required actions. DEC would prepare an environmental impact report, and the PSC would report on rate impacts and issue orders so that all costs of serving new data centers are borne by the data center.",
+  "threshold": "Capable of using 20 MW of electricity or more",
+  "source": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A10141&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "OH",
+  "bill": "HB 176",
+  "session": "136th GA (2025-2026)",
+  "title": "Establish a universal regulatory sandbox program; establish specified requirements regarding data centers; levy a tax on certain data center owners",
+  "effective_status": "Passed both chambers",
+  "status_detail": "Senate passed amended 2026-12-16; House concurred in Senate amendments 2026-12-16; no governor action shown on the page as of 2026-12-19",
+  "status_date": "2026-12-16",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "water",
+   "reporting"
+  ],
+  "summary": "Requires new data centers above 100 MW (above 500 MW on a 'preferred location' such as a remediated brownfield, vacant space or former coal mine) to be supplied with all their electricity from listed sources that offset grid consumption; requires all direct costs of serving data centers, including transmission, to be recovered solely from data center operators; bars utilities from giving data centers the standard service offer; and requires each utility without an approved data center tariff to file one with PUCO within 60 days creating a separate data center rate class. Data center owners must measure and report consumptive water use quarterly to the Division of Water Resources, use best practices for water conservation, and monitor and report wastewater quality quarterly to Ohio EPA. Also changes sales and property tax exemptions and requires community benefit agreements.",
+  "threshold": "'Data center' = peak demand above 25 MW at a single location; electricity-offset mandate applies to new data centers above 100 MW (above 500 MW on a preferred location)",
+  "source": "https://www.legislature.ohio.gov/legislation/136/hb176/status",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "OH",
+  "bill": "HB 706",
+  "session": "136th GA (2025-2026)",
+  "title": "Impose certain minimum requirements on data center customers",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Energy Committee; no further action shown",
+  "status_date": "2026-02-25",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Bars electric distribution utilities from recovering data-center-caused distribution, transmission or generation costs from other customer classes unless PUCO finds it just and reasonable. Data center customers must sign PUCO-approved agreements with a minimum billing demand of at least 85% of contracted capacity and a minimum 12-year term, and post financial assurance covering dedicated facilities; exit fees and unused-capacity payments are credited to retail customers. PUCO must set statewide standards for load-study deposits and queue rules within six months.",
+  "threshold": "Data centers with aggregate monthly maximum demand above 25,000 kW (25 MW)",
+  "source": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb706/00_IN/pdf/",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "OH",
+  "bill": "HB 710",
+  "session": "136th GA (2025-2026)",
+  "title": "Prohibit public support for, and limit the construction of, new data centers",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House General Government Committee; no further action shown",
+  "status_date": "2026-02-25",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Bars state and local incentives for new data centers, bars building them on prime farmland (with an exception), public land or in platted residential neighborhoods, and bars eminent domain for them. A new data center could not be approved, permitted or interconnected unless the developer shows PUCO its load will not raise electricity rates for residential, agricultural or small business customers; compliance is presumed if it builds or contracts for new nuclear or natural gas generation equal to 100% of projected peak load. All generation, transmission, distribution and capacity costs must be borne by the developer, with financial assurances.",
+  "threshold": null,
+  "source": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb710/00_IN/pdf/",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "OH",
+  "bill": "HB 784",
+  "session": "136th GA (2025-2026)",
+  "title": "Require data center water consumption reports",
+  "effective_status": "Pending",
+  "status_detail": "Referred to House Energy Committee; no further action shown",
+  "status_date": "2026-03-25",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "A data center that withdraws waters of the state in any amount must measure its water use and report monthly to the Chief of the Division of Water Resources (total consumption, daily maximum, sources, and whether for cooling), plus an annual report by February 1 with efficiency measures. Bars data center NDAs that stop a political subdivision from commenting on the data center's water consumption; violators face a civil fine of up to $1,000.",
+  "threshold": "Any data center withdrawing waters of the state, in any amount",
+  "source": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb784/00_IN/pdf/",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "OH",
+  "bill": "SB 378",
+  "session": "136th GA (2025-2026)",
+  "title": "Enact the Responsible Water Use by Data Centers Act",
+  "effective_status": "Pending",
+  "status_detail": "Referred to Senate Public Utilities Committee; no further action shown",
+  "status_date": "2026-03-25",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Requires a data center consumptive use permit from the Chief of the Division of Water Resources before a data center withdraws waters of the state resulting in any consumptive use, with annual reports by permittees. No permit may be issued for, and no data center may make, a new or increased consumptive use of more than an average of five million gallons per day in any thirty-day period. Makes the owner or operator responsible for water and sewer infrastructure costs.",
+  "threshold": "Permit for any consumptive use; hard cap at an average of 5 million gallons per day over any 30-day period",
+  "source": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb378/00_IN/pdf/",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "OH",
+  "bill": "SB 381",
+  "session": "136th GA (2025-2026)",
+  "title": "Require PUCO approval to connect data centers to electrical grid",
+  "effective_status": "Pending",
+  "status_detail": "Referred to Senate Public Utilities Committee; no further action shown",
+  "status_date": "2026-03-25",
+  "effective": null,
+  "topics": [
+   "grid",
+   "energy_cost"
+  ],
+  "summary": "No one may formally apply to a utility or transmission owner for interconnection to power a data center without first receiving interconnection approval from PUCO. PUCO must reject a proposed interconnection agreement that is not in the public interest, would materially degrade grid reliability, or would materially increase residential electric rates, and may not approve one that does not make the data center owner bear the full cost of the necessary infrastructure changes.",
+  "threshold": "Bill text: aggregate monthly maximum demand greater than 'twenty-five thousand kilowatt hours' (includes cryptocurrency mining)",
+  "source": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb381/00_IN/pdf/",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "OK",
+  "bill": "HB 2992",
+  "session": "2026",
+  "title": "Data Center Customer Ratepayer Protection Act of 2026",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor 05/11/2026",
+  "status_date": "2026-05-11",
+  "effective": "2026-07-01",
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Requires every electric supplier (investor-owned, cooperative, municipal, public power) to keep separate tariffs and terms of service for large load customers, with credit requirements and a minimum 10-year term, so those customers reimburse all costs allocated to them under cost-causation principles. Rate regulators must protect residential, commercial and industrial customers from unjust rates caused by serving large loads. A large load customer buying land outside an industrial park or municipality must notify the Corporation Commission, county commissioners and abutting owners within 60 days or face a $1,500-per-day penalty.",
+  "threshold": "New data centers, crypto mining and AI computing facilities adding 75 MW or more per facility or in aggregate behind one point of interconnection after 2026-07-01",
+  "source": "http://www.oklegislature.gov/BillInfo.aspx?Bill=hb2992&Session=2600",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "OK",
+  "bill": "SB 259",
+  "session": "2026 (introduced 2025)",
+  "title": "Groundwater use; permitting, reporting and waste; data center cooling",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor 05/20/2026",
+  "status_date": "2026-05-20",
+  "effective": "2026-11-01",
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Adds to the definition of groundwater waste the use of groundwater for cooling at a data processing facility or data center through open-air evaporative cooling or any technology that consumes groundwater without recirculation. Groundwater permits for such facilities may be issued only if the applicant shows the cooling system is closed-loop, dielectric immersion, or comparably low-consumptive, as determined by the Oklahoma Water Resources Board. Also requires annual groundwater use reporting by permit holders and directs the Board to modernize reporting and enforce against waste.",
+  "threshold": null,
+  "source": "http://www.oklegislature.gov/BillInfo.aspx?Bill=sb259&Session=2600",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "OR",
+  "bill": "HB 3546",
+  "session": "2025 Regular Session",
+  "title": "Relating to large energy use facilities; and declaring an emergency",
+  "effective_status": "Enacted",
+  "status_detail": "Governor signed 2025-06-16; Chapter 323 (2025 Laws)",
+  "status_date": "2025-07-07",
+  "effective": "2025-06-16",
+  "topics": [
+   "energy_cost",
+   "grid",
+   "clean_energy",
+   "reporting"
+  ],
+  "summary": "Directs the Public Utility Commission to create a separate classification of service, with its own tariff schedule, for large energy use facilities, allocating or directly assigning the cost of serving them and mitigating the risk of unwarranted cost shifts to other customer classes. Requires electric companies to serve such facilities under a contract of 10 years or longer, and requires the commission to report to the Legislature each even-numbered year on load trends from these facilities (sunsets January 2, 2035).",
+  "threshold": "Facility that uses or is able to use 20 MW or more and is primarily engaged in NAICS 518210 services",
+  "source": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3546",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "PA",
+  "bill": "SB 146 (Act 21 of 2026)",
+  "session": "2025-2026",
+  "title": "Fiscal Code omnibus amendments - Article XVIII-B, Subarticle B (Energy and Water Reporting), sections 1811-B to 1816-B",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by the Governor July 12, 2026; Act No. 21 of 2026. House final passage 188-14 and Senate concurrence 46-4, both 2026-07-12.",
+  "status_date": "2026-07-12",
+  "effective": "2026-07-12",
+  "topics": [
+   "reporting",
+   "water"
+  ],
+  "summary": "Every data center operating in Pennsylvania must file an annual report with the Department of Environmental Protection, first due July 1, 2027, covering monthly energy consumption by source, peak-load energy use, total water consumption with maximum-day demand and water source, efficiency and on-site or off-site generation measures, and projected energy and water demand for the next year. Failure to report carries a civil penalty of $10,000 per day, paid into the local electric utility's low-income customer assistance program. DEP must publish an annual report on aggregate trends; proprietary information in individual reports is exempt from public disclosure.",
+  "threshold": "Peak electric demand of 10 MW or greater",
+  "source": "https://www.palegis.us/legislation/bills/2025/sb146",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "PA",
+  "bill": "HB 1834",
+  "session": "2025-2026",
+  "title": "An Act providing for the regulation of commercial data centers (clean firm energy requirements, contract filing, backup generation and curtailment standards, Data Center LIHEAP Enhancement Account)",
+  "effective_status": "Failed",
+  "status_detail": "Passed House 104-95 on 2026-03-24; referred to Senate Consumer Protection & Professional Licensure 2026-03-31; no further action. The 2025-2026 session has ended (palegis.us now lists it as a prior session, with the 2027-2028 session opening Jan. 5, 2027), and the bill was not enacted.",
+  "status_date": "2026-03-31",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "clean_energy",
+   "reporting"
+  ],
+  "summary": "As passed by the House (PN 3061): bars electric distribution companies from recovering from other ratepayers costs caused by a commercial data center, requires annual per-MW payments into a low-income energy assistance account, sets in-state clean firm energy procurement minimums (10% from 2027, 14.5% from 2030, 32% from 2035), and requires data centers to deploy backup generation or curtail before residential and small commercial customers in a grid emergency.",
+  "threshold": "Commercial data center with peak demand of 25 MW or greater",
+  "source": "https://www.palegis.us/legislation/bills/2025/hb1834",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "PA",
+  "bill": "HB 1924",
+  "session": "2025-2026",
+  "title": "An Act providing for Pennsylvania Public Utility Commission oversight of load forecasting, for access to confidential contracts and information and for annual report (Load Forecast Accountability Act)",
+  "effective_status": "Failed",
+  "status_detail": "Reported as amended from House Consumer Protection, Technology & Utilities, first consideration and laid on the table 2025-10-29; no further action on this bill. The 2025-2026 session has ended.",
+  "status_date": "2025-10-29",
+  "effective": null,
+  "topics": [
+   "grid"
+  ],
+  "summary": "Standalone bill for PUC oversight of utility load forecasts, access to confidential large-customer contracts and an annual report. The bill itself did not advance past the House table.",
+  "threshold": null,
+  "source": "https://www.palegis.us/legislation/bills/2025/hb1924",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "PA",
+  "bill": "HB 2150",
+  "session": "2025-2026",
+  "title": "Data Center Energy and Water Reporting Act",
+  "effective_status": "Failed",
+  "status_detail": "Passed House 133-68 on 2026-04-13; referred to Senate Environmental Resources & Energy 2026-04-23; no further action on this bill. The 2025-2026 session has ended (palegis.us now lists it as a prior session, with the 2027-2028 session opening Jan. 5, 2027), and the bill was not enacted.",
+  "status_date": "2026-04-23",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "water"
+  ],
+  "summary": "Would have required each data center to file an annual energy and water consumption report with DEP by July 1 each year, with a $10,000-per-day civil penalty for failing to report.",
+  "threshold": "Peak electric demand of 10 MW or greater",
+  "source": "https://www.palegis.us/legislation/bills/2025/hb2150",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "PA",
+  "bill": "HB 2246",
+  "session": "2025-2026",
+  "title": "An Act amending Title 27 (Environmental Resources), in water resources planning, further providing for State water plan and providing for covered data centers",
+  "effective_status": "Failed",
+  "status_detail": "Passed House 116-84 on 2026-04-27; referred to Senate Environmental Resources & Energy 2026-05-01; no further action. The 2025-2026 session has ended (palegis.us now lists it as a prior session, with the 2027-2028 session opening Jan. 5, 2027), and the bill was not enacted.",
+  "status_date": "2026-05-01",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Would have required developers of covered data centers to notify DEP before applying and report projected water use and sources, directed DEP to deny a request where there is a reasonably foreseeable risk of adverse impact on adjacent water users, and required post-construction monitoring with authority to order withdrawals to stop temporarily.",
+  "threshold": "Proposed consumptive water use exceeding 100,000 gallons per day over a 30-day period",
+  "source": "https://www.palegis.us/legislation/bills/2025/hb2246",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "PA",
+  "bill": "HB 2359",
+  "session": "2025-2026",
+  "title": "An Act amending the Tax Reform Code of 1971, in computer data center equipment incentive program (community protection plan, project footprint report, nondisclosure agreements)",
+  "effective_status": "Failed",
+  "status_detail": "Passed House 171-31 on 2026-06-30; referred to Senate Finance 2026-07-10; no further action. The 2025-2026 session has ended (palegis.us now lists it as a prior session, with the 2027-2028 session opening Jan. 5, 2027), and the bill was not enacted.",
+  "status_date": "2026-07-10",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "water"
+  ],
+  "summary": "Would have conditioned the data center sales-tax incentive on a community protection plan that includes a project footprint report (peak-hour energy use and supply sources, maximum water consumption, source and discharge, anticipated PUE and WUE, on-site or off-site generation plans), updated annually, plus a certification that no nondisclosure agreement was signed with a public agency.",
+  "threshold": "Requirements do not apply to a computer data center with peak electric demand under 10 MW",
+  "source": "https://www.palegis.us/legislation/bills/2025/hb2359",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "PA",
+  "bill": "HB 2372",
+  "session": "2025-2026",
+  "title": "An Act amending Title 66 (Public Utilities), in restructuring of electric utility industry (co-sponsorship memo: Pennsylvania Ratepayer Protection Act)",
+  "effective_status": "Failed",
+  "status_detail": "Referred to House Energy 2026-04-09; no further action. The 2025-2026 session has ended (palegis.us now lists it as a prior session, with the 2027-2028 session opening Jan. 5, 2027), and the bill was not enacted.",
+  "status_date": "2026-04-09",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Would have required hyperscale data centers to supply their own in-state baseload generation (new build or repurposed retired plants) and pay all of their own interconnection costs, and barred electric distribution companies from cross-subsidizing them from other rate classes.",
+  "threshold": "None in the bill; the PUC was to define 'hyperscale data center'",
+  "source": "https://www.palegis.us/legislation/bills/2025/hb2372",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "PA",
+  "bill": "SB 1408",
+  "session": "2025-2026",
+  "title": "Data Center Transparency Act (as amended; introduced as the Data Center Nondisclosure Agreement Prohibition Act)",
+  "effective_status": "Failed",
+  "status_detail": "Reported as amended from Senate Communications & Technology 2026-09-29; second consideration 2026-09-30; re-reported as amended from Senate Rules & Executive Nominations 2026-10-05 (PN 2007); never received a final Senate vote. The 2025-2026 session has ended (palegis.us now lists it as a prior session, with the 2027-2028 session opening Jan. 5, 2027), and the bill was not enacted.",
+  "status_date": "2026-10-05",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "reporting"
+  ],
+  "summary": "As last amended (PN 2007): voids nondisclosure agreements between public agencies and data centers, requires two public meetings and proof of a filed electric service application before a municipality approves a data center, bans data centers controlled by foreign entities of concern, and adds to the state's annual energy and water report a certification that the data center has mitigated or eliminated cost-shifting onto other ratepayers at least as strictly as the PUC's large load model tariff (Docket M-2025-3054271).",
+  "threshold": "Peak electric demand of 10 MW or greater",
+  "source": "https://www.palegis.us/legislation/bills/2025/sb1408",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "PA",
+  "bill": "SB 724",
+  "session": "2025-2026",
+  "title": "Data Center Fair Share Act",
+  "effective_status": "Failed",
+  "status_detail": "Referred to Senate Consumer Protection & Professional Licensure 2026-03-31; no further action. The 2025-2026 session has ended (palegis.us now lists it as a prior session, with the 2027-2028 session opening Jan. 5, 2027), and the bill was not enacted.",
+  "status_date": "2026-03-31",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Would have directed the PUC to regulate large load customers (deposits, 15-year minimum contract terms, exit fees, load ramping, curtailment ahead of other customers in emergencies), barred utilities from recovering from other ratepayers costs that would not have been incurred but for the large load customer, and required community benefits agreements and contributions to a Data Center LIHEAP Enhancement Fund.",
+  "threshold": "Data facility with gross aggregate electric peak demand of 25 MW or greater",
+  "source": "https://www.palegis.us/legislation/bills/2025/sb724",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "PA",
+  "bill": "SB 939",
+  "session": "2025-2026",
+  "title": "An Act establishing the Office of Transformation and Opportunity and the Artificial Intelligence, Data Center and Emerging Technology Regulatory Sandbox Program; and providing for permits for high impact data centers that have their own power",
+  "effective_status": "Failed",
+  "status_detail": "Amended in Senate Communications & Technology 2026-02-04 (PN 1424); never reported to the floor. The 2025-2026 session has ended (palegis.us now lists it as a prior session, with the 2027-2028 session opening Jan. 5, 2027), and the bill was not enacted.",
+  "status_date": "2026-02-04",
+  "effective": null,
+  "topics": [
+   "grid"
+  ],
+  "summary": "Would have created a state office and regulatory sandbox and an expedited permit track limited to high impact data centers that generate their own power at or above what a 50 MW operation requires (new generation, an uprate, or other listed sources).",
+  "threshold": "High impact data center: critical IT load of 50 MW or higher, generating its own power at or above 50 MW capacity",
+  "source": "https://www.palegis.us/legislation/bills/2025/sb939",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "RI",
+  "bill": "H 7270",
+  "session": "2026",
+  "title": "An Act Relating to Public Utilities and Carriers -- Public Utility Commission",
+  "effective_status": "Failed",
+  "status_detail": "House Corporations Committee recommended measure be held for further study 04/07/2026; no later action",
+  "status_date": "2026-04-07",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Per the official bill description, would have required the Public Utilities Commission to create a service classification for retail electricity consumers that are large energy use facilities.",
+  "threshold": null,
+  "source": "https://status.rilegislature.gov/bill_history_report.aspx?year=2026&bills=7270",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "RI",
+  "bill": "H 7331",
+  "session": "2026",
+  "title": "An Act Relating to Public Utilities and Carriers -- Public Utilities Commission",
+  "effective_status": "Failed",
+  "status_detail": "House Corporations Committee recommended measure be held for further study 04/07/2026; no later action",
+  "status_date": "2026-04-07",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "water",
+   "reporting"
+  ],
+  "summary": "Would have required costs of electric generation, transmission or distribution facilities needed to serve a data center to be borne exclusively by that data center, barred recovery from residential and non-data-center commercial customers, and required dedicated rate classes or tariffs. Would also have required annual reports to the Department of Environmental Management on average and peak daily water withdrawal, cooling technology and water reuse.",
+  "threshold": "projected or actual electric demand of 50 MW or greater at a single site",
+  "source": "https://status.rilegislature.gov/bill_history_report.aspx?year=2026&bills=7331",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "RI",
+  "bill": "S 2427",
+  "session": "2026",
+  "title": "An Act Relating to Public Utilities and Carriers -- Public Utility Commission",
+  "effective_status": "Failed",
+  "status_detail": "Senate Commerce Committee recommended measure be held for further study 03/10/2026; no later action",
+  "status_date": "2026-03-10",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Per the official bill description, would have directed the Public Utilities Commission to create a classification of service for retail electricity consumers that are large energy use facilities.",
+  "threshold": null,
+  "source": "https://status.rilegislature.gov/bill_history_report.aspx?year=2026&bills=2427",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "RI",
+  "bill": "S 2776",
+  "session": "2026",
+  "title": "An Act Relating to Public Utilities and Carriers -- Public Utilities Commission",
+  "effective_status": "Failed",
+  "status_detail": "Senate Commerce Committee recommended measure be held for further study 03/10/2026; no later action",
+  "status_date": "2026-03-10",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Per the official bill description, would have required certain data centers that need large amounts of electricity to fund the cost of necessary infrastructure improvements needed to supply that power.",
+  "threshold": null,
+  "source": "https://status.rilegislature.gov/bill_history_report.aspx?year=2026&bills=2776",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "SC",
+  "bill": "H. 4583",
+  "session": "2025-2026 (126th)",
+  "title": "South Carolina Data Center Responsibility Act",
+  "effective_status": "Failed",
+  "status_detail": "Referred to House Labor, Commerce and Industry; no committee action; last entries are sponsor additions. 126th session (2025-2026) has ended, so the bill died without action.",
+  "status_date": "2026-02-18",
+  "effective": null,
+  "topics": [
+   "grid",
+   "water",
+   "reporting"
+  ],
+  "summary": "Would add Chapter 81 to Title 39 requiring a data center to operate with complete energy independence (100% of demand generated on site, no interconnection to state-funded utilities or any public power grid) and to use a closed-loop water or liquid cooling system with zero net water withdrawal and zero wastewater discharge. Includes reporting of water usage metrics.",
+  "threshold": "Any facility over 5,000 square feet housing computer systems",
+  "source": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4583&session=126&summary=B",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "SC",
+  "bill": "S. 724",
+  "session": "2025-2026 (126th)",
+  "title": "Commercial Data Center Water Usage Report",
+  "effective_status": "Failed",
+  "status_detail": "Referred to Senate Judiciary; no action after first reading. 126th session (2025-2026) has ended.",
+  "status_date": "2026-01-13",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Would add Section 58-27-835 requiring a commercial data center that consumes three million or more gallons of water per month to report annually by January 31 to the Department of Environmental Services the volume of surface water, groundwater or other water it used, with civil penalties.",
+  "threshold": "Peak demand of 100 MW or greater and 3 million or more gallons of water per month",
+  "source": "https://www.scstatehouse.gov/billsearch.php?billnumbers=724&session=126&summary=B",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "SC",
+  "bill": "S. 784",
+  "session": "2025-2026 (126th)",
+  "title": "Energy",
+  "effective_status": "Failed",
+  "status_detail": "Referred to Senate Judiciary; scrivener's error corrected 01/14/26; no further action. 126th session (2025-2026) has ended.",
+  "status_date": "2026-01-14",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "water",
+   "reporting"
+  ],
+  "summary": "Broad energy bill that would add Section 58-37-835 setting terms and conditions of electric service to commercial data centers (including a contract term of at least fifteen years, minimum billing requirements and collateral) and Section 58-37-836 requiring reports to the Department of Environmental Services on surface and ground water used by commercial data centers. Also cuts off data center sales tax exemptions for taxpayers not qualified by May 30, 2025.",
+  "threshold": "Commercial data center: 100 MW or greater (as read in bill text)",
+  "source": "https://www.scstatehouse.gov/billsearch.php?billnumbers=784&session=126&summary=B",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "SC",
+  "bill": "S. 867",
+  "session": "2025-2026 (126th)",
+  "title": "Data Center Development Act",
+  "effective_status": "Failed",
+  "status_detail": "Reported favorable by Senate Agriculture and Natural Resources 04/28/26; never received a floor vote; last entry a scrivener's correction 05/06/26. 126th session (2025-2026) has ended.",
+  "status_date": "2026-05-06",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "water",
+   "reporting"
+  ],
+  "summary": "Would create a Data Center Development Office in the Department of Environmental Services and require a state siting permit, tiered by connected load, with water use effectiveness limits (2.0 L/kWh for Tier 1 and 2, 1.5 for Tier 3), operational efficiency standards, annual reports, infrastructure adequacy and environmental assessments, decommissioning assurance, and a Public Service Commission role on rates and cost allocation. States that it does not preempt local land use authority.",
+  "threshold": "Data centers of 1 MW or more; Tier 1 1-10 MW, Tier 2 11-50 MW, Tier 3 over 50 MW",
+  "source": "https://www.scstatehouse.gov/billsearch.php?billnumbers=867&session=126&summary=B",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "SC",
+  "bill": "S. 902",
+  "session": "2025-2026 (126th)",
+  "title": "Data Center Siting Act",
+  "effective_status": "Failed",
+  "status_detail": "Referred to Senate Judiciary 02/10/26; no further action. 126th session (2025-2026) has ended.",
+  "status_date": "2026-02-10",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "water",
+   "reporting"
+  ],
+  "summary": "Would require a certificate from the Public Service Commission before a data center may begin operations, with tiered review, water use effectiveness limits (2.0 L/kWh for Tier 1 and 2), operational efficiency standards, annual compliance reporting, infrastructure adequacy and environmental assessments, decommissioning assurance, and PSC oversight of rates and cost allocation. States that it does not preempt local land use authority.",
+  "threshold": "Data centers of 1 MW or more; Tier 1 1-10 MW, Tier 2 11-50 MW, Tier 3 over 50 MW",
+  "source": "https://www.scstatehouse.gov/billsearch.php?billnumbers=902&session=126&summary=B",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "SD",
+  "bill": "HB 1038",
+  "session": "2026",
+  "title": "An Act to allow the Public Utilities Commission to assess actual costs to data centers that are customers of public utilities",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by the Governor 2026-03-30 (House 60-5, Senate 32-2, House concurred 67-0)",
+  "status_date": "2026-03-30",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Lets the Public Utilities Commission charge a data center customer of a public utility the actual cost of processing its request for a contract with deviations or other electric service agreement. 'Data center' includes digital currency mining.",
+  "threshold": "Peak demand of 10 MW or greater",
+  "source": "https://sdlegislature.gov/Session/Bill/26923",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "SD",
+  "bill": "SB 135",
+  "session": "2026",
+  "title": "Data Center Bill of Rights for Citizens (An Act to protect residents from increased utility costs and utility shortages caused by data centers and clarify authority to regulate data centers)",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by the Governor 2026-03-30 (Senate 34-0, House 60-7, Senate concurred 33-1)",
+  "status_date": "2026-03-30",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "water",
+   "reporting"
+  ],
+  "summary": "Requires electricity providers to keep separate service terms for data centers under which the data center reimburses all costs fairly attributed to it, including if it leaves or cuts load. Bars the state from preempting local data center ordinances. Requires operators to notify local water providers of projected water use, obtain compatibility determinations presented to the Board of Water Management, stay within board-set water limits, and file semi-annual public water-use reports.",
+  "threshold": "Peak demand of 10 MW or greater",
+  "source": "https://sdlegislature.gov/Session/Bill/27028",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "SD",
+  "bill": "HB 1301",
+  "session": "2026",
+  "title": "An Act to limit costs and risks associated with electricity use by data centers and impose a moratorium",
+  "effective_status": "Failed",
+  "status_detail": "House State Affairs deferred to the 41st legislative day (10-2), which kills the bill",
+  "status_date": "2026-02-18",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "reporting"
+  ],
+  "summary": "Would have required utilities to ensure data centers pay the full cost of their service and upgrades, required large data centers to propose self-supply, file annual public reports and post decommissioning bonds, and imposed a moratorium on new or expanded large data centers through June 30, 2027.",
+  "threshold": "'Large data center': peak demand of 20 MW or greater",
+  "source": "https://sdlegislature.gov/Session/Bill/27287",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "SD",
+  "bill": "SB 235",
+  "session": "2026",
+  "title": "An Act to protect residents from increased utility costs and utility shortages caused by data centers, to clarify authority to regulate data centers, and to modify provisions pertaining to the purchasing of goods and services by a data center",
+  "effective_status": "Failed",
+  "status_detail": "Senate State Affairs: do-pass-as-amended motion failed 4-5; deferred to the 41st legislative day 5-4",
+  "status_date": "2026-02-18",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Per its title, would have paired utility-cost protections and local regulatory authority over data centers with changes to data center purchasing (sales tax) provisions. Bill text was not read.",
+  "threshold": null,
+  "source": "https://sdlegislature.gov/Session/Bill/27290",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "TN",
+  "bill": "HB 1847 / SB 2128",
+  "session": "114th General Assembly (2026)",
+  "title": "AN ACT to amend Tennessee Code Annotated, Title 5; Title 6; Title 7; Title 13 and Title 65, relative to data centers",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by Governor 05/07/2026; assigned Public Chapter 961 on 05/18/2026",
+  "status_date": "2026-05-18",
+  "effective": "2026-05-07",
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "As enacted, generally prohibits a municipality or electric utility from paying or absorbing the cost of electrical infrastructure incurred to serve a data center, with limited exceptions for general system improvements and standard reimbursement policies. Also authorizes a data center to buy power from an in-state independent power producer, including by direct behind-the-meter interconnection. Applies to conduct and contracts entered into, amended or renewed on or after July 1, 2026.",
+  "threshold": "Projected peak electric demand of 50 MW or more during the first three years of operation",
+  "source": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1847&GA=114",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "TN",
+  "bill": "HB 2392 / SB 2653",
+  "session": "114th General Assembly (2026)",
+  "title": "Tennessee Data Center Impact Review Act",
+  "effective_status": "Failed",
+  "status_detail": "House: taken off notice in Agriculture and Natural Resources Subcommittee 03/18/2026. Senate companion assigned to General Subcommittee of Commerce and Labor 04/07/2026. 114th General Assembly has ended.",
+  "status_date": "2026-04-07",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Beginning January 1, 2027, would have prohibited operating a data center without a permit from the water and wastewater operator board of certification, with an application naming each water utility that will serve the facility and board oversight of compliance.",
+  "threshold": "Power capacity of more than 20 MW",
+  "source": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB2392&GA=114",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "TN",
+  "bill": "HB 2456 / SB 2112",
+  "session": "114th General Assembly (2026)",
+  "title": "AN ACT ... relative to data centers (data center registration and utility usage reporting)",
+  "effective_status": "Failed",
+  "status_detail": "Failed in House Business and Utilities Subcommittee 03/18/2026; Senate companion assigned to General Subcommittee of State and Local Government 03/24/2026",
+  "status_date": "2026-03-24",
+  "effective": null,
+  "topics": [
+   "reporting",
+   "water"
+  ],
+  "summary": "As introduced, would have required certain data centers to register with the Department of Revenue and required fuel suppliers and electric and water utilities serving them to report usage and rates to the department, which would compile and publish the information.",
+  "threshold": null,
+  "source": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB2456&GA=114",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "TX",
+  "bill": "SB 1929",
+  "session": "2023 (88R)",
+  "title": "Relating to the registration of virtual currency mining facilities in the ERCOT power region that demand a large interruptible load",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by the Governor 06/09/2023; effective 9/1/23",
+  "status_date": "2023-06-09",
+  "effective": "2023-09-01",
+  "topics": [
+   "grid",
+   "reporting"
+  ],
+  "summary": "Requires virtual currency mining facilities in the ERCOT region that demand a large interruptible load to register. Covers crypto mining only, not data centers generally.",
+  "threshold": "More than 75 MW total load, interruptible (virtual currency mining only)",
+  "source": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=SB1929",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "TX",
+  "bill": "SB 6",
+  "session": "2025 (89R)",
+  "title": "Relating to the planning for, interconnection and operation of, and costs related to providing service for certain electrical loads and to the generation of electric power by a water supply or sewer service corporation",
+  "effective_status": "Enacted",
+  "status_detail": "Signed by governor; effective immediately",
+  "status_date": "2025-06-20",
+  "effective": "2025-06-20",
+  "topics": [
+   "grid",
+   "energy_cost"
+  ],
+  "summary": "Directs the PUC to set interconnection standards for large loads in ERCOT, including disclosure of duplicate requests, proof of site control, study fees of at least $100,000 and financial security, and requires large loads to contribute to interconnection costs. Requires notice to ERCOT and PUC review before an existing generator is co-located with a new large load, lets ERCOT direct large loads with on-site backup generation to run it or curtail in emergencies, and creates a competitively procured demand-reduction program for loads of 75 MW or more.",
+  "threshold": "75 MW or more at a single site; PUC may set a lower threshold",
+  "source": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB6",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "TX",
+  "bill": "HB 529",
+  "session": "2027 (90R, prefiled)",
+  "title": "Relating to water conservation plans, data center and related facility water use and wastewater reporting, water resource impact assessments, notice to local entities, public participation, and public disclosure; providing for enforcement and fees",
+  "effective_status": "Pending",
+  "status_detail": "Prefiled for the 2027 regular session; last action 'Filed'",
+  "status_date": "2026-11-09",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "As introduced: creates a state registration program for covered data centers, with water conservation plans, water resource impact assessments before operation, annual water-use reporting, notice to affected local governments and water providers, and public hearings. Projects may not be split into separate facilities to avoid the thresholds.",
+  "threshold": "At least 75 MW aggregate electric demand (including on-site generation) or at least 300,000 gallons of water in any 30-day period",
+  "source": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB529",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "TX",
+  "bill": "SB 32",
+  "session": "2027 (90R, prefiled)",
+  "title": "Relating to the issuance by the Public Utilities Commission of Texas of a permit for the construction of a large computational load site; providing an administrative penalty",
+  "effective_status": "Pending",
+  "status_detail": "Prefiled for the 2027 regular session; last action 'Filed'",
+  "status_date": "2026-11-09",
+  "effective": null,
+  "topics": [
+   "grid",
+   "water"
+  ],
+  "summary": "As introduced: requires a PUC permit, developed with TCEQ, before construction begins at a large computational load site. The commission must consider the site's planned water and energy use, environmental impacts, and effects on grid reliability, and may deny, suspend or revoke a permit; application information would be confidential.",
+  "threshold": "Aggregate electric demand of at least 75 MW",
+  "source": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB32",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "TX",
+  "bill": "SB 33",
+  "session": "2027 (90R, prefiled)",
+  "title": "Relating to the recovery of costs related to providing electricity service to customers at a computational load site",
+  "effective_status": "Pending",
+  "status_detail": "Prefiled for the 2027 regular session; last action 'Filed'",
+  "status_date": "2026-11-09",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "As introduced: directs the PUC to assign the transmission costs of customers at computational load sites to a separate rate class made up only of those customers, and lets the PUC require minimum demand charges or contract terms to keep those costs off other customers. PUC rules would be due by September 1, 2028.",
+  "threshold": null,
+  "source": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB33",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "TX",
+  "bill": "SB 338",
+  "session": "2027 (90R, prefiled)",
+  "title": "Relating to data centers",
+  "effective_status": "Pending",
+  "status_detail": "Prefiled for the 2027 regular session; last action 'Filed'",
+  "status_date": "2026-11-12",
+  "effective": null,
+  "topics": [
+   "water",
+   "reporting",
+   "grid"
+  ],
+  "summary": "As introduced: requires data centers to register with the PUC as large loads and to use an approved cooling method (closed-cycle recirculating, dry, saline-water or water-efficient systems) before interconnecting to the ERCOT grid, with disconnection for noncompliance. Operators must file cooling-water estimates and sources before interconnection and report water use annually to the PUC. Conditions school-district and municipal tax abatements for data centers on the same cooling and water-reporting terms.",
+  "threshold": "Data center sites of at least 100,000 square feet (no MW threshold in the introduced text)",
+  "source": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB338",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "UT",
+  "bill": "HB 507",
+  "session": "2026 General Session",
+  "title": "State Coordination of Regional and Local Economic Development Projects Amendments",
+  "effective_status": "Enacted",
+  "status_detail": "Governor signed 2026-03-25",
+  "status_date": "2026-03-25",
+  "effective": "2026-05-06",
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Beginning May 6, 2027, bars political subdivisions from giving an incentive to a large load data center except inside a regionally significant development zone or under listed exceptions. Lets a county levy an energy excise tax of up to 6% of the delivered value of gas and electricity on large load customers and qualifying data centers on unincorporated land.",
+  "threshold": "'Large load data center' = a large load customer under Utah Code 54-26-101 that is also a qualifying data center (54-26-101, from SB 132 of 2025, uses 100 MW)",
+  "source": "https://le.utah.gov/~2026/bills/static/HB0507.html",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "UT",
+  "bill": "HB 76",
+  "session": "2026 General Session",
+  "title": "Data Center Water Transparency Amendments",
+  "effective_status": "Enacted",
+  "status_detail": "Governor signed 2026-03-23",
+  "status_date": "2026-03-23",
+  "effective": "2026-05-06",
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Requires land use authorities to notify the Division of Water Rights, the Division of Water Quality and the water provider before approving a new large data center. Operators of a new large data center must, 90 to 360 days before construction, notify the water provider of anticipated water needs and report estimated annual withdrawal, discharge treatment and reuse plans to the Division of Water Rights, and report annually; the state engineer can enforce a failure to report.",
+  "threshold": "Annual water withdrawal of 75 acre-feet or more and buildings totalling 10,000 sq ft or more; 'new' = begins operations on or after 2026-07-01",
+  "source": "https://le.utah.gov/~2026/bills/static/HB0076.html",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "UT",
+  "bill": "SB 132",
+  "session": "2025 General Session",
+  "title": "Electric Utility Amendments",
+  "effective_status": "Enacted",
+  "status_detail": "Governor signed 2025-03-25",
+  "status_date": "2025-03-25",
+  "effective": "2025-05-07",
+  "topics": [
+   "energy_cost",
+   "grid"
+  ],
+  "summary": "Creates Utah Code Title 54, Chapter 26, Large-Scale Electric Service Requirements: alternative processes and contracting procedures for serving customers with large electrical loads, a framework for closed private and connected generation systems, and accounting and transparency requirements to protect retail customers. Requires the Public Service Commission to investigate a large load flexible tariff and to review the program periodically and report to the Legislature.",
+  "threshold": "New service expected to reach cumulative demand of 100 MW or more within five years",
+  "source": "https://le.utah.gov/~2025/bills/static/SB0132.html",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "UT",
+  "bill": "HB 585",
+  "session": "2026 General Session",
+  "title": "Data Center Amendments",
+  "effective_status": "Failed",
+  "status_detail": "Returned to House Rules; enacting clause struck and bill filed (not passed) at end of session",
+  "status_date": "2026-03-06",
+  "effective": null,
+  "topics": [
+   "reporting"
+  ],
+  "summary": "Would have required large data centers to report energy use to electrical corporations, electrical corporations to report to the Public Service Commission, and the commission to report to the Legislature, with enforcement mechanisms.",
+  "threshold": null,
+  "source": "https://le.utah.gov/~2026/bills/static/HB0585.html",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "UT",
+  "bill": "SB 282",
+  "session": "2026 General Session",
+  "title": "Electrical Grid Amendments",
+  "effective_status": "Failed",
+  "status_detail": "Senate committee motion to recommend failed 2-3-3 (2026-02-18); returned to Rules; enacting clause struck and bill filed (not passed)",
+  "status_date": "2026-03-06",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "reporting"
+  ],
+  "summary": "Would have required large load contracts to show net positive or neutral impacts on reliability and retail customer costs, include reciprocal benefit provisions, require financial security from large load customers before construction, and require annual resource use reports.",
+  "threshold": null,
+  "source": "https://le.utah.gov/~2026/bills/static/SB0282.html",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "VA",
+  "bill": "HB 496",
+  "session": "2026",
+  "title": "Certain data from water users; water use consumption for domestic, etc., purposes, data centers",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor; Acts of Assembly Chapter 623",
+  "status_date": "2026-04-13",
+  "effective": "2027-01-01",
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Requires any water user that must register withdrawal and use data with the State Water Control Board and that provides water to another person offsite to report, on its regular schedule, the monthly volume of potable water and, separately, reclaimed water supplied to data centers holding a DEQ air permit, and to other use categories where available without billing system changes.",
+  "threshold": "Data centers with an air permit issued by DEQ",
+  "source": "https://lis.virginia.gov/bill-details/20261/HB496",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "VA",
+  "bill": "HB 507",
+  "session": "2026",
+  "title": "Data centers; permit requirements, emission limits for certain engine-generator sets",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor; Acts of Assembly Chapter 397",
+  "status_date": "2026-04-08",
+  "effective": "2026-07-01",
+  "topics": [
+   "clean_energy"
+  ],
+  "summary": "Prohibits the Department of Environmental Quality from issuing an air permit for any data center application submitted on or after July 1, 2026 unless the emission limit for each engine-generator is equal to or less than the emissions achieved by a Tier 4 equivalent engine-generator.",
+  "threshold": null,
+  "source": "https://lis.virginia.gov/bill-details/20261/HB507",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "VA",
+  "bill": "SB 253",
+  "session": "2026",
+  "title": "Electric utilities; pilot programs for energy assistance and weatherization for certain individuals",
+  "effective_status": "Enacted",
+  "status_detail": "Governor's recommendations partly adopted 4/22/2026; approved by Governor, Acts of Assembly Chapter 1124",
+  "status_date": "2026-05-14",
+  "effective": "2026-07-01",
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Among other provisions, directs Dominion Energy Virginia to propose, in rate proceedings commencing after January 1, 2027 and before July 1, 2033, that certain capacity procurement and distribution infrastructure costs be allocated to its customer class for very large, high-load-factor customers. Certain manufacturing, industrial or warehousing customers other than data storage may elect to stay on their existing rate schedule. Also extends low-income weatherization pilot funding and allows securitization of deferred fuel costs.",
+  "threshold": "Customer class for contracted or measured demand of 25 MW or greater and average annual load factor of 75% or greater",
+  "source": "https://lis.virginia.gov/bill-details/20261/SB253",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "VA",
+  "bill": "SB 553",
+  "session": "2026",
+  "title": "Certain data from water users; water use consumption for domestic, etc., purposes, data centers",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor; Acts of Assembly Chapter 896",
+  "status_date": "2026-04-13",
+  "effective": "2027-01-01",
+  "topics": [
+   "water",
+   "reporting"
+  ],
+  "summary": "Requires any water user that must register withdrawal and use data with the State Water Control Board and that provides water to another person offsite to report, on its regular schedule, the monthly volume of potable water and, separately, reclaimed water supplied to data centers holding a DEQ air permit, and to other use categories where available without billing system changes.",
+  "threshold": "Data centers with an air permit issued by DEQ",
+  "source": "https://lis.virginia.gov/bill-details/20261/SB553",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "VA",
+  "bill": "HB 503",
+  "session": "2026 (continued to 2027)",
+  "title": "Electric utilities; cost recovery, costs substantially related to serving data center customers",
+  "effective_status": "Pending",
+  "status_detail": "Continued to 2027 in House Labor and Commerce committee (voice vote)",
+  "status_date": "2026-02-12",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would prohibit utility costs that are substantially related to serving data center customers, and that would not have been incurred but for their demand, from being included in rates approved by the State Corporation Commission unless the rates are designed to recover those costs solely or substantially from data center customers.",
+  "threshold": "Data centers with a peak demand of 100 MW or greater",
+  "source": "https://lis.virginia.gov/bill-details/20261/HB503",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "VA",
+  "bill": "SB 466",
+  "session": "2026 (continued to 2027)",
+  "title": "Electric utilities; cost recovery, costs substantially related to serving data center customers",
+  "effective_status": "Pending",
+  "status_detail": "Continued to 2027 in Senate Commerce and Labor committee (14-Y 0-N)",
+  "status_date": "2026-02-12",
+  "effective": null,
+  "topics": [
+   "energy_cost"
+  ],
+  "summary": "Would prohibit the costs of constructing or extending electric distribution infrastructure that primarily serves the load of a data center, including associated land acquisition, from being recovered from any other customer.",
+  "threshold": null,
+  "source": "https://lis.virginia.gov/bill-details/20261/SB466",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "VT",
+  "bill": "H.727",
+  "session": "2025-2026",
+  "title": "An act relating to sustainable data center deployment",
+  "effective_status": "Vetoed",
+  "status_detail": "Passed House and Senate; vetoed by Governor; veto sustained in the House, Yeas 83, Nays 52",
+  "status_date": "2026-05-29",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "grid",
+   "water",
+   "reporting"
+  ],
+  "summary": "Would have required a data center to take electric service under a PUC-reviewed large load service contract of at least 10 years that insulates other ratepayer classes from data center costs, with minimum payments, collateral against stranded costs and demand-side management. Would have required quarterly public reports of water and energy use, closed-loop (or approved alternative) cooling, and groundwater or surface water withdrawal permits.",
+  "threshold": "uses or is able to use 20 megawatts or more of power",
+  "source": "https://legislature.vermont.gov/bill/status/2026/H.727",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "WA",
+  "bill": "SB 5135",
+  "session": "2027-28",
+  "title": "Concerning a data center per kilowatt hour fee to improve household energy efficiency and affordability",
+  "effective_status": "Pending",
+  "status_detail": "Prefiled for introduction 2026-12-18 (2027 regular session)",
+  "status_date": "2026-12-18",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "reporting"
+  ],
+  "summary": "Would impose a fee of two cents per kilowatt-hour on the electricity consumption of covered data centers beginning October 1, 2027, including electricity from on-site generation, collected quarterly by the Department of Revenue. Revenue would go to a Washington energy affordability account for energy assistance, weatherization and home energy upgrades.",
+  "threshold": null,
+  "source": "https://lawfilesext.leg.wa.gov/biennium/2027-28/Pdf/Bills/Senate%20Bills/5135.pdf",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "WA",
+  "bill": "E2SHB 2515",
+  "session": "2025-26",
+  "title": "Addressing emerging large energy use facilities",
+  "effective_status": "Failed",
+  "status_detail": "Passed House 51-41 (2026-02-14); Senate Environment, Energy & Technology do pass as amended, referred to Ways & Means; returned to House Rules by resolution at end of session",
+  "status_date": "2026-03-12",
+  "effective": null,
+  "topics": [
+   "energy_cost",
+   "clean_energy",
+   "water",
+   "reporting",
+   "grid"
+  ],
+  "summary": "As passed by the House, would have required emerging large energy use facilities to operate under a utility tariff or policy, publish reports on their water and energy use, disclose interconnection requests, and for new or expanded facilities use new renewable or nonemitting electricity for 80 percent of needs by 2030 and 100 percent by 2045. It also barred no-cost cap-and-invest allowances from being used to offset costs for these facilities.",
+  "threshold": "Contract demand of 20 MW or more (House bill report)",
+  "source": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2515-S2.E%20HBR%20APH%2026.pdf",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "WV",
+  "bill": "HB 2014",
+  "session": "2025 RS",
+  "title": "Certified Microgrid Program",
+  "effective_status": "Enacted",
+  "status_detail": "Approved by Governor 4/30/2025; Chapter 112, Acts, Regular Session, 2025",
+  "status_date": "2025-04-30",
+  "effective": "2025-07-11",
+  "topics": [
+   "grid",
+   "energy_cost"
+  ],
+  "summary": "Establishes a certified microgrid development program and a high impact data center program, allowing certified microgrid districts to generate power for data centers and letting the Public Service Commission approve special contracts with rates that vary from a utility's tariff. Certified microgrid districts and high impact data centers are exempt from county or municipal zoning, noise, viewshed, lighting, land use and building permit requirements.",
+  "threshold": "High impact data center: critical IT load of 90 MW or higher in aggregate",
+  "source": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=2014&year=2025&sessiontype=RS&btype=bill",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "WV",
+  "bill": "HB 5590",
+  "session": "2026 RS",
+  "title": "Create a limited and predictable water-quantity review framework for High Impact Data Centers (HIDCs) in West Virginia",
+  "effective_status": "Failed",
+  "status_detail": "Referred to House Energy and Public Works 02/16/26; no further action; 2026 regular session has ended",
+  "status_date": "2026-02-16",
+  "effective": null,
+  "topics": [
+   "water"
+  ],
+  "summary": "Would create a limited water-quantity review framework for high impact data centers.",
+  "threshold": null,
+  "source": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5590&year=2026&sessiontype=RS&btype=bill",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "WY",
+  "bill": "HB 90",
+  "session": "2026",
+  "title": "State engineer-consumptive water use study",
+  "effective_status": "Failed",
+  "status_detail": "Last action: H COW: Did not consider for Committee of the Whole",
+  "status_date": "2026-02-23",
+  "effective": null,
+  "topics": [
+   "water"
+  ],
+  "summary": "Would have appropriated $500,000 for the State Engineer to study the impacts of large-scale industrial water use by data centers, carbon capture and hydrogen production on Wyoming water users, with recommendations due to an interim committee by November 1, 2026.",
+  "threshold": null,
+  "source": "https://wyoleg.gov/Legislation/2026/HB0090",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ },
+ {
+  "state": "WY",
+  "bill": "SF 91",
+  "session": "2026",
+  "title": "Wyoming energy project accountability act",
+  "effective_status": "Failed",
+  "status_detail": "Failed introduction in the Senate, 10-21",
+  "status_date": "2026-02-11",
+  "effective": null,
+  "topics": [
+   "grid",
+   "energy_cost"
+  ],
+  "summary": "Would have required approval by the legislature before construction of industrial-scale generation facilities or large industrial power loads, and provided that no public utility is required to serve a large industrial power load without that approval.",
+  "threshold": "Large industrial power load: 75 MW peak demand, or 100 MW aggregated across related facilities",
+  "source": "https://wyoleg.gov/Legislation/2026/SF0091",
+  "source_kind": "legislature",
+  "as_of": "2026-12-19"
+ }
+]

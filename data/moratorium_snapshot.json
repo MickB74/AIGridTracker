@@ -84,7 +84,7 @@
     "expires": null
   },
   "archuleta-county-co": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-16"
   },
   "arizona-tax-incentives-az": {
@@ -341,14 +341,14 @@
   },
   "broken-arrow-ok": {
     "effective_status": "Enacted",
-    "expires": "2026-12-31"
+    "expires": "2027-06-30"
   },
   "brookhaven-ny": {
     "effective_status": "Enacted",
     "expires": "2028-01-17"
   },
   "brookville-pa": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-14"
   },
   "broomfield-co": {
@@ -396,7 +396,7 @@
     "expires": null
   },
   "butler-county-oh": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-16"
   },
   "butler-township-pa": {
@@ -429,7 +429,7 @@
   },
   "calvert-county-md": {
     "effective_status": "Enacted",
-    "expires": "2027-02-28"
+    "expires": "2028-08-28"
   },
   "camden-county-ga": {
     "effective_status": "Enacted",
@@ -753,7 +753,7 @@
   },
   "cumberland-county-nc": {
     "effective_status": "Enacted",
-    "expires": "2026-12-15"
+    "expires": "2027-06-15"
   },
   "custer-county-ne": {
     "effective_status": "Enacted",
@@ -949,7 +949,7 @@
   },
   "edmond-ok": {
     "effective_status": "Enacted",
-    "expires": "2026-12-31"
+    "expires": "2027-06-30"
   },
   "edmonson-county-ky": {
     "effective_status": "Enacted",
@@ -1108,7 +1108,7 @@
     "expires": "2027-06-25"
   },
   "fort-payne-al": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-16"
   },
   "fort-peck-reservation-mt": {
@@ -1129,7 +1129,7 @@
   },
   "frederick-county-md": {
     "effective_status": "Enacted",
-    "expires": "2026-12-31"
+    "expires": "2027-07-01"
   },
   "freeborn-county-mn": {
     "effective_status": "Enacted",
@@ -1176,7 +1176,7 @@
     "expires": "2027-08-25"
   },
   "gates-county-nc": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-17"
   },
   "geary-county-ks": {
@@ -1556,7 +1556,7 @@
     "expires": null
   },
   "jackson-county-mo": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-19"
   },
   "jackson-ms": {
@@ -1912,7 +1912,7 @@
     "expires": "2026-12-31"
   },
   "lycoming-county-pa": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-15"
   },
   "lyndon-township-mi": {
@@ -2140,7 +2140,7 @@
     "expires": null
   },
   "milford-ut": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-13"
   },
   "millville-nj": {
@@ -2340,7 +2340,7 @@
     "expires": "2027-07-09"
   },
   "newton-county-ga": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-16"
   },
   "nicholasville-ky": {
@@ -2433,7 +2433,7 @@
   },
   "oklahoma-city-ok": {
     "effective_status": "Enacted",
-    "expires": "2026-12-31"
+    "expires": "2027-12-31"
   },
   "oklahoma-sb-1488-ok": {
     "effective_status": "Rejected",
@@ -2492,7 +2492,7 @@
     "expires": null
   },
   "orion-township-mi": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-17"
   },
   "otoe-county-ne": {
@@ -2620,6 +2620,10 @@
     "expires": "2027-08-07"
   },
   "piqua-oh": {
+    "effective_status": "Enacted",
+    "expires": null
+  },
+  "pitt-county-nc": {
     "effective_status": "Enacted",
     "expires": null
   },
@@ -2847,9 +2851,17 @@
     "effective_status": "Rejected",
     "expires": null
   },
+  "salt-lake-city-ut": {
+    "effective_status": "Enacted",
+    "expires": null
+  },
   "san-antonio-tx": {
     "effective_status": "Rejected",
     "expires": null
+  },
+  "san-diego-ca": {
+    "effective_status": "Enacted",
+    "expires": "2027-10-26"
   },
   "san-francisco-ca": {
     "effective_status": "Enacted",
@@ -2902,6 +2914,10 @@
   "sawyer-county-wi": {
     "effective_status": "Enacted",
     "expires": null
+  },
+  "sayreville-nj": {
+    "effective_status": "Enacted",
+    "expires": "2028-01-20"
   },
   "scarborough-me": {
     "effective_status": "Enacted",
@@ -2989,7 +3005,7 @@
   },
   "snohomish-county-wa": {
     "effective_status": "Enacted",
-    "expires": "2026-12-24"
+    "expires": "2027-06-24"
   },
   "socorro-county-nm": {
     "effective_status": "Enacted",
@@ -3036,7 +3052,7 @@
     "expires": "2027-06-22"
   },
   "spokane-county-wa": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-15"
   },
   "spokane-wa": {
@@ -3120,7 +3136,7 @@
     "expires": null
   },
   "starke-county-in": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-15"
   },
   "statesville-nc": {
@@ -3257,7 +3273,7 @@
   },
   "tulsa-ok": {
     "effective_status": "Enacted",
-    "expires": "2026-12-31"
+    "expires": "2027-03-31"
   },
   "twinsburg-oh": {
     "effective_status": "Enacted",
@@ -3432,7 +3448,7 @@
     "expires": "2026-06-08"
   },
   "waterville-township-oh": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-17"
   },
   "waxhaw-nc": {
@@ -3448,7 +3464,7 @@
     "expires": null
   },
   "webster-county-mo": {
-    "effective_status": "Enacted",
+    "effective_status": "Expired",
     "expires": "2026-12-16"
   },
   "webster-township-mi": {

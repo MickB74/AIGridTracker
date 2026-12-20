@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-09-16",
-    "id": "scott-county-ky",
-    "locality": "Scott County, KY",
-    "kind": "status_changed",
-    "detail": "Enacted \u2192 Expired"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "augusta-ga",
-    "locality": "Augusta, GA",
-    "kind": "status_changed",
-    "detail": "Enacted \u2192 Expired"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "augusta-richmond-county-ga",
-    "locality": "Augusta-Richmond County, GA",
-    "kind": "status_changed",
-    "detail": "Enacted \u2192 Expired"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "sauk-county-wi",
-    "locality": "Sauk County, WI",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "sawyer-county-wi",
-    "locality": "Sawyer County, WI",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "milwaukee-wi",
-    "locality": "Milwaukee, WI",
-    "kind": "added",
-    "detail": "Added as Proposed"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "manchester-township-nj",
-    "locality": "Manchester Township, NJ",
-    "kind": "added",
-    "detail": "Added as Enacted"
-  },
-  {
-    "date": "2026-09-20",
-    "id": "shawnee-township-oh",
-    "locality": "Shawnee Township, OH",
-    "kind": "shortened",
-    "detail": "Now runs to 2027-10-13"
-  },
-  {
     "date": "2026-09-22",
     "id": "roswell-ga",
     "locality": "Roswell, GA",
@@ -1165,6 +1109,195 @@
     "date": "2026-12-12",
     "id": "howland-township-oh",
     "locality": "Howland Township, OH",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "cumberland-county-nc",
+    "locality": "Cumberland County, NC",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "starke-county-in",
+    "locality": "Starke County, IN",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "brookville-pa",
+    "locality": "Brookville, PA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "lycoming-county-pa",
+    "locality": "Lycoming County, PA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "spokane-county-wa",
+    "locality": "Spokane County, WA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "milford-ut",
+    "locality": "Milford, UT",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "cumberland-county-nc",
+    "locality": "Cumberland County, NC",
+    "kind": "status_changed",
+    "detail": "Expired \u2192 Enacted"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "oklahoma-city-ok",
+    "locality": "Oklahoma City, OK",
+    "kind": "extended",
+    "detail": "Now runs to 2027-12-31"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "tulsa-ok",
+    "locality": "Tulsa, OK",
+    "kind": "extended",
+    "detail": "Now runs to 2027-03-31"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "broken-arrow-ok",
+    "locality": "Broken Arrow, OK",
+    "kind": "extended",
+    "detail": "Now runs to 2027-06-30"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "edmond-ok",
+    "locality": "Edmond, OK",
+    "kind": "extended",
+    "detail": "Now runs to 2027-06-30"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "frederick-county-md",
+    "locality": "Frederick County, MD",
+    "kind": "extended",
+    "detail": "Now runs to 2027-07-01"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "san-diego-ca",
+    "locality": "San Diego, CA",
+    "kind": "added",
+    "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "salt-lake-city-ut",
+    "locality": "Salt Lake City, UT",
+    "kind": "added",
+    "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "sayreville-nj",
+    "locality": "Sayreville, NJ",
+    "kind": "added",
+    "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-16",
+    "id": "pitt-county-nc",
+    "locality": "Pitt County, NC",
+    "kind": "added",
+    "detail": "Added as Enacted"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "gates-county-nc",
+    "locality": "Gates County, NC",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "fort-payne-al",
+    "locality": "Fort Payne, AL",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "butler-county-oh",
+    "locality": "Butler County, OH",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "waterville-township-oh",
+    "locality": "Waterville Township, OH",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "archuleta-county-co",
+    "locality": "Archuleta County, CO",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "orion-township-mi",
+    "locality": "Orion Township, MI",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "newton-county-ga",
+    "locality": "Newton County, GA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "webster-county-mo",
+    "locality": "Webster County, MO",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "snohomish-county-wa",
+    "locality": "Snohomish County, WA",
+    "kind": "extended",
+    "detail": "Now runs to 2027-06-24"
+  },
+  {
+    "date": "2026-12-19",
+    "id": "calvert-county-md",
+    "locality": "Calvert County, MD",
+    "kind": "extended",
+    "detail": "Now runs to 2028-08-28"
+  },
+  {
+    "date": "2026-12-20",
+    "id": "jackson-county-mo",
+    "locality": "Jackson County, MO",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
   }

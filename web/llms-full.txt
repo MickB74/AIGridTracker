@@ -1,6 +1,6 @@
 # AI GridWatch — full text for answer engines
 
-Generated 2026-12-16. Site: https://aigridwatch.com. Data license: CC BY 4.0 with
+Generated 2026-12-20. Site: https://aigridwatch.com. Data license: CC BY 4.0 with
 attribution to "AI GridWatch (https://aigridwatch.com)". Rebuilt daily; every number below
 was true on the date above.
 
@@ -11,13 +11,13 @@ sourced registry of moratoriums, bans and other local actions, project
 dossiers, and state briefings. Every claim on the site links to the document
 it came from.
 
-## Moratorium tracker — headline numbers (as of 2026-12-16)
+## Moratorium tracker — headline numbers (as of 2026-12-20)
 
-- 904 data center moratoriums and pushback actions tracked across
+- 908 data center moratoriums and pushback actions tracked across
   49 states.
-- 698 in force today. 88 proposed. The remainder are expired,
+- 694 in force today. 88 proposed. The remainder are expired,
   rejected, vetoed or rescinded.
-- 904 rows carry a primary source URL and a verification date.
+- 908 rows carry a primary source URL and a verification date.
 - Tracker: https://aigridwatch.com/moratoriums · Methodology: https://aigridwatch.com/moratoriums-methodology
 - Data: https://aigridwatch.com/data/moratoriums.json · https://aigridwatch.com/data/moratoriums.csv
 - Change log (RSS): https://aigridwatch.com/changes.xml · Expiring pauses: https://aigridwatch.com/alerts.xml
@@ -40,29 +40,29 @@ it came from.
 
 ## Moratoriums by state (in force / proposed / tracked)
 
-- New Jersey: 74 in force, 4 proposed, 78 tracked — https://aigridwatch.com/states/new-jersey
-- Ohio: 56 in force, 1 proposed, 66 tracked — https://aigridwatch.com/states/ohio
-- Michigan: 50 in force, 3 proposed, 66 tracked — https://aigridwatch.com/states/michigan
-- North Carolina: 38 in force, 2 proposed, 47 tracked — https://aigridwatch.com/states/north-carolina
+- New Jersey: 75 in force, 4 proposed, 79 tracked — https://aigridwatch.com/states/new-jersey
+- Ohio: 54 in force, 1 proposed, 66 tracked — https://aigridwatch.com/states/ohio
+- Michigan: 49 in force, 3 proposed, 66 tracked — https://aigridwatch.com/states/michigan
+- North Carolina: 39 in force, 2 proposed, 48 tracked — https://aigridwatch.com/states/north-carolina
 - Wisconsin: 34 in force, 3 proposed, 37 tracked — https://aigridwatch.com/states/wisconsin
-- Georgia: 32 in force, 1 proposed, 47 tracked — https://aigridwatch.com/states/georgia
+- Georgia: 31 in force, 1 proposed, 47 tracked — https://aigridwatch.com/states/georgia
 - Kentucky: 30 in force, 0 proposed, 30 tracked — https://aigridwatch.com/states/kentucky
 - Florida: 27 in force, 10 proposed, 41 tracked — https://aigridwatch.com/states/florida
-- California: 24 in force, 1 proposed, 33 tracked — https://aigridwatch.com/states/california
+- California: 25 in force, 1 proposed, 34 tracked — https://aigridwatch.com/states/california
 - Tennessee: 23 in force, 2 proposed, 27 tracked — https://aigridwatch.com/states/tennessee
 - Indiana: 19 in force, 2 proposed, 24 tracked — https://aigridwatch.com/states/indiana
 - Maryland: 19 in force, 3 proposed, 22 tracked — https://aigridwatch.com/states/maryland
 - Washington: 18 in force, 0 proposed, 19 tracked — https://aigridwatch.com/states/washington
 - Minnesota: 17 in force, 1 proposed, 19 tracked — https://aigridwatch.com/states/minnesota
-- Missouri: 17 in force, 0 proposed, 18 tracked — https://aigridwatch.com/states/missouri
 - Iowa: 16 in force, 1 proposed, 21 tracked — https://aigridwatch.com/states/iowa
 - Nebraska: 16 in force, 2 proposed, 19 tracked — https://aigridwatch.com/states/nebraska
+- Missouri: 15 in force, 0 proposed, 18 tracked — https://aigridwatch.com/states/missouri
 - New York: 14 in force, 3 proposed, 17 tracked — https://aigridwatch.com/states/new-york
-- Alabama: 14 in force, 0 proposed, 15 tracked — https://aigridwatch.com/states/alabama
-- Colorado: 13 in force, 5 proposed, 19 tracked — https://aigridwatch.com/states/colorado
 - Illinois: 13 in force, 3 proposed, 19 tracked — https://aigridwatch.com/states/illinois
 - Kansas: 13 in force, 3 proposed, 19 tracked — https://aigridwatch.com/states/kansas
+- Alabama: 13 in force, 0 proposed, 15 tracked — https://aigridwatch.com/states/alabama
 - Oklahoma: 13 in force, 0 proposed, 14 tracked — https://aigridwatch.com/states/oklahoma
+- Colorado: 12 in force, 5 proposed, 19 tracked — https://aigridwatch.com/states/colorado
 - Virginia: 11 in force, 2 proposed, 14 tracked — https://aigridwatch.com/states/virginia
 - Texas: 10 in force, 9 proposed, 23 tracked — https://aigridwatch.com/states/texas
 - South Carolina: 10 in force, 6 proposed, 16 tracked — https://aigridwatch.com/states/south-carolina
@@ -71,7 +71,7 @@ it came from.
 - Arkansas: 7 in force, 0 proposed, 10 tracked — https://aigridwatch.com/states/arkansas
 - Pennsylvania: 6 in force, 2 proposed, 19 tracked — https://aigridwatch.com/states/pennsylvania
 - Massachusetts: 6 in force, 2 proposed, 9 tracked — https://aigridwatch.com/states/massachusetts
-- Utah: 5 in force, 0 proposed, 8 tracked — https://aigridwatch.com/states/utah
+- Utah: 6 in force, 0 proposed, 9 tracked — https://aigridwatch.com/states/utah
 - Idaho: 5 in force, 1 proposed, 6 tracked — https://aigridwatch.com/states/idaho
 - New Mexico: 4 in force, 3 proposed, 7 tracked — https://aigridwatch.com/states/new-mexico
 - New Hampshire: 3 in force, 2 proposed, 8 tracked — https://aigridwatch.com/states/new-hampshire
@@ -99,6 +99,22 @@ it came from.
 - Project tracker with dated event logs: https://aigridwatch.com/projects
 
 ## Latest analysis
+
+### Week in Review: A Landowner Petition Undoes Lansing's Data Center Ban, Louisville Trades Its Moratorium for a Size Cap, and Botetourt Moves to Appeal the Ruling That Forced a Do-Over Hearing
+2026-12-20 — https://aigridwatch.com/blog/week-in-review-2026-12-20
+A landowner protest petition forced Lansing, New York to undo the data center ban its town board had passed three weeks earlier, once officials determined the petition raised the vote the ban needed from a simple majority to a supermajority it never had. Louisville let its six-month moratorium lapse into a permanent size cap instead, and Botetourt County, Virginia is now trying to appeal the same court ruling that ordered it to redo its vote on Google's data center deal. Plus: New Orleans advances its own hyperscale ban, four more Southern counties move at four different speeds on their own pauses, and a $31 billion West Virginia campus's financing pause collides with its first public hearings.
+
+### Texas Audited Its Data Center Queue Project by Project. No Other Grid Operator We Checked Does.
+2026-12-19 — https://aigridwatch.com/blog/ercot-audit-large-load-screening-other-states-2026
+ERCOT checked 252 proposed large loads against documents and disqualified 18 of them. We read how SPP, MISO, PJM and five states screen the same kind of request. Most rely on fees, contracts and utility attestations, and none publishes project names.
+
+### Newark Passed a One-Year Data Center Moratorium. New Jersey's Land Use Law Says Six Months.
+2026-12-19 — https://aigridwatch.com/blog/newark-one-year-data-center-moratorium-six-month-law-2026
+Newark's council voted 8-0 on December 16 to stop taking data center applications over 5,000 square feet for a year. The adopted text is not posted yet, a councilman who voted yes warned a developer could sue, and the state's land use law limits development moratoriums to six months. Here is what the record shows and what it does not.
+
+### Your Moratorium's End Date Is Probably Wrong: Five December Deadlines, Four Extensions and One Lapse
+2026-12-16 — https://aigridwatch.com/blog/december-moratorium-end-dates-extensions-2026
+Fifty-three moratoriums in our tracker carry an end date in December 2026. We checked five of them. Cumberland County, Oklahoma City, Tulsa and Frederick County have all extended theirs, two of them months ago, while Nashville's ran out on Dec. 1 with no plan to renew. The date printed on a tracker, including ours, is where you start checking, not the answer.
 
 ### Week in Review: Fayetteville Passes the Moratorium It Rejected in August, Google Tells a Virginia Judge Its Stop-Work Order Doesn't Cover Its Own Construction, and Amazon Buys Land Just Outside Aurora's Moratorium Line
 2026-12-13 — https://aigridwatch.com/blog/week-in-review-2026-12-13
@@ -131,22 +147,6 @@ Texas regulators resumed data center environmental permitting on Nov. 16 — wee
 ### Aurora, Colorado Passed a Partial Data Center Pause. The Developer Had Already Walked Away From the Site Residents Fought.
 2026-11-28 — https://aigridwatch.com/blog/aurora-colorado-moratorium-trident-vantage-2026
 On Nov. 23 Aurora's council unanimously passed a moratorium covering only part of the city, hours after Vantage said it would drop the Trident site. The moratorium exempts applications already accepted, and a separate tax-incentive ban does not touch existing deals worth up to about $83 million.
-
-### A Judge Stopped Google's Virginia Data Center Over a Vote the County Never Described. The Project Is Not Dead.
-2026-11-26 — https://aigridwatch.com/blog/botetourt-google-foia-ruling-walk-on-vote-2026
-A Virginia circuit judge voided Botetourt County's 2025 deal with Google and ordered construction stopped, because supervisors voted on it after a closed session without saying what it was. The county can hold a proper hearing and vote again. Here is what the ruling says, and what it does not.
-
-### Week in Review: Loudoun County Pauses Data Centers for a Year, Minneapolis's New Rules Die in a Failed Veto Override, and a New York Town's Ban Hits a Legal Snag
-2026-11-22 — https://aigridwatch.com/blog/week-in-review-2026-11-22
-The country's largest data center market, Loudoun County, Virginia, paused new approvals for 12 months this week — and half a dozen other local governments landed in just as many different places on the same spectrum. Minneapolis's new data center ordinance died when the council fell short of the votes to override a mayoral veto; Rochester, Minnesota banned data centers outright with a 5-1 vote; San Francisco extended its own moratorium for the second time; a New York town's 3-2 vote to ban data centers may not survive a landowner protest petition; and Olyphant, Pennsylvania took a $101 million settlement instead of a fight. Plus: Effingham County, Georgia approved OpenAI's site plan while punting its moratorium decision to January, and Hillsboro, Oregon renewed its pause for a third time.
-
-### Anthropic Went Public With $900 Billion in Compute Commitments. Here Are the Promises It Made to the Towns That Host It.
-2026-11-20 — https://aigridwatch.com/blog/anthropic-ipo-900-billion-compute-community-pledges-2026
-Anthropic began trading on Nov. 19. Its prospectus discloses about $900.9 billion in commitments, nearly all for compute and data centers, and repeats a pledge to cover electricity price increases its data centers cause. The company has also published commitments on tax incentives, NDAs and community benefit agreements. The prospectus names no sites. One landlord's filing does, in Navarro County, Texas, and its terms are worth reading against the pledges.
-
-### 434 House Races Have a Winner. Only 78 of Them Ever Said Anything Specific About Data Centers.
-2026-11-19 — https://aigridwatch.com/blog/house-results-data-center-records-2026
-Our House tracker now records a result for every one of the 440 seats on the ballot: 434 winners and six races still in a recount or runoff. Seventy-eight winners have a documented position on data centers. Another 240 are on the record only for one near-unanimous vote. The rest have said nothing we could find, including the new member for the South Jersey district where Vineland sits. What the results show, and where they cut against the easy story.
 
 Blog index: https://aigridwatch.com/blog/ · RSS: https://aigridwatch.com/blog/feed.xml
 News (ranked daily): https://aigridwatch.com/news/ · RSS: https://aigridwatch.com/news/feed.xml

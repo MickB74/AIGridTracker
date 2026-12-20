@@ -75,7 +75,7 @@ from src.constants import (
 )
 from src.pdf_pack import build_health_pdf
 from src.us_map_data import US_MAP_PATHS, US_MAP_LABELS, US_MAP_VIEWBOX
-from src import company_complaints, story_tracker
+from src import company_complaints, story_tracker, viz
 from src import epoch_estimates
 from src import community_ledger
 
@@ -841,6 +841,7 @@ NAV_GROUPS = [
         # ("Legislation tracker", "legislation.html"),  # unlinked until
         # data/legislation_cache.json exists: run scripts/fetch_legislation.py
         # with LEGISCAN_API_KEY, else the page renders a placeholder.
+        ("Energy & water laws", "data-center-laws.html"),
         ("Clean energy laws", "clean-energy-laws.html"),
     ]),
     ("The facts", [
@@ -1708,6 +1709,28 @@ _MORA_STATUS_DOT = {
     "Enacted": "#34d399", "Proposed": "#fbbf24", "Expired": "#9ca3af",
     "Rejected": "#f87171", "Vetoed": "#c4b5fd", "Rescinded": "#c4b5fd",
 }
+
+
+def _viz_state_href(prefix=""):
+    """abbr -> state page path, for the chart components in src/viz.py."""
+    names = _ABBREV_TO_FULL
+    return lambda abbr: f"{prefix}states/{slugify(names.get(abbr, abbr))}.html"
+
+
+def _mora_wave_html():
+    """The animated map on real state outlines (src/viz.py::mora_wave).
+
+    Replaces the bounding-box scatter below, which predates the fitted
+    projection and plotted only rows whose level is literally "Local" —
+    about two thirds of the local actions.
+    """
+    rows = [{"locality": m.locality, "state": m.state, "level": m.level,
+             "lat": m.lat, "lon": m.lon, "status": m.effective_status,
+             "date": m.date, "precision": m.date_precision, "when": m.when}
+            for m in MORATORIUMS_DF.itertuples()]
+    return viz.mora_wave(
+        rows, _ABBREV_TO_FULL, _viz_state_href(),
+        lambda loc, st: _loc_slug(loc, st), base="communities/")
 
 
 def _mora_map_svg():
@@ -2706,6 +2729,7 @@ def build_state(state, news_only=None):
     senate_html = _state_senate_race_html(state, abbrev)
     house_html = _state_house_races_html(state, abbrev)
     study_html = _state_study_html(state)
+    laws_html = _state_laws_html(state, abbrev)
     briefings_html = _state_briefings_html(state, abbrev, news_only)
 
     # Grouped so the jump nav reads as a map, not a 16-item list: what is
@@ -2716,8 +2740,8 @@ def build_state(state, news_only=None):
          projects_html + mora_html + briefings_html),
         ("Already built",
          sites_html + dcmap_html),
-        ("Agreements, studies & regulators",
-         cba_html + outcome_html + study_html + puc_html + trail_html),
+        ("Laws, agreements & regulators",
+         laws_html + cba_html + outcome_html + study_html + puc_html + trail_html),
         ("Elected officials",
          officials_html + delegation_html + senate_html + house_html),
         ("Stay informed",
@@ -4034,8 +4058,16 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
                 g["videos"] = []
         else:
             g["videos"] = []
-    n_localized = sum(1 for g in groups if g["locality"])
-    patterns = [g for g in groups if g["summary"]]
+    def _kind(g):
+        if g["locality"] or g.get("auto_place"):
+            return "place"
+        return "state" if g["state"] else "national"
+
+    n_localized = sum(1 for g in groups if _kind(g) == "place")
+    # "Patterns to watch" is about places. The state and national topic
+    # buckets all clear four headlines, so letting them in would bury the
+    # towns under "TX — Electric bills & the grid".
+    patterns = [g for g in groups if g["summary"] and _kind(g) == "place"]
     states_covered = sorted({g["state"] for g in groups if g["state"]})
 
     state_options = '<option value="">All states</option>' + "".join(
@@ -4109,15 +4141,20 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
             'keywords, not written by a person.</p>'
             f'<ol class="top-stories-list">{"".join(rows)}</ol></section>')
 
-    def _headline_li(s):
+    def _headline_li(pair):
+        s, others = pair
         emoji, blurb = story_tracker.classify_angle(s.get("title", ""))
+        also = ""
+        if others:
+            also = (f' <span class="also" title="{esc(", ".join(others))}">'
+                    f'+{len(others)} more outlet{"s" if len(others) != 1 else ""}</span>')
         return (
             f'<li><a href="{esc(s.get("link", ""))}" rel="nofollow noopener" '
             f'target="_blank">{esc(s.get("title", ""))}</a>'
             f'<span class="meta"><span class="tag" title="{esc(blurb)}">'
             f'{emoji}</span> {esc(s.get("outlet", ""))}'
             f'{" · " + _fmt_date(s.get("first_seen")) if s.get("first_seen") else ""}'
-            f'{_source_badge_html(s.get("outlet", ""))}</span></li>')
+            f'{_source_badge_html(s.get("outlet", ""))}{also}</span></li>')
 
     _topic_order = [label for _, label, _ in story_tracker.STORY_TOPICS]
     _topic_order.append("Other coverage")
@@ -4125,11 +4162,15 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     cards = []
     for g in groups:
         headline_rows = []
-        if g["count"] >= 10:
+        # One wire story run by forty mastheads is listed once.
+        unique = story_tracker.collapse_duplicates(g["stories"])
+        # A state or national bucket is already one topic; sub-heading it by
+        # topic again would print a single redundant heading.
+        if g["count"] >= 10 and _kind(g) == "place":
             by_topic = {}
-            for s in g["stories"]:
-                _, tlabel = story_tracker.classify_topic(s.get("title", ""))
-                by_topic.setdefault(tlabel, []).append(s)
+            for pair in unique:
+                _, tlabel = story_tracker.classify_topic(pair[0].get("title", ""))
+                by_topic.setdefault(tlabel, []).append(pair)
             for tlabel in _topic_order:
                 bucket = by_topic.get(tlabel)
                 if not bucket:
@@ -4137,9 +4178,13 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
                 headline_rows.append(
                     f'<li class="topic-sub">{esc(tlabel)} '
                     f'<span class="count">({len(bucket)})</span></li>')
-                headline_rows.extend(_headline_li(s) for s in bucket)
+                headline_rows.extend(_headline_li(pair) for pair in bucket)
         else:
-            headline_rows.extend(_headline_li(s) for s in g["stories"])
+            headline_rows.extend(_headline_li(pair) for pair in unique)
+        n_unique = len(unique)
+        auto_badge = (' <span class="badge badge-auto" title="This place was read '
+                      'off the headlines, not matched to a tracked locality.">'
+                      'From headlines</span>' if g.get("auto_place") else "")
         summary_html = (f'<p class="summary">{esc(g["summary"])}</p>'
                         if g["summary"] else "")
         pattern_badge = (' <span class="badge badge-pattern">Recurring pattern</span>'
@@ -4157,7 +4202,7 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
                 f'video{"s" if len(gv) != 1 else ""}</summary>'
                 f'<ul class="story-list">{vid_rows}</ul></details>')
         last_active = _fmt_date(_latest_iso(g), fmt="%b %-d")
-        search_blob = esc(" ".join([g["label"]] + [s.get("title", "") for s in g["stories"]]))
+        search_blob = esc(" ".join([g["label"]] + [p_[0].get("title", "") for p_ in unique]))
         slug = _story_group_slug(g["label"])
         # Link the heading to the community page when one exists, else anchor.
         _page_slug = locality_slugs.get((g["locality"], g["state"])) if g["locality"] else None
@@ -4178,7 +4223,8 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
                           f'data-filter-state="{esc(g["state"])}">{esc(g["state"])}</button>')
         heading_href = f"communities/{_page_slug}" if _page_slug else f"#{slug}"
         cards.append(
-            f'<article class="story-group" id="{slug}" data-state="{esc(g["state"] or "")}" '
+            f'<article class="story-group" id="{slug}" data-kind="{_kind(g)}" '
+            f'data-state="{esc(g["state"] or "")}" '
             f'data-count="{g["count"]}" data-latest="{esc(_latest_iso(g))}" '
             f'data-pattern="{"1" if g["summary"] else "0"}" '
             f'data-search="{search_blob.lower()}">'
@@ -4186,16 +4232,25 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
             f'<div class="sg-title-row">'
             f'<h3><a href="{heading_href}" class="anchor">{esc(g["label"])}</a></h3>'
             f'<span class="sg-count">{g["count"]}</span></div>'
-            f'<div class="sg-meta-row">{state_chip}{pattern_badge}'
+            f'<div class="sg-meta-row">{state_chip}{pattern_badge}{auto_badge}'
             f'{_maps_link(g)}'
             f'{f"<span class=\"sg-activity\">Active {last_active}</span>" if last_active else ""}'
             f'</div></div>'
             f'{summary_html}'
             f'{latest_html}'
             f'<details{" open" if g["count"] <= 3 else ""}>'
-            f'<summary>{"All " if g["count"] > 1 else ""}{g["count"]} headline{"s" if g["count"] != 1 else ""}</summary>'
+            f'<summary>{"All " if n_unique > 1 else ""}{n_unique} headline{"s" if n_unique != 1 else ""}'
+            f'{f" ({g["count"] - n_unique} repeats in other outlets folded in)" if g["count"] > n_unique else ""}'
+            f'</summary>'
             f'<ul class="story-list">{"".join(headline_rows)}</ul></details>'
             f'{videos_html}</article>')
+
+    _heat = viz.news_heat(stories, _ABBREV_TO_FULL, _viz_state_href())
+    heat_html = f"""
+<section id="heat">
+  <h2>Where the coverage is heating up</h2>
+  {_heat}
+</section>""" if _heat else ""
 
     body = f"""
 <header>
@@ -4212,10 +4267,11 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 </header>
 <div class="stats">
   <div class="stat"><b>{len(stories)}</b><span>headlines archived</span></div>
-  <div class="stat"><b>{len(groups)}</b><span>places tracked</span></div>
-  <div class="stat"><b>{n_localized}</b><span>with a named locality</span></div>
+  <div class="stat"><b>{n_localized}</b><span>towns and counties</span></div>
+  <div class="stat"><b>{len(groups) - n_localized}</b><span>state and national topics</span></div>
   <div class="stat"><b>{len(patterns)}</b><span>recurring patterns (4+ stories)</span></div>
 </div>
+{heat_html}
 {patterns_html}
 <section id="browse">
   <h2>Look up a community</h2>
@@ -4226,6 +4282,14 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
       </label>
       <label style="flex:1">Search
         <input id="keywordFilter" type="search" placeholder="e.g. Grayslake, Meta, lawsuit">
+      </label>
+      <label>Show
+        <select id="kindFilter">
+          <option value="">Everything</option>
+          <option value="place">Towns and counties</option>
+          <option value="state">State-level topics</option>
+          <option value="national">National and international</option>
+        </select>
       </label>
       <label>Sort
         <select id="sortOrder">
@@ -4309,6 +4373,10 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 .badge-pattern {{ font-size:11px; font-weight:600; padding:2px 8px;
   border-radius:999px; background:rgba(45,212,191,.14); color:var(--teal);
   border:1px solid rgba(45,212,191,.28); }}
+.badge-auto {{ font-size:11px; padding:2px 8px; border-radius:999px;
+  border:1px dashed var(--rule); color:var(--muted); cursor:help; }}
+.story-list .also {{ color:var(--muted); cursor:help; white-space:nowrap; }}
+.story-list .also::before {{ content:"· "; }}
 .story-group .summary {{ font-size:13.5px; color:var(--ink); margin:0 0 10px;
   line-height:1.5; }}
 .story-group details summary {{ cursor:pointer; font-size:13px;
@@ -4336,8 +4404,22 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 .top-story .blurb {{ font-size:13.5px; color:var(--ink); margin:0 0 4px; }}
 .top-story .meta {{ font-size:12.5px; color:var(--muted); margin:0; }}
 .top-story .meta a {{ color:var(--muted); }}
-.sticky-filters {{ position:sticky; top:60px; z-index:90;
-  backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); }}
+/* Solid, not blurred-translucent: card text scrolling underneath showed
+   through the filter bar and made both unreadable. The control styles are
+   repeated here because .feed-controls is otherwise only defined in the
+   news page's own style block. */
+.sticky-filters {{ position:sticky; top:60px; z-index:90; display:grid;
+  gap:10px; margin:14px 0 18px; padding:14px 16px; background:var(--bg);
+  border:1px solid var(--rule); border-radius:12px;
+  box-shadow:0 6px 14px -8px rgba(0,0,0,.45); }}
+.sticky-filters .row {{ display:flex; gap:14px; flex-wrap:wrap;
+  align-items:center; }}
+.sticky-filters label {{ font-size:13.5px; color:var(--muted); display:flex;
+  align-items:center; gap:8px; }}
+.sticky-filters select, .sticky-filters input[type=search] {{
+  background:var(--card); color:var(--ink); border:1px solid var(--rule);
+  border-radius:8px; padding:7px 10px; font:inherit; font-size:14px; }}
+.sticky-filters input[type=search] {{ flex:1; min-width:160px; }}
 .cb-label {{ display:flex; align-items:center; gap:6px;
   font-size:13.5px; color:var(--muted); cursor:pointer; }}
 .active-chips {{ display:flex; gap:6px; flex-wrap:wrap; padding-top:8px;
@@ -4360,6 +4442,8 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
   var stateSel = document.getElementById('stateFilter');
   var kw = document.getElementById('keywordFilter');
   var sortSel = document.getElementById('sortOrder');
+  var kindSel = document.getElementById('kindFilter');
+  var KIND_RANK = {{place: 0, state: 1, national: 2}};
   var patternsOnly = document.getElementById('patternsOnly');
   var wrap = document.getElementById('storyGroups');
   var count = document.getElementById('filterCount');
@@ -4378,18 +4462,23 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
       if (byRecent) {{
         return (b.getAttribute('data-latest') || '').localeCompare(a.getAttribute('data-latest') || '');
       }}
+      // Towns and counties first: the state and national topic buckets
+      // are always the biggest and would otherwise fill the first screen.
+      var ka = KIND_RANK[a.getAttribute('data-kind')], kb = KIND_RANK[b.getAttribute('data-kind')];
+      if (ka !== kb) return ka - kb;
       return parseInt(b.getAttribute('data-count'), 10) - parseInt(a.getAttribute('data-count'), 10);
     }});
     sorted.forEach(function(el) {{ wrap.appendChild(el); }});
   }}
 
   function hasFilters() {{
-    return stateSel.value || (kw.value || '').trim() || patternsOnly.checked;
+    return stateSel.value || kindSel.value || (kw.value || '').trim() || patternsOnly.checked;
   }}
 
   function updateChips() {{
     var parts = [];
     if (stateSel.value) parts.push({{label: stateSel.value, clear: function() {{ stateSel.value = ''; }}}});
+    if (kindSel.value) parts.push({{label: kindSel.options[kindSel.selectedIndex].text, clear: function() {{ kindSel.value = ''; }}}});
     var kwVal = (kw.value || '').trim();
     if (kwVal) parts.push({{label: '"' + kwVal + '"', clear: function() {{ kw.value = ''; }}}});
     if (patternsOnly.checked) parts.push({{label: 'Recurring only', clear: function() {{ patternsOnly.checked = false; }}}});
@@ -4411,11 +4500,13 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     var state = stateSel.value;
     var kwVal = (kw.value || '').trim().toLowerCase();
     var onlyPatterns = patternsOnly.checked;
-    var filtering = !!(state || kwVal || onlyPatterns);
+    var kind = kindSel.value;
+    var filtering = !!(state || kind || kwVal || onlyPatterns);
     var shown = 0;
     var visIdx = 0;
     cards.forEach(function(el) {{
       var match = (!state || el.getAttribute('data-state') === state)
+                && (!kind || el.getAttribute('data-kind') === kind)
                 && (!onlyPatterns || el.getAttribute('data-pattern') === '1')
                 && (!kwVal || (el.getAttribute('data-search') || '').indexOf(kwVal) !== -1);
       if (match) {{
@@ -4429,8 +4520,8 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     }});
     var totalMatch = filtering ? visIdx : total;
     count.textContent = filtering
-      ? shown + ' of ' + total + ' places'
-      : (showAll ? total + ' places' : 'Showing ' + Math.min(PAGE_SIZE, total) + ' of ' + total);
+      ? shown + ' of ' + total + ' groups'
+      : (showAll ? total + ' groups' : 'Showing ' + Math.min(PAGE_SIZE, total) + ' of ' + total);
     none.style.display = (filtering && visIdx === 0) ? '' : 'none';
     showMoreBtn.style.display = (!filtering && !showAll && total > PAGE_SIZE) ? '' : 'none';
     if (!filtering && !showAll && total > PAGE_SIZE) {{
@@ -4439,6 +4530,7 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     updateChips();
     var qs = new URLSearchParams();
     if (state) qs.set('state', state);
+    if (kind) qs.set('show', kind);
     if (kwVal) qs.set('q', kwVal);
     if (onlyPatterns) qs.set('patterns', '1');
     if (sortSel.value !== 'count') qs.set('sort', sortSel.value);
@@ -4462,11 +4554,13 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
   }});
 
   stateSel.addEventListener('change', apply);
+  kindSel.addEventListener('change', apply);
   kw.addEventListener('input', apply);
   patternsOnly.addEventListener('change', apply);
   sortSel.addEventListener('change', function() {{ sortCards(); apply(); }});
   reset.addEventListener('click', function() {{
     stateSel.value = '';
+    kindSel.value = '';
     kw.value = '';
     patternsOnly.checked = false;
     sortSel.value = 'count';
@@ -4477,7 +4571,7 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 
   var q = new URLSearchParams(location.search);
   if (q.get('state')) stateSel.value = q.get('state');
-  if (q.get('sources') === 'reputable') repOnly.checked = true;
+  if (q.get('show')) kindSel.value = q.get('show');
   if (q.get('q')) kw.value = q.get('q');
   if (q.get('patterns')) patternsOnly.checked = true;
   if (q.get('sort')) {{ sortSel.value = q.get('sort'); sortCards(); }}
@@ -4818,6 +4912,7 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
                     "Latest community-impact data center news, updated regularly.",
                     body, f"{SITE_URL}/news/", depth=1)
 
+    import datetime as _dt
     covered = sorted({st for it in (theme_items + items)
                       for st in it.get("states", [])})
     state_options = '<option value="">All states</option>' + "".join(
@@ -4830,7 +4925,6 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
         if not iso:
             return ""
         try:
-            import datetime as _dt
             d = _dt.datetime.fromisoformat(iso)
             return d.strftime("%b %-d, %Y")
         except Exception:                                         # noqa: BLE001
@@ -4844,6 +4938,15 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
         if age_days == 1:
             return "yesterday"
         return f"{age_days} days ago"
+
+    # The ranked cards used to carry a stock sentence chosen by keyword
+    # ("Neighbors say the new load is pushing up their power bills."), which
+    # read as a summary of an article nobody had summarised. Show only what
+    # is known: the search theme the headline came from and the states the
+    # headline names.
+    def _top_filed(s):
+        bits = [b for b in [s.get("theme")] + list(s.get("states") or []) if b]
+        return (f'<p class="blurb">{esc(" · ".join(bits))}</p>' if bits else "")
 
     # ── Top stories block ─────────────────────────────────────────────────── #
     top_html = ""
@@ -4860,7 +4963,7 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
                 '<div class="top-body">'
                 f'<h3><a href="{esc(s.get("link", ""))}" rel="nofollow noopener" '
                 f'target="_blank">{esc(s.get("title", ""))}</a></h3>'
-                f'<p class="blurb">{esc(s.get("angle_blurb", ""))}</p>'
+                f'{_top_filed(s)}'
                 f'<p class="meta">{esc(meta)}{badge}</p>'
                 '</div></li>')
         top_html = (
@@ -4888,8 +4991,20 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
                        key=lambda r: r.get("published_iso") or "",
                        reverse=True)
 
+    def _day_label(iso):
+        try:
+            d = _dt.datetime.fromisoformat(iso).date()
+        except Exception:                                         # noqa: BLE001
+            return "Undated"
+        return d.strftime("%A, %b %-d")
+
     li_html = ""
+    _last_day = None
     for it in feed_rows:
+        _day = _day_label(it.get("published_iso") or "")
+        if _day != _last_day:
+            li_html += f'<li class="day-h" data-day="1">{esc(_day)}</li>\n'
+            _last_day = _day
         states = it.get("states", [])
         item_themes = it.get("themes", [])
         data_states = esc("|".join(states)) if states else ""
@@ -4922,7 +5037,6 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
                     if _source_tier(r) in NEWS_REPUTABLE_TIERS)
     reputable_js = json.dumps(list(NEWS_REPUTABLE_TIERS))
 
-    import datetime as _dt
     try:
         fetched_display = _dt.datetime.fromisoformat(fetched_at).strftime("%b %-d, %Y %H:%M UTC")
     except Exception:                                             # noqa: BLE001
@@ -4982,6 +5096,10 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
   border:1px solid rgba(45,212,191,.28); }}
 .src-toggle {{ cursor:pointer; }}
 .src-toggle input {{ accent-color:var(--teal); }}
+#newsList .day-h {{ list-style:none; font-size:12.5px; font-weight:700;
+  letter-spacing:.06em; text-transform:uppercase; color:var(--muted);
+  padding:18px 0 6px; border:0; background:none; }}
+#newsMore {{ margin:14px 0 0; }}
 </style>
 
 {top_html}
@@ -5014,7 +5132,12 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
   </div>
 
   <ul class="blog-list" id="newsList">{li_html}</ul>
+  <button id="newsMore" class="btn ghost" type="button" style="display:none">Show more headlines</button>
   <p id="noResults" class="muted" style="display:none">No stories match those filters. Try a broader theme or clear the keyword.</p>
+  <p class="muted" style="font-size:13.5px;margin-top:14px">This feed holds
+  the latest search results only. <a id="archiveLink" href="../search.html">Search 30 days
+  of archived headlines</a>, along with the site's moratoriums, projects and
+  state laws.</p>
 </section>
 
 {videos_link}
@@ -5048,7 +5171,11 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
   var count = document.getElementById('filterCount');
   var none = document.getElementById('noResults');
   var reset = document.getElementById('resetFilters');
-  var items = Array.prototype.slice.call(list.querySelectorAll('li'));
+  var rows = Array.prototype.slice.call(list.children);
+  var items = rows.filter(function(li) {{ return !li.hasAttribute('data-day'); }});
+  var more = document.getElementById('newsMore');
+  var archive = document.getElementById('archiveLink');
+  var PAGE = 30, limit = PAGE;
 
   var repOnly = document.getElementById('reputableOnly');
   var REPUTABLE = {reputable_js};
@@ -5058,8 +5185,13 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
     var state = stateSel.value;
     var kwVal = (kw.value || '').trim().toLowerCase();
     var repVal = repOnly.checked;
-    var shown = 0;
-    items.forEach(function(li) {{
+    var shown = 0, head = null, headUsed = false;
+    rows.forEach(function(li) {{
+      if (li.hasAttribute('data-day')) {{
+        if (head && !headUsed) head.style.display = 'none';
+        head = li; headUsed = false; li.style.display = '';
+        return;
+      }}
       var states = (li.getAttribute('data-states') || '').split('|').filter(Boolean);
       var themes = (li.getAttribute('data-themes') || '').split('|').filter(Boolean);
       var text = li.textContent.toLowerCase();
@@ -5067,9 +5199,15 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
                 && (!state || states.indexOf(state) !== -1)
                 && (!repVal || REPUTABLE.indexOf(li.getAttribute('data-tier')) !== -1)
                 && (!kwVal || text.indexOf(kwVal) !== -1);
-      li.style.display = match ? '' : 'none';
       if (match) shown++;
+      var vis = match && shown <= limit;
+      li.style.display = vis ? '' : 'none';
+      if (vis) headUsed = true;
     }});
+    if (head && !headUsed) head.style.display = 'none';
+    more.style.display = shown > limit ? '' : 'none';
+    more.textContent = 'Show more headlines (' + (shown - limit) + ' left)';
+    archive.href = '../search' + (kwVal ? '?q=' + encodeURIComponent(kwVal) : '');
     var parts = [];
     if (theme || state || kwVal || repVal) {{
       parts.push(shown + ' stor' + (shown === 1 ? 'y' : 'ies'));
@@ -5092,10 +5230,12 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
     history.replaceState(null, '', qStr ? ('?' + qStr) : location.pathname);
   }}
 
-  themeSel.addEventListener('change', apply);
-  stateSel.addEventListener('change', apply);
-  repOnly.addEventListener('change', apply);
-  kw.addEventListener('input', apply);
+  function fresh() {{ limit = PAGE; apply(); }}
+  themeSel.addEventListener('change', fresh);
+  stateSel.addEventListener('change', fresh);
+  repOnly.addEventListener('change', fresh);
+  kw.addEventListener('input', fresh);
+  more.addEventListener('click', function() {{ limit += PAGE; apply(); }});
 
   // Click a chip to filter by that theme/state. Only sets the filter if the
   // value is a real <select> option (theme/state chips always are).
@@ -5115,7 +5255,7 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
       changed = setSelect(stateSel, btn.getAttribute('data-filter-state'));
     }}
     if (changed) {{
-      apply();
+      fresh();
       var browse = document.getElementById('browse');
       if (browse) browse.scrollIntoView({{ behavior: 'smooth', block: 'start' }});
     }}
@@ -5125,7 +5265,7 @@ Try again shortly, or browse the <a href="blog/">blog</a> for our own analysis.<
     stateSel.value = '';
     repOnly.checked = false;
     kw.value = '';
-    apply();
+    fresh();
   }});
 
   // Restore filters from URL (?theme=…&state=…&q=…)
@@ -7763,7 +7903,7 @@ def build_moratoriums():
   {"<ul>" + _items + "</ul>" if _items else ""}
 </section>"""
 
-    _map_svg = _mora_map_svg()
+    _map_svg = _mora_wave_html() or _mora_map_svg()
     _timeline_svg = _mora_timeline_svg()
     map_timeline_html = ""
     if _map_svg or _timeline_svg:
@@ -7772,7 +7912,7 @@ def build_moratoriums():
   <h2>Where and when</h2>
   <div class="mora-viz-grid">
     <div>
-      <h3 style="margin:0 0 8px;font-size:15px">Every tracked local action</h3>
+      <h3 style="margin:0 0 8px;font-size:15px">How the pushback spread, month by month</h3>
       {_map_svg}
     </div>
     <div>
@@ -7783,8 +7923,11 @@ def build_moratoriums():
   <style>
   /* Stacked, not side by side: the timeline SVG carries a min-width that
      squeezed the map into a third of the row. The map is the page's one
-     picture of the whole country and gets the full width. */
-  .mora-viz-grid {{ display:grid; grid-template-columns:1fr; gap:24px; }}
+     picture of the whole country and gets the full width. The column is
+     minmax(0,1fr), not 1fr: a bare 1fr cannot shrink below the timeline's
+     min-width, which pushed the whole section off a phone screen. */
+  .mora-viz-grid {{ display:grid; grid-template-columns:minmax(0,1fr);
+    gap:24px; }}
   .mora-map-wrap {{ border:1px solid var(--rule); border-radius:12px;
     background:var(--card); padding:10px; }}
   .mora-map-wrap svg {{ background:var(--map-bg); border-radius:8px; }}
@@ -10275,6 +10418,23 @@ def build_projects():
   on one interactive map. Filter by company, color by stage, and click
   any marker for details.</p></div>"""
 
+    _proj_href = lambda p: f"projects/{p.get('id')}.html"
+    _lanes = viz.project_lanes(PROJECTS, _proj_href)
+    outcomes_html = f"""
+<section id="outcomes">
+  <h2>How the fights ended</h2>
+  {_lanes}
+</section>""" if _lanes else ""
+    _matrix = viz.operator_matrix(PROJECTS, _ABBREV_TO_FULL, _viz_state_href())
+    builders_html = f"""
+<section id="who-builds-where">
+  <h2>Who is building where</h2>
+  {_matrix}
+  <p class="muted" style="font-size:13.5px">See also:
+  <a href="data-centers.html">operators, owners and the shell LLCs they file
+  under</a> &middot; <a href="companies/index.html">company scorecards</a></p>
+</section>""" if _matrix else ""
+
     body = f"""
 <header>
   <div class="kicker">Project intelligence</div>
@@ -10293,6 +10453,8 @@ def build_projects():
 {map_html}
 {"" if not FORMSPREE_SUBMIT_ID else '<div class="note info" style="margin:0 0 16px"><p><strong>Know a project we are missing?</strong> <a href="#submit">Report it &rarr;</a></p></div>'}
 {hearings_html}
+{outcomes_html}
+{builders_html}
 <section>
   <h2>All tracked projects</h2>
   <p class="muted" style="margin-bottom:12px">Sorted by urgency — soonest
@@ -12472,6 +12634,245 @@ made fossil-powered operation artificially cheap.</p>
             ("Clean energy laws", f"{SITE_URL}/clean-energy-laws")))
 
 
+# ── State laws on data center energy & water use ────────────────────────────
+# Registry: data/state_laws.json via src/state_laws.py. The older
+# DC_CLEAN_ENERGY_LAWS table is NOT folded in: it mixes PUC orders and
+# news-sourced rows with bills, and three of its statuses contradicted the
+# legislatures' own pages when this registry was read (December 2026).
+
+_LAW_BADGE = {
+    "Enacted": "#2a9d4e", "Passed both chambers": "#3a86a8",
+    "Passed one chamber": "#3a86a8", "Pending": "#4361ee",
+    "Session ended": "#777", "Vetoed": "#b45309", "Failed": "#d62828",
+}
+_STATE_LAWS_CACHE = None
+
+
+def _state_laws():
+    """Every law row with its derived status, loaded and validated once."""
+    global _STATE_LAWS_CACHE
+    if _STATE_LAWS_CACHE is None:
+        from src import state_laws as sl
+        rows = sl.load_laws()
+        bad = sl.validate(rows, set(_ABBREV.values()))
+        if bad:
+            raise SystemExit("state_laws.json failed validation:\n  "
+                             + "\n  ".join(bad[:40]))
+        _STATE_LAWS_CACHE = rows
+    return _STATE_LAWS_CACHE
+
+
+def _law_bucket(r):
+    """Filter bucket: enacted, inplay, or dead."""
+    if r["effective_status"] == "Enacted":
+        return "enacted"
+    return "inplay" if r["in_play"] else "dead"
+
+
+def _law_card(r, heading="h3"):
+    from src import state_laws as sl
+    eff = r["effective_status"]
+    badge = (f'<span class="badge" style="background:{_LAW_BADGE.get(eff, "#999")};'
+             f'color:#fff">{esc(eff)}</span>')
+    topics = " ".join(
+        f'<span class="tag">{esc(sl.TOPICS[t])}</span>' for t in r["topics"])
+    meta = []
+    if has_value(r.get("status_detail")):
+        meta.append(esc(str(r["status_detail"])))
+    if has_value(r.get("status_date")):
+        meta.append(f'last action {esc(str(r["status_date"]))}')
+    if has_value(r.get("effective")):
+        meta.append(f'effective {esc(str(r["effective"]))}')
+    if has_value(r.get("threshold")):
+        meta.append(f'applies at {esc(str(r["threshold"]))}')
+    stale = (' <strong>Status not re-read in over '
+             f'{sl.STALE_AFTER_DAYS} days: check the bill page before citing.'
+             '</strong>' if r["stale"] else "")
+    kind = sl.SOURCE_KINDS.get(r.get("source_kind"))
+    name = esc(str(r["bill"]))
+    if has_value(r.get("session")) and str(r["session"]) not in str(r["bill"]):
+        name += f' <span class="muted">({esc(str(r["session"]))})</span>'
+    title = (f'<p style="margin:2px 0" class="muted">{esc(str(r["title"]))}</p>'
+             if has_value(r.get("title")) else "")
+    text = " ".join(str(r.get(k) or "") for k in ("bill", "title", "summary")).lower()
+    return (
+        f'<div class="card lw" style="margin-bottom:12px" data-st="{esc(r["state"])}" '
+        f'data-topics="{esc(" ".join(r["topics"]))}" data-b="{_law_bucket(r)}" '
+        f'data-text="{esc(text)}">'
+        f'<{heading} style="margin:0 0 6px">{name}</{heading}>{title}'
+        f'<p style="margin:4px 0">{badge} {topics}</p>'
+        f'<p style="margin:6px 0">{esc(str(r["summary"]))}</p>'
+        + (f'<p class="muted" style="font-size:13px;margin:4px 0">{" · ".join(meta)}</p>'
+           if meta else "")
+        + f'<p class="src" style="margin:4px 0"><a href="{esc(r["source"])}" '
+        f'rel="nofollow noopener">{esc("Source: " + kind if kind else "Source")}</a> · read '
+        f'{esc(str(r["as_of"]))}.{stale}</p></div>')
+
+
+def _state_laws_html(state, abbrev):
+    """State-page section: laws in force and bills in play, from the registry."""
+    rows = [r for r in _state_laws() if r["state"] == abbrev]
+    if not rows:
+        return ""
+    live = [r for r in rows if _law_bucket(r) != "dead"]
+    dead = len(rows) - len(live)
+    n_law = sum(1 for r in live if _law_bucket(r) == "enacted")
+    n_bill = len(live) - n_law
+    if live:
+        parts = []
+        if n_law:
+            parts.append(f'{n_law} enacted law{"s" if n_law != 1 else ""}')
+        if n_bill:
+            parts.append(f'{n_bill} bill{"s" if n_bill != 1 else ""} still in play')
+        intro = (f'<p>{esc(state)} has {" and ".join(parts)} on file covering '
+                 f'how data centers use and pay for electricity and water.</p>')
+    else:
+        intro = (f'<p>No enacted law or live bill on data center energy or '
+                 f'water use is on file for {esc(state)}.</p>')
+    tail = ""
+    if dead:
+        tail = (f'<p class="muted">{dead} more bill{"s" if dead != 1 else ""} '
+                f'failed, {"were" if dead != 1 else "was"} vetoed or ran out of '
+                f'session.</p>')
+    return (
+        f'<section id="laws"><h2>Energy and water laws in {esc(state)}</h2>'
+        f'{intro}{"".join(_law_card(r) for r in live)}{tail}'
+        f'<p><a class="btn ghost" href="../data-center-laws.html#st-{abbrev.lower()}">'
+        f'Every {esc(state)} bill, with the ones that failed &rarr;</a></p></section>')
+
+
+def build_state_laws():
+    """data-center-laws.html: every state law and bill on energy and water."""
+    from src import state_laws as sl
+    rows = _state_laws()
+    names = {v: k for k, v in _ABBREV.items()}
+    n_enacted = sum(1 for r in rows if _law_bucket(r) == "enacted")
+    n_inplay = sum(1 for r in rows if _law_bucket(r) == "inplay")
+    n_dead = len(rows) - n_enacted - n_inplay
+    n_water = sum(1 for r in rows if "water" in r["topics"])
+    states = sorted({r["state"] for r in rows}, key=lambda a: names.get(a, a))
+    n_law_states = len({r["state"] for r in rows if _law_bucket(r) == "enacted"})
+
+    sections = []
+    for ab in states:
+        srows = [r for r in rows if r["state"] == ab]
+        sections.append(
+            f'<section class="lw-state" id="st-{ab.lower()}">'
+            f'<h2>{esc(names.get(ab, ab))}</h2>'
+            f'{"".join(_law_card(r) for r in srows)}'
+            f'<p class="muted"><a href="states/{slugify(names.get(ab, ab))}.html">'
+            f'{esc(names.get(ab, ab))} state briefing &rarr;</a></p></section>')
+
+    st_opts = "".join(f'<option value="{ab}">{esc(names.get(ab, ab))}</option>'
+                      for ab in states)
+    tp_opts = "".join(f'<option value="{k}">{esc(v)}</option>'
+                      for k, v in sl.TOPICS.items())
+    body = f"""
+<header>
+  <div class="kicker">Policy tracker</div>
+  <h1>Data center energy and water laws, state by state</h1>
+  <p class="lede">{n_enacted} enacted laws in {n_law_states} states and
+  {n_inplay} bills still in play set rules for how data centers use and pay
+  for electricity and water. Each one links to the official page it was read
+  from.</p>
+  <p class="sub">Covers rates and cost allocation, grid connection, clean
+  energy requirements, water use, and energy and water reporting. Zoning
+  pauses are on the <a href="moratoriums.html">moratorium tracker</a>.</p>
+</header>
+<div class="stat-bar">
+  <div class="stat"><b>{n_enacted}</b><span>Enacted</span></div>
+  <div class="stat"><b>{n_inplay}</b><span>Bills in play</span></div>
+  <div class="stat"><b>{n_water}</b><span>Cover water</span></div>
+  <div class="stat"><b>{len(states)}</b><span>States with a bill on file</span></div>
+  <div class="stat"><b>{n_dead}</b><span>Failed, vetoed or lapsed</span></div>
+</div>
+{provenance_html("DC_STATE_LAWS")}
+<style>.lw[hidden],.lw-state[hidden]{{display:none!important}}
+#lw-filters label{{display:inline-block;margin:0 14px 8px 0}}</style>
+<div class="card" id="lw-filters" style="margin:16px 0">
+  <label>State <select id="lw-st"><option value="">All states</option>{st_opts}</select></label>
+  <label>Topic <select id="lw-tp"><option value="">All topics</option>{tp_opts}</select></label>
+  <label>Status <select id="lw-b">
+    <option value="live">Enacted and in play</option>
+    <option value="enacted">Enacted only</option>
+    <option value="inplay">In play only</option>
+    <option value="dead">Failed, vetoed or lapsed</option>
+    <option value="">Everything</option></select></label>
+  <label>Search <input id="lw-q" type="search" placeholder="bill number or keyword"></label>
+  <p class="muted" id="lw-count" style="margin:8px 0 0"></p>
+</div>
+{"".join(sections)}
+<section>
+<h2>How to read this list</h2>
+<p><strong>Enacted</strong> means signed into law or allowed to become law.
+<strong>In play</strong> means introduced, or passed by one or both chambers,
+in a session that had not ended when the bill page was read. A bill's status
+can change in a day, so each row shows the date it was read: check the linked
+page before citing a bill that is not yet law.</p>
+<p>A bill is listed only after its official page was opened and read. Bills
+that could not be confirmed that way are left out, so a state with nothing
+listed has nothing confirmed, which is not the same as nothing filed.</p>
+<p>Download the list: <a href="data/state-laws.csv">CSV</a> ·
+<a href="data/state-laws.json">JSON</a>.</p>
+<p class="muted">See also: <a href="clean-energy-laws.html">Clean energy laws,
+with federal bills</a> | <a href="puc.html">State utility commissions</a> |
+<a href="moratoriums.html">Moratorium tracker</a></p>
+</section>
+<script>
+(function(){{
+  var st=document.getElementById('lw-st'),tp=document.getElementById('lw-tp'),
+      b=document.getElementById('lw-b'),q=document.getElementById('lw-q'),
+      out=document.getElementById('lw-count'),
+      cards=[].slice.call(document.querySelectorAll('.lw')),
+      secs=[].slice.call(document.querySelectorAll('.lw-state'));
+  function run(){{
+    var s=st.value,t=tp.value,k=b.value,w=q.value.trim().toLowerCase(),n=0;
+    cards.forEach(function(c){{
+      var d=c.dataset,ok=(!s||d.st===s)&&(!t||(' '+d.topics+' ').indexOf(' '+t+' ')>-1)
+        &&(!k||(k==='live'?d.b!=='dead':d.b===k))&&(!w||d.text.indexOf(w)>-1);
+      c.hidden=!ok; if(ok)n++;
+    }});
+    secs.forEach(function(x){{x.hidden=!x.querySelector('.lw:not([hidden])');}});
+    out.textContent=n+' of '+cards.length+' shown';
+  }}
+  var h=location.hash.match(/^#st-([a-z]{{2}})$/);
+  if(h){{st.value=h[1].toUpperCase();b.value='';}}
+  [st,tp,b].forEach(function(e){{e.addEventListener('change',run);}});
+  q.addEventListener('input',run); run();
+}})();
+</script>
+"""
+    return page(
+        "Data Center Energy & Water Laws by State — AI GridWatch",
+        f"{n_enacted} enacted state laws and {n_inplay} live bills on data "
+        f"center electricity rates, grid connection, clean energy and water "
+        f"use, each linked to the official bill page.",
+        body, f"{SITE_URL}/data-center-laws",
+        og_image=_og_image("data-center-laws") or _og_image("clean-energy-laws"),
+        jsonld=_breadcrumb(
+            ("Home", SITE_URL),
+            ("Energy and water laws", f"{SITE_URL}/data-center-laws")))
+
+
+def publish_state_laws():
+    """Open-data copies of the law registry, with the derived status."""
+    import csv as _csv
+    rows = _state_laws()
+    cols = ["state", "bill", "session", "title", "effective_status",
+            "status_detail", "status_date", "effective", "topics", "summary",
+            "threshold", "source", "source_kind", "as_of"]
+    out = [{c: r.get(c) for c in cols} for r in rows]
+    (WEB / "data").mkdir(exist_ok=True)
+    (WEB / "data" / "state-laws.json").write_text(
+        json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
+    with open(WEB / "data" / "state-laws.csv", "w", newline="", encoding="utf-8") as f:
+        w = _csv.DictWriter(f, fieldnames=cols)
+        w.writeheader()
+        for r in out:
+            w.writerow({**r, "topics": ";".join(r["topics"])})
+    return len(out)
+
+
 _GRADE_COLORS = {"A": "#16a34a", "B": "#65a30d", "C": "#d97706",
                  "D": "#ea580c", "F": "#dc2626"}
 
@@ -14394,6 +14795,36 @@ def build_about():
         jsonld=_breadcrumb(("Home", SITE_URL), ("About", f"{SITE_URL}/about")))
 
 
+_SEARCH_NEWS_DAYS = 30
+
+
+def _search_news_index():
+    """Compact headline index for the search page, lazy-loaded on request.
+
+    The full archive is 13 MB; this is the last 30 days with the fields a
+    result row needs. Headlines are automated and unverified, and the search
+    page says so next to the checkbox.
+    """
+    f = ROOT / "data" / "story_candidates.json"
+    if not f.exists():
+        return []
+    import datetime as _d
+    cutoff = (_d.date.today() - _d.timedelta(days=_SEARCH_NEWS_DAYS)).isoformat()
+    out, seen = [], set()
+    for s in json.loads(f.read_text(encoding="utf-8")).get("stories", []):
+        day = str(s.get("published_iso") or s.get("first_seen") or "")[:10]
+        title = str(s.get("title") or "").strip()
+        if day < cutoff or not title or title.lower() in seen:
+            continue
+        seen.add(title.lower())
+        where = ", ".join(x for x in (s.get("locality"), s.get("state")) if x)
+        out.append({"t": title, "k": "news",
+                    "d": " · ".join(x for x in (str(s.get("outlet") or ""), day, where) if x),
+                    "u": str(s.get("link") or "story-tracker")})
+    out.sort(key=lambda r: r["d"].split(" · ")[1] if " · " in r["d"] else "", reverse=True)
+    return out
+
+
 def build_search():
     import json
     index = []
@@ -14403,7 +14834,7 @@ def build_search():
         _mark = "" if m.verified else " · unverified"
         index.append({"t": str(m.locality), "k": "moratorium",
                        "d": f"{m.state} · {m.effective_status}{_mark}",
-                       "u": "moratoriums"})
+                       "u": f"communities/{_loc_slug(m.locality, m.state)}"})
     for _, r in OPERATORS_DF.iterrows():
         index.append({"t": r["operator"], "k": "operator",
                        "d": f"{r['tier']} · {r['model']}",
@@ -14413,16 +14844,17 @@ def build_search():
         index.append({"t": r["name"], "k": "executive",
                        "d": f"{r['company']} · {r['title']}{suffix}",
                        "u": "executives"})
+    _ab2st = _abbr_to_state()
     for _, r in DC_SITES_DF.iterrows():
         loc = str(r.get("location", ""))
         st = str(r.get("state", ""))
         index.append({"t": f"{r['operator']} — {loc}",
                        "k": "site",
                        "d": f"{st} · {cell(r.get('tenant'))}",
-                       "u": f"states/{slugify(STATE_PUCS_DF[STATE_PUCS_DF['abbrev'] == st].iloc[0]['state'])}" if not STATE_PUCS_DF[STATE_PUCS_DF['abbrev'] == st].empty else "states"})
+                       "u": f"states/{slugify(_ab2st[st])}" if st in _ab2st else "data-centers"})
     for s in sorted(STATE_GRID_PROFILES):
         index.append({"t": s, "k": "state",
-                       "d": f"State briefing",
+                       "d": f"State briefing · {_ABBREV.get(s, '')}",
                        "u": f"states/{slugify(s)}"})
     for s in _sorted_posts():
         title_clean = s["title"].replace("\\$", "$")
@@ -14442,64 +14874,160 @@ def build_search():
                        "d": f"{_p.get('locality')}, {_p.get('state')} · "
                             f"{project_status(_p)['stage']}",
                        "u": f"projects/{_p['id']}"})
-    index_json = json.dumps(index)
+    from src import state_laws as _sl
+    for r in _state_laws():
+        _name = f'{_ab2st.get(r["state"], r["state"])} {r["bill"]}'
+        if has_value(r.get("title")):
+            _name += f' — {r["title"]}'
+        index.append({"t": _name, "k": "law",
+                       "d": f'{r["effective_status"]} · '
+                            + ", ".join(_sl.TOPICS[t] for t in r["topics"]),
+                       "u": f'data-center-laws#st-{r["state"].lower()}'})
+    for _, r in STATE_PUCS_DF.iterrows():
+        index.append({"t": str(r["name"]), "k": "regulator",
+                       "d": f'{r["state"]} utility commission',
+                       "u": f'states/{slugify(r["state"])}'})
+    _sen_file = ROOT / "data" / "senators.json"
+    if _sen_file.exists():
+        _sens = json.loads(_sen_file.read_text(encoding="utf-8"))
+        for s in (_sens.get("senators", []) if isinstance(_sens, dict) else _sens):
+            index.append({"t": f'Sen. {s["name"]}', "k": "senator",
+                           "d": f'{s["state"]} · {s["party"]}',
+                           "u": f'senators#sen-{str(s["bioguide"]).lower()}'})
+    index_json = json.dumps(index, ensure_ascii=False).replace("</", "<\\/")
+
+    news = _search_news_index()
+    (WEB / "data").mkdir(parents=True, exist_ok=True)
+    (WEB / "data" / "search-news.json").write_text(
+        json.dumps(news, ensure_ascii=False), encoding="utf-8")
 
     body = f"""
 <header>
   <div class="kicker">Search</div>
   <h1>Find anything</h1>
-  <p class="sub">Search across moratoriums, operators, executives, data
-  center sites, states, and blog posts.</p>
+  <p class="sub">Search moratoriums, projects, state laws, data center sites,
+  companies, executives, senators, regulators, states and blog posts.</p>
 </header>
 <section>
-  <input type="text" id="q" placeholder="Type to search..."
-         autofocus autocomplete="off"
+  <input type="search" id="q" placeholder="Town, county, company, bill number..."
+         autofocus autocomplete="off" aria-label="Search the site"
          style="width:100%;background:var(--card);color:var(--ink);
          border:1px solid var(--rule);border-radius:10px;padding:12px 16px;
-         font-size:16px;margin-bottom:14px">
+         font-size:16px;margin-bottom:10px">
+  <div id="kinds" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px"></div>
+  <label class="muted" style="display:block;margin-bottom:12px;font-size:14px">
+    <input type="checkbox" id="news"> Also search news headlines from the last
+    {_SEARCH_NEWS_DAYS} days ({len(news):,} headlines, collected automatically
+    and not verified)</label>
   <div id="results"></div>
   <p class="muted" id="count"></p>
+  <p><button class="btn ghost" id="more" style="display:none">Show more results</button></p>
 </section>
 <script>
 (function() {{
   var IX = {index_json};
-  var q = document.getElementById('q');
-  var box = document.getElementById('results');
-  var ct = document.getElementById('count');
-  var kinds = {{moratorium:'#ef4444', operator:'#3b82f6', executive:'#a855f7',
+  var q = document.getElementById('q'), box = document.getElementById('results'),
+      ct = document.getElementById('count'), kb = document.getElementById('kinds'),
+      nb = document.getElementById('news'), mb = document.getElementById('more');
+  var colors = {{moratorium:'#ef4444', operator:'#3b82f6', executive:'#a855f7',
                 site:'#f59e0b', state:'#2dd4bf', blog:'#6366f1',
-                company:'#f472b6', project:'#22c55e'}};
-  function render(items) {{
-    if (!q.value.trim()) {{ box.innerHTML = ''; ct.textContent = IX.length + ' items indexed'; return; }}
-    if (!items.length) {{ box.innerHTML = '<p style="color:var(--muted)">No results.</p>'; ct.textContent = ''; return; }}
-    box.innerHTML = items.slice(0, 40).map(function(it) {{
-      var c = kinds[it.k] || 'var(--muted)';
-      return '<div style="padding:10px 0;border-bottom:1px solid var(--rule)">'
-        + '<a href="' + it.u + '" style="text-decoration:none">'
-        + '<span class="badge" style="background:' + c + '22;color:' + c + '">' + it.k + '</span> '
-        + '<strong>' + it.t + '</strong></a>'
-        + '<div class="muted" style="font-size:13px">' + it.d + '</div></div>';
-    }}).join('');
-    ct.textContent = items.length + ' result' + (items.length === 1 ? '' : 's');
+                company:'#f472b6', project:'#22c55e', law:'#0ea5e9',
+                regulator:'#94a3b8', senator:'#eab308', news:'#64748b'}};
+  var PAGE = 40, shown = PAGE, kind = '', newsLoaded = false;
+  function esc(s) {{
+    return String(s).replace(/[&<>"']/g, function(c) {{
+      return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]; }});
   }}
-  q.addEventListener('input', function() {{
+  function score(it, words, phrase) {{
+    var t = it.t.toLowerCase(), d = it.d.toLowerCase(), s = 0;
+    for (var i = 0; i < words.length; i++) {{
+      var w = words[i], inT = t.indexOf(w), inD = d.indexOf(w);
+      if (inT < 0 && inD < 0 && it.k.indexOf(w) < 0) return 0;
+      if (inT === 0) s += 6;
+      else if (inT > 0 && /[^a-z0-9]/.test(t.charAt(inT - 1))) s += 4;
+      else if (inT > 0) s += 2;
+      else s += 1;
+    }}
+    if (t === phrase) s += 20; else if (t.indexOf(phrase) === 0) s += 8;
+    else if (t.indexOf(phrase) > 0) s += 4;
+    if (it.k === 'news') s -= 3;
+    return s;
+  }}
+  function search() {{
     var v = q.value.toLowerCase().trim();
-    if (!v) {{ render([]); return; }}
-    var words = v.split(/\\s+/);
-    var hits = IX.filter(function(it) {{
-      var hay = (it.t + ' ' + it.d + ' ' + it.k).toLowerCase();
-      return words.every(function(w) {{ return hay.indexOf(w) >= 0; }});
-    }});
-    render(hits);
+    if (!v) return null;
+    var words = v.split(/\\s+/), hits = [];
+    for (var i = 0; i < IX.length; i++) {{
+      if (IX[i].k === 'news' && !nb.checked) continue;
+      var s = score(IX[i], words, v);
+      if (s > 0) hits.push([s, i]);
+    }}
+    hits.sort(function(a, b) {{ return b[0] - a[0] || a[1] - b[1]; }});
+    return hits.map(function(h) {{ return IX[h[1]]; }});
+  }}
+  function render() {{
+    var all = search();
+    if (!all) {{
+      box.innerHTML = ''; kb.innerHTML = ''; mb.style.display = 'none';
+      ct.textContent = IX.length.toLocaleString() + ' items indexed';
+      return;
+    }}
+    var counts = {{}};
+    all.forEach(function(it) {{ counts[it.k] = (counts[it.k] || 0) + 1; }});
+    if (kind && !counts[kind]) kind = '';
+    kb.innerHTML = [['', 'All', all.length]].concat(Object.keys(counts).sort().map(
+      function(k) {{ return [k, k, counts[k]]; }})).map(function(c) {{
+        var on = c[0] === kind;
+        return '<button type="button" data-k="' + c[0] + '" class="badge" style="cursor:pointer;border:1px solid var(--rule);'
+          + 'background:' + (on ? 'var(--ink)' : 'var(--card)') + ';color:' + (on ? 'var(--card)' : 'var(--ink)')
+          + '" aria-pressed="' + on + '">' + esc(c[1]) + ' ' + c[2] + '</button>';
+      }}).join('');
+    var items = kind ? all.filter(function(it) {{ return it.k === kind; }}) : all;
+    if (!items.length) {{
+      box.innerHTML = '<p style="color:var(--muted)">No results. Try a town or county name, a company, or a bill number'
+        + (nb.checked ? '' : ', or tick the box to include news headlines') + '.</p>';
+      ct.textContent = ''; mb.style.display = 'none'; return;
+    }}
+    box.innerHTML = items.slice(0, shown).map(function(it) {{
+      var c = colors[it.k] || 'var(--muted)', ext = /^https?:/.test(it.u);
+      return '<div style="padding:10px 0;border-bottom:1px solid var(--rule)">'
+        + '<a href="' + esc(it.u) + '"' + (ext ? ' rel="nofollow noopener" target="_blank"' : '')
+        + ' style="text-decoration:none">'
+        + '<span class="badge" style="background:' + c + '22;color:' + c + '">' + esc(it.k) + '</span> '
+        + '<strong>' + esc(it.t) + '</strong></a>'
+        + '<div class="muted" style="font-size:13px">' + esc(it.d) + '</div></div>';
+    }}).join('');
+    ct.textContent = items.length.toLocaleString() + ' result' + (items.length === 1 ? '' : 's')
+      + (items.length > shown ? ', showing the first ' + shown : '');
+    mb.style.display = items.length > shown ? '' : 'none';
+  }}
+  function sync() {{
+    var v = q.value.trim();
+    try {{ history.replaceState(null, '', v ? '?q=' + encodeURIComponent(v) : location.pathname); }} catch (e) {{}}
+  }}
+  q.addEventListener('input', function() {{ shown = PAGE; sync(); render(); }});
+  kb.addEventListener('click', function(e) {{
+    var b = e.target.closest('button'); if (!b) return;
+    kind = b.dataset.k; shown = PAGE; render();
   }});
-  render([]);
+  mb.addEventListener('click', function() {{ shown += PAGE; render(); }});
+  nb.addEventListener('change', function() {{
+    if (!nb.checked || newsLoaded) {{ render(); return; }}
+    ct.textContent = 'Loading headlines...';
+    fetch('data/search-news.json').then(function(r) {{ return r.json(); }}).then(function(n) {{
+      IX = IX.concat(n); newsLoaded = true; render();
+    }}).catch(function() {{ nb.checked = false; ct.textContent = 'Headlines could not be loaded.'; }});
+  }});
+  var m = location.search.match(/[?&]q=([^&]*)/);
+  if (m) {{ try {{ q.value = decodeURIComponent(m[1].replace(/\\+/g, ' ')); }} catch (e) {{}} }}
+  render();
 }})();
 </script>
 """
     return page(
         "Search — AI GridWatch",
-        "Search data center moratoriums, operators, executives, sites, and "
-        "state briefings.",
+        "Search data center moratoriums, projects, state laws, operators, "
+        "executives, sites, senators and state briefings.",
         body, f"{SITE_URL}/search",
         jsonld=_breadcrumb(("Home", SITE_URL), ("Search", f"{SITE_URL}/search")))
 
@@ -14618,6 +15146,9 @@ Full text version with current counts, definitions and latest analysis:
   sourced claim by claim.
 - [2026 House races]({SITE_URL}/house-races): every House candidate's
   documented position on AI data centers.
+- [Data center energy and water laws by state]({SITE_URL}/data-center-laws):
+  enacted state laws and live bills on rates, grid connection, clean energy,
+  water use and reporting, each linked to the official bill page.
 - [Clean energy laws and bills]({SITE_URL}/clean-energy-laws): enacted
   mandates, incentive programs, proposed bills, and failed attempts requiring
   data centers to buy clean energy.
@@ -15738,6 +16269,8 @@ def main():
     # footer link and sitemap entry.
     (WEB / "studies.html").write_text(build_studies(), encoding="utf-8")
     (WEB / "clean-energy-laws.html").write_text(build_clean_energy_laws(), encoding="utf-8")
+    (WEB / "data-center-laws.html").write_text(build_state_laws(), encoding="utf-8")
+    print(f"  [data] published {publish_state_laws()} state energy/water law rows")
     (WEB / "officials.html").write_text(build_officials(), encoding="utf-8")
     (WEB / "scorecard.html").write_text(build_official_scorecard(), encoding="utf-8")
     _n_records = publish_candidate_records()
@@ -15829,7 +16362,7 @@ def main():
              "projects", "impact", "bills", "outlook",
              "learn", "puc", "executives", "about", "search",
              "data-centers", "environment", "studies", "complaints",
-             "clean-energy-laws", "officials",
+             "clean-energy-laws", "data-center-laws", "officials",
              "open-data", "senate-winners", "senators", "house-races",
              "glossary",
              "companies/", "states/", "blog/", "news/", "videos", "map",

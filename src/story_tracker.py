@@ -294,7 +294,9 @@ STORY_TOPICS = [
     ("grid", "Electric bills & the grid",
      ("electric bill", "power bill", "utility bill", "ratepayer", "rate hike",
       "rates", "grid", "transmission", "pjm", "ercot", "electricity",
-      "power demand", "energy cost")),
+      "power demand", "energy cost", "power", "energy", "nuclear",
+      "utility", "utilities", "fuel cell", "gas plant", "turbine",
+      "solar", "megawatt", "gigawatt")),
     ("water", "Water & environment",
      ("water", "drought", "aquifer", "pollution", "emission", "air quality",
       "environment", "diesel", "climate")),
@@ -306,6 +308,31 @@ STORY_TOPICS = [
     ("build", "Projects & construction",
      ("construction", "build", "approv", "propos", "campus", "megawatt",
       "gigawatt", "expansion", "breaks ground", "invest")),
+    # Added December 2026: "Other coverage" was a third of every state's
+    # headlines. These sit after the original eight so a headline that
+    # already had a topic keeps it.
+    ("elections", "Elections & polling",
+     ("election", "voter", "ballot", "poll", "candidate", "primary",
+      "midterm", "referendum", "campaign", "runoff", "recall")),
+    ("meetings", "Local meetings & votes",
+     ("council", "commission", "supervisor", "planning board",
+      "town hall", "forum", "meeting", "public comment", "mayor",
+      "township", "vote", "votes", "voted", "trustees", "aldermen")),
+    ("taxes", "Tax breaks & incentives",
+     ("tax", "incentive", "abatement", "subsid", "exemption")),
+    ("jobs", "Jobs & local economy",
+     ("job", "worker", "workforce", "hiring", "union", "labor", "wage",
+      "property value", "home value", "farmland", "farm")),
+    ("sites", "Sites, permits & plans",
+     ("permit", "plan", "plans", "planned", "site", "developer", "project",
+      "acre", "land", "facility", "data center coming", "tracker")),
+    ("industry", "Deals, stocks & industry",
+     ("stock", "share", "investor", "revenue", "earning", "deal", "billion",
+      "bond", "financ", "acquire", "acquisition", "startup", "ceo",
+      "nasdaq", "wall st", "market", "contract", "lease")),
+    ("opinion", "Opinion & commentary",
+     ("opinion", "editorial", "letter", "column", "commentary", "op-ed",
+      "viewpoint", "guest essay")),
 ]
 _TOPIC_PATTERNS = [
     (key, label, re.compile("|".join(rf"\b{re.escape(k)}" for k in kws),
@@ -372,33 +399,242 @@ def summarize_group(stories):
     return " ".join(x for x in (lead, theme_line, latest_line) if x)
 
 
+# ── Place hints ──────────────────────────────────────────────────────────── #
+# The gazetteer only knows places a registry already tracks, so a headline
+# about "Hudspeth County residents" or "Evansville City Council" fell into a
+# state-wide or national catch-all. These patterns read the place straight
+# off the headline. They only ever regroup the story tracker: a hinted place
+# never sets a story's `locality`, so it cannot create a community page or
+# reach a state page. Promotion to a real locality stays a human step
+# (scripts/scan_locality_candidates.py).
+_NAME_TOKEN = r"(?:St\.|Mt\.|[A-Z][a-zA-Z'’]+)"
+_HINT_STRONG = re.compile(
+    rf"((?:{_NAME_TOKEN}[ -]){{1,3}})(County|Parish|Township|Twp\.?|Borough|Co\.)(?=\W|$)")
+_HINT_BODY = re.compile(
+    rf"((?:{_NAME_TOKEN}[ -]){{1,3}})(City Council|Town Council|Township Board|"
+    r"Board of Supervisors|Planning Commission|city council|town council|council|"
+    r"commissioners|supervisors|planning commission|zoning board|"
+    r"residents|voters|officials|mayor|neighbors)\b")
+_HINT_KIND = {"County": "County", "Co.": "County", "Parish": "Parish",
+              "Township": "Township", "Twp": "Township", "Twp.": "Township",
+              "Borough": "Borough"}
+# One-word "places" that are really an adjective, a company or a whole state.
+_HINT_STOP = _STATE_NAMES_LOWER | {a.lower() for a in STATE_PUCS_DF["abbrev"]} | {
+    "us", "u.s.", "usa", "american", "america", "local", "rural", "area",
+    "city", "county", "town", "township", "state", "some", "many", "most",
+    "more", "angry", "concerned", "nearby", "the", "as", "and", "but", "why",
+    "how", "when", "where", "what", "after", "before", "data", "center",
+    "centers", "ai", "meta", "google", "amazon", "microsoft", "openai",
+    "oracle", "musk", "xai", "gop", "republican", "democratic", "democrat",
+    "black", "latino", "tribal", "native", "indigenous", "valley", "north",
+    "south", "east", "west", "northern", "southern", "eastern", "western",
+    "central", "southside", "northside", "va.", "n.j.", "ga.", "pa.", "fla.",
+    "calif.", "mich.", "wis.", "ind.", "ill.", "ariz.", "tenn.", "okla.",
+    "new", "top", "former", "election", "county's", "senior", "federal",
+    "school", "hundreds", "dozens", "thousands", "these", "those", "their",
+    "our", "your", "his", "her", "two", "three", "four", "five", "six",
+    "seven", "eight", "nine", "ten", "another", "one", "big", "small",
+    "large", "giant", "massive", "proposed", "planned", "future", "next",
+    "data-center", "trump", "biden", "utility", "energy", "power", "water",
+    "tech", "midwest", "midwestern", "appalachian", "coastal", "suburban",
+    "island", "lake", "river", "mountain", "mexico", "york", "jersey",
+    "hampshire", "carolina", "dakota", "virginia", "england", "ohioans", "texans", "georgians",
+    "virginians", "hoosiers", "arizonans", "michiganders", "wisconsinites",
+}
+
+
+def _hint_candidates(title):
+    """[(name_tokens, kind_or_None), ...] read off one headline; the strong
+    forms (County/Parish/Township/Borough) are tried before the weak ones
+    ("Buxton voters"), since "Hudspeth County residents" is both."""
+    t = title or ""
+    m = _HINT_STRONG.search(t)
+    if m:
+        return re.split(r"[ ]", m.group(1).strip()), _HINT_KIND[m.group(2)]
+    m = _HINT_BODY.search(t)
+    if m:
+        return re.split(r"[ ]", m.group(1).strip()), None
+    return None, None
+
+
+def _hint_name(tokens, kind):
+    return " ".join(tokens) + (f" {kind}" if kind else "")
+
+
+def place_hints(stories):
+    """{id(story): place name} for the stories whose headline names a place.
+
+    A headline in title case offers no boundary between the place and the
+    word before it ("Large Dauphin County data center"), so the name's
+    length is settled across the archive rather than per headline: the
+    one-word name is kept unless the longer form turns up nearly as often
+    ("Eau Claire County" 6 times against "Claire County" 6)."""
+    found = []
+    counts = {}
+    for s in stories:
+        tokens, kind = _hint_candidates(s.get("title", ""))
+        if not tokens:
+            continue
+        found.append((s, tokens, kind))
+        for k in range(1, len(tokens) + 1):
+            name = _hint_name(tokens[-k:], kind)
+            counts[name] = counts.get(name, 0) + 1
+    out = {}
+    for s, tokens, kind in found:
+        k = 1
+        while k < len(tokens):
+            longer = counts[_hint_name(tokens[-(k + 1):], kind)]
+            if longer >= 2 and longer >= 0.7 * counts[_hint_name(tokens[-k:], kind)]:
+                k += 1
+            else:
+                break
+        chosen = tokens[-k:]
+        if chosen[0].lower().strip("’'") in _HINT_STOP or (
+                k == 1 and len(chosen[0]) < 4):
+            continue
+        if chosen[-1].lower() == "city" and k == 1:
+            continue
+        out[id(s)] = _hint_name(chosen, kind)
+    return out
+
+
+# Headlines about another country. Without this they sat among the "National
+# & industry" topics, where a reader takes them for U.S. coverage.
+_INTERNATIONAL = re.compile(
+    r"\b(India|Indian|Indonesia|China|Chinese|Japan|Korea|Ireland|Irish|"
+    r"Dublin|UK|U\.K\.|Britain|British|England|Scotland|Wales|London|"
+    r"Canada|Canadian|Alberta|Ontario|Quebec|Mexico|Mexican|Querétaro|"
+    r"Queretaro|Brazil|Chile|Uruguay|Argentina|Germany|German|France|French|"
+    r"Spain|Spanish|Netherlands|Dutch|Amsterdam|Sweden|Norway|Denmark|"
+    r"Finland|Europe|European|EU|Australia|Australian|New Zealand|Singapore|"
+    r"Malaysia|Johor|Thailand|Vietnam|Philippines|Saudi|UAE|Dubai|Abu Dhabi|"
+    r"Qatar|Israel|Africa|African|Kenya|Nigeria|Ukraine|Russia|Italy|"
+    r"Portugal|Poland|Taiwan|Pakistan)\b")
+
+
+def is_international(title):
+    cleaned = (title or "").replace("New Mexico", " ")
+    return bool(_INTERNATIONAL.search(cleaned))
+
+
+def _dedupe_key(title):
+    return re.sub(r"[^a-z0-9]+", " ", (title or "").lower()).strip()
+
+
+def collapse_duplicates(stories):
+    """[(story, [other outlets]), ...] — a wire or chain story syndicated to
+    forty mastheads is one story, shown once with the others counted. Order
+    follows the input; the first copy seen is the one kept."""
+    out, index = [], {}
+    for s in stories:
+        key = _dedupe_key(s.get("title", ""))
+        if key and key in index:
+            others = out[index[key]][1]
+            outlet = s.get("outlet")
+            if outlet and outlet != out[index[key]][0].get("outlet") and outlet not in others:
+                others.append(outlet)
+            continue
+        index[key] = len(out)
+        out.append((s, []))
+    return out
+
+
+# A hinted place needs this many headlines before it gets its own group;
+# below that the story stays in its state or topic bucket.
+MIN_FOR_PLACE_GROUP = 3
+
+
+def effective_state(s):
+    """The state a story groups under. The stored tag is set at ingest from
+    the headline *and the outlet name*, and for state-scoped feeds from the
+    query that found it, so it is wrong in two known ways: a headline about
+    West Virginia tagged VA, and anything from the Washington Examiner
+    tagged WA. A state the headline itself names always wins."""
+    tag = s.get("state")
+    named = guess_state(s.get("title", ""))
+    if named:
+        return named
+    if tag == "WA" and "washington" in (s.get("outlet") or "").lower():
+        return None
+    return tag
+
+
+def _fallback_group(s, st):
+    """(key, label, statewide) for a story with no tracked or hinted place."""
+    title = s.get("title", "")
+    tkey, tlabel = classify_topic(title)
+    if st:
+        if is_statewide(title):
+            return f"statewide|{st}", f"{st} — State policy & politics", True
+        return f"state:{st}:{tkey}", f"{st} — {tlabel}", False
+    if is_international(title):
+        return "international", "International", False
+    return f"topic:{tkey}", f"National & industry — {tlabel}", False
+
+
 def group_stories(stories, min_for_summary=4):
     """Groups persisted story dicts (each with title/outlet/link/published/
-    published_iso/first_seen/locality/state) by locality. Returns a list
-    sorted by story count (most-covered first), then most-recent. Each group
-    carries `summary` (str) once it has `min_for_summary`+ stories, else
-    None — that's the "AI summary when more than 3" trigger."""
+    published_iso/first_seen/locality/state) by place, then by topic.
+    Returns a list sorted by story count (most-covered first), then
+    most-recent. Each group carries `summary` (str) once it has
+    `min_for_summary`+ stories, else None.
+
+    Four kinds of group, in the order a story is tried against them:
+    a tracked locality (`locality` set — the only kind that feeds community
+    pages); a place read off the headline (`auto_place` set, `locality`
+    None); a state bucket, either state policy or one topic; and, for a
+    headline naming no U.S. place at all, a national topic or International.
+    """
+    hints = place_hints([s for s in stories if not s.get("locality")])
+    eff = {id(s): effective_state(s) for s in stories if not s.get("locality")}
+    by_name = {}
+    for s in stories:
+        name = hints.get(id(s))
+        if name:
+            by_name.setdefault(name, []).append(s)
+    hinted = {}
+    for name, members in by_name.items():
+        # A hinted place gets a state only when a headline about it names
+        # one. The stored tag (inherited from whichever feed found the
+        # story) put Santa Clara County in Virginia and Chelan County in
+        # New Jersey, and an outlet's home state fails at every border:
+        # Memphis stations cover Southaven, MS. No state is the honest
+        # label when no headline says.
+        own = {id(s): guess_state(s.get("title", "")) for s in members}
+        votes = {}
+        for st in own.values():
+            if st:
+                votes[st] = votes.get(st, 0) + 1
+        top = max(votes.items(), key=lambda kv: kv[1]) if votes else None
+        default = top[0] if top and top[1] >= 0.7 * sum(votes.values()) else None
+        for s in members:
+            st = own[id(s)] or default
+            if votes and not st:
+                continue        # contested name, and this headline can't say
+            hinted.setdefault((name, st), []).append(s)
+    placed = {id(s): key for key, members in hinted.items()
+              if len(members) >= MIN_FOR_PLACE_GROUP for s in members}
+
     groups = {}
     for s in stories:
         loc, st = s.get("locality"), s.get("state")
-        # Statewide classification only applies to state-only stories (a town
-        # match always wins — a story about a specific town is not statewide).
-        sw = bool(st and not loc and is_statewide(s.get("title", "")))
-        if not loc and not st:
-            # No place at all — national policy, industry, finance. One
-            # "Not yet localized" blob is unreadable at scale, so these
-            # group by topic instead.
-            tkey, tlabel = classify_topic(s.get("title", ""))
-            key = f"topic:{tkey}"
-            label = f"National & industry — {tlabel}"
+        auto = None
+        if loc and st:
+            key, label, sw = group_key_for(loc, st), group_label_for(loc, st), False
+        elif id(s) in placed:
+            auto, st = placed[id(s)]
+            key = f"place:{auto}|{st or ''}"
+            label = f"{auto}, {st}" if st else auto
+            sw = False
         else:
-            key = group_key_for(loc, st, sw)
-            label = group_label_for(loc, st, sw)
+            st = eff[id(s)]
+            key, label, sw = _fallback_group(s, st)
         g = groups.setdefault(key, {
             "key": key,
-            "locality": loc,
+            "locality": loc if (loc and st) else None,
             "state": st,
             "statewide": sw,
+            "auto_place": auto,
             "label": label,
             "stories": [],
         })
