@@ -9528,13 +9528,16 @@ PROJECT_SEO = {
         "h1": "Meta Prometheus data center, New Albany, Ohio",
         "lede": (
             "Prometheus is Meta's first AI supercluster, which Meta describes "
-            "as a 1-gigawatt cluster at its New Albany campus; Epoch AI "
-            "estimates about 562 MW. Ohio has approved two on-site natural "
+            "as a 1-gigawatt cluster at its New Albany campus. "
+            "{epoch_sentence} Ohio has approved two on-site natural "
             "gas plants to serve the campus, Socrates South (200 MW) and "
             "Socrates the Younger (250 MW with battery storage), and a third, "
             "Socrates North, was filed alongside Socrates South. New Albany's "
             "mayor has said the site will not draw power off the grid, while "
             "residents have raised concerns about local reliability."),
+        # Key facts "Size" shows Epoch's current IT power, refreshed daily,
+        # instead of the registry's size_mw (an older Epoch figure).
+        "size_from_epoch": True,
         # Questions people search for this campus (Search Console, Dec 2026).
         # Each answer restates sourced events already in data/projects.json;
         # `sources` are rendered as links and must stay in step with them.
@@ -9542,7 +9545,7 @@ PROJECT_SEO = {
             ("How much power does Meta's Prometheus data center use?",
              "Meta describes Prometheus as a 1-gigawatt AI cluster spanning "
              "several data center buildings, tents and nearby colocation "
-             "space. Epoch AI's estimate for the site is about 562 MW.",
+             "space. {epoch_sentence}",
              [("Meta engineering blog", "https://engineering.fb.com/2025/09/29/data-infrastructure/metas-infrastructure-evolution-and-the-advent-of-ai/"),
               ("CNBC", "https://www.cnbc.com/2025/07/14/meta-zuckerberg-ai.html")]),
             ("Where does Meta's New Albany campus get its power?",
@@ -9580,9 +9583,26 @@ PROJECT_SEO = {
 }
 
 
-def _project_faq(seo):
+def _epoch_now(pid):
+    """(formatted MW, retrieved date) of Epoch's current IT power, or None."""
+    e = EPOCH_ESTIMATES.get(pid) or {}
+    if (e.get("it_mw") or 0) > 0:
+        return epoch_estimates.fmt_mw(e["it_mw"]), e.get("retrieved")
+    return None
+
+
+def _seo_text(text, pid):
+    """Fill {epoch_sentence} in PROJECT_SEO copy from Epoch's daily-refreshed
+    estimate, so the prose never disagrees with the Epoch box on the page."""
+    now = _epoch_now(pid)
+    sentence = (f"Epoch AI estimates about {now[0]} of IT power online today."
+                if now else "")
+    return " ".join(text.replace("{epoch_sentence}", sentence).split())
+
+
+def _project_faq(seo, pid=""):
     """(html, FAQPage json-ld) for a PROJECT_SEO entry's `faq`, or ("", None)."""
-    faq = seo.get("faq") or []
+    faq = [(q, _seo_text(a, pid), src) for q, a, src in (seo.get("faq") or [])]
     if not faq:
         return "", None
     items = []
@@ -10141,7 +10161,14 @@ def build_project_page(p, news_group=None):
         if has_value(p.get(key)):
             facts.append((label, esc(str(p[key]))))
     size = _project_size(p)
-    if size != "—":
+    epoch_now = (_epoch_now(pid)
+                 if PROJECT_SEO.get(pid, {}).get("size_from_epoch") else None)
+    if epoch_now:
+        when = f", retrieved {esc(epoch_now[1])}" if epoch_now[1] else ""
+        facts.append(("Size", f'{esc(epoch_now[0])} of IT power '
+                              f'(<a href="#epoch-estimate">Epoch AI estimate'
+                              f'</a>{when})'))
+    elif size != "—":
         facts.append(("Size", esc(size)))
     if has_value(p.get("size_mw")) and has_value(p.get("acres")):
         facts.append(("Acres", f"{int(p['acres']):,}"))
@@ -10161,7 +10188,7 @@ def build_project_page(p, news_group=None):
     # -- header lede: the researched note, else a generated line
     seo = PROJECT_SEO.get(pid, {})
     if seo.get("lede"):
-        lede = esc(seo["lede"])
+        lede = esc(_seo_text(seo["lede"], pid))
     elif has_value(p.get("note")):
         lede = esc(str(p["note"]))
     else:
@@ -10181,7 +10208,7 @@ def build_project_page(p, news_group=None):
         f'{esc(status["next_action"])}</p></div>')
 
     events = PROJECT_EVENTS.get(pid, [])
-    faq_html, faq_ld = _project_faq(seo)
+    faq_html, faq_ld = _project_faq(seo, pid)
     site_html = _site_view_html(p, events)
     log_html = ""
     if events:
