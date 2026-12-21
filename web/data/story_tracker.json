@@ -6,7 +6,7 @@
   "attribution": "AI GridWatch (https://aigridwatch.com)",
   "source_page": "https://aigridwatch.com/story-tracker",
   "caveat": "Automated Google News aggregation, not human-verified — locality tags are regex-guessed from the headline and can be wrong. Treat as a lead to check, not a fact to cite.",
-  "count": 20056,
+  "count": 20081,
   "stories": [
     {
       "title": "Bell County passed a data center moratorium. Residents worry that work continues.",
@@ -155755,7 +155755,7 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-21"
     },
     {
       "title": "Data center rumors fly in Marion after town council won’t name developer interested in 200 acres of government property",
@@ -212097,7 +212097,7 @@
       "locality": null,
       "state": "TX",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "title": "Texas grid operator qualifies hundreds of data center projects to move forward",
@@ -214649,7 +214649,7 @@
       "locality": null,
       "state": "NJ",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "title": "Fair Lawn Bans Data Centers And Detention Centers At Former Nabisco Site",
@@ -220622,6 +220622,281 @@
       "locality": "Warrick County",
       "state": "IN",
       "first_seen": "2026-11-23",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Group pushes for statewide data center moratorium at Washington's capitol",
+      "outlet": "AppleValleyNewsNow.com",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMTJfa1lSSC1kR2NuQktEOG13SDdvdjFhMk9aeDZFRmo0VjJGalk4OTI1Y2JFQ01OZVNjeFpmRzR5bjAwc2RTUXdqZGpOTXhsU1VjdW1KcXE2MmotUjE4ZElXTEw4MWpIcjB2RVNZUTdDTWI5SUd4VS05eEp6SExTSGtOb0U1c2QzYk9ZTHAtRExLNXBPMjVoOHFIMU1mSXNHTkdlb1NRd0xMMFZuVXFYTUJDdTFlMTU4YlR1UXZWQWpXWUViTUdfMk8xVjlwaGF1aTk4cF84c0hCczFYY0tnZ0FuRHZMU3lEbzJtWTk2Yk9TaFJt?oc=5",
+      "published": "Mon, 21 Dec 2026 18:25:45 GMT",
+      "published_iso": "2026-12-21T18:25:45+00:00",
+      "locality": null,
+      "state": "WA",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "KOKOMO SOLD OUT? Billion-Dollar Data Center Monster Sparks Resident Fury as City Rolls Out Red Carpet for Tech Giant",
+      "outlet": "Hoosier Enquirer",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVlJwanJWN2tYaDAzSlZFc1Y0SERQVF9IWlBtUU9Rb3ZuQUFIN3JMcVlQWUlzdW5vTGw5UFNhUzFFdFpmWEVFSHVuYzZzN1BkdFVmVEF1eUdvZ19HU0VROEE3dFI1bUtSM1dLVDhfbkhSeEFVT3RCWEp4Q09aWFdZSEowd3hQeGJQM2x4am5FT3BnVzlfMFhyWGhmSTNsSnRjVzRjNndjUjNJY0lBSnJMRVNjVUlLWWRNaG05M1IzTHI1N0ZpVFJGOTJrbUhhQmViX0E?oc=5",
+      "published": "Mon, 21 Dec 2026 13:51:49 GMT",
+      "published_iso": "2026-12-21T13:51:49+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Gallia County auditor urges DeWine to veto data center legislation",
+      "outlet": "WV News",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTUhrR3VEbXpaRmlTcTFWV0RoZHBKem5VWFZLZTA0N05ueUhsQnVhcExJX3A0SFduZTRLWnhtQWlSTF9tRjJ5S1l0MG0zdG9tSGg1NVNLTzZzQlJWRE13RjJGTDBrYXl0TDBXUEx3dk9PRzJuWmdydlF0aUFndXVBMGROeFF3VTl4ZjNMeGRXTVp3QTdoU3lLenVXQlpRZmpPSkljOEhXYkw1a195UFpfOGdDdzIyZi00Z0xIZEN5ajdEQ2hZRzc1bmNqU1Z6TGllOEVwQU9aeFppdjFXMW05N3RiLVlRUQ?oc=5",
+      "published": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "published_iso": "2026-12-18T16:00:00+00:00",
+      "locality": null,
+      "state": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Rep. Robb Blasdel Votes to Regulate Data Centers",
+      "outlet": "Ohio House of Representatives (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTm5LU2hJSWluNjJqcVIzWS1VVmx3OWl5N0w2V2xBZ1JveE9DZXZPSlp4azhUYUdIVlZaX3JsTDh0aXRqT1VFaE1IMkFnQjI1N1N0NG5KbjZrYXFkczVRVkpGR1BkZFhYT1pBZUhBRk9ZaFZGZUNxam5JTjVkVzlEMV83TllWYmZHZEo3cHVLY2xuZHl1QWMxb3pqcmlCNTdFVGhoWjE3ZU44SXZ6Q3F6Zk5jbw?oc=5",
+      "published": "Fri, 18 Dec 2026 15:39:41 GMT",
+      "published_iso": "2026-12-18T15:39:41+00:00",
+      "locality": null,
+      "state": "OH",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Massillon City Council to vote on proposed data center zoning change near Washington High School",
+      "outlet": "News 5 Cleveland WEWS",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd00xS05UdU9McTZGWWVWT2tXbVgyRWJiZTg0c0FYdjdmMGZBeEZPYUNiald3RDkyZDdwdzJlNHJ4ZkFjN3hmMVMwSXVXdHZkZHVTdGJ4bmtWQ0dmSW1ZaGdmNVFEbm5VNEFzS1FfVmR1eERwR3ZOOC1uRmFRZ241dndDUzJtU05tSnRyRnZuY3RhUGZKaUtHN1VXRF9hWG1DWG16aThIdDJCVVp5aTJaYzVROU1vclBURmdhQXRoRU1lS2RqR3pYUmVfOG5QR3V5U3JyaHBjY2hCNkE?oc=5",
+      "published": "Mon, 21 Dec 2026 18:47:21 GMT",
+      "published_iso": "2026-12-21T18:47:21+00:00",
+      "locality": "Massillon",
+      "state": "OH",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Letter: It's time to consider a data center ordinance",
+      "outlet": "The Globe | Worthington, Minnesota",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUNIVnpCSlhCR0xTaFZBcXVySl9GWHB0QTZ4ODlkUHdQb2VSZllrQTJETHNQYWlvMnRwRHlNVGJzTDJsekFrb2g4ZVpYZGtCNGw0OTd2WTcyZGFld1FLeVV0cXpkTkdSbk0xOUpVc3JQWE5ZRnBqNExFZTIydXFBSnB4YXBIM0J0WFctaXpuaGhRZkwy?oc=5",
+      "published": "Mon, 21 Dec 2026 14:32:35 GMT",
+      "published_iso": "2026-12-21T14:32:35+00:00",
+      "locality": null,
+      "state": "MN",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Vineland data center to pay $2 million to New Jersey over environmental violations",
+      "outlet": "WHYY",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWTBFOFpBSDVsbjlNU29FTUZMMk9JWXdzWDU3NDMzOEZpX092NFBzQ1ZDWFl6RThYRlMySHdrYVQ3bDhYQ0VDUDFRWGtXWktHVi1sTFdtMHRDbDdCQU1lby1Ja2p0b3B0LUs2QmlBZkJvZTdZOXRPdHJiTTczVDRZM0ZGdw?oc=5",
+      "published": "Mon, 21 Dec 2026 19:33:30 GMT",
+      "published_iso": "2026-12-21T19:33:30+00:00",
+      "locality": "Vineland",
+      "state": "NJ",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Newark Pauses New Data Center Approvals as New Jersey Moratoriums Spread",
+      "outlet": "WDHA FM",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcE1FcG53X1ctdHZNN2ZvdUFyQlpaTlhsWXB3MzRxX01fcmVqb0NpbUN2MFN3VGNuU2FOMkVtMnRBdkJBeGFJV3RYbHVzZDV5d3hkTXJaNUFtZjlvX0l5bGVCTnBrUXpVdFdQYnBERExiekh1WkpJX1RYMXpGZVU3OU9POEFIMjhBZEg1OVozN2Y3MjRodUdENENvMEt3dXZZQTFxU1FR?oc=5",
+      "published": "Mon, 21 Dec 2026 18:11:22 GMT",
+      "published_iso": "2026-12-21T18:11:22+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "FOR IMMEDIATE RELEASE December 21, 2026 Governor Sherrill Announces DataOne Will Pay Nearly $2 Million to State for Vineland Data Center Violations",
+      "outlet": "Insider NJ",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNeGxVNFJjWVljYjRmLTNEdGZfRTI0X1NJVWxYUGhEX1BBM3FEbzl1TlVQWk5GanM4OHZ2X081QTZXZDB5WnF1NG02b2xtbWZaSWNoTW9PdnBUb3JmRW83ZGxkT3pkSm9EcUFMVC13aUZSck5mX2FhQVZmN3lhQ2xZT1ozd1lzUWVYUkVOUVJ0ZDItdm1QdkhsNzBLamVQYUpqQ29tUFhJVzRvUGpiQXl2VDlfSXNqNnpIVmpQT2NHMVQxcnF1M3o3b1dZQjlQRnMxeHlKN2dsWm5qNm93U1g3NVI4T0tJZ2poeThDdklUakZ3aVRJeXRTd2pCRnYxTXk0c3MwTFdEMlpFM2dTbk9ZbWFPUnc?oc=5",
+      "published": "Mon, 21 Dec 2026 19:49:00 GMT",
+      "published_iso": "2026-12-21T19:49:00+00:00",
+      "locality": "Vineland",
+      "state": "NJ",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Middlesex and Westfield Councils Unanimously Ban Data Centers",
+      "outlet": "WDHA FM",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWTQwUVBLaEc4QlNkNE9rc0ZhSk5wTTRlS0FZQnBqcHZtOHVXT3YzOHhQQkc1R3Y1MFJfUFRITHJwRU83SDQ0bEMwamtZOGxGa28tVVZaY3dXSjJCTlk5b0tYLXlxaXU2X1VUMDlCSExsMUs4TEFhcjJyd0VuQVJ0MDRnZl95UUlBUkZKcm9FTTFmODF4QTlR?oc=5",
+      "published": "Mon, 21 Dec 2026 18:10:30 GMT",
+      "published_iso": "2026-12-21T18:10:30+00:00",
+      "locality": "Westfield",
+      "state": "MA",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Marvell's $115B Lumentum Bet Targets AI's Optical Shift - Marvell Technology (NASDAQ:MRVL), Lumentum Hold",
+      "outlet": "Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVdWZW93X2NQa1oyMUVSYVMza1JiT0pjdXlYUmFRMkNDS0c1YXBwNmNMV3hyWGZEUVhSSm43X3VadUJHQWdENWdPdFRLZldPWEZuWG9remxDejBFb3dMRFl4Sl9HaHJBSmc3alJaY1pxdWVuQ2ZRNUV1RmhLMFA2a1kwSXhiUm5ueGxQSjhNNy0tM0EtdEluaHNIMFc?oc=5",
+      "published": "Mon, 21 Dec 2026 18:30:11 GMT",
+      "published_iso": "2026-12-21T18:30:11+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Mississippi’s AI Buildout Grows: CoreWeave Plans $6.1 Billion Data Center in Ellisville",
+      "outlet": "DeSoto County News",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNWozNWVCOFJNd3hxMnJTazVza2M0MHk0MmMyaV9zbHh0RzREc18wd0xqVzRrUjJ5dGVISGV0aE01ZmxmSE5Rd2hsS1UxMzFUZVVxeXktY3YtOWgyVktqS2tOb0RJWXpoXzJzZGxGS21OdXlfYWVYMFJ5bm1QdlVERHQxaEZGQ3RYSlp5OUhUaTNzNmR0c0xKU0xkVjFzUDFkZVlGY0ZGQV9yZTN5ZXQwX2hfdzRpYnQ5amdrS1djajJGODYyc2t1Ui0wOENvQQ?oc=5",
+      "published": "Mon, 21 Dec 2026 19:43:19 GMT",
+      "published_iso": "2026-12-21T19:43:19+00:00",
+      "locality": null,
+      "state": "MS",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Fair Lawn Council Bans Data Centers and Detention Facilities at Former Nabisco Site",
+      "outlet": "WDHA FM",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUmk4Y1NrVU9PTXpXd2gyS3JtR0NGMHhzZFlVSnIwaFVqbEF6QkxkbXVvSzRrcGtMREl6TGxCR1dCcy1obXN4LUFXakVIQlRKNE9BcG45VGNGTEV4Y0d6SlQxdUFGWkpqMU41SWZWTlNHdGkzVF95UGNpbHBJNy1pdDVRdTFGZmJ1QmFYUVpiVTdkNDBkMXFZeTBOSzA1ZXFUaUczWVRtdnFJNGt2aEZKQldEanI?oc=5",
+      "published": "Mon, 21 Dec 2026 17:52:28 GMT",
+      "published_iso": "2026-12-21T17:52:28+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "U.S. opposition disrupts more than $260 billion in data center projects",
+      "outlet": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNi1VZWhROFVnY1BGSFZhZDRRTWdlUXhrY3djVE1YMVlwTllkek91SnBzWXZYNGduNmFZVTBRRU43dFhabE1MZldSbUhIZ0pLOE1pZFFCU1FkQnpfeTdBSTJfUm5sQWh1a042d0E2ZjBPdHB0dmlVNXNhWWNVcmdtWFpiQUVfa1UyM1F4UkEwRzc?oc=5",
+      "published": "Mon, 21 Dec 2026 12:10:42 GMT",
+      "published_iso": "2026-12-21T12:10:42+00:00",
+      "locality": null,
+      "state": "NJ",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Trump singles out 3 states for data center development. See where",
+      "outlet": "USA Today",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMlZLX19mZXp4WUVJZTRNRW90SWVVbGJta0JzcEZETFdxUXBqYWpqd0I1TTJub3AwOWtLQXpWTTNkM0cwVzhaYVNYUjM0OWxhNGRMeDVhRnl2R25EVzBPc0xGV25QQ2JzMWZHbHRpa2tKVHFhbXI3ejFmalhRNHRlLWV5MUt4S3hVckFPQTEwZ3dKWlFEYllkWDZGbTlqN0swYk9EX0JsR0RnZw?oc=5",
+      "published": "Mon, 21 Dec 2026 18:05:00 GMT",
+      "published_iso": "2026-12-21T18:05:00+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Trump singles out 3 states for data center development. See where",
+      "outlet": "Fort Worth Star-Telegram",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QNEctXzJWWDV2WjFzb3o3QWNCQVhUa0o5RDIyY1FneW1STV9KTldyR3ViX3YzNHhkdEtLS2VHWnY5c3B3MWVZMzNDd1dqajdPdkRoNjdhZGt1dHBCUHJ6Um1VUFo1bU5fY2lHUFE4eXdsNE0?oc=5",
+      "published": "Mon, 21 Dec 2026 18:29:10 GMT",
+      "published_iso": "2026-12-21T18:29:10+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Virginia Democrats divided over data center tax exemption",
+      "outlet": "WFXRtv",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHBuZFlZNFhfMzFtbXNsb0xGa3pJU0JQQW42cEVuNXEzN3JoU3FQYmlqQ001YUdUOTFGcktxM2d2aWVMckJrVkhaekczRXdGWTdhYTdUYVBWM25XdWxtNi1MM19pb3h5TURfcnoyMmc0SV9EbW9Mcl9XbzJpem9mcUxtY3FCZjdHdUhzZXpHWTVGUmFLT3ZmNERPZFTSAaIBQVVfeXFMT0I3amZvOGdzR2V2OW5yZURaRHBQaHRHQVVET0FieE05d3R4UVZRVVJVZi1ZWjBJN1F2cFJ5RVZOTGtjNUk0WmVaNVAtTlpFaDcwMlA5OEdQQXQ2NWxKekhDbVo1ai1iMy1fc1ZPcFV3cUtzWjY1NHRIV3VDNWhaZnNuMFY1cnNoVjJrRTZpVUYzUVpqYnZUdlE0aGtDZTFldXFB?oc=5",
+      "published": "Sun, 20 Dec 2026 22:58:42 GMT",
+      "published_iso": "2026-12-20T22:58:42+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "How the AI Race Is Shifting Foreign Policy Power to States and Cities",
+      "outlet": "The National Interest",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0drTm5TNk5yQmZrQzh5NzFDYmxWWmVjb2xpeENsSWUxRVRHQjBFMFhlanY4N0dJNzcwVFZLMmpBU1E0eGdvZU03SWJWVVM5bC1KdjdRbHloaExLU2wzSHZmRmJZMWtVeDZ0SDFXdFc5N216RmtnQVJ0bWVVb2F4RHE0WjZmSXdfeHpvaEozTF91aXlUS3MzTFhaeDQzUlcyZDVQTWhSTjJPQjJlYnEzRHln?oc=5",
+      "published": "Mon, 21 Dec 2026 12:03:58 GMT",
+      "published_iso": "2026-12-21T12:03:58+00:00",
+      "locality": null,
+      "state": "VA",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "First U.S. County Data Center Referendum Begins in Georgia",
+      "outlet": "DeSmog",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOamlIeTNmVnhOWGFfNkE0OG54WnFGX1hOTnIxZDVOMDdaS2l0VGRkZnNYX3lDSTB3aWJPRi1tdS1laEg3WWE0cGFOZDlxaTROaks5d2FucXN5QXJ3WVJqT0VoZ3REVzBtQ1pRWkF6XzNKOFllOUk3em85WUVYdUZsaGIzWkJGakhIcl9fMndHNU8wamZpWlV3?oc=5",
+      "published": "Mon, 21 Dec 2026 19:28:17 GMT",
+      "published_iso": "2026-12-21T19:28:17+00:00",
+      "locality": null,
+      "state": "GA",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Thomas speaks at state data center reform gathering",
+      "outlet": "The Rome News-Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNEFjbFdobDc2ZG5WOXBxYm5YaFBwMzZ0S0lidXhmRXdFcGhaaUxjdnk4eXN0Y2puUERLbnJaSGY2cWpIU3hYRVRpd05IRGNHOTB5QUU5NVg3OEM5MElES2F3N24wWnl6Vk9NaW5Ed3U2Y0Z6LV9aVjg1VkRPX0F1bTR4YTFIUUdWMkR1SWRDNTlJd25WbHJLb2tqUnVMSzRmMm44Vy1Kc0gtekRwb2tXdno0TVFCTFM1MXczUkFvbFpjSFQ3TFVvaTAwU1RNQVRWSnVFdVk3NEpkN2lOc3Z6ZHZNZkhSTGs1RmFfNkxVdm1NdWp1dEE?oc=5",
+      "published": "Sat, 19 Dec 2026 17:15:00 GMT",
+      "published_iso": "2026-12-19T17:15:00+00:00",
+      "locality": "Thomas County",
+      "state": "GA",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "New Data Center Load Saving All Customers Rates? CenterPoint Energy Sees $5B Possible in South Texas",
+      "outlet": "POWER Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHJsWWg1SUx3X0Ftbm43UllQb2JGRjl1NjFSdHQ4dGxYMGRfR1EtVldWSFdyTmVpR29kSGFtQmh1Z0Z5aFNScGl2NW4wRmg2aUREaUUzcVd0RTRqY3p5eHh3MndXanJCcVJDR09JM1BBU0x1ZVNvUW5hTkhQb2JoLTduWlFVdzY3VDN5Q2lWR1BUUkZjdUhIbTZpUEZuRXIzcEpDREJkNVFRdENOU2NEQVVqc0NxMlRaajU3UExyZ2taZw?oc=5",
+      "published": "Mon, 21 Dec 2026 17:57:57 GMT",
+      "published_iso": "2026-12-21T17:57:57+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Federal Judge Weighs Shutting Down Vantage, VoltaGrid Data Center Power Plants",
+      "outlet": "Public Health Watch",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0R3SzdJc290dXd6OG9jY3kxVDRfZDhRSGJ2NEFJSUJRMGFqSjdmYjFqVF9PN2JHSGd2VWNLNEFkdk1ZUThmRlhmUEZ0bFZSeWhpZXNkYS1kak9QZ1Q0bVczNTNUWFZyM0lnY3V5eEpQVjhEWjNRVEVkaVZjd0E2aGFHWHo2U1RBTmFidkZKdzRJV29yN3FUazdLN0xQaW5fQzBoZHh4VHZ0RGR5VnRrLU0wOWwwYXZYRFN3?oc=5",
+      "published": "Mon, 21 Dec 2026 19:07:22 GMT",
+      "published_iso": "2026-12-21T19:07:22+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales",
+      "outlet": "Zacks Investment Research",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaVhaNVNvYzRtYVFfWlZmblliMVlHYWRIZ0VMaHhBSWVxaWZzX096UTE5a3VpVTBHQW43Vm4zWlpnNHlfdVZmN1c0QVBvN295bEVQZXJWeUFKc0Y0RkNzc2VXQ0VRX1gzVU1pOS13QlRmTF9VZFk2QUM4VmlScDNscTZYYWZWMEpJeHpMMDRpQU5zd2lBZll6WjdUWFliWWNmY1pYUDlKQThUUm9FbnpJ?oc=5",
+      "published": "Fri, 18 Dec 2026 14:58:41 GMT",
+      "published_iso": "2026-12-18T14:58:41+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Federal Judge Weighs Shutting Down Vantage, VoltaGrid Data Center Power Plants",
+      "outlet": "deceleration.news",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2JlRzNUd1FDTzhXcFRsQTEyUTFuZ2FTMjRtZUJSakN3M2Z4X2haM3JZTEs2Q2h4bWpoQ3FNb2RwM1VhSi1SNDJqcmFrczhGT21NejU4d1k2R0pUMXRRdm1TOTMtdUNoNXdqMWc3UzRsWGYyZzR6Y1hJc0pLWTFnOVZVVjBQaFFlUldtZUNCdnFKZ0NFUDNqVnNCUHR1azBZMzNtMDBtUQ?oc=5",
+      "published": "Sat, 19 Dec 2026 14:42:32 GMT",
+      "published_iso": "2026-12-19T14:42:32+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "title": "Cipher Digital Wins ERCOT Approval for Texas Data Centers",
+      "outlet": "Hoodline",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdEZCVXg5bUpXLU9tenM4ejUzV083MVNxVjRfWGVxZ3RaYWoxbTg3MUtiQzIzTkM0NFlrcXItWk45bnFTTk9LeWdjZ2xsQ3ktUTNTMjg4OXNqbVlaTVozTjRqODdrd1RILXBrNlc3RFVoTk5lbWoyd1hWcDhYcU5rWjl5Zm9EeVc0Tlk4Nk1LUkpvdnZZcHc3NXVyZ2pTZm96ZjRhZFJ4ci0yODlMQmc?oc=5",
+      "published": "Sun, 20 Dec 2026 18:56:54 GMT",
+      "published_iso": "2026-12-20T18:56:54+00:00",
+      "locality": null,
+      "state": "TX",
+      "first_seen": "2026-12-20",
       "last_seen": "2026-12-21"
     }
   ]
