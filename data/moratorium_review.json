@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-21",
   "findings": [
     {
       "kind": "expired",
@@ -32,6 +32,14 @@
       "status": "Enacted",
       "detail": "term ran to 2023-06-21; confirm whether it lapsed, was extended, or became permanent zoning",
       "source": "https://theday.com/local-news/20220621/groton-approves-one-year-moratorium-on-large-scale-data-centers"
+    },
+    {
+      "kind": "expired",
+      "locality": "Gates County",
+      "state": "NC",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-17; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://gatescountync.gov/vertical/sites/%7BC4993D33-7F3A-4388-B179-2EC1739C7E2E%7D/uploads/Data_Center_Moratorium.pdf"
     },
     {
       "kind": "expired",
@@ -107,6 +115,14 @@
     },
     {
       "kind": "expired",
+      "locality": "Starke County",
+      "state": "IN",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-15; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://starke.in.gov/wp-content/uploads/2026/02/ORD-2025-37-Hyperscale-Data-Center-Moratorium.pdf"
+    },
+    {
+      "kind": "expired",
       "locality": "Johnson City",
       "state": "TN",
       "status": "Enacted",
@@ -115,11 +131,27 @@
     },
     {
       "kind": "expired",
+      "locality": "Jackson County",
+      "state": "MO",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-19; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://www.kctv5.com/2026/06/22/jackson-county-legislature-passes-180-day-moratorium-data-center-applications/"
+    },
+    {
+      "kind": "expired",
       "locality": "Birmingham",
       "state": "AL",
       "status": "Enacted",
       "detail": "term ran to 2026-09-03; confirm whether it lapsed, was extended, or became permanent zoning",
       "source": "https://www.birminghamtimes.com/2026/06/birmingham-city-council-votes-6-3-to-pass-new-regulations-for-data-centers/"
+    },
+    {
+      "kind": "expired",
+      "locality": "Fort Payne",
+      "state": "AL",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-16; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://256today.com/fort-payne-gets-ahead-of-data-center-boom-with-development-moratorium/"
     },
     {
       "kind": "expired",
@@ -219,6 +251,14 @@
     },
     {
       "kind": "expired",
+      "locality": "Butler County",
+      "state": "OH",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-16; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://butlercountyoh.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=1980&Inline=True"
+    },
+    {
+      "kind": "expired",
       "locality": "Cleveland",
       "state": "OH",
       "status": "Enacted",
@@ -251,11 +291,27 @@
     },
     {
       "kind": "expired",
+      "locality": "Waterville Township",
+      "state": "OH",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-17; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://www.toledoblade.com/local/suburbs/2025/12/18/waterville-township-passes-12-month-moratorium-on-data-centers-becomes-region-s/stories/20251218106"
+    },
+    {
+      "kind": "expired",
       "locality": "Indio",
       "state": "CA",
       "status": "Enacted",
       "detail": "term ran to 2026-10-16; confirm whether it lapsed, was extended, or became permanent zoning",
       "source": "https://www.nbcpalmsprings.com/2026/07/16/indio-city-council-extends-data-center-moratorium-with-planning-commission-already-recommending-a-full-ban"
+    },
+    {
+      "kind": "expired",
+      "locality": "Cache County",
+      "state": "UT",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-20; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://www.upr.org/politics/2026-07-01/as-data-centers-weigh-on-utahns-minds-another-county-has-hit-pause"
     },
     {
       "kind": "expired",
@@ -331,11 +387,27 @@
     },
     {
       "kind": "expired",
+      "locality": "Archuleta County",
+      "state": "CO",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-16; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://www.pagosasun.com/stories/moratorium-on-data-centers-approved-by-county-board,140916"
+    },
+    {
+      "kind": "expired",
       "locality": "Saugatuck Township",
       "state": "MI",
       "status": "Enacted",
       "detail": "term ran to 2026-08-11; confirm whether it lapsed, was extended, or became permanent zoning",
       "source": "https://saugatucktownshipmi.gov/wp-content/uploads/2026/04/20260211-Meeting-minutes-APPROVED-SIGNED.pdf"
+    },
+    {
+      "kind": "expired",
+      "locality": "Lycoming County",
+      "state": "PA",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-15; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://www.sungazette.com/news/top-news/2026/06/lycoming-county-declares-data-center-ordinance-invalid-seeks-curative-amendment-2/"
     },
     {
       "kind": "expired",
@@ -435,6 +507,22 @@
     },
     {
       "kind": "expired",
+      "locality": "Orion Township",
+      "state": "MI",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-17; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://lakeorionreview.com/articles/news/orion-twp-board-passes-six-month-moratorium-on-data-centers/"
+    },
+    {
+      "kind": "expired",
+      "locality": "Newton County",
+      "state": "GA",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-16; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://www.covnews.com/news/county-extends-moratoriums-on-data-centers-convenience-stores/article_e6d90e9a-89b8-405f-b282-ec59aea63384.html"
+    },
+    {
+      "kind": "expired",
       "locality": "Forest Park",
       "state": "GA",
       "status": "Enacted",
@@ -504,6 +592,30 @@
       "status": "Enacted",
       "detail": "term ran to 2026-11-12; confirm whether it lapsed, was extended, or became permanent zoning",
       "source": "https://www.exploreokoboji.com/news/dickinson-county-supervisors-approve-moratorium-for-data-collection-bit-coin-solar-battery-storage-on-4-1-vote/"
+    },
+    {
+      "kind": "expired",
+      "locality": "Peosta",
+      "state": "IA",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-20; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://www.telegraphherald.com/news/tri-state/article_af9abe40-135d-4feb-842c-db07a2ae1437.html"
+    },
+    {
+      "kind": "expired",
+      "locality": "Webster County",
+      "state": "MO",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-16; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://webstercountymo.gov/county-adopts-six-month-moratorium/"
+    },
+    {
+      "kind": "expired",
+      "locality": "Spokane County",
+      "state": "WA",
+      "status": "Enacted",
+      "detail": "term ran to 2026-12-15; confirm whether it lapsed, was extended, or became permanent zoning",
+      "source": "https://www.spokesman.com/stories/2026/aug/18/public-pressure-helps-persuade-county-leaders-to-p/"
     },
     {
       "kind": "expired",
@@ -1242,6 +1354,22 @@
       "source": "https://www.publicceo.com/2026/10/city-of-hawthorne-adopts-interim-urgency-ordinance-pausing-new-data-center-development/"
     },
     {
+      "kind": "undated-term",
+      "locality": "Salt Lake City",
+      "state": "UT",
+      "status": "Enacted",
+      "detail": "note describes a fixed term but no end date is recorded \u2014 the page cannot expire it. Find the adoption date",
+      "source": "https://www.sltrib.com/news/2026/11/19/salt-lake-city-bans-data-centers/"
+    },
+    {
+      "kind": "undated-term",
+      "locality": "Pitt County",
+      "state": "NC",
+      "status": "Enacted",
+      "detail": "note describes a fixed term but no end date is recorded \u2014 the page cannot expire it. Find the adoption date",
+      "source": "https://www.reflector.com/news/local/pitt-commissioners-approve-two-year-moratorium-on-data-centers/article_3ffa2160-5324-4011-853d-ccb5a15eb1b3.html"
+    },
+    {
       "kind": "unclassified-term",
       "locality": "Manatee County",
       "state": "FL",
@@ -1859,18 +1987,10 @@
     },
     {
       "kind": "expiring",
-      "locality": "Gates County",
-      "state": "NC",
-      "status": "Enacted",
-      "detail": "ends 2026-12-17 (2.0d) \u2014 watch for an extension",
-      "source": "https://gatescountync.gov/vertical/sites/%7BC4993D33-7F3A-4388-B179-2EC1739C7E2E%7D/uploads/Data_Center_Moratorium.pdf"
-    },
-    {
-      "kind": "expiring",
       "locality": "Canton",
       "state": "NC",
       "status": "Enacted",
-      "detail": "ends 2027-02-11 (58.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-11 (52.0d) \u2014 watch for an extension",
       "source": "https://www.bpr.org/climate-environment/2026-02-12/canton-passes-a-12-month-moratorium-on-data-centers-and-cryptocurrency-mining"
     },
     {
@@ -1878,7 +1998,7 @@
       "locality": "Chatham County",
       "state": "NC",
       "status": "Enacted",
-      "detail": "ends 2027-02-11 (58.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-11 (52.0d) \u2014 watch for an extension",
       "source": "https://www.chathamcountync.gov/Home/Components/News/News/17295/19"
     },
     {
@@ -1886,7 +2006,7 @@
       "locality": "Rockford",
       "state": "IL",
       "status": "Enacted",
-      "detail": "ends 2027-02-03 (50.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-03 (44.0d) \u2014 watch for an extension",
       "source": "https://www.rockrivercurrent.com/2026/08/rockford-approves-data-center-moratorium-but-not-for-monarchs-land/"
     },
     {
@@ -1894,7 +2014,7 @@
       "locality": "Hays County",
       "state": "TX",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.kxan.com/news/local/hays/hays-county-approves-resolution-to-pause-review-of-data-centers/"
     },
     {
@@ -1902,7 +2022,7 @@
       "locality": "Baltimore County",
       "state": "MD",
       "status": "Enacted",
-      "detail": "ends 2027-01-01 (17.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-01 (11.0d) \u2014 watch for an extension",
       "source": "https://www.wypr.org/wypr-news/2026-07-17/baltimore-countys-data-center-ban-likely-to-be-extended"
     },
     {
@@ -1910,15 +2030,23 @@
       "locality": "Paulding County",
       "state": "GA",
       "status": "Enacted",
-      "detail": "ends 2027-01-01 (17.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-01 (11.0d) \u2014 watch for an extension",
       "source": "https://www.fox5atlanta.com/news/paulding-county-approves-data-center-moratorium-freezing-projects"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Cherokee County",
+      "state": "GA",
+      "status": "Enacted",
+      "detail": "ends 2027-02-14 (55.0d) \u2014 watch for an extension",
+      "source": "https://www.wsbtv.com/news/local/cherokee-county/data-center-moratorium-more-than-doubled-after-metro-atlanta-commission-vote/AXUQYR3EQZCVFCYTB6JZCZ7VME/"
     },
     {
       "kind": "expiring",
       "locality": "Walker County",
       "state": "GA",
       "status": "Enacted",
-      "detail": "ends 2027-02-03 (50.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-03 (44.0d) \u2014 watch for an extension",
       "source": "https://www.local3news.com/local-news/update-walker-county-extends-data-center-moratorium-for-180-days-creates-study-group/article_f776be3a-1089-4068-ade1-781ea32a2ab9.html"
     },
     {
@@ -1926,23 +2054,15 @@
       "locality": "Gordon County",
       "state": "GA",
       "status": "Enacted",
-      "detail": "ends 2027-01-29 (45.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-29 (39.0d) \u2014 watch for an extension",
       "source": "https://www.discovergordoncounty.com/local/gordon-county-commissioners-extend-moratoriums-on-data-centers-anaerobic-digestion-facilities-through-january-2027/"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Cumberland County",
-      "state": "NC",
-      "status": "Enacted",
-      "detail": "ends 2026-12-15 (0.0d) \u2014 watch for an extension",
-      "source": "https://www.cityviewnc.com/stories/cumberland-county-enacts-6-month-data-center-moratorium/"
     },
     {
       "kind": "expiring",
       "locality": "Mohawk (Montgomery Co.)",
       "state": "NY",
       "status": "Enacted",
-      "detail": "ends 2027-02-13 (60.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-13 (54.0d) \u2014 watch for an extension",
       "source": "https://www.dailygazette.com/leader_herald/the_recorder/news/govt_politics/mohawk-adopts-data-center-moratorium/article_4aca1a21-13bc-4ca1-8170-8101857aa84d.html"
     },
     {
@@ -1950,23 +2070,23 @@
       "locality": "Yakima County",
       "state": "WA",
       "status": "Enacted",
-      "detail": "ends 2027-02-12 (59.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-12 (53.0d) \u2014 watch for an extension",
       "source": "https://www.yakimaherald.com/news/local/government/yakima-county-commissioners-pass-six-month-data-center-moratorium/article_997dbbc7-7fe0-476a-9d92-73179f958bf7.html"
     },
     {
       "kind": "expiring",
-      "locality": "Snohomish County",
-      "state": "WA",
+      "locality": "Greensboro",
+      "state": "NC",
       "status": "Enacted",
-      "detail": "ends 2026-12-24 (9.0d) \u2014 watch for an extension",
-      "source": "https://www.heraldnet.com/2026/06/25/snohomish-county-council-approves-emergency-data-center-moratorium/"
+      "detail": "ends 2027-02-14 (55.0d) \u2014 watch for an extension",
+      "source": "https://greensborothread.com/news/politics/greensboro-nc-data-center-moratorium-denise-roth/"
     },
     {
       "kind": "expiring",
       "locality": "Sanford",
       "state": "ME",
       "status": "Enacted",
-      "detail": "ends 2027-01-31 (47.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-31 (41.0d) \u2014 watch for an extension",
       "source": "https://www.pressherald.com/2026/08/05/sanford-extends-data-center-moratorium-for-180-days/"
     },
     {
@@ -1974,7 +2094,7 @@
       "locality": "Colleton County",
       "state": "SC",
       "status": "Enacted",
-      "detail": "ends 2027-01-07 (23.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-07 (17.0d) \u2014 watch for an extension",
       "source": "https://scdailygazette.com/2026/06/26/sc-counties-enacting-data-center-moratoriums/"
     },
     {
@@ -1982,15 +2102,23 @@
       "locality": "Warrick County",
       "state": "IN",
       "status": "Enacted",
-      "detail": "ends 2027-02-07 (54.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-07 (48.0d) \u2014 watch for an extension",
       "source": "https://www.14news.com/2026/08/11/warrick-commissioners-vote-moratorium-pause-data-center-development/"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Cobb County",
+      "state": "GA",
+      "status": "Enacted",
+      "detail": "ends 2027-02-15 (56.0d) \u2014 watch for an extension",
+      "source": "https://www.wsbtv.com/news/local/cobb-county/cobb-county-commission-extends-data-center-moratorium-180-days/T7AXV7XHNNGZDI2CSYEI6M7YN4/"
     },
     {
       "kind": "expiring",
       "locality": "Russellville",
       "state": "AR",
       "status": "Enacted",
-      "detail": "ends 2027-01-31 (47.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-31 (41.0d) \u2014 watch for an extension",
       "source": "https://arkansasadvocate.com/2026/08/11/outside-of-little-rock-arkansas-counties-and-cities-move-ahead-on-data-center-moratoriums/"
     },
     {
@@ -1998,63 +2126,39 @@
       "locality": "Louisville",
       "state": "KY",
       "status": "Enacted",
-      "detail": "ends 2027-02-13 (60.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-13 (54.0d) \u2014 watch for an extension",
       "source": "https://www.lpm.org/news/2026-08-04/louisville-metro-council-advances-data-center-moratorium"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Oklahoma City",
-      "state": "OK",
-      "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
-      "source": "https://www.okc.gov/News-articles/Oklahoma-City-Council-approves-moratorium-on-new-data-centers"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Starke County",
-      "state": "IN",
-      "status": "Enacted",
-      "detail": "ends 2026-12-15 (0.0d) \u2014 watch for an extension",
-      "source": "https://starke.in.gov/wp-content/uploads/2026/02/ORD-2025-37-Hyperscale-Data-Center-Moratorium.pdf"
     },
     {
       "kind": "expiring",
       "locality": "Coweta County",
       "state": "GA",
       "status": "Enacted",
-      "detail": "ends 2026-12-23 (8.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-23 (2.0d) \u2014 watch for an extension",
       "source": "https://www.times-herald.com/news/commissioners-approve-180-day-data-center-moratorium/article_29dd50b8-88fb-4424-98d9-9d87abfb4588.html"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Jackson County",
-      "state": "MO",
-      "status": "Enacted",
-      "detail": "ends 2026-12-19 (4.0d) \u2014 watch for an extension",
-      "source": "https://www.kctv5.com/2026/06/22/jackson-county-legislature-passes-180-day-moratorium-data-center-applications/"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Fort Payne",
-      "state": "AL",
-      "status": "Enacted",
-      "detail": "ends 2026-12-16 (1.0d) \u2014 watch for an extension",
-      "source": "https://256today.com/fort-payne-gets-ahead-of-data-center-boom-with-development-moratorium/"
     },
     {
       "kind": "expiring",
       "locality": "St. Charles County",
       "state": "MO",
       "status": "Enacted",
-      "detail": "ends 2027-01-13 (29.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-13 (23.0d) \u2014 watch for an extension",
       "source": "https://www.firstalert4.com/2026/07/14/st-charles-county-approves-6-month-data-center-moratorium/"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Eagan",
+      "state": "MN",
+      "status": "Enacted",
+      "detail": "ends 2027-02-17 (58.0d) \u2014 watch for an extension",
+      "source": "https://www.fox9.com/news/eagan-data-center-moratorium-city-faces-lawsuit-minnesota-communities-push-back"
     },
     {
       "kind": "expiring",
       "locality": "Saline",
       "state": "MI",
       "status": "Enacted",
-      "detail": "ends 2027-01-12 (28.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-12 (22.0d) \u2014 watch for an extension",
       "source": "https://www.wkar.org/wkar-news/2026-02-27/michigan-data-center-tracker-moratoria-legislation-and-grid-impact"
     },
     {
@@ -2062,7 +2166,7 @@
       "locality": "Grand Blanc Township",
       "state": "MI",
       "status": "Enacted",
-      "detail": "ends 2027-01-21 (37.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-21 (31.0d) \u2014 watch for an extension",
       "source": "https://www.wkar.org/wkar-news/2026-02-27/michigan-data-center-tracker-moratoria-legislation-and-grid-impact"
     },
     {
@@ -2070,7 +2174,7 @@
       "locality": "Northville",
       "state": "MI",
       "status": "Enacted",
-      "detail": "ends 2027-01-06 (22.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-06 (16.0d) \u2014 watch for an extension",
       "source": "https://www.wkar.org/wkar-news/2026-02-27/michigan-data-center-tracker-moratoria-legislation-and-grid-impact"
     },
     {
@@ -2078,7 +2182,7 @@
       "locality": "Saginaw",
       "state": "MI",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.wnem.com/2026/09/29/saginaw-approves-new-rules-future-data-centers-moratorium-nears-end/"
     },
     {
@@ -2086,7 +2190,7 @@
       "locality": "Sterling Heights",
       "state": "MI",
       "status": "Enacted",
-      "detail": "ends 2027-02-04 (51.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-04 (45.0d) \u2014 watch for an extension",
       "source": "https://www.wkar.org/wkar-news/2026-02-27/michigan-data-center-tracker-moratoria-legislation-and-grid-impact"
     },
     {
@@ -2094,7 +2198,7 @@
       "locality": "South Lyon",
       "state": "MI",
       "status": "Enacted",
-      "detail": "ends 2027-02-10 (57.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-10 (51.0d) \u2014 watch for an extension",
       "source": "https://www.wkar.org/wkar-news/2026-02-27/michigan-data-center-tracker-moratoria-legislation-and-grid-impact"
     },
     {
@@ -2102,7 +2206,7 @@
       "locality": "Madison",
       "state": "WI",
       "status": "Enacted",
-      "detail": "ends 2027-01-24 (40.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-24 (34.0d) \u2014 watch for an extension",
       "source": "https://www.cityofmadison.com/dpced/about/temporary-data-center-moratorium-and-proposed-restrictions"
     },
     {
@@ -2110,7 +2214,7 @@
       "locality": "Pulaski County",
       "state": "IN",
       "status": "Enacted",
-      "detail": "ends 2027-02-02 (49.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-02 (43.0d) \u2014 watch for an extension",
       "source": "https://pulaskijournal.com/news/12-month-data-center-moratorium-passes-unanimously"
     },
     {
@@ -2118,7 +2222,7 @@
       "locality": "Marysville",
       "state": "WA",
       "status": "Enacted",
-      "detail": "ends 2027-01-14 (30.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-14 (24.0d) \u2014 watch for an extension",
       "source": "https://www.heraldnet.com/2026/07/15/marysville-initiates-6-month-moratorium-on-data-centers/"
     },
     {
@@ -2126,7 +2230,7 @@
       "locality": "Pasco",
       "state": "WA",
       "status": "Enacted",
-      "detail": "ends 2027-01-20 (36.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-20 (30.0d) \u2014 watch for an extension",
       "source": "https://www.datacenterdynamics.com/en/news/council-in-pasco-washington-unanimously-approves-six-month-data-center-moratorium/"
     },
     {
@@ -2134,7 +2238,7 @@
       "locality": "Cle Elum",
       "state": "WA",
       "status": "Enacted",
-      "detail": "ends 2027-01-31 (47.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-31 (41.0d) \u2014 watch for an extension",
       "source": "https://www.dailyrecordnews.com/news/cle-elum-calls-timeout-on-development-applications-for-data-centers/article_43b63382-e7de-48da-9816-e760c936c24a.html"
     },
     {
@@ -2142,23 +2246,39 @@
       "locality": "Kittitas County",
       "state": "WA",
       "status": "Enacted",
-      "detail": "ends 2027-02-12 (59.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-12 (53.0d) \u2014 watch for an extension",
       "source": "http://www.dailyrecordnews.com/news/commissioners-approve-ban-on-data-centers/article_f748f50c-8759-4b25-9c2b-d87aa04a5942.html"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Carroll County",
+      "state": "MD",
+      "status": "Enacted",
+      "detail": "ends 2027-02-19 (60.0d) \u2014 watch for an extension",
+      "source": "https://www.baltimoresun.com/2026/05/08/carroll-data-centers-commissioners-research/"
     },
     {
       "kind": "expiring",
       "locality": "Wendell",
       "state": "NC",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.wral.com/news/local/central-north-carolina-data-center-plans-april-2026/"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Shawnee County",
+      "state": "KS",
+      "status": "Enacted",
+      "detail": "ends 2027-02-17 (58.0d) \u2014 watch for an extension",
+      "source": "https://www.wibw.com/2026/08/13/shawnee-co-commissioners-approve-moratorium-new-data-centers/"
     },
     {
       "kind": "expiring",
       "locality": "Sedgwick County",
       "state": "KS",
       "status": "Enacted",
-      "detail": "ends 2026-12-24 (9.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-24 (3.0d) \u2014 watch for an extension",
       "source": "https://www.kwch.com/2026/09/02/sedgwick-county-extends-pause-data-center-applications/"
     },
     {
@@ -2166,7 +2286,7 @@
       "locality": "Mount Vernon",
       "state": "WA",
       "status": "Enacted",
-      "detail": "ends 2027-02-12 (59.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-12 (53.0d) \u2014 watch for an extension",
       "source": "https://www.cascadiadaily.com/2026/aug/13/mount-vernon-temporarily-bans-data-centers/"
     },
     {
@@ -2174,7 +2294,7 @@
       "locality": "Jackson",
       "state": "MS",
       "status": "Enacted",
-      "detail": "ends 2027-02-12 (59.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-12 (53.0d) \u2014 watch for an extension",
       "source": "https://mississippitoday.org/2026/07/14/jackson-data-center-moratorium/"
     },
     {
@@ -2182,15 +2302,23 @@
       "locality": "Eastport",
       "state": "ME",
       "status": "Enacted",
-      "detail": "ends 2027-02-08 (55.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-08 (49.0d) \u2014 watch for an extension",
       "source": "https://www.mainepublic.org/climate/2026-08-14/eastport-enacts-pause-on-data-center-development"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Woodford County",
+      "state": "IL",
+      "status": "Enacted",
+      "detail": "ends 2027-02-18 (59.0d) \u2014 watch for an extension",
+      "source": "https://wmbdradio.com/2026/08/21/tazewell-county-revisits-data-center-ordinance-woodford-county-passes-moratorium/"
     },
     {
       "kind": "expiring",
       "locality": "Fluvanna County",
       "state": "VA",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.fluvannacounty.org/sites/default/files/fileattachments/board_of_supervisors/meeting/23864/action_report_2026-08-19.pdf"
     },
     {
@@ -2198,7 +2326,7 @@
       "locality": "Lyon County",
       "state": "KS",
       "status": "Enacted",
-      "detail": "ends 2027-01-22 (38.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-22 (32.0d) \u2014 watch for an extension",
       "source": "https://www.emporiagazette.com/free/article_6a9583e6-0fba-4bb8-a30e-e0bbb928a316.html"
     },
     {
@@ -2206,23 +2334,15 @@
       "locality": "Luther",
       "state": "OK",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.news9.com/data-centers-in-oklahoma/luther-oklahoma-board-approves-data-center-moratorium"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Butler County",
-      "state": "OH",
-      "status": "Enacted",
-      "detail": "ends 2026-12-16 (1.0d) \u2014 watch for an extension",
-      "source": "https://butlercountyoh.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=1980&Inline=True"
     },
     {
       "kind": "expiring",
       "locality": "Cincinnati",
       "state": "OH",
       "status": "Enacted",
-      "detail": "ends 2027-02-11 (58.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-11 (52.0d) \u2014 watch for an extension",
       "source": "https://www.cincinnati-oh.gov/planning/projects/active/interim-development-control-overlay-89-data-centers-and-zoning-study/"
     },
     {
@@ -2230,31 +2350,47 @@
       "locality": "Maumee",
       "state": "OH",
       "status": "Enacted",
-      "detail": "ends 2027-02-02 (49.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-02 (43.0d) \u2014 watch for an extension",
       "source": "https://www.toledoblade.com/local/suburbs/2026/02/03/maumee-becomes-latest-northwest-ohio-community-to-pass-data-center-moratorium/stories/20260203114"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Monclova Township",
+      "state": "OH",
+      "status": "Enacted",
+      "detail": "ends 2027-02-17 (58.0d) \u2014 watch for an extension",
+      "source": "https://monclovatwp.org/trustee-chuck-hoecherls-statement-on-data-centers/"
+    },
+    {
+      "kind": "expiring",
+      "locality": "New Carlisle",
+      "state": "OH",
+      "status": "Enacted",
+      "detail": "ends 2027-02-17 (58.0d) \u2014 watch for an extension",
+      "source": "https://newcarlisleohio.gov/wp-content/uploads/2026/02/CouncilPacket-2026-0217.pdf"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Richfield Township",
+      "state": "OH",
+      "status": "Enacted",
+      "detail": "ends 2027-02-17 (58.0d) \u2014 watch for an extension",
+      "source": "https://www.toledoblade.com/local/politics/2026/02/18/monclova-richfield-townships-latest-to-pass-data-center-moratoriums/stories/20260218126"
     },
     {
       "kind": "expiring",
       "locality": "Springfield",
       "state": "OH",
       "status": "Enacted",
-      "detail": "ends 2027-01-14 (30.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-14 (24.0d) \u2014 watch for an extension",
       "source": "https://www.springfieldnewssun.com/local/springfield-passes-6-month-moratorium-on-data-centers/article_d9587a42-4cb0-5262-a191-c5dee6a6bfc1.html"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Waterville Township",
-      "state": "OH",
-      "status": "Enacted",
-      "detail": "ends 2026-12-17 (2.0d) \u2014 watch for an extension",
-      "source": "https://www.toledoblade.com/local/suburbs/2025/12/18/waterville-township-passes-12-month-moratorium-on-data-centers-becomes-region-s/stories/20251218106"
     },
     {
       "kind": "expiring",
       "locality": "Ashville",
       "state": "OH",
       "status": "Enacted",
-      "detail": "ends 2027-01-02 (18.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-02 (12.0d) \u2014 watch for an extension",
       "source": "http://www.circlevilleherald.com/community/ashville-village-council-extends-data-center-moratorium/article_eeb8945a-5940-4c11-abf4-f5f8d84c9208.html"
     },
     {
@@ -2262,23 +2398,15 @@
       "locality": "Monument",
       "state": "CO",
       "status": "Enacted",
-      "detail": "ends 2027-01-20 (36.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-20 (30.0d) \u2014 watch for an extension",
       "source": "https://wp.ocn.me/v26n8montc-2/"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Cache County",
-      "state": "UT",
-      "status": "Enacted",
-      "detail": "ends 2026-12-20 (5.0d) \u2014 watch for an extension",
-      "source": "https://www.upr.org/politics/2026-07-01/as-data-centers-weigh-on-utahns-minds-another-county-has-hit-pause"
     },
     {
       "kind": "expiring",
       "locality": "Logan",
       "state": "UT",
       "status": "Enacted",
-      "detail": "ends 2026-12-27 (12.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-27 (6.0d) \u2014 watch for an extension",
       "source": "https://www.loganutah.gov/news_detail_T2_R412.php"
     },
     {
@@ -2286,7 +2414,7 @@
       "locality": "Grand County",
       "state": "UT",
       "status": "Enacted",
-      "detail": "ends 2027-01-03 (19.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-03 (13.0d) \u2014 watch for an extension",
       "source": "https://www.moabtimes.com/articles/grand-county-pauses-data-center-applications-to-develop-new-land-use-rules/"
     },
     {
@@ -2294,7 +2422,7 @@
       "locality": "Wayne County",
       "state": "UT",
       "status": "Enacted",
-      "detail": "ends 2027-01-17 (33.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-17 (27.0d) \u2014 watch for an extension",
       "source": "https://ironcountytoday.com/2026/07/21/industrial-developers-target-rural-utah-as-wayne-county-enacts-temporary-freeze-community-urged-to-stay-vigilant/"
     },
     {
@@ -2302,39 +2430,15 @@
       "locality": "White Pine County",
       "state": "NV",
       "status": "Enacted",
-      "detail": "ends 2027-01-18 (34.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-18 (28.0d) \u2014 watch for an extension",
       "source": "https://elynews.com/2026/07/30/joint-white-pine-county-commission-road-commission-and-liquor-board-meeting/"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Tulsa",
-      "state": "OK",
-      "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
-      "source": "https://ktul.com/news/local/tulsa-city-council-oks-temporary-halt-on-new-data-center-construction-through-2026"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Broken Arrow",
-      "state": "OK",
-      "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
-      "source": "https://basentinel.com/broken-arrow-approves-6-month-data-center-moratorium/"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Edmond",
-      "state": "OK",
-      "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
-      "source": "https://okcfox.com/news/local/edmond-city-council-approves-data-center-permit-moratorium-through-december"
     },
     {
       "kind": "expiring",
       "locality": "Bulloch County",
       "state": "GA",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.statesboroherald.com/local/commissioners-extend-both-moratoriums-step-toward-outright-ban-on-data-centers/"
     },
     {
@@ -2342,7 +2446,7 @@
       "locality": "Clayton County",
       "state": "GA",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.gpb.org/news/2025/10/22/wave-of-data-center-ordinances-sweep-through-ga-counties-how-strict-are-they"
     },
     {
@@ -2350,7 +2454,7 @@
       "locality": "Marietta",
       "state": "GA",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.wsbradio.com/news/local/marietta-pauses-new-data-center-applications-through-end-year/ZH356T4QD5HERPQIWS7DT2YBIE/"
     },
     {
@@ -2358,7 +2462,7 @@
       "locality": "Clinton",
       "state": "TN",
       "status": "Enacted",
-      "detail": "ends 2026-12-22 (7.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-22 (1.0d) \u2014 watch for an extension",
       "source": "https://mycouriernews.com/articles/2026/07/11260/clinton-approves-six-month-hold-on-data-centers"
     },
     {
@@ -2366,7 +2470,7 @@
       "locality": "Mitchell County",
       "state": "IA",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://mitchellcounty.iowa.gov/wp-content/uploads/Board-Proceedings-11-25-25-2.pdf"
     },
     {
@@ -2374,7 +2478,7 @@
       "locality": "Independence",
       "state": "MO",
       "status": "Enacted",
-      "detail": "ends 2027-01-02 (18.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-02 (12.0d) \u2014 watch for an extension",
       "source": "https://www.independencemo.gov/news/city-council-approves-temporary-moratorium-new-data-center-and-battery-energy-storage-system-applications"
     },
     {
@@ -2382,7 +2486,7 @@
       "locality": "Muncy Township",
       "state": "PA",
       "status": "Enacted",
-      "detail": "ends 2027-02-01 (48.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-01 (42.0d) \u2014 watch for an extension",
       "source": "https://www.sungazette.com/news/top-news/2026/05/muncy-township-passes-9-month-moratorium-on-data-centers/"
     },
     {
@@ -2390,39 +2494,23 @@
       "locality": "Chester County",
       "state": "SC",
       "status": "Enacted",
-      "detail": "ends 2027-01-21 (37.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-21 (31.0d) \u2014 watch for an extension",
       "source": "https://www.wbtv.com/2026/07/21/chester-county-council-approves-6-month-data-center-moratorium/"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Archuleta County",
-      "state": "CO",
-      "status": "Enacted",
-      "detail": "ends 2026-12-16 (1.0d) \u2014 watch for an extension",
-      "source": "https://www.pagosasun.com/stories/moratorium-on-data-centers-approved-by-county-board,140916"
     },
     {
       "kind": "expiring",
       "locality": "Galloway Township",
       "state": "NJ",
       "status": "Enacted",
-      "detail": "ends 2027-01-14 (30.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-14 (24.0d) \u2014 watch for an extension",
       "source": "https://gtnj.org/index.php/i-want-to/find-council-meeting-agendas/2026-1/2884-7-14-2026-agenda/file"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Lycoming County",
-      "state": "PA",
-      "status": "Enacted",
-      "detail": "ends 2026-12-15 (0.0d) \u2014 watch for an extension",
-      "source": "https://www.sungazette.com/news/top-news/2026/06/lycoming-county-declares-data-center-ordinance-invalid-seeks-curative-amendment-2/"
     },
     {
       "kind": "expiring",
       "locality": "Prichard",
       "state": "AL",
       "status": "Enacted",
-      "detail": "ends 2027-02-04 (51.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-04 (45.0d) \u2014 watch for an extension",
       "source": "https://utv44.com/news/local/prichard-questions-validity-of-permit-issued-before-data-center-moratorium"
     },
     {
@@ -2430,7 +2518,7 @@
       "locality": "Savannah",
       "state": "GA",
       "status": "Enacted",
-      "detail": "ends 2027-01-29 (45.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-29 (39.0d) \u2014 watch for an extension",
       "source": "https://www.wtoc.com/2026/08/28/savannah-city-council-approves-155-day-moratorium-large-scale-data-centers/"
     },
     {
@@ -2438,15 +2526,23 @@
       "locality": "Lansing",
       "state": "MI",
       "status": "Enacted",
-      "detail": "ends 2027-01-25 (41.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-25 (35.0d) \u2014 watch for an extension",
       "source": "https://www.wkar.org/wkar-news/2026-07-14/lansing-passes-6-month-data-center-moratorium"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Fenton Township",
+      "state": "MI",
+      "status": "Enacted",
+      "detail": "ends 2027-02-17 (58.0d) \u2014 watch for an extension",
+      "source": "https://www.fentontownship.org/media/14701"
     },
     {
       "kind": "expiring",
       "locality": "Haring Township",
       "state": "MI",
       "status": "Enacted",
-      "detail": "ends 2027-01-14 (30.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-14 (24.0d) \u2014 watch for an extension",
       "source": "https://www.9and10news.com/2026/07/10/haring-township-to-vote-on-six-month-data-center-moratorium/"
     },
     {
@@ -2454,15 +2550,23 @@
       "locality": "McDowell County",
       "state": "NC",
       "status": "Enacted",
-      "detail": "ends 2027-02-11 (58.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-11 (52.0d) \u2014 watch for an extension",
       "source": "https://www.wcabnews.com/post/mcdowell-county-commissioners-approve-six-month-moratorium-on-data-centers"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Gregg Township",
+      "state": "PA",
+      "status": "Enacted",
+      "detail": "ends 2027-02-16 (57.0d) \u2014 watch for an extension",
+      "source": "https://www.standard-journal.com/news/local/gregg-township-passes-data-center-moratorium/article_bfb7a04d-5b42-4bbd-b862-5ae5f1f9918a.html"
     },
     {
       "kind": "expiring",
       "locality": "El Monte",
       "state": "CA",
       "status": "Enacted",
-      "detail": "ends 2027-02-02 (49.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-02 (43.0d) \u2014 watch for an extension",
       "source": "https://www.ci.el-monte.ca.us/AgendaCenter/ViewFile/Agenda/_03182026-1367"
     },
     {
@@ -2470,7 +2574,7 @@
       "locality": "Benton County",
       "state": "AR",
       "status": "Enacted",
-      "detail": "ends 2027-02-10 (57.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-10 (51.0d) \u2014 watch for an extension",
       "source": "https://www.ky3.com/2026/09/02/data-center-moratorium-fight-plays-out-benton-county-courtroom/"
     },
     {
@@ -2478,23 +2582,15 @@
       "locality": "Ellsworth",
       "state": "ME",
       "status": "Enacted",
-      "detail": "ends 2027-02-13 (60.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-13 (54.0d) \u2014 watch for an extension",
       "source": "https://www.ellsworthamerican.com/news/ellsworth-city-council-approves-data-center-moratorium/article_9ab5df1b-3fa9-41a0-be16-9fca1ad83919.html"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Orion Township",
-      "state": "MI",
-      "status": "Enacted",
-      "detail": "ends 2026-12-17 (2.0d) \u2014 watch for an extension",
-      "source": "https://lakeorionreview.com/articles/news/orion-twp-board-passes-six-month-moratorium-on-data-centers/"
     },
     {
       "kind": "expiring",
       "locality": "Bannock County",
       "state": "ID",
       "status": "Enacted",
-      "detail": "ends 2027-01-26 (42.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-26 (36.0d) \u2014 watch for an extension",
       "source": "https://localnews8.com/news/pocatello/2026/07/31/bannock-county-approves-180-day-emergency-moratorium-on-data-center-permits/"
     },
     {
@@ -2502,23 +2598,15 @@
       "locality": "Yankton County",
       "state": "SD",
       "status": "Enacted",
-      "detail": "ends 2027-01-21 (37.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-21 (31.0d) \u2014 watch for an extension",
       "source": "https://www.dakotanewsnow.com/2026/07/22/data-center-moratorium-passes-yankton-county-south-dakota/"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Newton County",
-      "state": "GA",
-      "status": "Enacted",
-      "detail": "ends 2026-12-16 (1.0d) \u2014 watch for an extension",
-      "source": "https://www.covnews.com/news/county-extends-moratoriums-on-data-centers-convenience-stores/article_e6d90e9a-89b8-405f-b282-ec59aea63384.html"
     },
     {
       "kind": "expiring",
       "locality": "Loudon County",
       "state": "TN",
       "status": "Enacted",
-      "detail": "ends 2026-12-30 (15.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-30 (9.0d) \u2014 watch for an extension",
       "source": "https://www.wvlt.tv/2026/06/30/loudon-county-approves-pause-data-centers/"
     },
     {
@@ -2526,31 +2614,15 @@
       "locality": "Bay County",
       "state": "FL",
       "status": "Enacted",
-      "detail": "ends 2027-01-08 (24.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-08 (18.0d) \u2014 watch for an extension",
       "source": "https://www.wjhg.com/2026/07/08/bay-county-approves-six-month-moratorium-ai-data-centers/"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Frederick County",
-      "state": "MD",
-      "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
-      "source": "https://www.frederickcountymd.gov/CivicAlerts.aspx?AID=5845"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Peosta",
-      "state": "IA",
-      "status": "Enacted",
-      "detail": "ends 2026-12-20 (5.0d) \u2014 watch for an extension",
-      "source": "https://www.telegraphherald.com/news/tri-state/article_af9abe40-135d-4feb-842c-db07a2ae1437.html"
     },
     {
       "kind": "expiring",
       "locality": "Phillips County",
       "state": "CO",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.hfherald.com/story/2026/09/03/news/phillips-co-commissioners-extend-moratoriums-on-wind-solar-and-data-center-projects/4962.html"
     },
     {
@@ -2558,7 +2630,7 @@
       "locality": "Versailles",
       "state": "KY",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.lex18.com/news/covering-kentucky/versailles-city-council-enacts-moratorium-on-data-centers-through-2026"
     },
     {
@@ -2566,7 +2638,7 @@
       "locality": "Boyd County",
       "state": "KY",
       "status": "Enacted",
-      "detail": "ends 2027-01-09 (25.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-09 (19.0d) \u2014 watch for an extension",
       "source": "https://fox56news.com/news/kentucky/boyd-county-approves-six-month-moratorium-on-new-data-centers-terawulf-project-exempt/"
     },
     {
@@ -2574,7 +2646,7 @@
       "locality": "Georgetown",
       "state": "KY",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.wkyt.com/2026/07/14/georgetown-city-council-backs-data-center-moratorium/"
     },
     {
@@ -2582,39 +2654,23 @@
       "locality": "Shelby County",
       "state": "KY",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.pmg-ky1.com/sentinel_news/news/county-places-moratorium-on-large-scale-data-centers/article_57c61d9f-0761-5c77-880f-75fecac264d9.html"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Webster County",
-      "state": "MO",
-      "status": "Enacted",
-      "detail": "ends 2026-12-16 (1.0d) \u2014 watch for an extension",
-      "source": "https://webstercountymo.gov/county-adopts-six-month-moratorium/"
     },
     {
       "kind": "expiring",
       "locality": "Nodaway County",
       "state": "MO",
       "status": "Enacted",
-      "detail": "ends 2027-01-21 (37.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-21 (31.0d) \u2014 watch for an extension",
       "source": "https://www.nwmissourinews.com/news/article_aec4c9b0-401c-4edb-9ddd-c72e3af27207.html"
-    },
-    {
-      "kind": "expiring",
-      "locality": "Spokane County",
-      "state": "WA",
-      "status": "Enacted",
-      "detail": "ends 2026-12-15 (0.0d) \u2014 watch for an extension",
-      "source": "https://www.spokesman.com/stories/2026/aug/18/public-pressure-helps-persuade-county-leaders-to-p/"
     },
     {
       "kind": "expiring",
       "locality": "La Conner",
       "state": "WA",
       "status": "Enacted",
-      "detail": "ends 2027-01-29 (45.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-29 (39.0d) \u2014 watch for an extension",
       "source": "http://www.goskagit.com/news/local_news/la-conner-town-council-approves-temporary-moratorium-on-data-centers/article_0ba68af7-5ea4-43c0-bfe7-245756b5993c.html"
     },
     {
@@ -2622,7 +2678,7 @@
       "locality": "Bourbonnais",
       "state": "IL",
       "status": "Enacted",
-      "detail": "ends 2027-01-31 (47.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-31 (41.0d) \u2014 watch for an extension",
       "source": "https://wfav951.com/2026/06/16/bourbonnais-trustees-pass-data-center-moratorium/"
     },
     {
@@ -2630,15 +2686,23 @@
       "locality": "Harpersville",
       "state": "AL",
       "status": "Enacted",
-      "detail": "ends 2027-02-03 (50.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-03 (44.0d) \u2014 watch for an extension",
       "source": "https://www.wbrc.com/2026/08/20/harpersville-town-council-approves-6-month-data-center-moratorium/"
+    },
+    {
+      "kind": "expiring",
+      "locality": "Westover",
+      "state": "AL",
+      "status": "Enacted",
+      "detail": "ends 2027-02-18 (59.0d) \u2014 watch for an extension",
+      "source": "https://www.wbrc.com/2026/08/19/westover-approves-6-month-moratorium-data-centers/"
     },
     {
       "kind": "expiring",
       "locality": "Pawhuska",
       "state": "OK",
       "status": "Enacted",
-      "detail": "ends 2026-12-31 (16.0d) \u2014 watch for an extension",
+      "detail": "ends 2026-12-31 (10.0d) \u2014 watch for an extension",
       "source": "https://www.kjrh.com/news/local-news/pawhuska-says-no-officials-vote-for-halt-on-data-center-talk"
     },
     {
@@ -2646,7 +2710,7 @@
       "locality": "Cherry County",
       "state": "NE",
       "status": "Enacted",
-      "detail": "ends 2027-01-14 (30.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-14 (24.0d) \u2014 watch for an extension",
       "source": "https://panhandle.newschannelnebraska.com/story/327638961/how-to-prevent-a-data-center-cherry-county-approves-six-month-moratorium-on-conditional-use-permits"
     },
     {
@@ -2654,7 +2718,7 @@
       "locality": "Buffalo Township",
       "state": "PA",
       "status": "Enacted",
-      "detail": "ends 2027-02-08 (55.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-02-08 (49.0d) \u2014 watch for an extension",
       "source": "https://www.butlereagle.com/20260814/buffalo-township-implements-180-day-data-center-moratorium/"
     },
     {
@@ -2662,7 +2726,7 @@
       "locality": "New Orleans",
       "state": "LA",
       "status": "Enacted",
-      "detail": "ends 2027-01-28 (44.0d) \u2014 watch for an extension",
+      "detail": "ends 2027-01-28 (38.0d) \u2014 watch for an extension",
       "source": "https://veritenews.org/2026/01/28/data-centers-ban-new-orleans-council/"
     },
     {
@@ -2731,14 +2795,6 @@
     },
     {
       "kind": "blocked",
-      "locality": "Edgecombe County",
-      "state": "NC",
-      "status": "Enacted",
-      "detail": "HTTP 429 (bot-blocked, check by hand)",
-      "source": "https://www.reflector.com/apgstate/commissioners-approve-two-year-moratorium-on-data-centers/article_d746111c-f601-5252-9055-22af0e2b292e.html"
-    },
-    {
-      "kind": "blocked",
       "locality": "Rockford",
       "state": "IL",
       "status": "Enacted",
@@ -2803,14 +2859,6 @@
     },
     {
       "kind": "blocked",
-      "locality": "New York (S10642/A11560)",
-      "state": "NY",
-      "status": "Proposed",
-      "detail": "HTTP 403 (bot-blocked, check by hand)",
-      "source": "https://www.nysenate.gov/legislation/bills/2025/S10642"
-    },
-    {
-      "kind": "blocked",
       "locality": "Georgia (HB 1012)",
       "state": "GA",
       "status": "Rejected",
@@ -2819,11 +2867,35 @@
     },
     {
       "kind": "blocked",
+      "locality": "Clinton",
+      "state": "IA",
+      "status": "Rejected",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://qctimes.com/news/local/government-politics/article_5827c520-3b42-407e-9610-c8a6421385e5.html"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Dodge County",
+      "state": "WI",
+      "status": "Enacted",
+      "detail": "HTTP 403 (bot-blocked, check by hand)",
+      "source": "https://dailydodge.com/dodge-county-to-hold-public-hearing-on-proposed-data-center-moratorium/"
+    },
+    {
+      "kind": "blocked",
       "locality": "Hogansville",
       "state": "GA",
       "status": "Enacted",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://www.lagrangenews.com/news/hogansville-approves-90-day-moratorium-for-data-centers-9d59b175"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Jeffersonville",
+      "state": "IN",
+      "status": "Enacted",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.newsandtribune.com/news/jeffersonville-city-council-approves-one-year-moratorium-for-data-centers/article_c39dd353-1c15-4b9d-8d00-462c2da7506b.html"
     },
     {
       "kind": "blocked",
@@ -2915,11 +2987,19 @@
     },
     {
       "kind": "blocked",
-      "locality": "Talbot County",
-      "state": "MD",
-      "status": "Proposed",
+      "locality": "Front Royal",
+      "state": "VA",
+      "status": "Enacted",
       "detail": "HTTP 429 (bot-blocked, check by hand)",
-      "source": "https://www.stardem.com/news/local_news/talbot-county-council-to-consider-1-year-data-center-moratorium/article_291971b2-d964-40c8-a533-e9982c8c234f.html"
+      "source": "https://www.nvdaily.com/nvdaily/moratorium-extended-on-data-center-applications/article_70296165-36fc-57e3-b87e-563cbba64a59.html"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Dorchester County",
+      "state": "MD",
+      "status": "Enacted",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "http://www.stardem.com/news/data_centers/dorchester-county-council-hopes-to-get-ahead-on-regulating-data-center-proposals/article_af7ff49c-f072-4e08-85e9-1cd10bf1ca33.html"
     },
     {
       "kind": "blocked",
@@ -2928,6 +3008,14 @@
       "status": "Enacted",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://mountainx.com/news/local-government/council-approves-one-year-moratorium-on-data-centers/"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Chippewa County",
+      "state": "WI",
+      "status": "Enacted",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "http://www.leadertelegram.com/news/daily-updates/chippewa-county-board-approves-data-center-moratorium/article_91eb4e5d-9858-41ec-b515-d5d3fc97b747.html"
     },
     {
       "kind": "blocked",
@@ -2987,11 +3075,11 @@
     },
     {
       "kind": "blocked",
-      "locality": "Virginia (statewide pause request)",
-      "state": "VA",
-      "status": "Rejected",
-      "detail": "HTTP 403 (bot-blocked, check by hand)",
-      "source": "https://valawyersweekly.com/2026/08/13/spanberger-rejects-data-center-moratorium-virginia-growth/"
+      "locality": "Lyon County",
+      "state": "KS",
+      "status": "Enacted",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.emporiagazette.com/free/article_6a9583e6-0fba-4bb8-a30e-e0bbb928a316.html"
     },
     {
       "kind": "blocked",
@@ -3016,14 +3104,6 @@
       "status": "Enacted",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://www.limaohio.com/top-stories/2026/06/23/st-marys-council-adopts-temporary-data-center-ban/"
-    },
-    {
-      "kind": "blocked",
-      "locality": "Archbold",
-      "state": "OH",
-      "status": "Enacted",
-      "detail": "HTTP 429 (bot-blocked, check by hand)",
-      "source": "https://www.northwestsignal.net/news/article_f8a39535-c2e8-41cc-bc66-392a93b62104.html"
     },
     {
       "kind": "blocked",
@@ -3059,11 +3139,43 @@
     },
     {
       "kind": "blocked",
+      "locality": "White Pine County",
+      "state": "NV",
+      "status": "Enacted",
+      "detail": "HTTP 403 (bot-blocked, check by hand)",
+      "source": "https://elynews.com/2026/07/30/joint-white-pine-county-commission-road-commission-and-liquor-board-meeting/"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Salisbury",
+      "state": "MD",
+      "status": "Proposed",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.wboc.com/news/salisbury-planning-commission-recommends-one-year-data-center-moratorium/article_2778f1dd-058a-44d5-95af-5d90e9a09207.html"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Covington",
+      "state": "GA",
+      "status": "Enacted",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.covnews.com/news/data-centers-gas-stations-moratoriums-lifted/article_07be8300-3426-4d03-b901-13ff3629a8e1.html"
+    },
+    {
+      "kind": "blocked",
       "locality": "Cedar Hill",
       "state": "TN",
       "status": "Enacted",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://mainstreetmediatn.com/articles/news-robertsoncountyconnection/cedar-hill-imposes-moratorium-on-data-centers-within-city-limits/"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Marion County",
+      "state": "MO",
+      "status": "Rescinded",
+      "detail": "HTTP 403 (bot-blocked, check by hand)",
+      "source": "https://www.nemonews.net/2026/07/22/marion-county-commission-approves-truck-wash-rezoning-data-center-moratorium/"
     },
     {
       "kind": "blocked",
@@ -3080,6 +3192,14 @@
       "status": "Enacted",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://huroncountyview.com/articles/huron-county-planners-advance-moratorium-on-data-centers/"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Sault Ste. Marie Tribe of Chippewa Indians",
+      "state": "MI",
+      "status": "Enacted",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.myupnow.com/news/sault-tribe-directors-vote-in-indefinite-pause-on-data-center-development/article_51356dac-7efb-4e02-b7fd-6802f439cfd8.html"
     },
     {
       "kind": "blocked",
@@ -3104,6 +3224,14 @@
       "status": "Enacted",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://www.fentontownship.org/media/14701"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Hart",
+      "state": "MI",
+      "status": "Enacted",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.shorelinemedia.net/oceanas_herald_journal/news/hart-city-council-awards-bids-for-historic-district-and-well-upgrades/article_d4fb906c-6f1e-4bd0-bcb1-2fadb4ebd7f6.html"
     },
     {
       "kind": "blocked",
@@ -3171,27 +3299,35 @@
     },
     {
       "kind": "blocked",
+      "locality": "Green County",
+      "state": "WI",
+      "status": "Enacted",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "http://www.beloitdailynews.com/news/local-news/green-county-joins-the-growing-list-of-wisconsin-counties-passing-data-center-moratoriums/article_644bfc7d-ebfb-4fa4-8ac7-c46b9d28d300.html"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Polk County",
+      "state": "WI",
+      "status": "Proposed",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.osceolasun.com/news/polk-esc-approves-data-center-moratorium-resolution-sends-to-county-board/article_dff935d0-9975-4112-97c5-f531c9c21c50.html"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Pottawatomie County",
+      "state": "KS",
+      "status": "Proposed",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://themercury.com/news/residents-request-a-moratorium-at-pott-county-public-hearing-on-data-centers/article_28b9078a-7561-5591-a7e5-e65589aeafd6.html"
+    },
+    {
+      "kind": "blocked",
       "locality": "Upper Sandusky",
       "state": "OH",
       "status": "Enacted",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://www.newsfromthestates.com/article/data-centers-go-0-21-ballot-initiatives-around-ohio"
-    },
-    {
-      "kind": "blocked",
-      "locality": "Ellsworth",
-      "state": "ME",
-      "status": "Enacted",
-      "detail": "HTTP 429 (bot-blocked, check by hand)",
-      "source": "https://www.ellsworthamerican.com/news/ellsworth-city-council-approves-data-center-moratorium/article_9ab5df1b-3fa9-41a0-be16-9fca1ad83919.html"
-    },
-    {
-      "kind": "blocked",
-      "locality": "Ellsworth Township",
-      "state": "OH",
-      "status": "Enacted",
-      "detail": "HTTP 429 (bot-blocked, check by hand)",
-      "source": "https://www.wfmj.com/news/local-news/ellsworth-township-becomes-latest-community-to-enact-data-center-moratorium/article_bea66566-8047-437a-a897-5acbba9d48e1.html"
     },
     {
       "kind": "blocked",
@@ -3216,14 +3352,6 @@
       "status": "Rescinded",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://www.lagrangenews.com/2025/09/18/hold-on-county-sets-90-day-moratorium-on-new-data-centers/"
-    },
-    {
-      "kind": "blocked",
-      "locality": "Rockdale County",
-      "state": "GA",
-      "status": "Enacted",
-      "detail": "HTTP 429 (bot-blocked, check by hand)",
-      "source": "https://www.rockdalecitizen.com/news/rockdale-adopts-most-of-new-udo-delays-data-center-regs/article_f40792e3-03b1-4f5a-b41e-a904d6eae277.html"
     },
     {
       "kind": "blocked",
@@ -3291,19 +3419,27 @@
     },
     {
       "kind": "blocked",
-      "locality": "Monroe County",
-      "state": "WI",
-      "status": "Enacted",
-      "detail": "HTTP 429 (bot-blocked, check by hand)",
-      "source": "https://www.news8000.com/news/local-news/sparta/monroe-county-board-passes-18-month-moratorium-on-data-center-and-battery-storage-permits/article_c99ee674-946e-4422-b382-82f7737634d1.html"
-    },
-    {
-      "kind": "blocked",
       "locality": "Dickinson County",
       "state": "IA",
       "status": "Enacted",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://www.exploreokoboji.com/news/dickinson-county-supervisors-approve-moratorium-for-data-collection-bit-coin-solar-battery-storage-on-4-1-vote/"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Peosta",
+      "state": "IA",
+      "status": "Enacted",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.telegraphherald.com/news/tri-state/article_af9abe40-135d-4feb-842c-db07a2ae1437.html"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Thornton",
+      "state": "CO",
+      "status": "Proposed",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.northglenn-thorntonsentinel.com/news/data-centers-not-allowed-in-thornton-at-least-for-awhile/article_b9fd388b-1b2b-4735-b27f-5c14e0363115.html"
     },
     {
       "kind": "blocked",
@@ -3315,11 +3451,11 @@
     },
     {
       "kind": "blocked",
-      "locality": "Minnetrista",
-      "state": "MN",
+      "locality": "La Conner",
+      "state": "WA",
       "status": "Enacted",
       "detail": "HTTP 429 (bot-blocked, check by hand)",
-      "source": "https://www.hometownsource.com/laker_pioneer/community/minnetrista-puts-1-year-moratorium-on-data-center-development/article_4196c64e-61c7-4bc6-b2a9-ae95c4e50864.html"
+      "source": "http://www.goskagit.com/news/local_news/la-conner-town-council-approves-temporary-moratorium-on-data-centers/article_0ba68af7-5ea4-43c0-bfe7-245756b5993c.html"
     },
     {
       "kind": "blocked",
@@ -3328,6 +3464,14 @@
       "status": "Proposed",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://www.wcia.com/news/macon-county/macon-county-residents-pushing-for-moratorium-on-data-centers/"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Choctaw",
+      "state": "OK",
+      "status": "Enacted",
+      "detail": "HTTP 403 (bot-blocked, check by hand)",
+      "source": "https://www.centraloklahomaweeklies.com/2026/07/30/city-puts-moratorium-on-data-centers/"
     },
     {
       "kind": "blocked",
@@ -3379,6 +3523,14 @@
     },
     {
       "kind": "blocked",
+      "locality": "Palmyra",
+      "state": "MO",
+      "status": "Enacted",
+      "detail": "HTTP 403 (bot-blocked, check by hand)",
+      "source": "https://www.nemonews.net/2026/09/09/palmyra-city-council-approves-moratorium-on-data-centers-members-address-citizens-petition-for-audit/"
+    },
+    {
+      "kind": "blocked",
       "locality": "Southbridge",
       "state": "MA",
       "status": "Under Review",
@@ -3395,14 +3547,6 @@
     },
     {
       "kind": "blocked",
-      "locality": "Charlestown",
-      "state": "RI",
-      "status": "Enacted",
-      "detail": "HTTP 429 (bot-blocked, check by hand)",
-      "source": "https://www.thewesterlysun.com/daily-news-alerts/charlestown-becomes-second-r-i-town-to-ban-data-centers/article_0feceddb-ce65-46bd-a074-90914143dab4.html"
-    },
-    {
-      "kind": "blocked",
       "locality": "Mercer County",
       "state": "ND",
       "status": "Rescinded",
@@ -3416,6 +3560,22 @@
       "status": "Enacted",
       "detail": "HTTP 403 (bot-blocked, check by hand)",
       "source": "https://raleighnc.gov/news/next-steps-raleighs-temporary-data-center-pause"
+    },
+    {
+      "kind": "blocked",
+      "locality": "Pitt County",
+      "state": "NC",
+      "status": "Enacted",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.reflector.com/news/local/pitt-commissioners-approve-two-year-moratorium-on-data-centers/article_3ffa2160-5324-4011-853d-ccb5a15eb1b3.html"
+    },
+    {
+      "kind": "blocked",
+      "locality": "CyrusOne: Chandler, AZ",
+      "state": "",
+      "status": "concession",
+      "detail": "HTTP 429 (bot-blocked, check by hand)",
+      "source": "https://www.eastvalleytribune.com/residents-skeptical-about-noise-declines-at-data-center/article_9edb4c85-ceb9-54e9-9b0e-ab4b6390d04e.html"
     }
   ]
 }
