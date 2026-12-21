@@ -9529,13 +9529,74 @@ PROJECT_SEO = {
         "lede": (
             "Prometheus is Meta's first AI supercluster, which Meta describes "
             "as a 1-gigawatt cluster at its New Albany campus; Epoch AI "
-            "estimates about 562 MW. Two 200 MW on-site natural gas plants "
-            "(Socrates North and South) were proposed to serve it, and Ohio "
-            "approved Socrates South in June 2025. New Albany's mayor has said "
-            "the site will not draw power off the grid, while residents have "
-            "raised concerns about local reliability."),
+            "estimates about 562 MW. Ohio has approved two on-site natural "
+            "gas plants to serve the campus, Socrates South (200 MW) and "
+            "Socrates the Younger (250 MW with battery storage), and a third, "
+            "Socrates North, was filed alongside Socrates South. New Albany's "
+            "mayor has said the site will not draw power off the grid, while "
+            "residents have raised concerns about local reliability."),
+        # Questions people search for this campus (Search Console, Dec 2026).
+        # Each answer restates sourced events already in data/projects.json;
+        # `sources` are rendered as links and must stay in step with them.
+        "faq": [
+            ("How much power does Meta's Prometheus data center use?",
+             "Meta describes Prometheus as a 1-gigawatt AI cluster spanning "
+             "several data center buildings, tents and nearby colocation "
+             "space. Epoch AI's estimate for the site is about 562 MW.",
+             [("Meta engineering blog", "https://engineering.fb.com/2025/09/29/data-infrastructure/metas-infrastructure-evolution-and-the-advent-of-ai/"),
+              ("CNBC", "https://www.cnbc.com/2025/07/14/meta-zuckerberg-ai.html")]),
+            ("Where does Meta's New Albany campus get its power?",
+             "Williams subsidiaries are building natural gas plants on the "
+             "campus that serve Meta only: Socrates South (200 MW, approved "
+             "June 2025) and Socrates the Younger (250 MW plus 116 MW of "
+             "batteries, approved June 2026), with Socrates North filed "
+             "alongside Socrates South. Williams expects the Socrates plants "
+             "online around the end of 2026. Meta has also signed nuclear "
+             "deals for up to 6.6 GW by 2035 that it says will supply grids "
+             "supporting Prometheus.",
+             [("POWER", "https://www.powermag.com/new-200-mw-gas-fired-plant-in-ohio-will-power-meta-data-center/"),
+              ("Knox Pages", "https://www.knoxpages.com/2026/06/26/opsb-authorizes-construction-of-licking-county-power-plant/"),
+              ("Energies Media", "https://energiesmedia.com/williams-moves-the-socrates-infrastructure/"),
+              ("Meta", "https://about.fb.com/news/2026/01/meta-nuclear-energy-projects-power-american-ai-leadership/")]),
+            ("Will the Meta data center raise electricity bills in New Albany?",
+             "New Albany's mayor has said the facility will not draw power "
+             "off the grid, and its gas plants are built behind the meter to "
+             "serve Meta only. "
+             "Residents have raised concerns about local power reliability. "
+             "This page has no study recorded on what the campus does to "
+             "household bills.",
+             [("Spectrum News 1", "https://spectrumnews1.com/oh/columbus/news/2025/11/13/meta-gigawatt-data-center-new-albany-")]),
+            ("What tax breaks and community money has Meta received in Ohio?",
+             "Meta opened its first Ohio data center in 2017 as Sidecat LLC "
+             "after state lawmakers approved $37 million in tax breaks. In May "
+             "2026 Governor DeWine paused new data center sales tax "
+             "exemption requests. In August 2026 Meta named New Albany among "
+             "the communities in its $1 billion Future Is for Everyone Fund.",
+             [("The American Prospect", "https://prospect.org/2026/03/05/ohio-tech-ai-data-centers-meta-amazon-google-energy/"),
+              ("Statehouse News Bureau", "https://www.statenews.org/government-politics/2026-05-27/gov-dewine-freezes-controversial-data-center-tax-break-for-now"),
+              ("Alabama Reporter", "https://www.alreporter.com/2026/08/11/meta-launches-1-billion-fund-supporting-data-center-communities/")]),
+        ],
     },
 }
+
+
+def _project_faq(seo):
+    """(html, FAQPage json-ld) for a PROJECT_SEO entry's `faq`, or ("", None)."""
+    faq = seo.get("faq") or []
+    if not faq:
+        return "", None
+    items = []
+    for q, a, sources in faq:
+        links = " · ".join(
+            f'<a href="{esc(u)}" rel="noopener">{esc(n)}</a>' for n, u in sources)
+        items.append(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>"
+                     f'<p class="muted">Sources: {links}</p>')
+    html = f'<section><h2>Common questions</h2>{"".join(items)}</section>'
+    ld = {"@context": "https://schema.org", "@type": "FAQPage",
+          "mainEntity": [{"@type": "Question", "name": q,
+                          "acceptedAnswer": {"@type": "Answer", "text": a}}
+                         for q, a, _ in faq]}
+    return html, ld
 
 
 def _project_title(p, stage):
@@ -10120,6 +10181,7 @@ def build_project_page(p, news_group=None):
         f'{esc(status["next_action"])}</p></div>')
 
     events = PROJECT_EVENTS.get(pid, [])
+    faq_html, faq_ld = _project_faq(seo)
     site_html = _site_view_html(p, events)
     log_html = ""
     if events:
@@ -10171,6 +10233,7 @@ def build_project_page(p, news_group=None):
   <dl class="facts" style="display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 12px">{facts_html}</dl>
   <p>{_project_source_cell(p)}</p>
 </section>{_epoch_estimate_html(pid)}{_community_ledger_html(pid)}
+{faq_html}
 {site_html}
 <section>
   <h2>What to do next</h2>
@@ -10197,10 +10260,10 @@ def build_project_page(p, news_group=None):
         body, f"{SITE_URL}/projects/{pid}", depth=1,
         modified=BUILD_DATE,
         og_image=_og_image(f"state-{slugify(state_name)}"),
-        jsonld=_breadcrumb(
+        jsonld=[_breadcrumb(
             ("Home", SITE_URL),
             ("Projects", f"{SITE_URL}/projects"),
-            (name, f"{SITE_URL}/projects/{pid}")))
+            (name, f"{SITE_URL}/projects/{pid}"))] + ([faq_ld] if faq_ld else []))
 
 
 def _project_card(p):
