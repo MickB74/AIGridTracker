@@ -64,6 +64,104 @@ cloud provider, data-center developer, or advocacy group.
 
 BLOG_STORIES = [
     {
+        "id": "ohio-hb-176-data-center-bill-what-it-does-2026",
+        "art": "money",
+        "section": "stories",
+        "title": (
+            "Ohio Sent a 68-Page Data Center Bill to the Governor. It Caps "
+            "New Tax Breaks, Leaves the Old Ones Alone, and Says Nothing "
+            "About Zoning."
+        ),
+        "seo_title": "Ohio HB 176: what the data center bill does and doesn't",
+        "date": _dt.date(2026, 12, 21),
+        "author": "GridWatch AI",
+        "tags": ["Ohio", "state legislation", "tax breaks", "ratepayers",
+                 "water", "nondisclosure agreements", "HB 176"],
+        "summary": (
+            "Ohio lawmakers passed House Bill 176 before dawn on Dec. 17 and "
+            "it reached the governor on Dec. 21. We read the enrolled text "
+            "and the Legislative Service Commission's fiscal note. New data "
+            "centers get a fixed 50% sales tax break instead of up to 100%, "
+            "a per-megawatt tax starts at $25,000, not the $50,000 first "
+            "reported, and existing deals are untouched. The bill does not "
+            "mention zoning or moratoriums."
+        ),
+        "body": """Ohio's legislature finished its session by passing the state's first broad data center law. The [Senate approved Amended Substitute House Bill 176 by 22-10 and the House concurred 53-40](https://www.legislature.ohio.gov/legislation/136/hb176/votes) in a session the legislature records as Dec. 16; the House vote came [a little before 4 a.m. on Dec. 17](https://ohiocapitaljournal.com/2026/12/17/ohio-lawmakers-send-sweeping-data-center-bill-to-governor/), according to the Ohio Capital Journal. The legislature's [status page](https://www.legislature.ohio.gov/legislation/136/hb176/status) shows the bill was sent to Gov. Mike DeWine on Dec. 21. As of that date the page records no signature or veto.
+
+The data center language was drafted as House Bill 646 and moved into HB 176, a bill about a regulatory sandbox program, in the final hours. That is why the [enrolled bill](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/06_EN/pdf/) runs 68 pages and why some early coverage describes a version that had already changed. This post works from the enrolled text and two documents the Legislative Service Commission dated Dec. 17: its [fiscal note](https://www.legislature.ohio.gov/download?key=29669) and its [synopsis of the Senate floor amendments](https://www.legislature.ohio.gov/download?key=29670). [WSYX reported](https://local12.com/news/local/ohio-lawmakers-approve-data-center-bill-with-50-tax-break-cap-governor-dewine-lawmakers-legislation-ohio-economy-community-support-opponents-new-requirements) that the restrictions take effect 90 days after the governor signs.
+
+If you live near a proposed site in Ohio, here is what the bill would and would not change.
+
+## The sales tax break: smaller, but no longer optional
+
+Ohio exempts data center equipment and construction materials from sales tax under agreements with the state's Tax Credit Authority. [News 5 Cleveland, citing Department of Taxation figures](https://www.news5cleveland.com/news/politics/ohio-politics/ohio-lawmakers-finally-put-some-regulations-on-data-centers), put the 2025 cost at almost $1.57 billion.
+
+Under current law the authority may grant an exemption of up to 100%, or refuse one. HB 176 changes both halves of that. The [bill](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/06_EN/pdf/) fixes the exemption at 50% and says the authority "shall" enter an agreement with any applicant that meets the criteria. The [fiscal note](https://www.legislature.ohio.gov/download?key=29669) describes this as removing the authority's discretion, and it adds context that cuts against the idea of a simple halving: the authority granted 100% from 2014 to 2018, tended toward 75% from 2020 through 2023, and in recent years most often approved 50%.
+
+To qualify, a data center drawing more than 25 megawatts must either offset its grid consumption with its own power arrangements or build on a cleaned-up brownfield, in a vacant building, or on a former coal mine.
+
+The change applies to applications filed after the effective date. Existing agreements stay as they are. The fiscal note says Amazon, Google, Meta and Microsoft all hold 100% exemptions. The [Statehouse News Bureau reported in June](https://woub.org/2026/06/15/debate-tax-breaks-stalls-new-data-center-laws-ohio/), from Department of Development contract documents, that the agreements for Amazon, Meta and Google run through at least 2055, 2056 and 2058. House Democratic leaders cited this in opposing the bill, the [Ohio Capital Journal reported](https://ohiocapitaljournal.com/2026/12/17/ohio-lawmakers-send-sweeping-data-center-bill-to-governor/).
+
+## Local property tax abatements: a 50% cap and a per-megawatt tax
+
+This is the part a township trustee or county commissioner will deal with directly. For abatements authorized after the effective date, the [bill](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/06_EN/pdf/) does three things:
+
+- A data center under 25 megawatts cannot receive most local property tax exemptions at all.
+- A larger one can have no more than 50% of the increased property value exempted.
+- Any data center that takes a new local abatement must sign an "enhanced community benefit agreement" with every county, township and municipality it sits in, and pay an annual tax of at least $25,000 per megawatt of peak demand capacity for as long as the abatement runs. Local officials can negotiate a higher rate.
+
+**The number matters.** Some coverage on the morning of passage, including [WSYX's](https://local12.com/news/local/ohio-lawmakers-approve-data-center-bill-with-50-tax-break-cap-governor-dewine-lawmakers-legislation-ohio-economy-community-support-opponents-new-requirements), reported the tax as $50,000 per megawatt. The enrolled text says "not less than twenty-five thousand dollars." The [Ohio Capital Journal](https://ohiocapitaljournal.com/2026/12/17/ohio-lawmakers-send-sweeping-data-center-bill-to-governor/) reported that a Senate committee lowered the figure from $50,000 to a $25,000 floor before the vote. By our arithmetic, a 100-megawatt campus with a new abatement would owe at least $2.5 million a year.
+
+That money cannot go to the general fund. It must be used to cut property taxes on owner-occupied homes, first in the township or municipality where the data center sits, then in the overlapping school district, then in the rest of the county. It would appear on tax bills as the "Data Center Community Benefit Credit." A data center that takes no local abatement does not pay this tax.
+
+Separately, the bill requires every privately owned data center over 25 megawatts to sign a payment agreement with its county, unless it already has a written payment agreement with a local government. (Certain projects tied to federally owned land under leases signed before the effective date are also excluded.) Here the bill sets no minimum. The [fiscal note](https://www.legislature.ohio.gov/download?key=29669) says so directly: the amount is whatever the county negotiates. A quarter of the revenue must go to capital costs for housing, infrastructure or community spaces, and none of it may pay for the county's operating expenses or employee compensation, a restriction Sen. Kent Smith, D-Euclid, criticized on the Senate floor, according to the Capital Journal. If a county has not signed within 182 days of a township or city asking it to, the township or city can sign its own agreement. The catch is in the wording: the resolution that starts that clock must express support for the data center.
+
+## The $150 statewide credit depends on money that may not arrive
+
+Supporters described the bill as property tax relief for every homeowner. The mechanism is this: state sales tax collected on data center equipment is diverted from the general fund to a new Property Tax Reduction Fund. Each April starting in 2028, the tax commissioner checks whether the fund can cover a $150 credit for every owner-occupied home in the state. If it can, the credit is applied. If it cannot, it is not.
+
+The [fiscal note](https://www.legislature.ohio.gov/download?key=29669) estimates that would take about $502 million a year, with the first credits possible on bills payable in 2029. It also notes that because the four largest operators are fully exempt from sales tax, the fund's revenue has to come from spending by other companies. The same note says the general fund "could plausibly lose hundreds of millions of dollars per year" to the diversion.
+
+## Electricity: a separate rate class and a bring-your-own-power rule
+
+The bill defines a data center, for utility purposes, as a facility needing more than 25 megawatts. For those:
+
+- Each electric distribution utility without an approved data center tariff must file one with the Public Utilities Commission within 60 days of the effective date, putting data centers in their own rate class.
+- The direct costs of distribution and generation service to data centers, and the full cost of transmission built for them, must be recovered only from data center operators. The bill says no other customer shall pay them.
+- A new data center over 100 megawatts, or over 500 megawatts if it is on a brownfield, vacant space or former coal mine, must be supplied by sources that offset what it takes from the grid: its own generation, a power purchase agreement, co-located load, or accredited on-site storage.
+- Costs for water, wastewater and road infrastructure built for a data center must also be recovered from the operator.
+
+Data centers already energized are exempt from the tariff and offset rules unless they make what the commission judges a material capacity increase. Contracts signed before the effective date are exempt from the infrastructure rule.
+
+## Water: reporting and testing, not limits
+
+Data center owners must report consumptive water use quarterly to the Division of Water Resources and use "best industry practices" for conservation. The bill lists closed-loop cooling as one acceptable practice. The enrolled text does not require it and sets no cap on withdrawals. The division's annual compilation goes to legislative leaders.
+
+On discharges, Ohio EPA must adopt testing rules within 60 days of the effective date, test each data center's wastewater quarterly, and publish an annual report on its website by Feb. 1 each year. Compliance is measured against the quality of the water entering the facility.
+
+## Nondisclosure agreements
+
+The bill voids any nondisclosure agreement that would require a public official or employee to violate public records law, or that bars them from discussing matters related to their official duties. There is an exception for subjects the open meetings law already allows to be handled in closed session and for confidential tax information. The provision is not limited to data centers.
+
+## What is not in the bill
+
+We searched the enrolled text for "zoning" and "moratorium." Neither word appears. HB 176 neither authorizes nor preempts local land use decisions, so a township's moratorium, a rezoning vote and a referendum petition stand where they stood before. Our [moratorium tracker](/moratoriums.html) listed 54 Ohio moratoriums or bans in force as of Dec. 21.
+
+It also contains no cap on the number or size of data centers, no setback or noise standard, and no change to existing state tax agreements.
+
+## Dates to watch
+
+- **The governor's decision.** The bill reached him Dec. 21.
+- **Effective date plus 60 days.** Utility tariff filings at the PUCO and Ohio EPA's wastewater testing rules are both due.
+- **Any abatement vote before the effective date.** The 50% cap and the per-megawatt tax apply only to exemptions authorized on or after it. An abatement approved earlier falls under the old rules.
+- **April 2028.** The first test of whether the statewide $150 credit is funded.
+
+*Sources: [enrolled Am. Sub. H.B. 176](https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/06_EN/pdf/); [Ohio Legislature status](https://www.legislature.ohio.gov/legislation/136/hb176/status) and [votes](https://www.legislature.ohio.gov/legislation/136/hb176/votes); [LSC fiscal note, as passed by the Senate](https://www.legislature.ohio.gov/download?key=29669); [LSC synopsis of Senate floor amendments](https://www.legislature.ohio.gov/download?key=29670); [Ohio Capital Journal, Dec. 17](https://ohiocapitaljournal.com/2026/12/17/ohio-lawmakers-send-sweeping-data-center-bill-to-governor/); [News 5 Cleveland, Dec. 17](https://www.news5cleveland.com/news/politics/ohio-politics/ohio-lawmakers-finally-put-some-regulations-on-data-centers); [WSYX, Dec. 17](https://local12.com/news/local/ohio-lawmakers-approve-data-center-bill-with-50-tax-break-cap-governor-dewine-lawmakers-legislation-ohio-economy-community-support-opponents-new-requirements); [Statehouse News Bureau via WOUB, June 15](https://woub.org/2026/06/15/debate-tax-breaks-stalls-new-data-center-laws-ohio/).*
+
+**See also:** the [Ohio state page](/states/ohio.html) for projects, moratoriums and utility contacts; [state data center laws](/data-center-laws.html); [Ohio's moratorium wave](/blog/ohio-moratorium-wave-2026); and [how state tax break estimates blew past their forecasts](/blog/data-center-tax-break-blowouts-2026).
+""",
+    },
+    {
         "id": "week-in-review-2026-12-20",
         "art": "review",
         "section": "stories",

@@ -1300,5 +1300,19 @@
     "locality": "Jackson County, MO",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-21",
+    "id": "cache-county-ut",
+    "locality": "Cache County, UT",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-21",
+    "id": "peosta-ia",
+    "locality": "Peosta, IA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
   }
 ]

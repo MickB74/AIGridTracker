@@ -6,6 +6,13 @@
   <description>Analysis and explainers on data center development, grid impact, and community advocacy.</description>
   <atom:link href="https://aigridwatch.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ohio Sent a 68-Page Data Center Bill to the Governor. It Caps New Tax Breaks, Leaves the Old Ones Alone, and Says Nothing About Zoning.</title>
+      <link>https://aigridwatch.com/blog/ohio-hb-176-data-center-bill-what-it-does-2026</link>
+      <guid>https://aigridwatch.com/blog/ohio-hb-176-data-center-bill-what-it-does-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ohio lawmakers passed House Bill 176 before dawn on Dec. 17 and it reached the governor on Dec. 21. We read the enrolled text and the Legislative Service Commission&#x27;s fiscal note. New data centers get a fixed 50% sales tax break instead of up to 100%, a per-megawatt tax starts at $25,000, not the $50,000 first reported, and existing deals are untouched. The bill does not mention zoning or moratoriums.</description>
+    </item>
+    <item>
       <title>Week in Review: A Landowner Petition Undoes Lansing&#x27;s Data Center Ban, Louisville Trades Its Moratorium for a Size Cap, and Botetourt Moves to Appeal the Ruling That Forced a Do-Over Hearing</title>
       <link>https://aigridwatch.com/blog/week-in-review-2026-12-20</link>
       <guid>https://aigridwatch.com/blog/week-in-review-2026-12-20</guid>
@@ -137,13 +144,6 @@
       <guid>https://aigridwatch.com/blog/senate-results-data-center-promises-2026</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
       <description>All 35 Senate races on the 2026 ballot now have a called winner. Thirteen of those winners left a documented position on data centers during the campaign, and twelve of the thirteen promised some version of the same thing: data centers pay their own way. This post lists who promised what, with the source for each, and what none of it guarantees.</description>
-    </item>
-    <item>
-      <title>Week in Review: Minneapolis Passes Data Center Rules But Not a Ban, Oakland Extends Its Moratorium to 2027, and a Third Lawsuit Hits OpenAI&#x27;s Georgia Project</title>
-      <link>https://aigridwatch.com/blog/week-in-review-2026-11-15</link>
-      <guid>https://aigridwatch.com/blog/week-in-review-2026-11-15</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Eight cities and counties landed in eight different places on the spectrum from outright ban to negotiated settlement this week. Minneapolis passed new data center rules but not the ban some residents wanted; Oakland extended its moratorium through 2027; Springfield, Missouri&#x27;s moratorium survived a developer&#x27;s court challenge; and a third lawsuit, this one alleging racketeering, hit OpenAI&#x27;s Project Camellia in Effingham County, Georgia. In North Texas, Fort Worth is still weighing a 90-day pause while neighboring Westlake already settled its way to a cleared project. Plus: a 800-signature petition in Bow, New Hampshire, a second failed moratorium vote in Aurora, Colorado, and a push to block an air permit in South Brunswick, New Jersey.</description>
     </item>
 </channel>
 </rss>
