@@ -1749,16 +1749,6 @@
       "permanent": true
     },
     {
-      "source": "/communities/new-albany-oh",
-      "destination": "/states/ohio",
-      "permanent": true
-    },
-    {
-      "source": "/communities/new-albany-oh.html",
-      "destination": "/states/ohio",
-      "permanent": true
-    },
-    {
       "source": "/communities/new-hampshire-ayotte-nh",
       "destination": "/states/new-hampshire",
       "permanent": true

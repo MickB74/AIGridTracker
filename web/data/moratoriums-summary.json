@@ -1,11 +1,11 @@
 {
   "name": "AI GridWatch moratorium tracker \u2014 summary",
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
   "count": 908,
   "states": 49,
-  "enacted": 692,
+  "enacted": 691,
   "proposed": 88,
   "official_sourced": 72,
   "by_state": {
@@ -101,7 +101,7 @@
     },
     "TN": {
       "total": 27,
-      "enacted": 23,
+      "enacted": 22,
       "proposed": 2
     },
     "CA": {
@@ -272,6 +272,7 @@
       "wendell-nc",
       "sedgwick-county-ks",
       "fluvanna-county-va",
+      "lyon-county-ks",
       "luther-ok",
       "springfield-oh",
       "ashville-oh",
@@ -283,7 +284,6 @@
       "bulloch-county-ga",
       "clayton-county-ga",
       "marietta-ga",
-      "clinton-tn",
       "mitchell-county-ia",
       "independence-mo",
       "chester-county-sc",
@@ -362,7 +362,6 @@
       "bulloch-county-ga",
       "clayton-county-ga",
       "marietta-ga",
-      "clinton-tn",
       "mitchell-county-ia",
       "independence-mo",
       "muncy-township-pa",
@@ -400,6 +399,7 @@
     "90": [
       "canton-nc",
       "chatham-county-nc",
+      "boone-nc",
       "rockford-il",
       "hays-county-tx",
       "baltimore-county-md",
@@ -461,6 +461,7 @@
       "scioto-township-oh",
       "sprigg-township-oh",
       "springfield-oh",
+      "vermilion-oh",
       "williamsburg-oh",
       "ashville-oh",
       "monument-co",
@@ -472,7 +473,6 @@
       "bulloch-county-ga",
       "clayton-county-ga",
       "marietta-ga",
-      "clinton-tn",
       "mitchell-county-ia",
       "independence-mo",
       "muncy-township-pa",
