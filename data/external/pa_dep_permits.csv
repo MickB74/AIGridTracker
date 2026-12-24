@@ -5,9 +5,9 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000001,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,New,1560084,E4002226-007,2/20/26,Issued
 10000001,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,New,1560115,E4002226-008,2/20/26,Issued
 10000001,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,New,1511183,E4002224-013,12/31/24,Issued
-10000001,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,Major Amendment,1544936,E4002224-013A,10/8/25,Pending
+10000001,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,Major Amendment,1544936,E4002224-013A,10/8/25,Issued
 10000001,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,New,1516086,PAD400093,2/14/25,Issued
-10000001,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Major Amendment,1538832,PAD400093-A1,8/26/25,Pending
+10000001,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Major Amendment,1538832,PAD400093-A1,8/26/25,Issued
 10000001,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,New,1548884,PAD400107,11/12/25,Issued
 10000001,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,New,1528154,PAD400099,5/22/25,Issued
 10000001,WPC State Water Pollution Control,WQM Sewer Extensions,New,1563856,4026401,3/24/26,Issued
@@ -20,7 +20,7 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000002,Safe Drinking Water,Noncommunity Water System Operations Approval,Transfer,1492258,2401123,6/11/24,Issued
 10000002,Safe Drinking Water,Noncommunity Water System Operations Approval,Modification,1500188,2401123,9/19/24,Issued
 10000002,Safe Drinking Water,Noncommunity Water System Operations Approval,Modification,1512204,2401123,9/5/24,Issued
-10000002,Storage Tanks,Storage Tank Registration/Permitting,New,1527333,40-98591,4/30/25,Issued
+10000002,Storage Tanks,Storage Tank Registration/Permitting,New,1527333,40-98591,4/30/25,Rolling applications (per individual storage tank)
 10000002,Storage Tanks,Site Specific Installation Permit,New,1536651,25003,7/30/25,Issued
 10000002,Air Quality,Minor Facility Plan Approval New Source Performance Std,New,1522103,40-00158B,4/1/25,Issued
 10000002,Air Quality,AQ GP 11 - Nonroad Engines,New,1503057,GP11-40-034,10/10/24,Issued
@@ -145,7 +145,7 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000014,Storage Tanks,Site Specific Installation Permit,New,,,,Not Yet Submitted
 10000014,Storage Tanks,Storage Tank Registration/Permitting,,,,,Not Yet Submitted
 10000015,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Transfer,1570051,PAD540030,5/18/26,Issued
-10000015,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Minor Amendment,,PAD540030 A-1,8/7/26,Pending
+10000015,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Minor Amendment,,PAD540030 A-1,8/17/26,Pending
 10000015,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,Transfer,1569076,E5402222-003,5/8/26,Issued
 10000015,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,Amendment,,,,Not Yet Submitted
 10000015,Clean Water,Clean Water Permitting,,,,,Not Yet Submitted
@@ -183,11 +183,11 @@ ProjectID,AuthorizationCategory,AuthorizationType,ApplicationType,eFactsAuthID,P
 10000058,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,New,1559464,E4601226-004,2/18/26,Pending
 10000066,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,New,1580803,E4002226-013,8/18/26,Pending
 10000066,WPC Erosion & Sediment Control,Chapter 102 Individual NPDES Permit,Major Amendment,1582862,PAD400049 A-3 ,8/31/26,Pending
-10000066,WPC Act 537 Municipal Sewage Planning,Act 537 Sewage Planning,,,,,Not Yet Submitted
+10000066,WPC Act 537 Municipal Sewage Planning,Act 537 Sewage Planning,New,,2-40964138-3,,Pending
 10000066,Air Quality,Minor Facility Plan Approval New Source Performance Std,,,,,Not Yet Submitted
-10000066,Storage Tanks,Site Specific Installation Permit,,,,,Not Yet Submitted
-10000066,WRM Water Obstructions & Encroachments,GP-08 Temporary Road Crossings,New,1592503,GP084002226-010,11/23/26,Pending
-10000066,WRM Water Obstructions & Encroachments,GP-08 Temporary Road Crossings,New,1592516,GP084002226-011,11/23/26,Pending
+10000066,Storage Tanks,Site Specific Installation Permit,Modification,,40-98591,,Rolling applications (per individual storage tank)
+10000066,WRM Water Obstructions & Encroachments,GP-08 Temporary Road Crossings,New,1592503,GP084002226-010,11/23/26,Issued
+10000066,WRM Water Obstructions & Encroachments,GP-08 Temporary Road Crossings,New,1592516,GP084002226-011,11/23/26,Issued
 10000068,WPC Erosion & Sediment Control,Chapter 102 General NPDES Permit (PAG-02),Major Amendment,,PAC04198  A-1,,Pending
 10000068,WRM Water Obstructions & Encroachments,Water Obstruction & Encroachment Pmt,New,1570059,E0405226-004,5/18/26,Pending
 10000068,MING Explosives Safety,Blasting Activity Permit,New,1593482,4264106,12/9/26,Pending
