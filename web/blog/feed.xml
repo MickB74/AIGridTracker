@@ -6,6 +6,13 @@
   <description>Analysis and explainers on data center development, grid impact, and community advocacy.</description>
   <atom:link href="https://aigridwatch.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>New Jersey Announced a $2 Million DataOne Settlement. The Consent Order Settles the Original Fine for $268,000 and Lets 42 Generators Run Until April.</title>
+      <link>https://aigridwatch.com/blog/vineland-dataone-consent-order-settlement-2026</link>
+      <guid>https://aigridwatch.com/blog/vineland-dataone-consent-order-settlement-2026</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>On December 21 New Jersey announced that DataOne will pay nearly $2 million over the unpermitted gas generators at its Vineland data center. We read the nine-page consent order. The September fine of $1,072,000 is settled for $268,000, the engines get until April 16 to leave, and the order&#x27;s dollar figure does not match the state&#x27;s own press release.</description>
+    </item>
+    <item>
       <title>Ohio Sent a 68-Page Data Center Bill to the Governor. It Caps New Tax Breaks, Leaves the Old Ones Alone, and Says Nothing About Zoning.</title>
       <link>https://aigridwatch.com/blog/ohio-hb-176-data-center-bill-what-it-does-2026</link>
       <guid>https://aigridwatch.com/blog/ohio-hb-176-data-center-bill-what-it-does-2026</guid>
@@ -137,13 +144,6 @@
       <guid>https://aigridwatch.com/blog/governors-elect-data-center-moratorium-pledges-2026</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
       <description>Of 34 winning candidates for governor, 32 backed tighter rules on data centers and 12 backed a ban or moratorium, according to a tally cited by the Associated Press. The pledges are real. So are the limits: a governor cannot repeal a tax break alone, cannot freeze a permit already issued, and an executive-order pause may not survive a lawsuit. A state-by-state read of what was promised and which lever it depends on.</description>
-    </item>
-    <item>
-      <title>Nine Senate Seats Flipped. Here Is What the Winners Put in Writing About Data Centers.</title>
-      <link>https://aigridwatch.com/blog/senate-results-data-center-promises-2026</link>
-      <guid>https://aigridwatch.com/blog/senate-results-data-center-promises-2026</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <description>All 35 Senate races on the 2026 ballot now have a called winner. Thirteen of those winners left a documented position on data centers during the campaign, and twelve of the thirteen promised some version of the same thing: data centers pay their own way. This post lists who promised what, with the source for each, and what none of it guarantees.</description>
     </item>
 </channel>
 </rss>

@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-09-22",
-    "id": "roswell-ga",
-    "locality": "Roswell, GA",
-    "kind": "status_changed",
-    "detail": "Enacted \u2192 Expired"
-  },
-  {
-    "date": "2026-09-22",
-    "id": "new-hampshire-senate-nh",
-    "locality": "New Hampshire (Senate), NH",
-    "kind": "added",
-    "detail": "Added as Proposed"
-  },
-  {
     "date": "2026-09-25",
     "id": "waterford-township-mi",
     "locality": "Waterford Township, MI",
@@ -1312,6 +1298,20 @@
     "date": "2026-12-21",
     "id": "peosta-ia",
     "locality": "Peosta, IA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "coweta-county-ga",
+    "locality": "Coweta County, GA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-24",
+    "id": "clinton-tn",
+    "locality": "Clinton, TN",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
   }

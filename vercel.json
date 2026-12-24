@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/vineland-dataone-consent-order-settlement-2026",
+      "destination": "/blog/vineland-dataone-consent-order-settlement-2026",
+      "permanent": true
+    },
+    {
       "source": "/ohio-hb-176-data-center-bill-what-it-does-2026",
       "destination": "/blog/ohio-hb-176-data-center-bill-what-it-does-2026",
       "permanent": true

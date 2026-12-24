@@ -64,6 +64,261 @@ cloud provider, data-center developer, or advocacy group.
 
 BLOG_STORIES = [
     {
+        "id": "vineland-dataone-consent-order-settlement-2026",
+        "art": "oversight",
+        "section": "stories",
+        "title": (
+            "New Jersey Announced a $2 Million DataOne Settlement. The "
+            "Consent Order Settles the Original Fine for $268,000 and Lets "
+            "42 Generators Run Until April."
+        ),
+        "seo_title": "Vineland DataOne settlement: what the consent order says",
+        "date": _dt.date(2026, 12, 24),
+        "author": "GridWatch AI",
+        "tags": ["Vineland", "New Jersey", "DataOne", "air permits",
+                 "enforcement", "gas generators", "NJDEP"],
+        "summary": (
+            "On December 21 New Jersey announced that DataOne will pay "
+            "nearly $2 million over the unpermitted gas generators at its "
+            "Vineland data center. We read the nine-page consent order. The "
+            "September fine of $1,072,000 is settled for $268,000, the "
+            "engines get until April 16 to leave, and the order's dollar "
+            "figure does not match the state's own press release."
+        ),
+        "body": """
+On December 21, Governor Mikie Sherrill and the New Jersey Department of
+Environmental Protection announced that DataOne will pay
+[nearly $2 million](https://dep.nj.gov/newsrel/26_0058/) over the natural-gas
+generators it installed and ran without air permits at its Vineland data
+center. About twenty outlets carried the number that day.
+
+DEP also published the agreement itself, a nine-page
+[Administrative Consent Order](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf).
+We read it. It answers several questions that were open after the
+[September fine](/blog/vineland-dataone-fine-order-2026), and in a few places
+it says something different from the announcements about it. Here is what
+the order says.
+
+One thing to keep in mind throughout: a consent order is a negotiated
+settlement. Paragraph 29 states that neither signing it nor paying the
+penalty is
+[an admission of liability](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf)
+by DataOne.
+
+## What happened between September and December
+
+The order fills in three facts that were not public before.
+
+First, DataOne contested the September fine. The order says the company
+[requested a hearing on October 20](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf)
+and that the request was timely. By signing the consent order, DataOne
+withdraws that request "with prejudice," which means it cannot bring it
+back.
+
+Second, DEP went back. On November 10 inspectors found
+[58 engines installed and 51 of them running](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf).
+That was seven weeks after the fine. DEP's release says
+[four of the original 62](https://dep.nj.gov/newsrel/26_0058/) had been
+removed before the settlement.
+
+Third, DataOne did apply for a permit. The order refers to permit
+application PCP260004 and tells the company to
+[withdraw it](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf)
+once every engine is off the site. So the settlement does not end with a
+permit for the generators. It ends with the generators gone and the
+application pulled.
+
+## The money, line by line
+
+The order has three payments. They are worth separating, because the
+announcements added them together.
+
+- **$268,000** "in settlement of the violations cited in" the September
+  order (paragraph 11). That order had assessed
+  [$1,072,000](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf).
+  The settled amount is one quarter of it.
+- **$218,000** for "ongoing violations" from September until December 2026,
+  which the September order did not cover (paragraph 12).
+- **$1,458,000** to DEP's Environmental Mitigation Project fund
+  (paragraph 15).
+
+The first two add up to the $486,000 penalty in the announcements. Both are
+due within 30 days of the order being signed. Both signatures are dated
+December 16, which by our count puts the due date at January 15, 2027.
+
+All three add up to $1,944,000. That is not the figure in DEP's release.
+The release says the mitigation payment is
+[$1,485,000 and the total $1,971,000](https://dep.nj.gov/newsrel/26_0058/).
+The order says $1,458,000, and says it twice. The governor's own release
+gives the mitigation payment as
+[$1.45 million](https://www.insidernj.com/press-release/for-immediate-release-december-21-2026-governor-sherrill-announces-dataone-will-pay-nearly-2-million-to-state-for-vineland-data-center-violations/).
+The signed order is the binding document. If you cite a total, cite the
+order's, and say where it comes from.
+
+DEP headlined the settlement as "nearly twice" the original penalty. That
+is true of the total DataOne will pay. It is not true of the penalty. The
+penalty for the violations in the September order went down, from
+$1,072,000 to $268,000, and the larger share of the money is the mitigation
+payment. The
+[New Jersey Monitor](https://newjerseymonitor.com/2026/12/21/vineland-data-center-fine/)
+reported the fine as negotiated down. Both descriptions come from the same
+three numbers.
+
+## The schedule: what "remove" means and when
+
+Paragraph 8 sets two dates.
+
+- By **January 1, 2027**, DataOne "must remove 16" of the engines.
+- By **April 16, 2027**, "all engines used to provide power for any onsite
+  operation," including construction and commissioning, "must be removed
+  from the site."
+
+The press releases describe the January 1 step as
+[stopping operations](https://dep.nj.gov/newsrel/26_0058/) on 16
+generators. The order's word is "remove."
+
+Between those dates, the other 42 engines may stay and may run. The order
+does not tell DataOne to switch them off. It charges for them instead:
+[$2,000 a month for every engine installed and $2,000 a month for every engine operated](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf),
+from January 1 through April 16 (paragraph 13). DEP's release puts the most
+this can come to at
+[$672,000](https://dep.nj.gov/newsrel/26_0058/). That matches 42 engines at
+$4,000 a month for four months. By our arithmetic it works out to roughly
+$130 per engine per day.
+
+Missing a deadline costs far more than meeting it slowly:
+
+- An engine among the 16 that is still there after January 1 draws
+  [$4,000 per day](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf)
+  (paragraph 23).
+- Any engine still on site after April 16 draws
+  [$10,000 per day](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf)
+  (paragraph 24).
+
+Both are on top of the monthly charge. Neither is a shutdown order. What
+the order provides after April 16 is a daily penalty, plus DEP's reserved
+rights: it may terminate the agreement if DataOne violates it and take
+"any additional enforcement action it deems necessary" (paragraph 47), and
+if DataOne defaults DEP may go to Superior Court to collect
+[the full amount](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf)
+of the September penalty (paragraph 14).
+
+The deadlines can move. Under the force majeure section, DEP may extend
+them for delays caused by "fire, flood, riot, strike, or other
+circumstances beyond the control of" DataOne. The order narrows that:
+higher costs "shall not be a basis for an extension of time," and a contractor's
+breach, "expressly including" supply problems for materials, does not
+automatically count.
+
+## What replaces the engines
+
+Paragraph 8D says primary power for the site "will be provided by
+individual fuel cells, and each fuel cell must meet the exemption criteria
+specified in N.J.A.C. 7:27-8.2(d)11."
+
+The order does not explain those criteria or say what the fuel cells are
+exempt from. That is a question worth putting to DEP in writing, because
+the answer decides whether the site's permanent power source goes through
+an air permit review at all. The Vineland Planning Board approved
+[300 MW of Bloom Energy fuel cells](https://whyy.org/articles/vineland-planning-board-approves-data-center-plan/)
+in August. WHYY reported this week that the developers' timeline for
+installing them
+[is unclear](https://whyy.org/articles/vineland-data-center-fine-environmental-violations/).
+The order sets a date for the engines to leave. It sets no date for the
+fuel cells to arrive.
+
+## The $1,458,000 mitigation payment
+
+This is the largest piece and the least defined. Paragraph 15 says the
+money will "finance grants for environmental mitigation projects that are
+designed to alleviate the environmental harm caused by the alleged
+violations." DEP "will use its best efforts" to spend it within the city
+of Vineland. If no projects are found there, projects "adjacent to the
+city" will be considered.
+
+Two details matter for residents. The order says
+["any project will be subject to citizen review and public input will be solicited."](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf)
+It does not say how, when, or who decides. And the payment is due within
+60 days of the order taking effect, which by our count is mid-February
+2027. No project list exists yet. WHYY reported that the details
+[remain unclear](https://whyy.org/articles/vineland-data-center-fine-environmental-violations/).
+
+If DataOne publicizes anything the fund pays for, the order requires it to
+state "in a prominent manner" that the project is part of an enforcement
+settlement.
+
+## What the order does not cover
+
+It does not mention noise. The order is about two air permit rules, and
+nothing in it addresses sound levels. The
+[federal class action](/blog/vineland-class-action-microsoft-nebius-dataone-complaint-2026)
+filed on December 2 is a separate matter.
+
+It does not close off further enforcement. DEP may act on matters outside
+the order's findings (paragraph 40) and may raise these findings in other
+proceedings (paragraph 30).
+
+It does not end if the site changes hands. DataOne must give a successor
+30 days' notice of the order, and any sale or lease has to bind the new
+party to it (paragraph 42).
+
+## What people are saying about it
+
+DataOne confirmed the agreement and called the generators "temporary
+engines." "We appreciate the Department's constructive engagement
+throughout the process," a company officer told the
+[New Jersey Monitor](https://newjerseymonitor.com/2026/12/21/vineland-data-center-fine/).
+
+DEP Commissioner Ed Potosnak said the order
+["sends a clear message"](https://dep.nj.gov/newsrel/26_0058/) and secures
+money for projects in the community.
+
+Climate Revolution Action Network and Sustain SJ called it
+["pay-to-pollute."](https://www.insidernj.com/press-release/pay-to-pollute-advocates-condemn-dataone-settlement-that-allows-vineland-data-center-to-keep-running-gas-generators-for-months/)
+Their statement says New Jersey courts have ruled against DEP using
+settlements in place of required permits. The statement does not name a
+case, and we have not verified that claim. Matt Williams of Sustain SJ
+noted that DEP first inspected the generators in July and that the same
+problem will carry into the new year. Tiffany Leone-Vespa, who lives about
+a mile from the site, told
+[WHYY](https://whyy.org/articles/vineland-data-center-fine-environmental-violations/)
+that the noise and pollution continue "24 hours a day, seven days a week."
+
+## Dates to watch
+
+- **January 1, 2027.** Sixteen engines must be gone. The $4,000-per-day
+  penalty applies to any that are not.
+- **Mid-January.** The $486,000 in penalties is due, by our count from the
+  December 16 signatures.
+- **February 1.** DataOne's first monthly progress report to DEP is due.
+  Each report must include
+  ["how many and which engines were operated"](https://dep.nj.gov/wp-content/uploads/dep-aco-dataone-nea260001-75894.pdf)
+  each day, and a dated list of engines removed. The order does not say
+  DEP will publish these reports. They are filed with the Bureau of Air
+  Compliance and Enforcement – Southern, in Camden, under enforcement ID
+  **NEA260001-75894**, and that ID is what to put on a records request.
+- **Mid-February.** The $1,458,000 mitigation payment is due.
+- **April 16, 2027.** Every engine must be off the site. The penalty for
+  any that remain is $10,000 per day.
+
+## What is still not public
+
+The order does not show how DEP arrived at $268,000 or $218,000. It does
+not say when permit application PCP260004 was filed. It does not say how
+DEP will run the public input on the mitigation money, and it does not say
+what happens to the site's power supply if the fuel cells are not ready
+when the engines have to leave.
+
+---
+
+**See also:** [Vineland community briefing](/communities/vineland-nj.html) ·
+[DataOne / Nebius project dossier](/projects/microsoft-nebius-new-jersey.html) ·
+[What the September fine order said](/blog/vineland-dataone-fine-order-2026) ·
+[What the class-action complaint asks for](/blog/vineland-class-action-microsoft-nebius-dataone-complaint-2026) ·
+[New Jersey state page](/states/new-jersey.html)
+""",
+    },
+    {
         "id": "ohio-hb-176-data-center-bill-what-it-does-2026",
         "art": "money",
         "section": "stories",
