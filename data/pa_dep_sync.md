@@ -1,11 +1,11 @@
-# PA DEP data-center tracker sync — 2026-12-24
+# PA DEP data-center tracker sync — 2026-12-25
 
 Source: https://gis.dep.pa.gov/DataCenterPermitTracker/
 
 - DEP projects on file: **82**
 - DEP permit records: **433**
 - Added to projects.json: **0**
-- Refreshed: **6**
+- Refreshed: **0**
 - Skipped (already tracked by hand): **16**
 
 ## Skipped — hand-written row already covers this
@@ -28,13 +28,4 @@ Left alone on purpose. If the DEP row carries detail ours lacks (a permit trail,
 - DEP 10000066 *Salem Township Data Center Development (Amazon Web Services) - Phase 2* (Salem Township (Luzerne County)) → `aws-salem-township-pa`
 - DEP 10000067 *Falls Township Data Center Development (Amazon Web Services) - Phase 2* (Falls Township (Bucks County)) → `aws-falls-township-pa`
 - DEP 10000068 *Aligned Data Center - Phase 2* (Shippingport Borough (Beaver County)) → `aligned-shippingport-pa`
-
-## Refreshed
-
-- `project-hazelnut-hazle-township-pa` — Environmental permits under review at PA DEP (15 issued).
-- `highridge-data-center-butler-township-pa` — Environmental permits under review at PA DEP (1 pending, 2 issued).
-- `fezzik-energy-unnamed-data-center-midland-borough-pa` — On PA DEP's tracker as proposed — no permit applications received yet.
-- `londonderry-data-center-londonderry-township-pa` — Environmental permits under review at PA DEP (2 pending).
-- `highlands-east-data-center-lower-swatara-swatara-townships-pa` — Environmental permits under review at PA DEP (1 pending).
-- `lancaster-ai-hub-west-harrisburg-place-owner-llc-chirisa-technology-parks-city-of-lancaster-pa` — Environmental permits under review at PA DEP (3 pending).
 
