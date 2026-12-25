@@ -64,6 +64,211 @@ cloud provider, data-center developer, or advocacy group.
 
 BLOG_STORIES = [
     {
+        "id": "new-york-data-center-law-signed-20-mw-text-36-mw-deal-2026",
+        "art": "moratorium",
+        "section": "stories",
+        "title": (
+            "Hochul Signed New York's Data Center Law. The Text She Signed "
+            "Says 20 Megawatts. The Deal She Announced Says 36."
+        ),
+        "seo_title": "New York data center law: 20 MW signed, 36 MW promised",
+        "date": _dt.date(2026, 12, 25),
+        "author": "GridWatch AI",
+        "tags": ["New York", "moratorium", "state law", "Hochul",
+                 "chapter amendment", "community benefits", "tax breaks"],
+        "summary": (
+            "Governor Hochul signed the Responsible Data Center Development "
+            "Act on Dec. 23 as Chapter 595. The bill text on the Assembly's "
+            "site pauses state permits for data centers of 20 megawatts or "
+            "more for one year. The agreement the governor announced the "
+            "next morning uses 36 megawatts and a different clock, and its "
+            "language has not been published. Lawmakers are due to vote on "
+            "it in January."
+        ),
+        "body": """\
+New York now has a data center statute, not just an executive order. The
+Assembly's record for the Responsible Data Center Development Act shows it was
+[signed on Dec. 23, 2026 as Chapter 595](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y),
+twelve days after it was delivered to the governor and more than six months
+after both houses passed it on June 4.
+
+The next morning the governor's office
+[announced the signing](https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law)
+and described what the law does. That description does not match the bill text
+in several places, and the difference is not a mistake. Governor Hochul signed
+the bill under an agreement with legislative leaders to change it. Those
+changes, called a chapter amendment, are a separate bill that lawmakers
+[will take up when they return in January](https://gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill),
+Gothamist reported. The same report says the governor's memo summarizing the
+deal did not lay out the specific language.
+
+So a New York resident reading about this law is looking at two documents: a
+published text that was signed, and a summary of a replacement that has not
+been published. If you plan to cite either one at a town board meeting, you
+need to know which is which.
+
+## What the signed text says
+
+Everything in this section comes from the
+[bill text on the Assembly's site](https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y),
+A.11560, the version both houses passed.
+
+- **Who is covered.** A "data center" is a facility with a peak demand of 1
+  megawatt or more used for computing, data processing, web hosting or
+  streaming support, counting all facilities under common ownership or control
+  at the same site. A "large data center" is one with a peak demand of 20
+  megawatts or more. Facilities controlled by a public research institution
+  and used for research are excluded.
+- **The pause.** The Department of Environmental Conservation may not issue a
+  permit, certificate, registration, license or other approval to a large data
+  center "prior to one year after the effective date." Section 12 says the act
+  takes effect immediately. Two exceptions: modifications and renewals of
+  permits already issued, and large data centers that started construction on
+  or before the effective date.
+- **Hearings.** No DEC approval unless the data center has held at least one
+  in-person public hearing in a host community at least three months earlier,
+  with 30 days' notice. The notice has to include projected energy and water
+  use and the state and local incentives the project is seeking or has already
+  been awarded. The developer pays for the hearing.
+- **A statewide study.** DEC must prepare an environmental impact report on
+  data centers covering electricity, water, land, air and noise pollution,
+  electronic waste and public subsidies. The draft gets at least 120 days of
+  public comment and hearings in at least five regions. The final report is
+  due within 18 months.
+- **A separate rate class.** The Public Service Commission must require
+  electric, gas and water utilities to create a service classification for
+  large data centers that assigns the cost of serving them "entirely among
+  such classification," and must make sure those classes are fully in place by
+  June 1, 2030.
+- **Renewable power.** Data centers of 5 megawatts or more must show that at
+  least one-third of their electricity comes from renewable systems for 2030
+  through 2034, two-thirds for 2035 through 2039, and 90 percent from 2040 on.
+- **Host community benefits.** New large data centers must fund a program for
+  residential energy equipment and community infrastructure in the host
+  community, on terms the PSC sets in a proceeding it must open within 90
+  days.
+- **Labor.** Construction of data centers of 5 megawatts or more is subject to
+  prevailing wage and apprenticeship requirements.
+
+## What the governor's office says the deal is
+
+The [governor's announcement](https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law)
+describes "the agreement reached between the Governor and the Legislature."
+Set against the text above, four things move.
+
+| | Signed text (A.11560) | Agreement as announced |
+|---|---|---|
+| Size that triggers the permit pause | 20 MW or more | 36 MW or more |
+| How long the pause lasts | One year from the effective date | Six more months, starting when the state finishes its ongoing environmental review |
+| Renewable electricity | 5 MW or more: one-third in 2030, two-thirds in 2035, 90% in 2040 | 20 MW or more: at least 70% by 2040 |
+| Public hearings | At least one, in at least one host community | At least two in each host community, for 36 MW and over |
+
+The announcement also lists terms that are not in the signed text at all:
+
+- Hyperscale data centers would contribute "at least $1 million per megawatt
+  of power usage" to a community investment fund, and data centers of 36
+  megawatts or more would have to sign a legally binding benefits agreement
+  before DEC approves any permit. The announcement does not say whether the $1
+  million per megawatt is paid once or over time.
+- State sales tax breaks would end for data centers of 20 megawatts or more.
+- Data centers of 20 megawatts or more would no longer qualify for discounted
+  hydropower or financial incentives from the New York Power Authority.
+- Local tax exemptions through industrial development agencies would stay
+  available, with new recapture provisions, and new construction would need a
+  project labor agreement to get them.
+- Developers would have to notify affected communities when they file an
+  interconnection request.
+
+Politico [quoted the governor's approval memo](https://www.yahoo.com/news/politics/articles/hochul-signs-data-center-moratorium-150152636.html)
+as saying that "many parts of this bill were duplicative" of work her agencies
+are already doing. We could not open the memo itself. The Assembly's record
+lists it as Approval Memo 110, and the state Senate's bill page refused our
+request, so every description of the memo here is secondhand.
+
+## Two clocks
+
+The signed text counts one year from the day it took effect. The agreement
+counts from something else. The governor's office says the extra six months
+"will take effect following the completion" of the environmental review
+Hochul ordered in July under
+[Executive Order 62](https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops),
+and that until then the executive order's pause on DEC discretionary permits
+stays in place.
+
+That makes the end date an estimate, not a date. Senator Kristen Gonzalez,
+the Senate sponsor, [told Gothamist](https://gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill)
+the review is expected to be finished in July, which is how the sponsors and
+the governor arrive at "through 2027." If the review finishes later, six
+months after it is later too. If you are tracking a specific project, watch
+for the review's completion rather than a calendar date.
+
+## Who falls in the gap
+
+Under the announced agreement, size decides which rules reach a project.
+A proposal between 20 and 36 megawatts would lose state sales tax breaks and
+Power Authority incentives and face the 2040 renewable requirement, but would
+sit below the permit pause, the two-hearing requirement and the binding
+benefits agreement. A proposal under 20 megawatts would sit below all of
+them.
+
+Assemblymember Anna Kelles raised that point in a statement
+[Politico reported](https://www.yahoo.com/news/politics/articles/hochul-signs-data-center-moratorium-150152636.html),
+saying the thresholds could leave some communities unprotected from smaller
+projects. She also said the state's environmental agency is not empowered to
+issue regulations after it finishes its report.
+
+Whether a campus built in phases counts as one facility will depend on a
+definition nobody outside the negotiation has seen. The signed text combines
+facilities under common ownership or control at the same site.
+[FingerLakes1 noted](https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/)
+that how the chapter amendment handles that definition will decide whether a
+campus is evaluated whole.
+
+## What neither version does
+
+Both the signed text and the announced agreement act on state permits, state
+tax breaks and utility rates. Neither one, as published or described, changes
+what a town board or county legislature can do with its own zoning. A local
+moratorium, a local ban and a local site plan review remain local decisions,
+with their own rules. Lansing learned that this month, when a
+[landowner protest petition forced the town to undo its ban](/blog/week-in-review-2026-12-20).
+
+## The reaction, briefly
+
+The Assembly sponsor, Didi Barrett, called the result a compromise and said,
+in the statement Politico reported, "I am disappointed that we did not get
+more of what was in our original bill, especially stronger guardrails for
+host communities." Food & Water Watch's New York director said the governor
+"sold us out." The Business Council of New York State said the law sends a
+message that the state is "not, despite its claims to the contrary, open for
+business." Environmental Advocates NY called the extended pause "a step
+forward." All four are quoted in
+[Politico's report](https://www.yahoo.com/news/politics/articles/hochul-signs-data-center-moratorium-150152636.html).
+
+## What to do with this
+
+- **Cite the chapter, not the press release.** Chapter 595 of the Laws of
+  2026 is the law. The governor's announcement is a summary of an agreement.
+- **Do not quote the 36-megawatt threshold, the $1 million per megawatt or
+  the two-hearing rule as enacted law yet.** They are terms of a deal. Read
+  the chapter amendment when it is introduced and check each one against it.
+- **Do not assume the 20-megawatt text will survive either.** The sponsors
+  and the governor have both said it will be changed.
+- **Ask your town attorney one question now:** if a developer files with DEC
+  before the amendment passes, which threshold does the department apply? We
+  have not found a published answer.
+
+Lawmakers return in January, and the governor's State of the State address is
+scheduled for Jan. 20, Politico reported. We will read the chapter amendment
+against the governor's summary when its text is public.
+
+**See also:** the [New York state page](/states/new-york.html) for projects,
+moratoriums and contacts; the [moratorium tracker](/moratoriums.html); our
+[original post on Executive Order 62](/blog/ny-moratorium-eo62-2026); and
+[state data center laws](/data-center-laws.html).
+""",
+    },
+    {
         "id": "vineland-dataone-consent-order-settlement-2026",
         "art": "oversight",
         "section": "stories",

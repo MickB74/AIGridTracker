@@ -6,6 +6,13 @@
   <description>Analysis and explainers on data center development, grid impact, and community advocacy.</description>
   <atom:link href="https://aigridwatch.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Hochul Signed New York&#x27;s Data Center Law. The Text She Signed Says 20 Megawatts. The Deal She Announced Says 36.</title>
+      <link>https://aigridwatch.com/blog/new-york-data-center-law-signed-20-mw-text-36-mw-deal-2026</link>
+      <guid>https://aigridwatch.com/blog/new-york-data-center-law-signed-20-mw-text-36-mw-deal-2026</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Governor Hochul signed the Responsible Data Center Development Act on Dec. 23 as Chapter 595. The bill text on the Assembly&#x27;s site pauses state permits for data centers of 20 megawatts or more for one year. The agreement the governor announced the next morning uses 36 megawatts and a different clock, and its language has not been published. Lawmakers are due to vote on it in January.</description>
+    </item>
+    <item>
       <title>New Jersey Announced a $2 Million DataOne Settlement. The Consent Order Settles the Original Fine for $268,000 and Lets 42 Generators Run Until April.</title>
       <link>https://aigridwatch.com/blog/vineland-dataone-consent-order-settlement-2026</link>
       <guid>https://aigridwatch.com/blog/vineland-dataone-consent-order-settlement-2026</guid>
@@ -137,13 +144,6 @@
       <guid>https://aigridwatch.com/blog/nvidia-118-billion-guarantees-pike-county-ohio-2026</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
       <description>Nvidia&#x27;s quarterly filing on Nov. 17 shows the chipmaker standing behind $118 billion in guarantees for other companies&#x27; data centers. $105 billion of it backs a single site: the PORTS-Pike campus on the old uranium enrichment plant in Pike County, Ohio. What the filing says, what was promised to the county in August, and the state approvals that are still ahead.</description>
-    </item>
-    <item>
-      <title>Five Governors-Elect Promised a Data Center Pause. Here Is What a Governor Can Actually Do.</title>
-      <link>https://aigridwatch.com/blog/governors-elect-data-center-moratorium-pledges-2026</link>
-      <guid>https://aigridwatch.com/blog/governors-elect-data-center-moratorium-pledges-2026</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Of 34 winning candidates for governor, 32 backed tighter rules on data centers and 12 backed a ban or moratorium, according to a tally cited by the Associated Press. The pledges are real. So are the limits: a governor cannot repeal a tax break alone, cannot freeze a permit already issued, and an executive-order pause may not survive a lawsuit. A state-by-state read of what was promised and which lever it depends on.</description>
     </item>
 </channel>
 </rss>

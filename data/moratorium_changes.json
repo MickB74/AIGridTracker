@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-09-25",
-    "id": "waterford-township-mi",
-    "locality": "Waterford Township, MI",
-    "kind": "status_changed",
-    "detail": "Enacted \u2192 Expired"
-  },
-  {
     "date": "2026-09-29",
     "id": "augusta-ga",
     "locality": "Augusta, GA",
@@ -1312,6 +1305,13 @@
     "date": "2026-12-24",
     "id": "clinton-tn",
     "locality": "Clinton, TN",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-25",
+    "id": "sedgwick-county-ks",
+    "locality": "Sedgwick County, KS",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
   }
