@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "candidates": [
     {
       "title": "State Rep. Newman Votes in Support of Establishing the Ohio Data Center Study Commission",
@@ -445,7 +445,7 @@
       "state_tracked": true,
       "query": "data center legislative study state",
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "new",
       "origin": "news-scan"
     },
@@ -599,7 +599,7 @@
       "state_tracked": false,
       "query": "data center legislative audit report",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "new",
       "origin": "news-scan"
     },
@@ -809,7 +809,7 @@
       "state_tracked": false,
       "query": "data center legislative study state",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "new",
       "origin": "news-scan"
     },
@@ -949,7 +949,7 @@
       "state_tracked": false,
       "query": "data center legislative study state",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "new",
       "origin": "news-scan"
     },
@@ -1145,7 +1145,7 @@
       "state_tracked": true,
       "query": "data center legislative audit report",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "new",
       "origin": "news-scan"
     },
@@ -1341,7 +1341,7 @@
       "state_tracked": false,
       "query": "data center legislative study state",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "new",
       "origin": "news-scan"
     },
@@ -1355,7 +1355,7 @@
       "state_tracked": false,
       "query": "data center legislative study state",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "new",
       "origin": "news-scan"
     },
@@ -1467,7 +1467,7 @@
       "state_tracked": false,
       "query": "data center legislative study state",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "new",
       "origin": "news-scan"
     },
@@ -1607,7 +1607,7 @@
       "state_tracked": false,
       "query": "data center legislative audit report",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
       "status": "new",
       "origin": "news-scan"
     },
@@ -1677,7 +1677,7 @@
       "state_tracked": false,
       "query": "data center legislative study state",
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "watch",
       "origin": "news-scan",
       "triage": "ND interim legislative committee just forming; no study published yet. Re-check when it reports.",
@@ -1741,7 +1741,7 @@
       "state_tracked": true,
       "query": "data center legislative audit report",
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "promoted",
       "origin": "news-scan",
       "triage": "Promoted 2026-08-15 → STATE_STUDIES['Texas'] (SB 6 + 2026 audit).",
@@ -1901,7 +1901,7 @@
       "state_tracked": true,
       "query": "data center legislative audit report",
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "dismissed",
       "origin": "news-scan",
       "triage": "The VA JLARC 2024 report already tracked in the Virginia entry.",
@@ -1933,7 +1933,7 @@
       "state_tracked": false,
       "query": "data center legislative audit report",
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "dismissed",
       "origin": "news-scan",
       "triage": "Coverage of the same VA JLARC 2024 report; already tracked.",
@@ -1965,7 +1965,7 @@
       "state_tracked": true,
       "query": "data center legislative audit report",
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-26",
       "status": "dismissed",
       "origin": "news-scan",
       "triage": "Market commentary, not a new report; GA already tracked.",
