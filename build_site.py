@@ -4112,34 +4112,73 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     # ── "Patterns to watch" — the recurring (4+) groups, featured above the
     # searchable grid so the signal a resident most needs isn't buried among
     # 20+ one-off headlines. ─────────────────────────────────────────────── #
+    # ── "Most active right now" ─────────────────────────────────────────── #
+    # This used to list every place with 4+ headlines, each with a template
+    # paragraph: 396 paragraphs and 68,000 px of scroll ahead of the search
+    # box. Now it is the eight places with the most headlines in the last 30
+    # days of the archive, one line each. The window ends on the newest
+    # archived headline, not the build date, so a stale cache cannot empty it.
+    _dates = [story_tracker.date_from_iso(s.get("published_iso")) or s.get("first_seen") or ""
+              for s in stories]
+    _newest = max((d for d in _dates if d), default="")
+    try:
+        _cut = (_dt.date.fromisoformat(_newest) - _dt.timedelta(days=30)).isoformat()
+    except ValueError:
+        _cut = ""
+
+    def _when(s):
+        return story_tracker.date_from_iso(s.get("published_iso")) or s.get("first_seen") or ""
+
+    def _recent_n(g):
+        return sum(1 for s in story_tracker.collapse_duplicates(
+            [x for x in g["stories"] if _when(x) >= _cut])) if _cut else 0
+
+    def _spark(g, weeks=12):
+        """Weekly headline counts for the last `weeks` weeks as one small
+        SVG path — the shape of the fight without a sentence describing it."""
+        if not _newest:
+            return ""
+        end = _dt.date.fromisoformat(_newest)
+        counts = [0] * weeks
+        for s in g["stories"]:
+            d = _when(s)
+            try:
+                k = (end - _dt.date.fromisoformat(d)).days // 7
+            except ValueError:
+                continue
+            if 0 <= k < weeks:
+                counts[weeks - 1 - k] += 1
+        top = max(counts)
+        if not top:
+            return ""
+        d = "".join(
+            f"M{i * 6},{16 - max(1, round(c / top * 15))}V16h4V{16 - max(1, round(c / top * 15))}z"
+            for i, c in enumerate(counts) if c)
+        return (f'<svg class="sg-spark" viewBox="0 0 {weeks * 6 - 2} 16" role="img" '
+                f'aria-label="Headlines per week, last {weeks} weeks; busiest week {top}">'
+                f'<title>Headlines per week, last {weeks} weeks. Busiest week: {top}.</title>'
+                f'<path d="M0,16h{weeks * 6 - 2}" class="base"/><path d="{d}"/></svg>')
+
     patterns_html = ""
-    if patterns:
+    _hot = sorted(((_recent_n(g), g) for g in patterns), key=lambda t: -t[0])[:8]
+    _hot = [(n, g) for n, g in _hot if n]
+    if _hot:
         rows = []
-        for i, g in enumerate(patterns, 1):
+        for n, g in _hot:
             latest = g["stories"][0]
-            ml = _maps_link(g)
-            pin_html = (f'<div class="angle">{ml.strip() if ml else "📍"}</div>')
             _ps = locality_slugs.get((g["locality"], g["state"])) if g["locality"] else None
             _ph = f"communities/{_ps}" if _ps else f"#{_story_group_slug(g['label'])}"
             rows.append(
-                '<li class="top-story">'
-                f'<div class="rank">{i}</div>'
-                f'{pin_html}'
-                '<div class="top-body">'
-                f'<h3><a href="{_ph}">{esc(g["label"])}</a> '
-                f'<span class="count">{g["count"]} stories</span></h3>'
-                f'<p class="blurb">{esc(g["summary"])}</p>'
-                f'<p class="meta">Latest: <a href="{esc(latest.get("link", ""))}" '
+                '<li class="hot-row">'
+                f'<a class="hot-place" href="{_ph}">{esc(g["label"])}</a>'
+                f'<span class="hot-n"><b>{n}</b> in 30 days</span>'
+                f'{_spark(g)}'
+                f'<a class="hot-latest" href="{esc(latest.get("link", ""))}" '
                 f'rel="nofollow noopener" target="_blank">'
-                f'{esc(latest.get("title", ""))}</a></p>'
-                '</div></li>')
+                f'{esc(latest.get("title", ""))}</a></li>')
         patterns_html = (
-            '<section id="patterns"><h2>Patterns to watch</h2>'
-            '<p class="muted">Places with 4 or more archived headlines — the '
-            'ones where separate stories add up to an ongoing fight, not a '
-            'one-off. Summaries below are template-generated from headline '
-            'keywords, not written by a person.</p>'
-            f'<ol class="top-stories-list">{"".join(rows)}</ol></section>')
+            '<section id="patterns"><h2>Most active right now</h2>'
+            f'<ol class="hot-list">{"".join(rows)}</ol></section>')
 
     def _headline_li(pair):
         s, others = pair
@@ -4185,10 +4224,25 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
         auto_badge = (' <span class="badge badge-auto" title="This place was read '
                       'off the headlines, not matched to a tracked locality.">'
                       'From headlines</span>' if g.get("auto_place") else "")
-        summary_html = (f'<p class="summary">{esc(g["summary"])}</p>'
-                        if g["summary"] else "")
-        pattern_badge = (' <span class="badge badge-pattern">Recurring pattern</span>'
-                         if g["summary"] else "")
+        # Chips, not a paragraph: the two or three topics this place's
+        # headlines are mostly about, with counts. A state or national
+        # bucket is already a single topic, so it gets none.
+        topic_chips = ""
+        if _kind(g) == "place" and n_unique >= 3:
+            _tc = {}
+            for pair in unique:
+                _, tl = story_tracker.classify_topic(pair[0].get("title", ""))
+                _tc[tl] = _tc.get(tl, 0) + 1
+            topic_chips = "".join(
+                f'<span class="sg-topic">{esc(tl)} <b>{n}</b></span>'
+                for tl, n in sorted(
+                    ((t, c) for t, c in _tc.items() if t != "Other coverage"),
+                    key=lambda kv: -kv[1])[:3])
+            topic_chips = f'<div class="sg-topics">{topic_chips}</div>' if topic_chips else ""
+        summary_html = topic_chips
+        pattern_badge = ""
+        _outlets = len({x.get("outlet") for x in g["stories"] if x.get("outlet")})
+        since = _fmt_date(g.get("first_seen"), fmt="%b %Y")
         gv = g.get("videos") or []
         videos_html = ""
         if gv:
@@ -4234,7 +4288,9 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
             f'<span class="sg-count">{g["count"]}</span></div>'
             f'<div class="sg-meta-row">{state_chip}{pattern_badge}{auto_badge}'
             f'{_maps_link(g)}'
-            f'{f"<span class=\"sg-activity\">Active {last_active}</span>" if last_active else ""}'
+            f'{f"<span class=\"sg-activity\">Latest {last_active}</span>" if last_active else ""}'
+            f'<span class="sg-activity">{_outlets} outlet{"s" if _outlets != 1 else ""}</span>'
+            f'{_spark(g)}'
             f'</div></div>'
             f'{summary_html}'
             f'{latest_html}'
@@ -4256,20 +4312,16 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 <header>
   <div class="kicker">Community tracker</div>
   <h1>Data center news by town and county</h1>
-  <p class="sub">Search your town or county below for local news on data
-  center zoning fights, moratoriums, power bills, water use and noise.</p>
-  <p class="sub">The <a href="news/">news feed</a> shows the last 7 days.
-  This page keeps every community-impact headline GridWatch has archived,
-  grouped by the town or county it's about, so a pattern spread across many
-  separate stories doesn't disappear once the feed scrolls past it.</p>
-  <p class="sub">Want the same archive cut by operator instead?
-  <a href="complaints.html">Complaints by company &rarr;</a></p>
+  <p class="sub">Every local data center headline GridWatch has archived,
+  grouped by the place it is about. <a href="#browse">Search your town
+  &darr;</a> · <a href="news/">last 7 days</a> ·
+  <a href="complaints.html">by company</a></p>
 </header>
 <div class="stats">
   <div class="stat"><b>{len(stories)}</b><span>headlines archived</span></div>
   <div class="stat"><b>{n_localized}</b><span>towns and counties</span></div>
   <div class="stat"><b>{len(groups) - n_localized}</b><span>state and national topics</span></div>
-  <div class="stat"><b>{len(patterns)}</b><span>recurring patterns (4+ stories)</span></div>
+  <div class="stat"><b>{len(patterns)}</b><span>places with 4+ stories</span></div>
 </div>
 {heat_html}
 {patterns_html}
@@ -4301,7 +4353,7 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     <div class="row" style="justify-content:space-between">
       <label class="cb-label">
         <input id="patternsOnly" type="checkbox">
-        Recurring patterns only
+        Places with 4+ stories only
       </label>
       <span id="filterCount" class="muted"></span>
       <button id="resetFilters" class="btn ghost" style="padding:6px 12px;font-size:13px" type="button">Reset</button>
@@ -4373,6 +4425,34 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 .badge-pattern {{ font-size:11px; font-weight:600; padding:2px 8px;
   border-radius:999px; background:rgba(45,212,191,.14); color:var(--teal);
   border:1px solid rgba(45,212,191,.28); }}
+.sg-topics {{ display:flex; flex-wrap:wrap; gap:6px; margin:0 0 10px; }}
+.sg-topic {{ font-size:12px; padding:2px 9px; border-radius:999px;
+  background:var(--tint-md); color:var(--muted); white-space:nowrap; }}
+.sg-topic b {{ color:var(--ink); font-weight:600; }}
+.sg-spark {{ width:70px; height:16px; margin-left:auto; flex-shrink:0; }}
+.sg-spark path {{ fill:var(--teal); }}
+.sg-spark .base {{ fill:none; stroke:var(--rule); stroke-width:1; }}
+.card-latest a {{ display:-webkit-box; -webkit-line-clamp:2;
+  -webkit-box-orient:vertical; overflow:hidden; }}
+.hot-list {{ list-style:none; padding:0; margin:14px 0 0;
+  border:1px solid var(--rule); border-radius:12px; background:var(--card); }}
+.hot-row {{ display:grid; grid-template-columns:minmax(150px,1.1fr) 108px 76px 3fr;
+  gap:14px; align-items:center; padding:10px 16px;
+  border-top:1px solid var(--rule); font-size:14px; }}
+.hot-row:first-child {{ border-top:0; }}
+.hot-place {{ font-weight:600; text-decoration:none; }}
+.hot-n {{ color:var(--muted); font-size:13px; white-space:nowrap; }}
+.hot-n b {{ color:var(--ink); }}
+.hot-row .sg-spark {{ margin-left:0; }}
+.hot-latest {{ color:var(--muted); text-decoration:none; white-space:nowrap;
+  overflow:hidden; text-overflow:ellipsis; min-width:0; }}
+.hot-latest:hover {{ color:var(--teal); }}
+@media (max-width:700px) {{
+  .hot-row {{ grid-template-columns:1fr auto; row-gap:4px; }}
+  .hot-row .sg-spark {{ display:none; }}
+  .hot-latest {{ grid-column:1 / -1; white-space:normal;
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }}
+}}
 .badge-auto {{ font-size:11px; padding:2px 8px; border-radius:999px;
   border:1px dashed var(--rule); color:var(--muted); cursor:help; }}
 .story-list .also {{ color:var(--muted); cursor:help; white-space:nowrap; }}
@@ -4481,7 +4561,7 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
     if (kindSel.value) parts.push({{label: kindSel.options[kindSel.selectedIndex].text, clear: function() {{ kindSel.value = ''; }}}});
     var kwVal = (kw.value || '').trim();
     if (kwVal) parts.push({{label: '"' + kwVal + '"', clear: function() {{ kw.value = ''; }}}});
-    if (patternsOnly.checked) parts.push({{label: 'Recurring only', clear: function() {{ patternsOnly.checked = false; }}}});
+    if (patternsOnly.checked) parts.push({{label: '4+ stories', clear: function() {{ patternsOnly.checked = false; }}}});
     if (sortSel.value === 'recent') parts.push({{label: 'Sort: recent', clear: function() {{ sortSel.value = 'count'; sortCards(); }}}});
     chipsWrap.innerHTML = '';
     if (!parts.length) {{ chipsWrap.style.display = 'none'; return; }}
