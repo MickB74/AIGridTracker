@@ -2,7 +2,7 @@
  "generated": "2026-12-26",
  "license": "CC BY 4.0",
  "note": "One row per cited item. kind=action is a bill, letter, hearing question or investigation; kind=statement is a quote, op-ed or campaign line. grade is the officials-scorecard grade (sitting officials only); lean summarises the cited items.",
- "count": 845,
+ "count": 832,
  "records": [
   {
    "chamber": "Senate",
@@ -1859,7 +1859,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "10",
    "name": "Suhas Subramanyam",
@@ -1872,7 +1872,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-10"
+   "page": "https://aigridwatch.com/house-winners#win-va-10"
   },
   {
    "chamber": "Senate",
@@ -1995,7 +1995,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "TX",
    "district": "37",
    "name": "Greg Casar",
@@ -2008,7 +2008,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-tx-37"
+   "page": "https://aigridwatch.com/house-winners#win-tx-37"
   },
   {
    "chamber": "Senate",
@@ -2148,7 +2148,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AK",
    "district": "AL",
    "name": "Nick Begich III",
@@ -2161,11 +2161,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ak-al"
+   "page": "https://aigridwatch.com/house-winners#win-ak-al"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AL",
    "district": "2",
    "name": "Shomari Figures",
@@ -2178,11 +2178,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-al-2"
+   "page": "https://aigridwatch.com/house-winners#win-al-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AL",
    "district": "3",
    "name": "Mike Rogers",
@@ -2195,11 +2195,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-al-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AL",
    "district": "4",
    "name": "Robert Aderholt",
@@ -2212,11 +2212,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-al-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AL",
    "district": "5",
    "name": "Dale Strong",
@@ -2229,11 +2229,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-al-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AL",
    "district": "6",
    "name": "Gary Palmer",
@@ -2246,11 +2246,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-al-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AL",
    "district": "7",
    "name": "Terri Sewell",
@@ -2263,11 +2263,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-al-7"
+   "page": "https://aigridwatch.com/house-winners#win-al-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AR",
    "district": "1",
    "name": "Rick Crawford",
@@ -2280,11 +2280,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ar-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AR",
    "district": "2",
    "name": "French Hill",
@@ -2297,11 +2297,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ar-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AR",
    "district": "4",
    "name": "Bruce Westerman",
@@ -2314,11 +2314,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ar-4"
+   "page": "https://aigridwatch.com/house-winners#win-ar-4"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AZ",
    "district": "2",
    "name": "Eli Crane",
@@ -2331,11 +2331,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-az-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AZ",
    "district": "3",
    "name": "Yassamin Ansari",
@@ -2348,11 +2348,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-az-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AZ",
    "district": "4",
    "name": "Greg Stanton",
@@ -2365,11 +2365,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-az-4"
+   "page": "https://aigridwatch.com/house-winners#win-az-4"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AZ",
    "district": "6",
    "name": "Juan Ciscomani",
@@ -2382,11 +2382,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-az-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AZ",
    "district": "7",
    "name": "Adelita Grijalva",
@@ -2399,11 +2399,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-az-7"
+   "page": "https://aigridwatch.com/house-winners#win-az-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AZ",
    "district": "8",
    "name": "Abraham Hamadeh",
@@ -2416,11 +2416,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-az-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AZ",
    "district": "9",
    "name": "Paul Gosar",
@@ -2433,11 +2433,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-az-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "1",
    "name": "James Gallagher",
@@ -2450,11 +2450,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "2",
    "name": "Jared Huffman",
@@ -2467,11 +2467,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "CA",
    "district": "3",
    "name": "Ami Bera",
@@ -2484,11 +2484,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "4",
    "name": "Mike Thompson",
@@ -2501,11 +2501,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "5",
    "name": "Tom McClintock",
@@ -2518,28 +2518,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
-   "state": "CA",
-   "district": "6",
-   "name": "Kevin Kiley",
-   "party": "Independent",
-   "kind": "statement",
-   "what": "Voted yes on H.R. 9340, the Ratepayer Protection Act, which passed 417-3 (roll call 312). It directs state utility commissions to consider rate designs making data centers with 100 MW or more of peak demand at one site pay the full incremental cost of the generation and grid upgrades they require. A near-unanimous vote: shown on the record, not scored on its own.",
-   "date": "2026-09-16",
-   "source": "https://clerk.house.gov/evs/2026/roll312.xml",
-   "source_name": "",
-   "grade": "",
-   "lean": "consensus",
-   "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-6"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "7",
    "name": "Doris Matsui",
@@ -2552,11 +2535,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "9",
    "name": "Josh Harder",
@@ -2569,11 +2552,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "10",
    "name": "Mark DeSaulnier",
@@ -2586,11 +2569,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-10"
+   "page": "https://aigridwatch.com/house-winners#win-ca-10"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "12",
    "name": "Lateefah Simon",
@@ -2603,11 +2586,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-12"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "13",
    "name": "Adam Gray",
@@ -2620,11 +2603,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-13"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "14",
    "name": "Aisha Wahab",
@@ -2637,11 +2620,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-14"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "15",
    "name": "Kevin Mullin",
@@ -2654,11 +2637,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-15"
+   "page": "https://aigridwatch.com/house-winners#win-ca-15"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "16",
    "name": "Sam Liccardo",
@@ -2671,11 +2654,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-16"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "17",
    "name": "Ro Khanna",
@@ -2688,11 +2671,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-17"
+   "page": "https://aigridwatch.com/house-winners#win-ca-17"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "18",
    "name": "Zoe Lofgren",
@@ -2705,11 +2688,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-18"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "19",
    "name": "Jimmy Panetta",
@@ -2722,11 +2705,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-19"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "20",
    "name": "Vince Fong",
@@ -2739,11 +2722,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-20"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "21",
    "name": "Jim Costa",
@@ -2756,11 +2739,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-21"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "22",
    "name": "David Valadao",
@@ -2773,11 +2756,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-22"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "23",
    "name": "Jay Obernolte",
@@ -2790,11 +2773,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-23"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "24",
    "name": "Salud Carbajal",
@@ -2807,11 +2790,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-24"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "25",
    "name": "Raul Ruiz",
@@ -2824,11 +2807,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-25"
+   "page": "https://aigridwatch.com/house-winners#win-ca-25"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "CA",
    "district": "27",
    "name": "George Whitesides",
@@ -2841,11 +2824,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-27"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "28",
    "name": "Judy Chu",
@@ -2858,11 +2841,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-28"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "29",
    "name": "Luz Rivas",
@@ -2875,11 +2858,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-29"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "30",
    "name": "Laura Friedman",
@@ -2892,11 +2875,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-30"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "31",
    "name": "Gil Cisneros",
@@ -2909,11 +2892,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-31"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "32",
    "name": "Brad Sherman",
@@ -2926,11 +2909,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-32"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "33",
    "name": "Pete Aguilar",
@@ -2943,11 +2926,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-33"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "34",
    "name": "Jimmy Gomez",
@@ -2960,11 +2943,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-34"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "35",
    "name": "Norma Torres",
@@ -2977,11 +2960,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-35"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "36",
    "name": "Ted Lieu",
@@ -2994,11 +2977,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-36"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "37",
    "name": "Sydney Kamlager-Dove",
@@ -3011,11 +2994,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-37"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "39",
    "name": "Mark Takano",
@@ -3028,11 +3011,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-39"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "CA",
    "district": "40",
    "name": "Ken Calvert",
@@ -3045,11 +3028,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-40"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "40",
    "name": "Young Kim",
@@ -3062,11 +3045,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-40"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "CA",
    "district": "41",
    "name": "Linda Sánchez",
@@ -3079,11 +3062,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-41"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "42",
    "name": "Robert Garcia",
@@ -3096,11 +3079,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-42"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "43",
    "name": "Maxine Waters",
@@ -3113,11 +3096,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-43"
+   "page": "https://aigridwatch.com/house-winners#win-ca-43"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "44",
    "name": "Nanette Barragán",
@@ -3130,11 +3113,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-44"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "45",
    "name": "Derek Tran",
@@ -3147,11 +3130,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-45"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "46",
    "name": "Lou Correa",
@@ -3164,11 +3147,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-46"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "47",
    "name": "Dave Min",
@@ -3181,11 +3164,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-47"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "49",
    "name": "Mike Levin",
@@ -3198,11 +3181,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-49"
+   "page": "https://aigridwatch.com/house-winners#win-ca-49"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "51",
    "name": "Sara Jacobs",
@@ -3215,11 +3198,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ca-51"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CO",
    "district": "2",
    "name": "Joe Neguse",
@@ -3232,11 +3215,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-co-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CO",
    "district": "3",
    "name": "Jeff Hurd",
@@ -3249,11 +3232,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-co-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CO",
    "district": "4",
    "name": "Lauren Boebert",
@@ -3266,11 +3249,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-co-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CO",
    "district": "5",
    "name": "Jeff Crank",
@@ -3283,11 +3266,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-co-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CO",
    "district": "6",
    "name": "Jason Crow",
@@ -3300,11 +3283,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-co-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CO",
    "district": "7",
    "name": "Brittany Pettersen",
@@ -3317,11 +3300,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-co-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CO",
    "district": "8",
    "name": "Gabe Evans",
@@ -3334,11 +3317,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-co-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CT",
    "district": "2",
    "name": "Joe Courtney",
@@ -3351,11 +3334,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ct-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CT",
    "district": "3",
    "name": "Rosa DeLauro",
@@ -3368,11 +3351,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ct-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CT",
    "district": "4",
    "name": "Jim Himes",
@@ -3385,11 +3368,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ct-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CT",
    "district": "5",
    "name": "Jahana Hayes",
@@ -3402,11 +3385,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ct-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "DE",
    "district": "AL",
    "name": "Sarah McBride",
@@ -3419,11 +3402,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-de-al"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "1",
    "name": "Jimmy Patronis",
@@ -3436,11 +3419,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "3",
    "name": "Kat Cammack",
@@ -3453,11 +3436,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "4",
    "name": "Aaron Bean",
@@ -3470,11 +3453,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "5",
    "name": "John Rutherford",
@@ -3487,11 +3470,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "6",
    "name": "Randy Fine",
@@ -3504,11 +3487,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "8",
    "name": "Mike Haridopolos",
@@ -3521,11 +3504,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "9",
    "name": "Darren Soto",
@@ -3538,11 +3521,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "10",
    "name": "Maxwell Frost",
@@ -3555,11 +3538,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-10"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "12",
    "name": "Gus Bilirakis",
@@ -3572,11 +3555,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-12"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "13",
    "name": "Anna Paulina Luna",
@@ -3589,11 +3572,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-13"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "14",
    "name": "Kathy Castor",
@@ -3606,11 +3589,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-fl-14"
+   "page": "https://aigridwatch.com/house-winners#win-fl-14"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "15",
    "name": "Laurel Lee",
@@ -3623,11 +3606,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-15"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "17",
    "name": "Greg Steube",
@@ -3640,11 +3623,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-17"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "18",
    "name": "Scott Franklin",
@@ -3657,11 +3640,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-18"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "FL",
    "district": "20",
    "name": "Debbie Wasserman Schultz",
@@ -3674,11 +3657,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-20"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "21",
    "name": "Brian Mast",
@@ -3691,11 +3674,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-21"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "FL",
    "district": "23",
    "name": "Lois Frankel",
@@ -3708,11 +3691,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-23"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "FL",
    "district": "25",
    "name": "Jared Moskowitz",
@@ -3725,11 +3708,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-25"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "26",
    "name": "Mario Díaz-Balart",
@@ -3742,11 +3725,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-26"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "FL",
    "district": "28",
    "name": "Carlos Giménez",
@@ -3759,11 +3742,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-fl-28"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "2",
    "name": "Sanford Bishop",
@@ -3776,11 +3759,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ga-2"
+   "page": "https://aigridwatch.com/house-winners#win-ga-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "3",
    "name": "Brian Jack",
@@ -3793,11 +3776,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ga-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "4",
    "name": "Hank Johnson",
@@ -3810,11 +3793,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ga-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "5",
    "name": "Nikema Williams",
@@ -3827,11 +3810,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ga-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "6",
    "name": "Lucy McBath",
@@ -3844,11 +3827,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ga-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "7",
    "name": "Rich McCormick",
@@ -3861,11 +3844,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ga-7"
+   "page": "https://aigridwatch.com/house-winners#win-ga-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "8",
    "name": "Austin Scott",
@@ -3878,11 +3861,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ga-8"
+   "page": "https://aigridwatch.com/house-winners#win-ga-8"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "9",
    "name": "Andrew Clyde",
@@ -3895,11 +3878,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ga-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "12",
    "name": "Rick Allen",
@@ -3912,11 +3895,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ga-12"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "14",
    "name": "Clay Fuller",
@@ -3929,11 +3912,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ga-14"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "HI",
    "district": "1",
    "name": "Ed Case",
@@ -3946,11 +3929,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-hi-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "HI",
    "district": "2",
    "name": "Jill Tokuda",
@@ -3963,11 +3946,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-hi-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IA",
    "district": "1",
    "name": "Mariannette Miller-Meeks",
@@ -3980,11 +3963,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ia-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IA",
    "district": "3",
    "name": "Zach Nunn",
@@ -3997,11 +3980,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ia-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "ID",
    "district": "1",
    "name": "Russ Fulcher",
@@ -4014,11 +3997,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-id-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "ID",
    "district": "2",
    "name": "Mike Simpson",
@@ -4031,11 +4014,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-id-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "1",
    "name": "Jonathan Jackson",
@@ -4048,11 +4031,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-il-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "3",
    "name": "Delia Ramirez",
@@ -4065,11 +4048,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-il-3"
+   "page": "https://aigridwatch.com/house-winners#win-il-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "5",
    "name": "Mike Quigley",
@@ -4082,11 +4065,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-il-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "6",
    "name": "Sean Casten",
@@ -4099,11 +4082,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-il-6"
+   "page": "https://aigridwatch.com/house-winners#win-il-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "10",
    "name": "Brad Schneider",
@@ -4116,11 +4099,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-il-10"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "11",
    "name": "Bill Foster",
@@ -4133,11 +4116,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-il-11"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "12",
    "name": "Mike Bost",
@@ -4150,11 +4133,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-il-12"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "13",
    "name": "Nikki Budzinski",
@@ -4167,11 +4150,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-il-13"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "14",
    "name": "Lauren Underwood",
@@ -4184,11 +4167,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-il-14"
+   "page": "https://aigridwatch.com/house-winners#win-il-14"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "15",
    "name": "Mary Miller",
@@ -4201,11 +4184,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-il-15"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "16",
    "name": "Darin LaHood",
@@ -4218,11 +4201,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-il-16"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "17",
    "name": "Eric Sorensen",
@@ -4235,11 +4218,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-il-17"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "IN",
    "district": "1",
    "name": "Frank Mrvan",
@@ -4252,11 +4235,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-in-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "2",
    "name": "Rudy Yakym",
@@ -4269,11 +4252,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-in-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "3",
    "name": "Marlin Stutzman",
@@ -4286,11 +4269,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-in-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "4",
    "name": "Jim Baird",
@@ -4303,11 +4286,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-in-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "5",
    "name": "Victoria Spartz",
@@ -4320,11 +4303,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-in-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "6",
    "name": "Jefferson Shreve",
@@ -4337,11 +4320,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-in-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "7",
    "name": "André Carson",
@@ -4354,11 +4337,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-in-7"
+   "page": "https://aigridwatch.com/house-winners#win-in-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "8",
    "name": "Mark Messmer",
@@ -4371,11 +4354,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-in-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "9",
    "name": "Erin Houchin",
@@ -4388,11 +4371,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-in-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KS",
    "district": "1",
    "name": "Tracey Mann",
@@ -4405,11 +4388,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ks-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KS",
    "district": "2",
    "name": "Derek Schmidt",
@@ -4422,11 +4405,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ks-2"
+   "page": "https://aigridwatch.com/house-winners#win-ks-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KS",
    "district": "3",
    "name": "Sharice Davids",
@@ -4439,11 +4422,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ks-3"
+   "page": "https://aigridwatch.com/house-winners#win-ks-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KS",
    "district": "4",
    "name": "Ron Estes",
@@ -4456,11 +4439,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ks-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KY",
    "district": "1",
    "name": "James Comer",
@@ -4473,11 +4456,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ky-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KY",
    "district": "2",
    "name": "Brett Guthrie",
@@ -4490,11 +4473,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ky-2"
+   "page": "https://aigridwatch.com/house-winners#win-ky-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KY",
    "district": "3",
    "name": "Morgan McGarvey",
@@ -4507,11 +4490,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ky-3"
+   "page": "https://aigridwatch.com/house-winners#win-ky-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KY",
    "district": "5",
    "name": "Hal Rogers",
@@ -4524,11 +4507,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ky-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "LA",
    "district": "1",
    "name": "Steve Scalise",
@@ -4541,11 +4524,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-la-1"
+   "page": "https://aigridwatch.com/house-winners#win-la-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "LA",
    "district": "2",
    "name": "Troy Carter",
@@ -4558,11 +4541,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-la-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "LA",
    "district": "3",
    "name": "Clay Higgins",
@@ -4575,11 +4558,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-la-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MA",
    "district": "1",
    "name": "Richard Neal",
@@ -4592,11 +4575,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ma-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MA",
    "district": "2",
    "name": "Jim McGovern",
@@ -4609,11 +4592,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ma-2"
+   "page": "https://aigridwatch.com/house-winners#win-ma-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MA",
    "district": "3",
    "name": "Lori Trahan",
@@ -4626,11 +4609,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ma-3"
+   "page": "https://aigridwatch.com/house-winners#win-ma-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MA",
    "district": "4",
    "name": "Jake Auchincloss",
@@ -4643,11 +4626,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ma-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MA",
    "district": "5",
    "name": "Katherine Clark",
@@ -4660,11 +4643,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ma-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MA",
    "district": "7",
    "name": "Ayanna Pressley",
@@ -4677,11 +4660,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ma-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MA",
    "district": "8",
    "name": "Stephen Lynch",
@@ -4694,11 +4677,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ma-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MA",
    "district": "9",
    "name": "Bill Keating",
@@ -4711,11 +4694,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ma-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "1",
    "name": "Andy Harris",
@@ -4728,11 +4711,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-md-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "2",
    "name": "Johnny Olszewski",
@@ -4745,11 +4728,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-2"
+   "page": "https://aigridwatch.com/house-winners#win-md-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "3",
    "name": "Sarah Elfreth",
@@ -4762,11 +4745,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-3"
+   "page": "https://aigridwatch.com/house-winners#win-md-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "4",
    "name": "Glenn Ivey",
@@ -4779,11 +4762,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-4"
+   "page": "https://aigridwatch.com/house-winners#win-md-4"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "6",
    "name": "April McClain Delaney",
@@ -4796,11 +4779,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-6"
+   "page": "https://aigridwatch.com/house-winners#win-md-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "7",
    "name": "Kweisi Mfume",
@@ -4813,11 +4796,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-7"
+   "page": "https://aigridwatch.com/house-winners#win-md-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "8",
    "name": "Jamie Raskin",
@@ -4830,11 +4813,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-8"
+   "page": "https://aigridwatch.com/house-winners#win-md-8"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "ME",
    "district": "1",
    "name": "Chellie Pingree",
@@ -4847,11 +4830,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-me-1"
+   "page": "https://aigridwatch.com/house-winners#win-me-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "1",
    "name": "Jack Bergman",
@@ -4864,11 +4847,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mi-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "2",
    "name": "John Moolenaar",
@@ -4881,11 +4864,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mi-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "3",
    "name": "Hillary Scholten",
@@ -4898,11 +4881,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mi-3"
+   "page": "https://aigridwatch.com/house-winners#win-mi-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "4",
    "name": "Bill Huizenga",
@@ -4915,11 +4898,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mi-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "5",
    "name": "Tim Walberg",
@@ -4932,11 +4915,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mi-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "6",
    "name": "Debbie Dingell",
@@ -4949,11 +4932,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mi-6"
+   "page": "https://aigridwatch.com/house-winners#win-mi-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "7",
    "name": "Tom Barrett",
@@ -4966,11 +4949,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mi-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "8",
    "name": "Kristen McDonald Rivet",
@@ -4983,11 +4966,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mi-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "9",
    "name": "Lisa McClain",
@@ -5000,11 +4983,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mi-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "12",
    "name": "Rashida Tlaib",
@@ -5017,11 +5000,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mi-12"
+   "page": "https://aigridwatch.com/house-winners#win-mi-12"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MN",
    "district": "1",
    "name": "Brad Finstad",
@@ -5034,11 +5017,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mn-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "MN",
    "district": "3",
    "name": "Kelly Morrison",
@@ -5051,11 +5034,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mn-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "MN",
    "district": "4",
    "name": "Betty McCollum",
@@ -5068,11 +5051,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mn-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "MN",
    "district": "5",
    "name": "Ilhan Omar",
@@ -5085,11 +5068,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mn-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MN",
    "district": "6",
    "name": "Tom Emmer",
@@ -5102,11 +5085,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mn-6"
+   "page": "https://aigridwatch.com/house-winners#win-mn-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MN",
    "district": "7",
    "name": "Michelle Fischbach",
@@ -5119,11 +5102,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mn-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MN",
    "district": "8",
    "name": "Pete Stauber",
@@ -5136,11 +5119,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mn-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MO",
    "district": "1",
    "name": "Wesley Bell",
@@ -5153,11 +5136,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mo-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MO",
    "district": "2",
    "name": "Ann Wagner",
@@ -5170,11 +5153,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mo-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MO",
    "district": "3",
    "name": "Bob Onder",
@@ -5187,11 +5170,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mo-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MO",
    "district": "4",
    "name": "Mark Alford",
@@ -5204,11 +5187,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mo-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MO",
    "district": "5",
    "name": "Emanuel Cleaver",
@@ -5221,11 +5204,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mo-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MO",
    "district": "7",
    "name": "Eric Burlison",
@@ -5238,11 +5221,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mo-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MO",
    "district": "8",
    "name": "Jason Smith",
@@ -5255,11 +5238,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-mo-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MS",
    "district": "1",
    "name": "Trent Kelly",
@@ -5272,11 +5255,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ms-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MS",
    "district": "2",
    "name": "Bennie Thompson",
@@ -5289,11 +5272,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ms-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MS",
    "district": "3",
    "name": "Michael Guest",
@@ -5306,11 +5289,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ms-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MS",
    "district": "4",
    "name": "Mike Ezell",
@@ -5323,11 +5306,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ms-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MT",
    "district": "2",
    "name": "Troy Downing",
@@ -5340,11 +5323,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mt-2"
+   "page": "https://aigridwatch.com/house-winners#win-mt-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "1",
    "name": "Don Davis",
@@ -5357,11 +5340,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "2",
    "name": "Deborah Ross",
@@ -5374,11 +5357,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "3",
    "name": "Greg Murphy",
@@ -5391,11 +5374,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "4",
    "name": "Valerie Foushee",
@@ -5408,11 +5391,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "5",
    "name": "Virginia Foxx",
@@ -5425,11 +5408,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "6",
    "name": "Addison McDowell",
@@ -5442,11 +5425,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "7",
    "name": "David Rouzer",
@@ -5459,11 +5442,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "8",
    "name": "Mark Harris",
@@ -5476,11 +5459,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "9",
    "name": "Richard Hudson",
@@ -5493,11 +5476,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "10",
    "name": "Pat Harrigan",
@@ -5510,11 +5493,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-10"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "12",
    "name": "Alma Adams",
@@ -5527,11 +5510,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-12"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "13",
    "name": "Brad Knott",
@@ -5544,11 +5527,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-13"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NC",
    "district": "14",
    "name": "Tim Moore",
@@ -5561,11 +5544,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nc-14"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "ND",
    "district": "AL",
    "name": "Julie Fedorchak",
@@ -5578,11 +5561,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nd-al"
+   "page": "https://aigridwatch.com/house-winners#win-nd-al"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NE",
    "district": "1",
    "name": "Mike Flood",
@@ -5595,11 +5578,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ne-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NE",
    "district": "3",
    "name": "Adrian Smith",
@@ -5612,11 +5595,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ne-3"
+   "page": "https://aigridwatch.com/house-winners#win-ne-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NH",
    "district": "2",
    "name": "Maggie Goodlander",
@@ -5629,11 +5612,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nh-2"
+   "page": "https://aigridwatch.com/house-winners#win-nh-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "1",
    "name": "Donald Norcross",
@@ -5646,11 +5629,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nj-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "2",
    "name": "Jeff Van Drew",
@@ -5663,11 +5646,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nj-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "3",
    "name": "Herb Conaway",
@@ -5680,11 +5663,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nj-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "4",
    "name": "Chris Smith",
@@ -5697,11 +5680,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nj-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "5",
    "name": "Josh Gottheimer",
@@ -5714,11 +5697,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nj-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "6",
    "name": "Frank Pallone",
@@ -5731,11 +5714,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nj-6"
+   "page": "https://aigridwatch.com/house-winners#win-nj-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "7",
    "name": "Thomas Kean Jr.",
@@ -5748,11 +5731,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nj-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "8",
    "name": "Rob Menendez",
@@ -5765,11 +5748,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nj-8"
+   "page": "https://aigridwatch.com/house-winners#win-nj-8"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "9",
    "name": "Nellie Pou",
@@ -5782,11 +5765,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nj-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "10",
    "name": "LaMonica McIver",
@@ -5799,11 +5782,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nj-10"
+   "page": "https://aigridwatch.com/house-winners#win-nj-10"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "11",
    "name": "Analilia Mejia",
@@ -5816,11 +5799,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-nj-11"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NM",
    "district": "1",
    "name": "Melanie Stansbury",
@@ -5833,11 +5816,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nm-1"
+   "page": "https://aigridwatch.com/house-winners#win-nm-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NM",
    "district": "2",
    "name": "Gabe Vasquez",
@@ -5850,11 +5833,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nm-2"
+   "page": "https://aigridwatch.com/house-winners#win-nm-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "1",
    "name": "Dina Titus",
@@ -5867,11 +5850,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-1"
+   "page": "https://aigridwatch.com/house-winners#win-nv-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "3",
    "name": "Susie Lee",
@@ -5884,11 +5867,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-3"
+   "page": "https://aigridwatch.com/house-winners#win-nv-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "4",
    "name": "Steven Horsford",
@@ -5901,11 +5884,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-4"
+   "page": "https://aigridwatch.com/house-winners#win-nv-4"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "1",
    "name": "Nick LaLota",
@@ -5918,11 +5901,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "2",
    "name": "Andrew Garbarino",
@@ -5935,11 +5918,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "3",
    "name": "Tom Suozzi",
@@ -5952,11 +5935,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "4",
    "name": "Laura Gillen",
@@ -5969,11 +5952,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "5",
    "name": "Gregory Meeks",
@@ -5986,11 +5969,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "6",
    "name": "Grace Meng",
@@ -6003,11 +5986,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "8",
    "name": "Hakeem Jeffries",
@@ -6020,11 +6003,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "9",
    "name": "Yvette Clarke",
@@ -6037,11 +6020,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "11",
    "name": "Nicole Malliotakis",
@@ -6054,11 +6037,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-11"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "13",
    "name": "Adriano Espaillat",
@@ -6071,11 +6054,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-13"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "14",
    "name": "Alexandria Ocasio-Cortez",
@@ -6088,11 +6071,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ny-14"
+   "page": "https://aigridwatch.com/house-winners#win-ny-14"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "15",
    "name": "Ritchie Torres",
@@ -6105,11 +6088,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-15"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "16",
    "name": "George Latimer",
@@ -6122,11 +6105,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-16"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "17",
    "name": "Mike Lawler",
@@ -6139,11 +6122,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ny-17"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "18",
    "name": "Pat Ryan",
@@ -6156,11 +6139,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-18"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "19",
    "name": "Josh Riley",
@@ -6173,11 +6156,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ny-19"
+   "page": "https://aigridwatch.com/house-winners#win-ny-19"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "20",
    "name": "Paul Tonko",
@@ -6190,11 +6173,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ny-20"
+   "page": "https://aigridwatch.com/house-winners#win-ny-20"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "22",
    "name": "John Mannion",
@@ -6207,11 +6190,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-22"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "23",
    "name": "Nick Langworthy",
@@ -6224,11 +6207,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-23"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "24",
    "name": "Claudia Tenney",
@@ -6241,11 +6224,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-24"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "25",
    "name": "Joseph Morelle",
@@ -6258,11 +6241,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-25"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "26",
    "name": "Tim Kennedy",
@@ -6275,11 +6258,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ny-26"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "1",
    "name": "Greg Landsman",
@@ -6292,11 +6275,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-1"
+   "page": "https://aigridwatch.com/house-winners#win-oh-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "2",
    "name": "David Taylor",
@@ -6309,11 +6292,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-oh-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "3",
    "name": "Joyce Beatty",
@@ -6326,11 +6309,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-oh-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "4",
    "name": "Jim Jordan",
@@ -6343,11 +6326,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-oh-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "5",
    "name": "Bob Latta",
@@ -6360,11 +6343,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-5"
+   "page": "https://aigridwatch.com/house-winners#win-oh-5"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "6",
    "name": "Michael Rulli",
@@ -6377,11 +6360,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-6"
+   "page": "https://aigridwatch.com/house-winners#win-oh-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "7",
    "name": "Max Miller",
@@ -6394,11 +6377,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-oh-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "8",
    "name": "Warren Davidson",
@@ -6411,11 +6394,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-oh-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "9",
    "name": "Marcy Kaptur",
@@ -6428,11 +6411,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-oh-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "10",
    "name": "Mike Turner",
@@ -6445,11 +6428,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-oh-10"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "11",
    "name": "Shontel Brown",
@@ -6462,11 +6445,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-oh-11"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "12",
    "name": "Troy Balderson",
@@ -6479,11 +6462,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-12"
+   "page": "https://aigridwatch.com/house-winners#win-oh-12"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "13",
    "name": "Emilia Sykes",
@@ -6496,11 +6479,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-13"
+   "page": "https://aigridwatch.com/house-winners#win-oh-13"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "14",
    "name": "David Joyce",
@@ -6513,11 +6496,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-oh-14"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "15",
    "name": "Mike Carey",
@@ -6530,11 +6513,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-oh-15"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OK",
    "district": "2",
    "name": "Josh Brecheen",
@@ -6547,11 +6530,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ok-2"
+   "page": "https://aigridwatch.com/house-winners#win-ok-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OK",
    "district": "4",
    "name": "Tom Cole",
@@ -6564,11 +6547,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ok-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OK",
    "district": "5",
    "name": "Stephanie Bice",
@@ -6581,11 +6564,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ok-5"
+   "page": "https://aigridwatch.com/house-winners#win-ok-5"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OR",
    "district": "1",
    "name": "Suzanne Bonamici",
@@ -6598,11 +6581,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-or-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OR",
    "district": "2",
    "name": "Cliff Bentz",
@@ -6615,11 +6598,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-or-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OR",
    "district": "3",
    "name": "Maxine Dexter",
@@ -6632,11 +6615,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-or-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OR",
    "district": "4",
    "name": "Val Hoyle",
@@ -6649,11 +6632,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-or-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OR",
    "district": "5",
    "name": "Janelle Bynum",
@@ -6666,11 +6649,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-or-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OR",
    "district": "6",
    "name": "Andrea Salinas",
@@ -6683,11 +6666,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-or-6"
+   "page": "https://aigridwatch.com/house-winners#win-or-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "1",
    "name": "Brian Fitzpatrick",
@@ -6700,11 +6683,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-pa-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "4",
    "name": "Madeleine Dean",
@@ -6717,11 +6700,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "5",
    "name": "Mary Gay Scanlon",
@@ -6734,11 +6717,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "6",
    "name": "Chrissy Houlahan",
@@ -6751,11 +6734,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "7",
    "name": "Ryan Mackenzie",
@@ -6768,11 +6751,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "8",
    "name": "Rob Bresnahan",
@@ -6785,11 +6768,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "9",
    "name": "Dan Meuser",
@@ -6802,11 +6785,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "10",
    "name": "Scott Perry",
@@ -6819,11 +6802,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-10"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "11",
    "name": "Lloyd Smucker",
@@ -6836,11 +6819,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-11"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "12",
    "name": "Summer Lee",
@@ -6853,11 +6836,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-pa-12"
+   "page": "https://aigridwatch.com/house-winners#win-pa-12"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "13",
    "name": "John Joyce",
@@ -6870,11 +6853,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-13"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "14",
    "name": "Guy Reschenthaler",
@@ -6887,11 +6870,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-14"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "15",
    "name": "Glenn Thompson",
@@ -6904,11 +6887,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-15"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "16",
    "name": "Mike Kelly",
@@ -6921,11 +6904,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-16"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "17",
    "name": "Chris Deluzio",
@@ -6938,11 +6921,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-pa-17"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "RI",
    "district": "1",
    "name": "Gabe Amo",
@@ -6955,11 +6938,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ri-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "RI",
    "district": "2",
    "name": "Seth Magaziner",
@@ -6972,11 +6955,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ri-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "SC",
    "district": "2",
    "name": "Joe Wilson",
@@ -6989,11 +6972,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-sc-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "SC",
    "district": "3",
    "name": "Sheri Biggs",
@@ -7006,11 +6989,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-sc-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "SC",
    "district": "4",
    "name": "William Timmons",
@@ -7023,11 +7006,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-sc-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "SC",
    "district": "6",
    "name": "Jim Clyburn",
@@ -7040,11 +7023,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-sc-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "SC",
    "district": "7",
    "name": "Russell Fry",
@@ -7057,11 +7040,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-sc-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TN",
    "district": "1",
    "name": "Diana Harshbarger",
@@ -7074,11 +7057,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tn-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TN",
    "district": "2",
    "name": "Tim Burchett",
@@ -7091,11 +7074,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-tn-2"
+   "page": "https://aigridwatch.com/house-winners#win-tn-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TN",
    "district": "3",
    "name": "Chuck Fleischmann",
@@ -7108,11 +7091,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-tn-3"
+   "page": "https://aigridwatch.com/house-winners#win-tn-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TN",
    "district": "4",
    "name": "Scott DesJarlais",
@@ -7125,11 +7108,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tn-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TN",
    "district": "7",
    "name": "Matt Van Epps",
@@ -7142,11 +7125,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tn-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TN",
    "district": "8",
    "name": "David Kustoff",
@@ -7159,11 +7142,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tn-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "1",
    "name": "Nathaniel Moran",
@@ -7176,11 +7159,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "3",
    "name": "Keith Self",
@@ -7193,11 +7176,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "4",
    "name": "Pat Fallon",
@@ -7210,11 +7193,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-tx-4"
+   "page": "https://aigridwatch.com/house-winners#win-tx-4"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "5",
    "name": "Lance Gooden",
@@ -7227,11 +7210,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "6",
    "name": "Jake Ellzey",
@@ -7244,11 +7227,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "7",
    "name": "Lizzie Fletcher",
@@ -7261,11 +7244,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "11",
    "name": "August Pfluger",
@@ -7278,11 +7261,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-11"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "12",
    "name": "Craig Goldman",
@@ -7295,11 +7278,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-12"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "13",
    "name": "Ronny Jackson",
@@ -7312,11 +7295,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-13"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "14",
    "name": "Randy Weber",
@@ -7329,11 +7312,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-14"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "15",
    "name": "Monica De La Cruz",
@@ -7346,11 +7329,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-15"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "16",
    "name": "Veronica Escobar",
@@ -7363,11 +7346,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-16"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "17",
    "name": "Pete Sessions",
@@ -7380,11 +7363,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-17"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "18",
    "name": "Christian Menefee",
@@ -7397,11 +7380,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-18"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "20",
    "name": "Joaquin Castro",
@@ -7414,11 +7397,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-20"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "24",
    "name": "Beth Van Duyne",
@@ -7431,11 +7414,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-24"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "25",
    "name": "Roger Williams",
@@ -7448,11 +7431,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-25"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "26",
    "name": "Brandon Gill",
@@ -7465,11 +7448,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-26"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "27",
    "name": "Michael Cloud",
@@ -7482,11 +7465,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-27"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "28",
    "name": "Henry Cuellar",
@@ -7499,11 +7482,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-28"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "29",
    "name": "Sylvia Garcia",
@@ -7516,11 +7499,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-29"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "31",
    "name": "John Carter",
@@ -7533,11 +7516,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-31"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "34",
    "name": "Vicente Gonzalez",
@@ -7550,11 +7533,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-34"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "36",
    "name": "Brian Babin",
@@ -7567,11 +7550,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-tx-36"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "TX",
    "district": "37",
    "name": "Greg Casar",
@@ -7584,11 +7567,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-tx-37"
+   "page": "https://aigridwatch.com/house-winners#win-tx-37"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "UT",
    "district": "2",
    "name": "Blake Moore",
@@ -7601,11 +7584,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ut-2"
+   "page": "https://aigridwatch.com/house-winners#win-ut-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "UT",
    "district": "3",
    "name": "Celeste Maloy",
@@ -7618,11 +7601,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ut-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "UT",
    "district": "4",
    "name": "Mike Kennedy",
@@ -7635,11 +7618,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-ut-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "1",
    "name": "Rob Wittman",
@@ -7652,11 +7635,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "2",
    "name": "Jen Kiggans",
@@ -7669,11 +7652,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "3",
    "name": "Bobby Scott",
@@ -7686,11 +7669,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-va-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "4",
    "name": "Jennifer McClellan",
@@ -7703,11 +7686,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-va-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "5",
    "name": "John McGuire",
@@ -7720,11 +7703,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-va-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "6",
    "name": "Ben Cline",
@@ -7737,11 +7720,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-va-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "7",
    "name": "Eugene Vindman",
@@ -7754,11 +7737,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-7"
+   "page": "https://aigridwatch.com/house-winners#win-va-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "8",
    "name": "Don Beyer",
@@ -7771,11 +7754,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-8"
+   "page": "https://aigridwatch.com/house-winners#win-va-8"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "9",
    "name": "Morgan Griffith",
@@ -7788,11 +7771,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-va-9"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "10",
    "name": "Suhas Subramanyam",
@@ -7805,11 +7788,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-10"
+   "page": "https://aigridwatch.com/house-winners#win-va-10"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "11",
    "name": "James Walkinshaw",
@@ -7822,11 +7805,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-va-11"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VT",
    "district": "AL",
    "name": "Becca Balint",
@@ -7839,11 +7822,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-vt-al"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WA",
    "district": "1",
    "name": "Suzan DelBene",
@@ -7856,11 +7839,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wa-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WA",
    "district": "2",
    "name": "Rick Larsen",
@@ -7873,11 +7856,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wa-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WA",
    "district": "3",
    "name": "Marie Gluesenkamp Perez",
@@ -7890,11 +7873,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wa-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WA",
    "district": "5",
    "name": "Michael Baumgartner",
@@ -7907,11 +7890,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wa-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WA",
    "district": "6",
    "name": "Emily Randall",
@@ -7924,11 +7907,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wa-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WA",
    "district": "7",
    "name": "Pramila Jayapal",
@@ -7941,11 +7924,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wa-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WA",
    "district": "8",
    "name": "Kim Schrier",
@@ -7958,11 +7941,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wa-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WA",
    "district": "10",
    "name": "Marilyn Strickland",
@@ -7975,11 +7958,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wa-10"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WI",
    "district": "1",
    "name": "Bryan Steil",
@@ -7992,11 +7975,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wi-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WI",
    "district": "2",
    "name": "Mark Pocan",
@@ -8009,11 +7992,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wi-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WI",
    "district": "3",
    "name": "Derrick Van Orden",
@@ -8026,11 +8009,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-wi-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WI",
    "district": "4",
    "name": "Gwen Moore",
@@ -8043,11 +8026,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wi-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WI",
    "district": "5",
    "name": "Scott Fitzgerald",
@@ -8060,11 +8043,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wi-5"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WI",
    "district": "6",
    "name": "Glenn Grothman",
@@ -8077,11 +8060,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wi-6"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WI",
    "district": "8",
    "name": "Tony Wied",
@@ -8094,11 +8077,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wi-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WV",
    "district": "1",
    "name": "Carol Miller",
@@ -8111,11 +8094,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wv-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WV",
    "district": "2",
    "name": "Riley Moore",
@@ -8128,11 +8111,11 @@
    "grade": "",
    "lean": "consensus",
    "as_of": "2026-09-22",
-   "page": "https://aigridwatch.com/house-races#race-wv-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "ME",
    "district": "1",
    "name": "Chellie Pingree",
@@ -8145,7 +8128,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-me-1"
+   "page": "https://aigridwatch.com/house-winners#win-me-1"
   },
   {
    "chamber": "Senate",
@@ -8166,7 +8149,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MT",
    "district": "2",
    "name": "Troy Downing",
@@ -8179,58 +8162,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mt-2"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
-   "state": "MT",
-   "district": "2",
-   "name": "Brian Miller",
-   "party": "Democratic",
-   "kind": "statement",
-   "what": "Served as legal counsel for citizens challenging Quantica data center development in Yellowstone County; stated 'We need to have maximum local control and respect state sovereignty on data centers'; criticized NDAs hiding operational details",
-   "date": "2026-09-12",
-   "source": "https://homenewshere.com/national/news/article_5c76009c-97fc-5c0e-841e-126c000d2d21.html",
-   "source_name": "",
-   "grade": "",
-   "lean": "guardrails",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mt-2"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
-   "state": "MT",
-   "district": "2",
-   "name": "Michael Eisenhauer",
-   "party": "Independent",
-   "kind": "statement",
-   "what": "Stated 'I think local control is the way it needs to be. I am not in favor of a mandate either for or against'; has 5-Pillar policy including closed-loop cooling, worker/ratepayer protections, and community final approval",
-   "date": "2026-09-12",
-   "source": "https://homenewshere.com/national/news/article_5c76009c-97fc-5c0e-841e-126c000d2d21.html",
-   "source_name": "",
-   "grade": "",
-   "lean": "mixed",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mt-2"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
-   "state": "MT",
-   "district": "2",
-   "name": "Patrick McCracken",
-   "party": "Libertarian",
-   "kind": "statement",
-   "what": "Stated 'most people would not want to live next door to a data center'; highlighted unaddressed electrical and water resource impacts; referenced Montana's constitutional guarantee of healthful environment",
-   "date": "2026-09-12",
-   "source": "https://homenewshere.com/national/news/article_5c76009c-97fc-5c0e-841e-126c000d2d21.html",
-   "source_name": "",
-   "grade": "",
-   "lean": "guardrails",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mt-2"
+   "page": "https://aigridwatch.com/house-winners#win-mt-2"
   },
   {
    "chamber": "Senate",
@@ -8268,24 +8200,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
-   "state": "KS",
-   "district": "1",
-   "name": "Lauren Reinhold",
-   "party": "Democratic",
-   "kind": "statement",
-   "what": "Statement supporting community-approved projects with transparency and opposing tax breaks for data centers; 'there is no one-size-fits-all approach for this district'",
-   "date": "2026-09-11",
-   "source": "https://www.kshb.com/news/local-news/kansas/johnson-county/voters-guide-kansas-political-candidates-stances-on-data-center-development",
-   "source_name": "",
-   "grade": "",
-   "lean": "guardrails",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ks-1"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KS",
    "district": "3",
    "name": "Sharice Davids",
@@ -8298,11 +8213,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ks-3"
+   "page": "https://aigridwatch.com/house-winners#win-ks-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "LA",
    "district": "1",
    "name": "Steve Scalise",
@@ -8315,11 +8230,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-la-1"
+   "page": "https://aigridwatch.com/house-winners#win-la-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "1",
    "name": "Brian Fitzpatrick",
@@ -8332,7 +8247,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-pa-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "Senate",
@@ -8353,7 +8268,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AZ",
    "district": "4",
    "name": "Greg Stanton",
@@ -8366,11 +8281,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-az-4"
+   "page": "https://aigridwatch.com/house-winners#win-az-4"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "49",
    "name": "Mike Levin",
@@ -8383,7 +8298,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-49"
+   "page": "https://aigridwatch.com/house-winners#win-ca-49"
   },
   {
    "chamber": "Senate",
@@ -8404,7 +8319,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "NH",
    "district": "1",
    "name": "Stefany Shaheen",
@@ -8417,7 +8332,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nh-1"
+   "page": "https://aigridwatch.com/house-winners#win-nh-1"
   },
   {
    "chamber": "Senate",
@@ -8897,7 +8812,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MN",
    "district": "1",
    "name": "Brad Finstad",
@@ -8910,11 +8825,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mn-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MN",
    "district": "6",
    "name": "Tom Emmer",
@@ -8927,11 +8842,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mn-6"
+   "page": "https://aigridwatch.com/house-winners#win-mn-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NH",
    "district": "2",
    "name": "Maggie Goodlander",
@@ -8944,24 +8859,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nh-2"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
-   "state": "NH",
-   "district": "2",
-   "name": "Paige Beauchemin",
-   "party": "Democratic",
-   "kind": "statement",
-   "what": "Debate (WMUR, via InDepthNH): reporter says she supports stopping the construction of any data centers until legislation can be introduced to regulate the issue; quoted: 'Those kinds of regulations need to ensure that environmental impact studies initially and ongoing, they need to ensure that utility costs are paid for by the companies and not from the other folks, and we also need to make sure that the local folks have their own local control.'",
-   "date": "2026-09-03",
-   "source": "https://indepthnh.org/2026/09/03/congressional-district-2-democratic-primary-candidates-debate-housing-immigration-and-data-centers/",
-   "source_name": "",
-   "grade": "",
-   "lean": "guardrails",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nh-2"
+   "page": "https://aigridwatch.com/house-winners#win-nh-2"
   },
   {
    "chamber": "Senate",
@@ -9016,7 +8914,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AR",
    "district": "4",
    "name": "Bruce Westerman",
@@ -9029,11 +8927,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ar-4"
+   "page": "https://aigridwatch.com/house-winners#win-ar-4"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CO",
    "district": "4",
    "name": "Lauren Boebert",
@@ -9046,11 +8944,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-co-4"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "LA",
    "district": "1",
    "name": "Steve Scalise",
@@ -9063,28 +8961,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-la-1"
+   "page": "https://aigridwatch.com/house-winners#win-la-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
-   "state": "NH",
-   "district": "2",
-   "name": "Lily Tang Williams",
-   "party": "Republican",
-   "kind": "statement",
-   "what": "GOP debate (WMUR, via InDepthNH): 'I would say no government perks, credits and taxpayer dollars should be involved. If a private company wants to come here, build data centers, then they need to respect our local control and address our concerns of environmental impact and electricity costs.'",
-   "date": "2026-09-01",
-   "source": "https://indepthnh.org/2026/09/01/orlando-stakes-position-as-working-class-alternative-to-tang-williams-in-nh-02-gop-debate/",
-   "source_name": "",
-   "grade": "",
-   "lean": "guardrails",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nh-2"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TN",
    "district": "2",
    "name": "Tim Burchett",
@@ -9097,7 +8978,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-tn-2"
+   "page": "https://aigridwatch.com/house-winners#win-tn-2"
   },
   {
    "chamber": "Senate",
@@ -9152,7 +9033,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OK",
    "district": "5",
    "name": "Stephanie Bice",
@@ -9165,7 +9046,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ok-5"
+   "page": "https://aigridwatch.com/house-winners#win-ok-5"
   },
   {
    "chamber": "Senate",
@@ -9203,7 +9084,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "6",
    "name": "Michael Rulli",
@@ -9216,7 +9097,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-6"
+   "page": "https://aigridwatch.com/house-winners#win-oh-6"
   },
   {
    "chamber": "Senate",
@@ -9237,7 +9118,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "7",
    "name": "Kweisi Mfume",
@@ -9250,11 +9131,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-7"
+   "page": "https://aigridwatch.com/house-winners#win-md-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OK",
    "district": "2",
    "name": "Josh Brecheen",
@@ -9267,7 +9148,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ok-2"
+   "page": "https://aigridwatch.com/house-winners#win-ok-2"
   },
   {
    "chamber": "Senate",
@@ -9288,7 +9169,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NM",
    "district": "2",
    "name": "Gabe Vasquez",
@@ -9301,11 +9182,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nm-2"
+   "page": "https://aigridwatch.com/house-winners#win-nm-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NM",
    "district": "2",
    "name": "Gabe Vasquez",
@@ -9318,7 +9199,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nm-2"
+   "page": "https://aigridwatch.com/house-winners#win-nm-2"
   },
   {
    "chamber": "Senate",
@@ -9373,7 +9254,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "ME",
    "district": "2",
    "name": "Paul LePage",
@@ -9386,28 +9267,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-me-2"
+   "page": "https://aigridwatch.com/house-winners#win-me-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
-   "state": "ME",
-   "district": "2",
-   "name": "Matthew Dunlap",
-   "party": "Democratic",
-   "kind": "statement",
-   "what": "Campaign warned 'if we don't approach these projects deliberately they will jack up energy prices'; favors developing benchmarks and standards for worker benefits, ratepayer impact, and community benefits",
-   "date": "2026-08-24",
-   "source": "https://www.bangordailynews.com/2026/08/24/politics/elections/paul-lepage-big-fan-data-centers-joam40zk0w/",
-   "source_name": "",
-   "grade": "",
-   "lean": "guardrails",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-me-2"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NM",
    "district": "1",
    "name": "Melanie Stansbury",
@@ -9420,7 +9284,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nm-1"
+   "page": "https://aigridwatch.com/house-winners#win-nm-1"
   },
   {
    "chamber": "Senate",
@@ -9492,7 +9356,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "7",
    "name": "Tom Barrett",
@@ -9505,7 +9369,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mi-7"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "Senate",
@@ -9526,7 +9390,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "4",
    "name": "Steven Horsford",
@@ -9539,7 +9403,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-4"
+   "page": "https://aigridwatch.com/house-winners#win-nv-4"
   },
   {
    "chamber": "Senate",
@@ -9560,7 +9424,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "17",
    "name": "Mike Lawler",
@@ -9573,11 +9437,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ny-17"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "2",
    "name": "Jen Kiggans",
@@ -9590,11 +9454,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "1",
    "name": "Dina Titus",
@@ -9607,11 +9471,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-1"
+   "page": "https://aigridwatch.com/house-winners#win-nv-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TX",
    "district": "4",
    "name": "Pat Fallon",
@@ -9624,11 +9488,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-tx-4"
+   "page": "https://aigridwatch.com/house-winners#win-tx-4"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "AZ",
    "district": "6",
    "name": "JoAnna Mendoza",
@@ -9641,11 +9505,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-az-6"
+   "page": "https://aigridwatch.com/house-winners#win-az-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OR",
    "district": "6",
    "name": "Andrea Salinas",
@@ -9658,11 +9522,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-or-6"
+   "page": "https://aigridwatch.com/house-winners#win-or-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NM",
    "district": "2",
    "name": "Gabe Vasquez",
@@ -9675,7 +9539,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nm-2"
+   "page": "https://aigridwatch.com/house-winners#win-nm-2"
   },
   {
    "chamber": "Senate",
@@ -9730,7 +9594,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NE",
    "district": "3",
    "name": "Adrian Smith",
@@ -9743,7 +9607,7 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ne-3"
+   "page": "https://aigridwatch.com/house-winners#win-ne-3"
   },
   {
    "chamber": "Senate",
@@ -9781,7 +9645,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "CT",
    "district": "1",
    "name": "Luke Bronin",
@@ -9794,11 +9658,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ct-1"
+   "page": "https://aigridwatch.com/house-winners#win-ct-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "20",
    "name": "Paul Tonko",
@@ -9811,7 +9675,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ny-20"
+   "page": "https://aigridwatch.com/house-winners#win-ny-20"
   },
   {
    "chamber": "Senate",
@@ -9883,7 +9747,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "17",
    "name": "Ro Khanna",
@@ -9896,28 +9760,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-17"
+   "page": "https://aigridwatch.com/house-winners#win-ca-17"
   },
   {
    "chamber": "House",
-   "role": "candidate",
-   "state": "WV",
-   "district": "2",
-   "name": "Ace Parsi",
-   "party": "Democratic",
-   "kind": "statement",
-   "what": "Said at a virtual 'Candidates Against Transmission Lines' news conference: 'People don't feel like they're listened to or represented, because if nobody wants these, how did this go through such an overwhelming majority in the House and Senate.' Said the architects behind the data-center build-out have been withholding information. (HB 2014 repeal was called for by another candidate, Vince George.)",
-   "date": "2026-08-05",
-   "source": "https://www.timeswv.com/news/local_news/data-centers-and-power-lines-might-be-defining-issue-this-election-season-for-ncwv-voters/article_e07b109f-bda6-4bd5-bcfb-4dd7ece657e4.html",
-   "source_name": "",
-   "grade": "",
-   "lean": "guardrails",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-wv-2"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "WY",
    "district": "AL",
    "name": "Chuck Gray",
@@ -9930,11 +9777,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-wy-al"
+   "page": "https://aigridwatch.com/house-winners#win-wy-al"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "WY",
    "district": "AL",
    "name": "Chuck Gray",
@@ -9947,11 +9794,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-wy-al"
+   "page": "https://aigridwatch.com/house-winners#win-wy-al"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "7",
    "name": "Eugene Vindman",
@@ -9964,7 +9811,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-7"
+   "page": "https://aigridwatch.com/house-winners#win-va-7"
   },
   {
    "chamber": "Senate",
@@ -9985,7 +9832,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AL",
    "district": "2",
    "name": "Shomari Figures",
@@ -9998,11 +9845,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-al-2"
+   "page": "https://aigridwatch.com/house-winners#win-al-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "1",
    "name": "Dina Titus",
@@ -10015,28 +9862,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-1"
+   "page": "https://aigridwatch.com/house-winners#win-nv-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
-   "state": "NV",
-   "district": "1",
-   "name": "Carrie Buck",
-   "party": "Republican",
-   "kind": "statement",
-   "what": "NV Independent survey: federal government should 'make it easier to build the energy and infrastructure America needs to lead in AI'",
-   "date": "2026-08-01",
-   "source": "https://thenevadaindependent.com/article/what-do-nevadas-congressional-candidates-think-about-data-centers",
-   "source_name": "",
-   "grade": "",
-   "lean": "accelerate",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-1"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "NV",
    "district": "2",
    "name": "Teresa Benitez-Thompson",
@@ -10049,28 +9879,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-2"
+   "page": "https://aigridwatch.com/house-winners#win-nv-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
-   "state": "NV",
-   "district": "2",
-   "name": "David Flippo",
-   "party": "Republican",
-   "kind": "statement",
-   "what": "NV Independent survey: 'The best decisions are made at the most local level possible.' Opposes tax abatements; would support federal involvement only for national security protection",
-   "date": "2026-08-01",
-   "source": "https://thenevadaindependent.com/article/what-do-nevadas-congressional-candidates-think-about-data-centers",
-   "source_name": "",
-   "grade": "",
-   "lean": "mixed",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-2"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "3",
    "name": "Susie Lee",
@@ -10083,28 +9896,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-3"
+   "page": "https://aigridwatch.com/house-winners#win-nv-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
-   "state": "NV",
-   "district": "3",
-   "name": "Martin O'Donnell",
-   "party": "Republican",
-   "kind": "statement",
-   "what": "NV Independent survey: supports legislation ensuring local communities are not negatively affected by data centers; backs water usage disclosure requirements",
-   "date": "2026-08-01",
-   "source": "https://thenevadaindependent.com/article/what-do-nevadas-congressional-candidates-think-about-data-centers",
-   "source_name": "",
-   "grade": "",
-   "lean": "guardrails",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-3"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "4",
    "name": "Steven Horsford",
@@ -10117,24 +9913,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-4"
-  },
-  {
-   "chamber": "House",
-   "role": "candidate",
-   "state": "NV",
-   "district": "4",
-   "name": "Cody Whipple",
-   "party": "Republican",
-   "kind": "statement",
-   "what": "Nevada Independent: written response supports 'common-sense frameworks that safeguard Nevada's natural resources while fostering technological innovation'; campaign later said he wants local water, agricultural and technology officials to inform federal standards. At a closed-door event recording he called data centers a 'national security issue for us'.",
-   "date": "2026-08-01",
-   "source": "https://thenevadaindependent.com/article/what-do-nevadas-congressional-candidates-think-about-data-centers",
-   "source_name": "",
-   "grade": "",
-   "lean": "mixed",
-   "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-4"
+   "page": "https://aigridwatch.com/house-winners#win-nv-4"
   },
   {
    "chamber": "Senate",
@@ -10172,7 +9951,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "3",
    "name": "Hillary Scholten",
@@ -10185,11 +9964,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mi-3"
+   "page": "https://aigridwatch.com/house-winners#win-mi-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "8",
    "name": "Don Beyer",
@@ -10202,7 +9981,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-8"
+   "page": "https://aigridwatch.com/house-winners#win-va-8"
   },
   {
    "chamber": "Senate",
@@ -10291,7 +10070,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "2",
    "name": "Johnny Olszewski",
@@ -10304,11 +10083,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-2"
+   "page": "https://aigridwatch.com/house-winners#win-md-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "3",
    "name": "Sarah Elfreth",
@@ -10321,11 +10100,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-3"
+   "page": "https://aigridwatch.com/house-winners#win-md-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "4",
    "name": "Glenn Ivey",
@@ -10338,11 +10117,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-4"
+   "page": "https://aigridwatch.com/house-winners#win-md-4"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "6",
    "name": "April McClain Delaney",
@@ -10355,11 +10134,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-6"
+   "page": "https://aigridwatch.com/house-winners#win-md-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "7",
    "name": "Kweisi Mfume",
@@ -10372,11 +10151,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-7"
+   "page": "https://aigridwatch.com/house-winners#win-md-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "8",
    "name": "Jamie Raskin",
@@ -10389,7 +10168,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-8"
+   "page": "https://aigridwatch.com/house-winners#win-md-8"
   },
   {
    "chamber": "Senate",
@@ -10495,7 +10274,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "12",
    "name": "Rashida Tlaib",
@@ -10508,7 +10287,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mi-12"
+   "page": "https://aigridwatch.com/house-winners#win-mi-12"
   },
   {
    "chamber": "Senate",
@@ -10563,7 +10342,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AL",
    "district": "2",
    "name": "Shomari Figures",
@@ -10576,11 +10355,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-al-2"
+   "page": "https://aigridwatch.com/house-winners#win-al-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CO",
    "district": "8",
    "name": "Gabe Evans",
@@ -10593,11 +10372,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-co-8"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "FL",
    "district": "14",
    "name": "Kathy Castor",
@@ -10610,11 +10389,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-fl-14"
+   "page": "https://aigridwatch.com/house-winners#win-fl-14"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "14",
    "name": "Lauren Underwood",
@@ -10627,7 +10406,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-il-14"
+   "page": "https://aigridwatch.com/house-winners#win-il-14"
   },
   {
    "chamber": "Senate",
@@ -10665,7 +10444,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AL",
    "district": "7",
    "name": "Terri Sewell",
@@ -10678,11 +10457,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-al-7"
+   "page": "https://aigridwatch.com/house-winners#win-al-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "10",
    "name": "Mark DeSaulnier",
@@ -10695,11 +10474,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-10"
+   "page": "https://aigridwatch.com/house-winners#win-ca-10"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MA",
    "district": "3",
    "name": "Lori Trahan",
@@ -10712,11 +10491,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ma-3"
+   "page": "https://aigridwatch.com/house-winners#win-ma-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "5",
    "name": "Bob Latta",
@@ -10729,7 +10508,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-5"
+   "page": "https://aigridwatch.com/house-winners#win-oh-5"
   },
   {
    "chamber": "Senate",
@@ -10750,7 +10529,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "2",
    "name": "Sanford Bishop",
@@ -10763,11 +10542,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ga-2"
+   "page": "https://aigridwatch.com/house-winners#win-ga-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "8",
    "name": "Austin Scott",
@@ -10780,7 +10559,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ga-8"
+   "page": "https://aigridwatch.com/house-winners#win-ga-8"
   },
   {
    "chamber": "Senate",
@@ -10886,7 +10665,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "13",
    "name": "Emilia Sykes",
@@ -10899,7 +10678,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-13"
+   "page": "https://aigridwatch.com/house-winners#win-oh-13"
   },
   {
    "chamber": "Senate",
@@ -10937,7 +10716,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "43",
    "name": "Maxine Waters",
@@ -10950,11 +10729,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-43"
+   "page": "https://aigridwatch.com/house-winners#win-ca-43"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "2",
    "name": "Jeff Van Drew",
@@ -10967,11 +10746,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nj-2"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "19",
    "name": "Josh Riley",
@@ -10984,7 +10763,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ny-19"
+   "page": "https://aigridwatch.com/house-winners#win-ny-19"
   },
   {
    "chamber": "Senate",
@@ -11056,7 +10835,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KY",
    "district": "3",
    "name": "Morgan McGarvey",
@@ -11069,11 +10848,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ky-3"
+   "page": "https://aigridwatch.com/house-winners#win-ky-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KY",
    "district": "3",
    "name": "Morgan McGarvey",
@@ -11086,11 +10865,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ky-3"
+   "page": "https://aigridwatch.com/house-winners#win-ky-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "1",
    "name": "Dina Titus",
@@ -11103,7 +10882,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-1"
+   "page": "https://aigridwatch.com/house-winners#win-nv-1"
   },
   {
    "chamber": "Senate",
@@ -11226,7 +11005,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KY",
    "district": "2",
    "name": "Brett Guthrie",
@@ -11239,11 +11018,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ky-2"
+   "page": "https://aigridwatch.com/house-winners#win-ky-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "CO",
    "district": "1",
    "name": "Melat Kiros",
@@ -11256,11 +11035,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-co-1"
+   "page": "https://aigridwatch.com/house-winners#win-co-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "7",
    "name": "André Carson",
@@ -11273,11 +11052,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-in-7"
+   "page": "https://aigridwatch.com/house-winners#win-in-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "10",
    "name": "LaMonica McIver",
@@ -11290,7 +11069,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nj-10"
+   "page": "https://aigridwatch.com/house-winners#win-nj-10"
   },
   {
    "chamber": "Senate",
@@ -11328,7 +11107,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AZ",
    "district": "7",
    "name": "Adelita Grijalva",
@@ -11341,11 +11120,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-az-7"
+   "page": "https://aigridwatch.com/house-winners#win-az-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "7",
    "name": "André Carson",
@@ -11358,11 +11137,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-in-7"
+   "page": "https://aigridwatch.com/house-winners#win-in-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MA",
    "district": "2",
    "name": "Jim McGovern",
@@ -11375,11 +11154,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ma-2"
+   "page": "https://aigridwatch.com/house-winners#win-ma-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "6",
    "name": "Frank Pallone",
@@ -11392,11 +11171,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nj-6"
+   "page": "https://aigridwatch.com/house-winners#win-nj-6"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "14",
    "name": "Alexandria Ocasio-Cortez",
@@ -11409,11 +11188,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ny-14"
+   "page": "https://aigridwatch.com/house-winners#win-ny-14"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "5",
    "name": "Bob Latta",
@@ -11426,11 +11205,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-5"
+   "page": "https://aigridwatch.com/house-winners#win-oh-5"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "12",
    "name": "Troy Balderson",
@@ -11443,7 +11222,7 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-12"
+   "page": "https://aigridwatch.com/house-winners#win-oh-12"
   },
   {
    "chamber": "Senate",
@@ -11464,7 +11243,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "10",
    "name": "Suhas Subramanyam",
@@ -11477,7 +11256,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-10"
+   "page": "https://aigridwatch.com/house-winners#win-va-10"
   },
   {
    "chamber": "Senate",
@@ -11566,7 +11345,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KY",
    "district": "2",
    "name": "Brett Guthrie",
@@ -11579,7 +11358,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ky-2"
+   "page": "https://aigridwatch.com/house-winners#win-ky-2"
   },
   {
    "chamber": "Senate",
@@ -11600,7 +11379,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KS",
    "district": "2",
    "name": "Derek Schmidt",
@@ -11613,7 +11392,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ks-2"
+   "page": "https://aigridwatch.com/house-winners#win-ks-2"
   },
   {
    "chamber": "Senate",
@@ -11651,7 +11430,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "5",
    "name": "Bob Latta",
@@ -11664,7 +11443,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-5"
+   "page": "https://aigridwatch.com/house-winners#win-oh-5"
   },
   {
    "chamber": "Senate",
@@ -11702,7 +11481,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "25",
    "name": "Raul Ruiz",
@@ -11715,7 +11494,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-25"
+   "page": "https://aigridwatch.com/house-winners#win-ca-25"
   },
   {
    "chamber": "Senate",
@@ -11736,7 +11515,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "TN",
    "district": "3",
    "name": "Chuck Fleischmann",
@@ -11749,11 +11528,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-tn-3"
+   "page": "https://aigridwatch.com/house-winners#win-tn-3"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "UT",
    "district": "1",
    "name": "Ben McAdams",
@@ -11766,11 +11545,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ut-1"
+   "page": "https://aigridwatch.com/house-winners#win-ut-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NM",
    "district": "2",
    "name": "Gabe Vasquez",
@@ -11783,7 +11562,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nm-2"
+   "page": "https://aigridwatch.com/house-winners#win-nm-2"
   },
   {
    "chamber": "Senate",
@@ -11804,7 +11583,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "CT",
    "district": "1",
    "name": "Luke Bronin",
@@ -11817,7 +11596,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ct-1"
+   "page": "https://aigridwatch.com/house-winners#win-ct-1"
   },
   {
    "chamber": "Senate",
@@ -11872,7 +11651,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "10",
    "name": "Suhas Subramanyam",
@@ -11885,7 +11664,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-10"
+   "page": "https://aigridwatch.com/house-winners#win-va-10"
   },
   {
    "chamber": "Senate",
@@ -11906,7 +11685,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "UT",
    "district": "1",
    "name": "Ben McAdams",
@@ -11919,7 +11698,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ut-1"
+   "page": "https://aigridwatch.com/house-winners#win-ut-1"
   },
   {
    "chamber": "Senate",
@@ -11940,7 +11719,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "ME",
    "district": "1",
    "name": "Chellie Pingree",
@@ -11953,11 +11732,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-me-1"
+   "page": "https://aigridwatch.com/house-winners#win-me-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "ND",
    "district": "AL",
    "name": "Julie Fedorchak",
@@ -11970,7 +11749,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nd-al"
+   "page": "https://aigridwatch.com/house-winners#win-nd-al"
   },
   {
    "chamber": "Senate",
@@ -11991,7 +11770,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "4",
    "name": "Steven Horsford",
@@ -12004,11 +11783,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-4"
+   "page": "https://aigridwatch.com/house-winners#win-nv-4"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AK",
    "district": "AL",
    "name": "Nick Begich III",
@@ -12021,11 +11800,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ak-al"
+   "page": "https://aigridwatch.com/house-winners#win-ak-al"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IN",
    "district": "7",
    "name": "André Carson",
@@ -12038,11 +11817,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-in-7"
+   "page": "https://aigridwatch.com/house-winners#win-in-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "10",
    "name": "LaMonica McIver",
@@ -12055,7 +11834,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nj-10"
+   "page": "https://aigridwatch.com/house-winners#win-nj-10"
   },
   {
    "chamber": "Senate",
@@ -12076,7 +11855,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AK",
    "district": "AL",
    "name": "Nick Begich III",
@@ -12089,7 +11868,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ak-al"
+   "page": "https://aigridwatch.com/house-winners#win-ak-al"
   },
   {
    "chamber": "Senate",
@@ -12144,7 +11923,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MD",
    "district": "7",
    "name": "Kweisi Mfume",
@@ -12157,11 +11936,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-md-7"
+   "page": "https://aigridwatch.com/house-winners#win-md-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NY",
    "district": "20",
    "name": "Paul Tonko",
@@ -12174,7 +11953,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ny-20"
+   "page": "https://aigridwatch.com/house-winners#win-ny-20"
   },
   {
    "chamber": "Senate",
@@ -12365,7 +12144,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "1",
    "name": "Greg Landsman",
@@ -12378,7 +12157,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-1"
+   "page": "https://aigridwatch.com/house-winners#win-oh-1"
   },
   {
    "chamber": "Senate",
@@ -12399,7 +12178,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "49",
    "name": "Mike Levin",
@@ -12412,11 +12191,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-49"
+   "page": "https://aigridwatch.com/house-winners#win-ca-49"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "IL",
    "district": "6",
    "name": "Sean Casten",
@@ -12429,7 +12208,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-il-6"
+   "page": "https://aigridwatch.com/house-winners#win-il-6"
   },
   {
    "chamber": "Senate",
@@ -12535,7 +12314,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "AZ",
    "district": "7",
    "name": "Adelita Grijalva",
@@ -12548,11 +12327,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-az-7"
+   "page": "https://aigridwatch.com/house-winners#win-az-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "8",
    "name": "Rob Menendez",
@@ -12565,11 +12344,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nj-8"
+   "page": "https://aigridwatch.com/house-winners#win-nj-8"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "PA",
    "district": "12",
    "name": "Summer Lee",
@@ -12582,7 +12361,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-pa-12"
+   "page": "https://aigridwatch.com/house-winners#win-pa-12"
   },
   {
    "chamber": "Senate",
@@ -12637,7 +12416,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "GA",
    "district": "7",
    "name": "Rich McCormick",
@@ -12650,11 +12429,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ga-7"
+   "page": "https://aigridwatch.com/house-winners#win-ga-7"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "13",
    "name": "Emilia Sykes",
@@ -12667,7 +12446,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-13"
+   "page": "https://aigridwatch.com/house-winners#win-oh-13"
   },
   {
    "chamber": "Senate",
@@ -12722,7 +12501,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "13",
    "name": "Emilia Sykes",
@@ -12735,7 +12514,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-13"
+   "page": "https://aigridwatch.com/house-winners#win-oh-13"
   },
   {
    "chamber": "Senate",
@@ -13028,7 +12807,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "49",
    "name": "Mike Levin",
@@ -13041,7 +12820,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-49"
+   "page": "https://aigridwatch.com/house-winners#win-ca-49"
   },
   {
    "chamber": "Senate",
@@ -13079,7 +12858,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NJ",
    "district": "8",
    "name": "Rob Menendez",
@@ -13092,11 +12871,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nj-8"
+   "page": "https://aigridwatch.com/house-winners#win-nj-8"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "TX",
    "district": "37",
    "name": "Greg Casar",
@@ -13109,7 +12888,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-tx-37"
+   "page": "https://aigridwatch.com/house-winners#win-tx-37"
   },
   {
    "chamber": "Senate",
@@ -13317,7 +13096,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "12",
    "name": "Rashida Tlaib",
@@ -13330,7 +13109,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mi-12"
+   "page": "https://aigridwatch.com/house-winners#win-mi-12"
   },
   {
    "chamber": "Senate",
@@ -13351,7 +13130,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "1",
    "name": "Greg Landsman",
@@ -13364,11 +13143,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-1"
+   "page": "https://aigridwatch.com/house-winners#win-oh-1"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "ME",
    "district": "1",
    "name": "Chellie Pingree",
@@ -13381,7 +13160,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-me-1"
+   "page": "https://aigridwatch.com/house-winners#win-me-1"
   },
   {
    "chamber": "Senate",
@@ -13402,7 +13181,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "WI",
    "district": "3",
    "name": "Derrick Van Orden",
@@ -13415,7 +13194,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-wi-3"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "Senate",
@@ -13521,7 +13300,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "CA",
    "district": "15",
    "name": "Kevin Mullin",
@@ -13534,11 +13313,11 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ca-15"
+   "page": "https://aigridwatch.com/house-winners#win-ca-15"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "MI",
    "district": "6",
    "name": "Debbie Dingell",
@@ -13551,7 +13330,7 @@
    "grade": "",
    "lean": "guardrails",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-mi-6"
+   "page": "https://aigridwatch.com/house-winners#win-mi-6"
   },
   {
    "chamber": "Senate",
@@ -13657,7 +13436,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "12",
    "name": "Troy Balderson",
@@ -13670,7 +13449,7 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-12"
+   "page": "https://aigridwatch.com/house-winners#win-oh-12"
   },
   {
    "chamber": "Senate",
@@ -13691,7 +13470,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative-elect",
    "state": "UT",
    "district": "2",
    "name": "Blake Moore",
@@ -13704,11 +13483,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ut-2"
+   "page": "https://aigridwatch.com/house-winners#win-ut-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "NV",
    "district": "3",
    "name": "Susie Lee",
@@ -13721,7 +13500,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nv-3"
+   "page": "https://aigridwatch.com/house-winners#win-nv-3"
   },
   {
    "chamber": "Senate",
@@ -13861,7 +13640,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "VA",
    "district": "1",
    "name": "Rob Wittman",
@@ -13874,7 +13653,7 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-va-1"
+   "page": "https://aigridwatch.com/house-winners"
   },
   {
    "chamber": "Senate",
@@ -13980,7 +13759,7 @@
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "OH",
    "district": "12",
    "name": "Troy Balderson",
@@ -13993,11 +13772,11 @@
    "grade": "",
    "lean": "accelerate",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-oh-12"
+   "page": "https://aigridwatch.com/house-winners#win-oh-12"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "KY",
    "district": "2",
    "name": "Brett Guthrie",
@@ -14010,11 +13789,11 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-ky-2"
+   "page": "https://aigridwatch.com/house-winners#win-ky-2"
   },
   {
    "chamber": "House",
-   "role": "candidate",
+   "role": "representative",
    "state": "ND",
    "district": "AL",
    "name": "Julie Fedorchak",
@@ -14027,7 +13806,7 @@
    "grade": "",
    "lean": "mixed",
    "as_of": "2026-11-21",
-   "page": "https://aigridwatch.com/house-races#race-nd-al"
+   "page": "https://aigridwatch.com/house-winners#win-nd-al"
   },
   {
    "chamber": "Senate",

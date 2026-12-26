@@ -950,12 +950,12 @@
     },
     {
       "source": "/blog/house-races",
-      "destination": "/house-races",
+      "destination": "/house-winners",
       "permanent": true
     },
     {
       "source": "/blog/house-races.html",
-      "destination": "/house-races",
+      "destination": "/house-winners",
       "permanent": true
     },
     {
@@ -2416,6 +2416,16 @@
     {
       "source": "/hearing-questions.html",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/house-races",
+      "destination": "/house-winners",
+      "permanent": true
+    },
+    {
+      "source": "/house-races.html",
+      "destination": "/house-winners",
       "permanent": true
     },
     {

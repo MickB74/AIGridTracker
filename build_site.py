@@ -211,6 +211,9 @@ _STATE_OPTIONS = "".join(
 
 
 CSS = """
+.cmte{display:inline-block;font-size:11.5px;padding:1px 8px;margin-top:3px;
+  border:1px solid var(--rule);border-radius:999px;color:var(--muted);
+  cursor:help;white-space:nowrap}
 :root { --bg:#0b1220; --card:#121c30; --ink:#eaf0f7; --muted:#93a1b5;
         --teal:#2dd4bf; --amber:#fbbf24; --rule:#22304a;
         --tint:rgba(255,255,255,.04); --tint-md:rgba(255,255,255,.07);
@@ -837,7 +840,7 @@ NAV_GROUPS = [
         ("Officials scorecard", "scorecard.html"),
         ("Senate winners 2026", "senate-winners.html"),
         ("All 100 senators", "senators.html"),
-        ("House races 2026", "house-races.html"),
+        ("House winners 2026", "house-winners.html"),
         # ("Legislation tracker", "legislation.html"),  # unlinked until
         # data/legislation_cache.json exists: run scripts/fetch_legislation.py
         # with LEGISCAN_API_KEY, else the page renders a placeholder.
@@ -2094,17 +2097,6 @@ def _mora_source_cell(m):
 
 # race lookups are memoised: attach_records() re-reads the story archive on
 # every call, and these run once per state across 51 builds.
-_HR_BY_STATE = None
-
-
-def _hr_races_by_state():
-    global _HR_BY_STATE
-    if _HR_BY_STATE is None:
-        import src.house_races as hr
-        _HR_BY_STATE = hr.by_state()
-    return _HR_BY_STATE
-
-
 def _state_projects_html(state, abbrev):
     """Live projects tracked in this state, soonest hearing first."""
     rows = [p for p in PROJECTS if str(p.get("state")) == abbrev]
@@ -2237,17 +2229,33 @@ def _state_delegation_html(state, abbrev):
             if has_value(o.website) else "",
             f'<a href="{esc(o.contact)}" rel="nofollow">contact</a>'
             if has_value(o.contact) else "") if x)
-        seat, extra = "", ""
+        seat, extra, cm_html = "", "", ""
         if o.office == "Senator":
             for sn in _senators_by_state().get(abbrev, []):
                 if sn["last"].casefold() in str(o.name).casefold():
-                    seat = (" · on the 2026 ballot" if sn["on_ballot_2026"]
-                            else f" · next on the ballot {sn['next_election']}")
+                    if sn["on_ballot_2026"]:
+                        # The election is over: say what happened to the
+                        # seat, read from the recorded result.
+                        _w = next((x for x in _sw_winners()
+                                   if x["abbrev"] == abbrev), None)
+                        if not _w:
+                            seat = " · 2026 result not recorded"
+                        elif _w.get("bioguide") == sn["bioguide"]:
+                            seat = " · re-elected in 2026"
+                        else:
+                            seat = (f' · seat won by {_w["name"]} in 2026, '
+                                    f'term ends {sn["term_end"]}')
+                    else:
+                        seat = f" · next election {sn['next_election']}"
                     # The researched record (bills, letters, statements) is
                     # richer than the one graded line; surface its summary
                     # here so the state page answers the question without a
                     # hop, and link to the itemised, sourced version.
                     rec = sn.get("record") or sn.get("race")
+                    _cm = _committee_flags(
+                        _committee_data()["members"].get(sn["bioguide"]))
+                    if _cm:
+                        cm_html = f'<br>{_cm}'
                     if rec:
                         extra = (f'<br><span class="gradebadge" style="background:'
                                  f'{rec["lean_color"]};font-size:11px;padding:2px 7px">'
@@ -2260,7 +2268,7 @@ def _state_delegation_html(state, abbrev):
             f'<tr><td>{grade}</td>'
             f'<td><strong>{esc(str(o.name))}</strong><br>'
             f'<span class="muted">{cell(o.party, dash="")} · '
-            f'{esc(str(o.office))}{dist}{esc(seat)}</span></td>'
+            f'{esc(str(o.office))}{dist}{esc(seat)}</span>{cm_html}</td>'
             f'<td>{stance}{extra}</td><td>{links}</td></tr>')
     return (
         f'<section><h2>Your federal delegation and governor</h2>'
@@ -2290,8 +2298,8 @@ def _state_senate_race_html(state, abbrev):
     if not w:
         return (
             f'<section><h2>2026 U.S. Senate</h2>'
-            f'<p class="muted">Neither {esc(state)} Senate seat was on the '
-            f'2026 ballot. Your senators are still the people who vote on '
+            f'<p class="muted">Neither {esc(state)} Senate seat was up in '
+            f'2026. Your senators are still the people who vote on '
             f'federal siting and tax policy — their records are in the '
             f'delegation table above.</p></section>')
     special = ' <span class="muted">(special election)</span>' if w["special"] else ""
@@ -2301,56 +2309,32 @@ def _state_senate_race_html(state, abbrev):
 
 
 def _state_house_races_html(state, abbrev):
-    """Every U.S. House district in this state, records first."""
-    races = _hr_races_by_state().get(state) or []
-    if not races:
+    """This state's U.S. House delegation: who won each seat in 2026 and,
+    until the new Congress is seated, who still holds it."""
+    rows = [w for w in _hw_rows() if w["state"] == state]
+    if not rows:
         return ""
-    documented = [r for r in races if r["contested"]]
-    trs = ""
-    for r in races:
-        chips = " ".join(
-            f'<span class="gradebadge" style="background:{c["lean_color"]};'
-            f'font-size:11px;padding:2px 7px">{esc(c["name"])}'
-            f'{" &#9733;" if c["incumbent"] else ""}</span>'
-            for c in r["candidates"]) or '<span class="muted">no candidates listed</span>'
-        inc = " · ".join(esc(n) for n in r["incumbents"]) or "open seat"
-        dele = ' <span class="muted">(delegate)</span>' if r.get("delegate") else ""
-        label = f'{r["abbrev"]}-{r["district"]}'
-        # Only documented districts get a card (and therefore an id) on
-        # house-races.html; linking the rest would dump the reader at the top
-        # of a 440-district page with no way to tell it had failed.
-        anchor = f'race-{r["abbrev"].lower()}-{r["district"].lower()}'
-        cell_ = (f'<a href="../house-races.html#{esc(anchor)}">{esc(label)}</a>'
-                 if r["contested"] else esc(label))
-        trs += (
-            f'<tr><td><strong>{cell_}</strong>{dele}</td>'
-            f'<td>{esc(r["pvi"])}</td><td>{inc}</td><td>{chips}</td></tr>')
+    documented = [w for w in rows if w["documented"]]
     detail = ""
     if documented:
-        method = "../house-races.html#method"
         blocks = "".join(
-            f'<h3 style="margin:14px 0 4px">{esc(r["abbrev"])}-'
-            f'{esc(r["district"])}</h3>'
-            + "".join(_sr_candidate(c, r["abbrev"], method_href=method)
-                      for c in r["candidates"] if c["lean"] != "unrecorded")
-            for r in documented)
+            f'<h3 style="margin:14px 0 4px">{esc(w["label"])} · {esc(w["winner"])}</h3>'
+            + _sr_candidate(dict(w["winner_c"], mentions=[]), w["abbrev"],
+                            method_href="../house-winners.html#method")
+            for w in documented)
         detail = (
             f'<details class="more"><summary>The documented records '
-            f'({len(documented)} district'
+            f'({len(documented)} member'
             f'{"s" if len(documented) != 1 else ""})</summary>{blocks}</details>')
     return (
-        f'<section><h2>2026 U.S. House races in {esc(state)} '
-        f'({len(races)})</h2>'
-        f'<p class="muted">A documented data-center record exists in '
-        f'{len(documented)} of {len(races)} districts. '
-        f'A candidate with no badge colour has '
-        f'said nothing we could locate — that is a gap in the record, not a '
-        f'neutral position. &#9733; marks an incumbent.</p>'
-        f'<table><tr><th>District</th><th>PVI</th><th>Incumbent</th>'
-        f'<th>Candidates</th></tr>{trs}</table>'
+        f'<section><h2>{esc(state)} in the U.S. House ({len(rows)} '
+        f'seat{"s" if len(rows) != 1 else ""})</h2>'
+        f'<p class="muted">Who won each seat in 2026. <em>No record found</em> '
+        f'means nothing on data centers was located, not a neutral position.</p>'
+        f'{_hw_table(rows, p="../")}'
         f'{detail}'
-        f'<p><a class="btn ghost" href="../house-races.html">'
-        f'All 440 House races &rarr;</a></p></section>')
+        f'<p><a class="btn ghost" href="../house-winners.html">'
+        f'All House winners &rarr;</a></p></section>')
 
 
 def _state_study_html(state):
@@ -2754,7 +2738,7 @@ def build_state(state, news_only=None):
   <h1>{esc(state)}: data centers &amp; your electric bill</h1>
   <p class="lede">{_state_lead_sentence(state, moras, dc_count, twh)}</p>
   <p class="sub">Everything GridWatch tracks in {esc(state)} on one page —
-  proposed projects, moratoriums, permits, officials, and the 2026 ballot.</p>
+  proposed projects, moratoriums, permits, officials, and who represents you in Congress.</p>
   <p class="muted" style="margin-top:4px">
   <a href="../feeds/{slugify(state)}.xml">Subscribe by RSS</a> —
   moratorium changes and community headlines for {esc(state)}.</p>
@@ -2809,7 +2793,7 @@ def build_state(state, news_only=None):
     return page(
         _state_title(state, moras),
         _state_lead_sentence(state, moras, dc_count, twh, plain=True)
-        + " Projects, permits, officials and 2026 candidates, all sourced.",
+        + " Projects, permits, officials and your members of Congress, all sourced.",
         body, f"{SITE_URL}/states/{slugify(state)}", depth=1,
         modified=BUILD_DATE,
         og_image=_og_image(f"state-{slugify(state)}"),
@@ -4959,7 +4943,6 @@ Browse the <a href="story-tracker.html">story tracker</a> instead.</p></section>
         body, f"{SITE_URL}/complaints", depth=0,
         jsonld=[_breadcrumb(("Home", SITE_URL),
                             ("Complaints by company", f"{SITE_URL}/complaints"))])
-
 
 
 def build_news_page(items, fetched_at, videos=None, themes=None,
@@ -13051,7 +13034,6 @@ _GRADE_COLORS = {"A": "#16a34a", "B": "#65a30d", "C": "#d97706",
                  "D": "#ea580c", "F": "#dc2626"}
 
 
-
 def _load_senate_money():
     """Tech/utility PAC totals per candidate, from scripts/fetch_senate_money.py.
 
@@ -13199,61 +13181,6 @@ def _sen_table(rows, names):
                 "senators.")
 
 
-def _hr_table(races):
-    """Every 2026 House candidate as one row — 1,161 of them, so the table
-    carries its own text filter. A district with a card links to it; the
-    rest link to the state's section of the full ballot."""
-    rows = []
-    for r in races:
-        dist = f'{r["abbrev"]}-{r["district"]}'
-        target = (f'#race-{r["abbrev"].lower()}-{r["district"].lower()}'
-                  if r["contested"] else f'#s-{slugify(r["state"])}')
-        for c in r["candidates"]:
-            n_items = len(c.get("items") or [])
-            rows.append([
-                (f'<a href="{target}">{esc(dist)}</a>'
-                 + (' <span class="muted">(delegate)</span>' if r.get("delegate") else ""),
-                 f'{r["state"]} {int(r["district"]) if r["district"].isdigit() else 0:03d}'),
-                (esc(r["state"]), r["state"]),
-                (f'<strong>{esc(c["name"])}</strong>'
-                 + (' <span class="muted">· incumbent</span>' if c["incumbent"] else "")
-                 + (_WON_BADGE if c.get("won") else ""),
-                 c["name"]),
-                (esc(c["party"]), c["party"]),
-                (_sr_lean_badge(c), {"guardrails": 0, "mixed": 1, "accelerate": 2}.get(c["lean"], 3)),
-                (str(n_items) if n_items else '<span class="muted">—</span>', n_items),
-                (esc(r["pvi"]), r["pvi"]),
-            ])
-    table = _sortable_table(
-        "hr-table",
-        [("District", "text"), ("State", "text"), ("Candidate", "text"),
-         ("Party", "text"), ("Lean", "rank"), ("Cited items", "num"),
-         ("PVI", "text")],
-        rows,
-        caption="One row per filed candidate. Click a district to jump to its "
-                "card, or to the state's section of the full ballot when no "
-                "record has been located yet.",
-        lazy="data/house-table.json")
-    filt = """
-<p><input type="search" id="hrtq" placeholder="Filter rows — state, district like TX-33, or a name…"
-   oninput="stFilter('hr-table', this.value, 'hrtcount')"
-   style="width:100%;max-width:420px;padding:9px;border-radius:8px;
-          border:1px solid #2a3a55;background:#0b1220;color:#eaf0f7">
-   <span class="muted" id="hrtcount" style="margin-left:8px;font-size:13px"></span></p>
-<script>
-if(!window.stFilter){window.stFilter=function(id,q,countId){
-  var t=document.getElementById(id);
-  stLoad(t,function(){
-    var qq=q.toLowerCase().trim(); var rows=t.tBodies[0].rows,n=0;
-    for(var i=0;i<rows.length;i++){var hit=!qq||rows[i].textContent.toLowerCase().indexOf(qq)>-1;
-      rows[i].style.display=hit?'':'none'; if(hit)n++;}
-    var c=document.getElementById(countId); if(c)c.textContent=qq?(n+' of '+rows.length+' rows'):'';
-  });
-};}
-</script>"""
-    return filt + table
-
-
 def _candidate_record_rows():
     """Every cited item across the three federal trackers, one row each.
 
@@ -13300,15 +13227,26 @@ def _candidate_record_rows():
                          "date": i.get("date") or "", "source": i["source"],
                          "source_name": i.get("source_name") or "", "grade": "",
                          "lean": w["lean"], "as_of": w.get("as_of") or "", "page": page})
+    # House: the winner of each seat, plus the member who still holds it
+    # until the new Congress is seated. Losing challengers are no longer
+    # published - the race tracker was retired in December 2026.
+    seated = _hw_seated()
     for r in hr.races():
-        page = f"{SITE_URL}/house-races#race-{r['abbrev'].lower()}-{r['district'].lower()}"
         for c in r["candidates"]:
+            if not (c.get("won") or (c["incumbent"] and not seated)):
+                continue
+            anchor = (f"#win-{r['abbrev'].lower()}-{r['district'].lower()}"
+                      if c.get("won") and c["lean"] in ("guardrails", "mixed", "accelerate")
+                      else "")
+            role = ("representative" if c["incumbent"] or seated
+                    else "representative-elect")
             for i in c.get("items") or []:
-                rows.append({"chamber": "House", "role": "candidate", "state": r["abbrev"],
+                rows.append({"chamber": "House", "role": role, "state": r["abbrev"],
                              "district": r["district"], "name": c["name"], "party": c["party"],
                              "kind": "statement", "what": i["what"], "date": i.get("date") or "",
                              "source": i["source"], "source_name": "", "grade": "",
-                             "lean": c["lean"], "as_of": c.get("as_of") or "", "page": page})
+                             "lean": c["lean"], "as_of": c.get("as_of") or "",
+                             "page": f"{SITE_URL}/house-winners{anchor}"})
     # dedupe on (name, source, what) — a senator's graded stance often cites
     # the same release as one of the researched items
     seen, out = set(), []
@@ -13379,7 +13317,7 @@ def publish_candidate_records():
   </item>""")
     (feeds / "candidate-records.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
-  <title>AI GridWatch — federal officials and candidates on data centers</title>
+  <title>AI GridWatch — members of Congress on data centers</title>
   <link>{SITE_URL}/senators</link>
   <description>Every newly cited bill, letter, hearing question or statement
   on AI data centers by a sitting U.S. senator or a 2026 Senate or House
@@ -13427,7 +13365,7 @@ def _sr_mentions(c):
             f'<summary style="font-size:13px">Recent mentions '
             f'({len(c["mentions"])}) — automated, not verified</summary>'
             f'<p class="muted" style="margin:6px 0;font-size:13px">Headlines that '
-            f'name this candidate and mention data centers or AI. Matched by a '
+            f'name this member and mention data centers or AI. Matched by a '
             f'script, read by nobody. A mention is a lead, not a record — do not '
             f'cite one as a position.</p>'
             f'<ul style="font-size:13px;margin:0">{lis}</ul></details>')
@@ -13903,7 +13841,7 @@ appears on <a href="senators.html">the page for all 100 senators</a>.</p>
   <ul>
     <li><a href="senators.html">All 100 senators</a> — the sitting Senate,
       and what each has done on data centers.</li>
-    <li><a href="house-races.html">2026 House races</a> — all 435 districts.</li>
+    <li><a href="house-winners.html">2026 House winners</a> — all 435 districts.</li>
     <li><a href="scorecard.html">Officials scorecard</a> — A–F grades on
       documented actions.</li>
     <li><a href="moratoriums.html">Moratorium tracker</a> — what communities
@@ -13938,101 +13876,265 @@ function swFilter(){{
                            ("Senate winners 2026", f"{SITE_URL}/senate-winners")))
 
 
-def _race_phase_banner(cov, what):
-    """Campaign-time vs archive-time framing, derived from the date.
-
-    Before the election this is a voter guide. After it, the same records
-    become the more useful artifact: what each winner promised, to hold them
-    to. Derived from ELECTION_DATE so the daily rebuild flips it with no edit.
-    """
-    if cov["phase"] == "campaign":
-        return (f'<p class="note"><strong>{cov["days_to_election"]} days to the '
-                f'election.</strong> Records are still moving — candidates are '
-                f'publishing platforms weekly. Check the read date on any entry '
-                f'before you quote it.</p>')
-    if cov["phase"] == "election_day":
-        return ('<p class="note"><strong>Election day.</strong> This page '
-                'freezes as a record of what each candidate said before the '
-                'vote.</p>')
-    recorded = (f' Results are recorded for <strong>{cov["results"]} of '
-                f'{cov["races"]}</strong> races, each linked to the page it '
-                f'was read from'
-                + (f'; {cov["results_open"]} more are in a runoff or not yet '
-                   f'called' if cov.get("results_open") else "")
-                + f'. {cov["winners_documented"]} of the winners have a '
-                  f'documented data-center record here.'
-                if cov.get("results") else
-                ' Results have not been recorded here yet.')
-    return (f'<p class="note"><strong>The election was '
-            f'{cov["days_since_election"]} days ago.</strong>{recorded} This page is now '
-            f'an archive: what each {what} promised about data centers while '
-            f'asking for the job. Hold the winners to it — and see the '
-            f'<a href="scorecard.html">officials scorecard</a> for what they '
-            f'have actually done since.</p>')
+@functools.lru_cache(maxsize=1)
+def _committee_data():
+    """data/committees.json (scripts/refresh_committees.py): sitting members
+    on the committees that write energy, electricity and permit law. Absent
+    or unreadable means no flags, never a failed build."""
+    try:
+        d = json.loads((ROOT / "data" / "committees.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"members": {}, "committees": {}, "house": {}}
+    d["house"] = {(m["state"], m["district"]): m
+                  for m in d["members"].values() if m["chamber"] == "House"}
+    return d
 
 
-def _hr_race_card(r):
-    from src.house_races import ROSTER_AS_OF
-    src = (f'<a href="{esc(r["roster_source"])}" rel="nofollow">state candidate '
-           f'list</a>' if r["roster_source"] else
-           '<span class="muted">no roster source recorded</span>')
-    inc = (" · ".join(f"{esc(n)} ({esc(p)})" for n, p in
-                      zip(r["incumbents"], r["incumbent_parties"]))
-           or '<span class="muted">open seat</span>')
-    dele = (' <span class="muted">(non-voting delegate)</span>'
-            if r.get("delegate") else "")
-    state_pg = f'states/{slugify(r["state"])}.html'
+def _committee_flags(entry):
+    """Seat labels for one member. A committee seat is jurisdiction, not a
+    position, so this is a plain outlined label and never a coloured grade."""
+    if not entry:
+        return ""
+    why = _committee_data()["committees"]
+    out = []
+    for seat in entry["seats"]:
+        text = seat["label"] + (f' · {seat["title"]}' if seat["title"] else "")
+        subs = ", ".join(
+            x["name"] + (f' ({x["title"]})' if x["title"] else "")
+            for x in seat["subcommittees"])
+        tip = why.get(seat["committee"], {}).get("why", "")
+        if subs:
+            tip += f" Subcommittees: {subs}."
+        out.append(f'<span class="cmte" title="{esc(tip)}">{esc(text)}</span>')
+    return " ".join(out)
+
+
+@functools.lru_cache(maxsize=1)
+def _roll_calls():
+    """data/roll_calls.json (scripts/refresh_roll_calls.py): every member's
+    vote on the recorded floor votes the site follows. Absent means no vote
+    lines, never a failed build."""
+    try:
+        return json.loads((ROOT / "data" / "roll_calls.json").read_text(
+            encoding="utf-8"))["votes"]
+    except (OSError, ValueError, KeyError):
+        return []
+
+
+@functools.lru_cache(maxsize=1)
+def _house_bioguides():
+    """{state: [(last, district, bioguide), ...]} for sitting representatives,
+    from the cached congress-legislators file."""
+    out = {}
+    try:
+        legs = json.loads((ROOT / "data" / "external" /
+                           "legislators-current.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return out
+    for leg in legs:
+        t = leg["terms"][-1]
+        if t.get("type") != "rep":
+            continue
+        dist = "AL" if t.get("district") in (0, None) else str(t["district"])
+        out.setdefault(t["state"], []).append(
+            (leg["name"]["last"].casefold(), dist, leg["id"].get("bioguide")))
+    return out
+
+
+def _house_bioguide(abbrev, district, name):
+    """Bioguide ID for a sitting representative named on the ballot roster,
+    or None. Matched on state + surname; the district only breaks a tie
+    (two members of one state sharing a surname), because redistricting
+    moved members between seats. Ambiguous means None: a vote shown under
+    the wrong name is worse than no vote shown."""
+    hits = [h for h in _house_bioguides().get(abbrev, [])
+            if h[0] in str(name).casefold()]
+    if len(hits) > 1:
+        hits = [h for h in hits if h[1] == str(district)]
+    return hits[0][2] if len(hits) == 1 else None
+
+
+def _vote_lines(bioguide, chamber, compact=False):
+    """This member's recorded votes, each linked to the chamber's own roll
+    call. States the vote and the question; never says which way was right.
+    A member with no entry on a roll call was not in the chamber for it and
+    gets no line, which is different from 'Not Voting'."""
+    if not bioguide:
+        return []
+    out = []
+    for v in _roll_calls():
+        cast = v["cast"].get(bioguide)
+        if v["chamber"] != chamber or not cast:
+            continue
+        proc = " (procedural)" if v["procedural"] else ""
+        label = v["title"] if compact else v["short"]
+        out.append(
+            f'<span title="{esc(v["about"])} {esc(v["result"])}.">'
+            f'<strong>{esc(cast)}</strong> on {esc(label)}{proc} · '
+            f'<a href="{esc(v["source"])}" rel="nofollow">roll call '
+            f'{v["roll"]}</a>'
+            + ("" if compact else f', {esc(v["date"])}') + '</span>')
+    return out
+
+
+def _house_committee_entry(abbrev, district, name):
+    """The committee entry for a House member, matched on state + district
+    and then checked against the surname: redistricting moved members
+    between seats, and a flag on the wrong person is worse than no flag."""
+    e = _committee_data()["house"].get((abbrev, str(district)))
+    if e and e["last"].casefold() in str(name).casefold():
+        return e
+    return None
+
+
+# The 120th Congress is seated on this date. Until then the people elected
+# in November are members-elect and the incumbents still hold the seats, so
+# the page names both; from this date on the incumbents column reads
+# "previous member" with no edit.
+_HOUSE_SEATED = "2027-01-03"
+
+
+def _hw_seated():
+    import datetime as _dt
+    return _dt.date.today().isoformat() >= _HOUSE_SEATED
+
+
+@functools.lru_cache(maxsize=1)
+def _hw_rows():
+    """One dict per House seat: who won it and who held it going in.
+
+    Only the winner (and the member the seat had before the election) is
+    kept — the other filed candidates were dropped with the race tracker in
+    December 2026. `winner_c` is the winner's candidate record when the
+    pre-primary roster carried them, else None (the page then shows the name
+    from the result with no record, never a guess)."""
+    import src.house_races as hr
+    out = []
+    for r in hr.races():
+        res = r.get("result") or {}
+        wc = next((c for c in r["candidates"] if c.get("won")), None)
+        winner = res.get("winner")
+        held = bool(winner and winner in r["incumbents"]) or bool(wc and wc["incumbent"])
+        out.append({
+            "state": r["state"], "abbrev": r["abbrev"], "district": r["district"],
+            "label": f'{r["abbrev"]}-{r["district"]}',
+            "anchor": f'win-{r["abbrev"].lower()}-{r["district"].lower()}',
+            "delegate": r.get("delegate"), "incumbents": r["incumbents"],
+            "incumbent_parties": r["incumbent_parties"],
+            "result": res, "winner": winner, "winner_c": wc, "reelected": held,
+            "winner_cmte": (_house_committee_entry(r["abbrev"], r["district"], winner)
+                            if winner else None),
+            "holder_cmte": [_house_committee_entry(r["abbrev"], r["district"], n)
+                            for n in r["incumbents"]],
+            "holder_bio": [_house_bioguide(r["abbrev"], r["district"], n)
+                           for n in r["incumbents"]],
+            "documented": bool(wc and wc["lean"] in ("guardrails", "mixed", "accelerate")),
+        })
+    return out
+
+
+def _hw_winner_cell(w, p=""):
+    """Who won, the party, how settled the result is, and its source."""
+    from src.race_common import RESULT_STATUS
+    res = w["result"]
+    if not res:
+        return '<span class="muted">result not recorded</span>'
+    status = RESULT_STATUS.get(res.get("status"), "")
+    src = (f' <a href="{esc(res["source"])}" rel="nofollow">source</a>'
+           if res.get("source") else "")
+    if not w["winner"]:
+        extra = f' ({esc(res["runoff_date"])})' if res.get("runoff_date") else ""
+        return f'<span class="muted">{esc(status or "open")}{extra}</span> ·{src}'
+    name = esc(w["winner"])
+    if w["documented"]:
+        name = f'<a href="{p}house-winners.html#{w["anchor"]}">{name}</a>'
+    party = f' ({esc(res["winner_party"][:1])})' if res.get("winner_party") else ""
+    flip = ' <span class="muted">· seat changed party</span>' if res.get("flip") else ""
+    cm = _committee_flags(w.get("winner_cmte"))
+    return (f'<strong>{name}</strong>{party}{flip} '
+            f'<span class="muted">· {esc(status.lower())} ·</span>{src}'
+            + (f'<br>{cm}' if cm else ""))
+
+
+def _hw_holder_cell(w):
+    """The member who held the seat going into the election."""
+    if w["reelected"]:
+        return '<span class="muted">re-elected</span>'
+    if not w["incumbents"]:
+        return '<span class="muted">new or vacant seat</span>'
+    return " · ".join(
+        (f'{esc(n)} ({esc((pty or "")[:1])})' if pty else esc(n))
+        + (f'<br>{_committee_flags(cm)}' if cm and not _hw_seated() else "")
+        for n, pty, cm in zip(w["incumbents"], w["incumbent_parties"],
+                              w["holder_cmte"]))
+
+
+def _hw_votes_cell(w):
+    """Recorded votes of whoever held the seat when the vote was taken. For a
+    re-elected member that is the winner; for a seat that changed hands the
+    line is prefixed with the outgoing member's name so it is never read as
+    the newcomer's vote."""
+    parts = []
+    for name, bio in zip(w["incumbents"], w["holder_bio"]):
+        lines = _vote_lines(bio, "House", compact=True)
+        if not lines:
+            continue
+        who = "" if w["reelected"] and len(w["incumbents"]) == 1 else f'{esc(name)}: '
+        parts.extend(who + ln for ln in lines)
+    return "<br>".join(parts) or '<span class="muted">none recorded</span>'
+
+
+def _hw_record_cell(w):
+    c = w["winner_c"]
+    if not c or c["lean"] == "unrecorded":
+        return '<span class="muted">no record found</span>'
+    return _sr_lean_badge(c)
+
+
+def _hw_table(rows, p=""):
+    holder = "Previous member" if _hw_seated() else "Sitting member"
+    trs = "".join(
+        f'<tr><td><strong>{esc(w["label"])}</strong>'
+        f'{" <span class=\"muted\">(delegate)</span>" if w["delegate"] else ""}</td>'
+        f'<td>{_hw_winner_cell(w, p)}</td><td>{_hw_holder_cell(w)}</td>'
+        f'<td>{_hw_record_cell(w)}</td>'
+        f'<td style="font-size:13px">{_hw_votes_cell(w)}</td></tr>'
+        for w in rows)
+    return ('<table><thead><tr><th>District</th><th>Elected in 2026</th>'
+            f'<th>{holder}</th><th>Data-center record</th>'
+            f'<th>Recorded votes</th></tr></thead>'
+            f'<tbody>{trs}</tbody></table>')
+
+
+def _hw_card(w):
+    c = w["winner_c"]
+    state_pg = f'states/{slugify(w["state"])}.html'
     return f"""
-<section class="card" id="race-{esc(r['abbrev'].lower())}-{esc(r['district'].lower())}"
-         data-state="{esc(r['state'].lower())}"
-         data-names="{esc(' '.join(c['name'] for c in r['candidates']).lower())}"
-         data-dist="{esc((r['abbrev'] + '-' + r['district']).lower())}">
-  <h3 style="margin:0 0 4px">{esc(r['abbrev'])}-{esc(r['district'])}{dele}</h3>
-  <p class="muted" style="margin:0 0 10px">{esc(r['state'])} · PVI
-     {esc(r['pvi'])} · {inc} · {esc('; '.join(r['statuses']) or 'status not recorded')}</p>
-  {_race_result_html(r)}
-  {_sr_stakes(r['abbrev'])}
-  {''.join(_sr_candidate(c, r['abbrev']) for c in r['candidates'])}
-  <p class="src" style="margin:10px 0 0">Ballot roster: {src} (read
-     {esc(ROSTER_AS_OF)}) · <a href="{esc(state_pg)}">{esc(r['state'])}
-     data-center page</a></p>
+<section class="card" id="{w['anchor']}" data-q="{esc((w['state'] + ' ' + w['label'] + ' ' + (w['winner'] or '')).lower())}">
+  <h3 style="margin:0 0 4px">{esc(w['label'])} · {esc(w['winner'] or '')}</h3>
+  <p class="muted" style="margin:0 0 10px"><a href="{esc(state_pg)}">{esc(w['state'])}</a>
+     · {_hw_winner_cell(dict(w, documented=False))}</p>
+  {_sr_candidate(dict(c, mentions=[]), w['abbrev'])}
 </section>"""
 
 
-def _hr_compact_row(r):
-    """One district as a table row — how 440 races fit on one page."""
-    chips = " ".join(
-        f'<span class="gradebadge" style="background:{c["lean_color"]};'
-        f'font-size:11px;padding:2px 7px">{esc(c["name"])}'
-        f'{" ★" if c["incumbent"] else ""}{" ✓" if c.get("won") else ""}</span>'
-        for c in r["candidates"]) or '<span class="muted">no candidates listed</span>'
-    inc = " · ".join(esc(n) for n in r["incumbents"]) or "open seat"
-    anchor = f"race-{r['abbrev'].lower()}-{r['district'].lower()}"
-    label = f"{r['abbrev']}-{r['district']}"
-    cell_ = (f'<a href="#{anchor}">{esc(label)}</a>' if r["contested"]
-             else esc(label))
-    res = r.get("result") or {}
-    if res.get("winner"):
-        won = (f'<a href="{esc(res["source"])}" rel="nofollow">{esc(res["winner"])}</a>'
-               + (' <span class="muted">(flip)</span>' if res.get("flip") else ""))
-    elif res:
-        from src.race_common import RESULT_STATUS
-        won = f'<span class="muted">{esc(RESULT_STATUS.get(res.get("status"), "open"))}</span>'
-    else:
-        won = '<span class="muted">not recorded</span>'
-    return (f'<tr><td><strong>{cell_}</strong></td>'
-            f'<td>{esc(r["pvi"])}</td><td>{esc(inc)}</td><td>{won}</td>'
-            f'<td>{chips}</td></tr>')
-
-
-def build_house_races():
-    """Where every 2026 U.S. House candidate stands on AI data centers."""
+def build_house_winners():
+    """Who won each U.S. House seat in 2026, and who holds it until they are
+    seated. Replaced the 1,161-candidate race tracker in December 2026."""
     import src.house_races as hr
 
-    races = hr.races()
-    cov = hr.coverage()
-    documented = [r for r in races if r["contested"]]
-    grouped = hr.by_state()
+    rows = _hw_rows()
+    seated = _hw_seated()
+    decided = [w for w in rows if w["winner"]]
+    undecided = [w for w in rows if not w["winner"]]
+    newcomers = [w for w in decided if not w["reelected"]]
+    documented = [w for w in decided if w["documented"]]
+    certified = sum(1 for w in decided if w["result"].get("status") == "certified")
+
+    grouped = {}
+    for w in rows:
+        grouped.setdefault(w["state"], []).append(w)
+    state_sections = [(esc(st), _hw_table(ws)) for st, ws in grouped.items()]
 
     legend = "".join(
         f'<li><span class="gradebadge" style="background:{color};font-size:12px;'
@@ -14040,99 +14142,92 @@ def build_house_races():
         for label, desc, color in hr.LEANS.values())
 
     chips = (
-        f'<span class="stat"><b>{cov["races"]}</b><span>districts on the ballot</span></span>'
-        f'<span class="stat"><b>{cov["candidates"]}</b><span>candidates filed</span></span>'
-        f'<span class="stat"><b>{cov["documented"]}</b><span>with a documented record</span></span>'
-        f'<span class="stat"><b>{cov["consensus"]}</b><span>on the record only for the 417-3 vote</span></span>'
-        f'<span class="stat"><b>{cov["mentions"]}</b><span>unverified mentions queued</span></span>')
+        f'<span class="stat"><b>{len(decided)}</b><span>of {len(rows)} seats decided</span></span>'
+        f'<span class="stat"><b>{len(newcomers)}</b><span>new members</span></span>'
+        f'<span class="stat"><b>{certified}</b><span>results certified by the state</span></span>'
+        f'<span class="stat"><b>{len(documented)}</b><span>winners with a documented record</span></span>')
 
-    state_sections = []
-    for state, rows in grouped.items():
-        body = ('<table><thead><tr><th>District</th><th>PVI</th>'
-                '<th>Incumbent</th><th>Winner</th>'
-                '<th>Candidates (★ = incumbent, ✓ = won)</th></tr>'
-                '</thead><tbody>'
-                + "".join(_hr_compact_row(r) for r in rows)
-                + '</tbody></table>')
-        state_sections.append((esc(state), body))
+    open_note = ""
+    if undecided:
+        open_note = (
+            '<p class="note"><strong>Not settled yet:</strong> '
+            + ", ".join(esc(w["label"]) for w in undecided)
+            + '. These show as open below until a result is recorded.</p>')
+    seat_note = (
+        "The 120th Congress has been seated; the third column shows who held "
+        "each seat before it." if seated else
+        "The winners are members-elect until the new Congress is seated on "
+        "January 3, 2027. Until then the sitting member, shown in the third "
+        "column where it is someone else, still holds the seat and still votes.")
 
     body = f"""
 <header>
-  <div class="kicker">2026 U.S. House</div>
-  <h1>Where your House candidates stand on AI data centers</h1>
-  <p class="sub">Every district on the 2026 ballot — {cov["races"]} of them,
-  {cov["candidates"]} candidates — and what each one has actually said or done
-  about data centers, with the link behind it. Your representative votes on the
-  federal rules; your county votes on the project. This is the federal half.</p>
+  <div class="kicker">U.S. House</div>
+  <h1>Who won each U.S. House seat in 2026</h1>
+  <p class="sub">The winner of every district, the result's source, and what
+  each winner is on the record as having said or done about AI data centers.
+  {seat_note}</p>
   <div class="stats">{chips}</div>
-  {_race_phase_banner(cov, "representative")}
 </header>
+{open_note}
 
-<div class="freshness"><p><strong>Coverage here is very low, and saying so is
-the point.</strong> {cov["documented"]} of {cov["candidates"]} candidates have a
-documented data-center record. Another {cov["consensus"]} are on the record
-only for voting yes when the House passed the Ratepayer Protection Act 417-3
+<div class="freshness"><p><strong>"Called" is not "certified".</strong> A
+result is marked certified only where the state itself labels it official;
+{len(decided) - certified} of {len(decided)} are a news organisation's call,
+linked so you can check it. <strong>Most winners have no documented
+data-center record</strong>: {len(documented)} of {len(decided)} do. Many
+others are on the record only for voting yes when the House passed the
+Ratepayer Protection Act 417-3
 (<a href="https://clerk.house.gov/evs/2026/roll312.xml" target="_blank"
-rel="noopener">roll call 312</a>). That vote is listed on their records but
-labelled <em>Consensus vote only</em> and never scored, because a vote nearly
-every member cast says little about any one of them. The rest show <em>no
-record found</em> — never "neutral". At 440 districts this page starts as a complete
-<em>ballot</em> and an almost-empty <em>record</em>; it fills in as
-<code>scan_candidate_records.py</code> surfaces leads and a human verifies them.
-<a href="#method">How that works</a>.</p></div>
+rel="noopener">roll call 312</a>), labelled <em>Consensus vote only</em> and
+never scored. <em>No record found</em> means nothing was located, not a
+neutral position.</p></div>
 
 <div class="panel" style="margin:18px 0">
   <label for="srq"><strong>Find your district</strong></label>
-  <input id="srq" type="search" placeholder="State, candidate name, or DIST like TX-33…"
+  <input id="srq" type="search" placeholder="State, member name, or district like TX-33…"
          style="width:100%;max-width:420px;padding:9px;margin-top:6px;
-                border-radius:8px;border:1px solid #2a3a55;background:#0b1220;
-                color:#eaf0f7" oninput="srFilter()">
+                border-radius:8px;border:1px solid var(--rule);background:var(--card);
+                color:var(--ink)" oninput="hwFilter()">
   <p class="muted" id="srcount" style="margin:8px 0 0"></p>
 </div>
 
-<h2 id="table">Every candidate at a glance</h2>
+<h2 id="all">Every seat, by state</h2>
 {_records_cite_line()}
-{_hr_table(races)}
-
-<h2 id="documented">Districts with a documented record</h2>
-<p class="muted">{len(documented)} of {cov["races"]}. Everything else is in the
-state tables below.</p>
-{''.join(_hr_race_card(r) for r in documented)}
-
-<h2 id="all">Every district, by state</h2>
-<p class="muted">The full ballot. A name in colour has a record; grey means
-none has been located. Click a linked district to jump to its card.</p>
 {_sections_shell(state_sections, open_first=False)}
 
+<h2 id="documented">Winners with a documented record</h2>
+<p class="muted">{len(documented)} of {len(decided)}. Each item carries its own
+source and date.</p>
+{''.join(_hw_card(w) for w in documented)}
+
 <section id="method">
-  <h2>How this page is built, and how it stays current</h2>
-  <p><strong>The ballot is primary-sourced.</strong> Every district links the
-  state election authority's own certified candidate list. 435 voting districts
-  plus 5 non-voting delegates, and where mid-decade redistricting put two
-  sitting members in one seat, both are shown.</p>
+  <h2>How this page is built</h2>
+  <p><strong>Who won is read from a result, never from incumbency.</strong>
+  Each result links the page it was read from and says whether the state has
+  certified it. A seat with no result recorded says so.</p>
   <p><strong>Every claim carries its own link and date</strong>, and a record
   older than {esc(str(__import__('src.race_common', fromlist=['x']).STALE_AFTER_DAYS))}
   days is flagged as needing a re-read rather than shown as current.</p>
   <p><strong>Silence is disclosed, never scored.</strong> {esc(hr.LEAN_NOTE)}</p>
-  <p><strong>Records are promoted by a human, never by a script.</strong>
-  <code>scripts/scan_candidate_records.py</code> mines the news archive for a
-  candidate's name alongside data-center terms and files what it finds into
-  <code>data/candidate_record_candidates.json</code>. It never writes this
-  registry — promotion is where <code>source</code> and <code>as_of</code> come
-  from, and those are the two fields that make a claim quotable at a hearing.
-  <code>scripts/verify_candidate_records.py</code> then re-checks every
-  published link and flags what has gone stale or dead.</p>
-  <p><strong>“Recent mentions” are not records.</strong> Where a card
-  shows them, they are unreviewed headlines matched by script — the same
-  bargain <a href="story-tracker.html">the story tracker</a> already makes.
-  They are leads for the queue, and the page says so on every block.</p>
+  <p><strong>Recorded votes are shown as cast.</strong> Each links the
+  House Clerk's roll call. The vote belongs to whoever held the seat that
+  day, so where a seat changed hands it is shown under the outgoing member's
+  name. A near-unanimous vote says little about any one member, which is why
+  it never sets a lean on its own.</p>
+  <p><strong>Committee labels are seats, not positions.</strong> An outlined
+  label such as <span class="cmte">House Energy &amp; Commerce</span> marks a
+  member of a committee that writes energy and electricity law or oversees
+  air and water permitting. It says who votes first on these bills, nothing
+  about how. Assignments are for the current Congress
+  (<a href="{esc(_committee_data().get("source", ""))}" rel="nofollow">source</a>,
+  read {esc(_committee_data().get("generated", "date not recorded"))});
+  members-elect have none until the new Congress organises.</p>
+  <p><strong>Only the winner is shown.</strong> This page replaced a tracker
+  of all {hr.coverage()["candidates"]:,} candidates who filed for the 2026
+  ballot; the candidates who lost are no longer published.</p>
   <h3>Lean labels</h3>
   <ul>{legend}</ul>
-  <h3>Found something we missed?</h3>
-  <p>A statement, a bill, a vote, a local story — send the link and we will
-  read it. <a href="about.html">Contact</a>.</p>
-  <p class="muted">Election day: {esc(hr.ELECTION_DATE)}. Ballot read
-  {esc(hr.ROSTER_AS_OF)}.</p>
   {provenance_html("HOUSE_RACES_2026")}
 </section>
 
@@ -14140,44 +14235,43 @@ none has been located. Click a linked district to jump to its card.</p>
   <h2>See also</h2>
   <ul>
     <li><a href="senate-winners.html">2026 Senate winners</a> — the 35 people
-      who won the other half of the federal ballot.</li>
-    <li><a href="senators.html">All 100 senators</a> — the sitting Senate,
-      not just the seats on the ballot.</li>
+      who won a Senate seat.</li>
+    <li><a href="senators.html">All 100 senators</a> — the sitting Senate.</li>
     <li><a href="scorecard.html">Officials scorecard</a> — A–F grades for
-      sitting members on their actual votes.</li>
-    <li><a href="moratoriums.html">Moratorium tracker</a> — what communities
-      have already passed locally.</li>
-    <li><a href="states/index.html">Your state page</a> — the megawatts behind
-      the race.</li>
+      sitting members on their documented actions.</li>
+    <li><a href="states/index.html">Your state page</a> — your delegation
+      next to the projects in your state.</li>
   </ul>
 </section>
 
 <script>
-function srFilter(){{
-  var q=(document.getElementById('srq').value||'').toLowerCase().trim();
-  var cards=document.querySelectorAll('section.card[data-state]'),n=0;
-  cards.forEach(function(c){{
-    var hit=!q||c.dataset.state.indexOf(q)>-1||c.dataset.names.indexOf(q)>-1
-            ||(c.dataset.dist&&c.dataset.dist.indexOf(q)>-1);
-    c.style.display=hit?'':'none'; if(hit)n++;
+function hwFilter(){{
+  var q=(document.getElementById('srq').value||'').toLowerCase().trim(),n=0;
+  document.querySelectorAll('section.card[data-q]').forEach(function(c){{
+    c.style.display=(!q||c.dataset.q.indexOf(q)>-1)?'':'none';
   }});
-  var rows=document.querySelectorAll('table tbody tr');
-  rows.forEach(function(r){{
-    r.style.display=(!q||r.textContent.toLowerCase().indexOf(q)>-1)?'':'none';
+  document.querySelectorAll('details.sect').forEach(function(d){{
+    var any=false, name=(d.querySelector('summary')||d).textContent.toLowerCase();
+    var whole=q&&name.indexOf(q)>-1;
+    d.querySelectorAll('tbody tr').forEach(function(r){{
+      var hit=!q||whole||r.textContent.toLowerCase().indexOf(q)>-1;
+      r.style.display=hit?'':'none'; if(hit){{any=true;n++;}}
+    }});
+    d.style.display=any?'':'none';
+    if(q) d.open=any;
   }});
-  document.getElementById('srcount').textContent=
-    q?(n+' card'+(n===1?'':'s')+' and matching table rows shown'):'';
+  document.getElementById('srcount').textContent=q?(n+' seat'+(n===1?'':'s')+' shown'):'';
 }}
 </script>"""
 
     return page(
-        "2026 House candidates on AI data centers — AI GridWatch",
-        "Every 2026 U.S. House candidate's documented position on AI data "
-        "centers, sourced claim by claim, with the ballot read from each "
-        "state's own certified candidate list.",
-        body, f"{SITE_URL}/house-races",
+        "2026 U.S. House winners and their record on AI data centers",
+        f"Who won each of the {len(rows)} U.S. House seats in 2026, with the "
+        "source for every result and each winner's documented record on AI "
+        "data centers.",
+        body, f"{SITE_URL}/house-winners",
         jsonld=_breadcrumb(("Home", SITE_URL),
-                           ("House races 2026", f"{SITE_URL}/house-races")))
+                           ("House winners 2026", f"{SITE_URL}/house-winners")))
 
 @functools.lru_cache(maxsize=1)
 def _senators_by_state():
@@ -14219,6 +14313,13 @@ def _sen_block(s):
             f'<span class="muted">({esc(s["party"])}) · {rank} senator · '
             f'{when}</span></p>')
     parts = [head]
+    _cm = _committee_flags(_committee_data()["members"].get(s["bioguide"]))
+    if _cm:
+        parts.append(f'<p style="margin:0 0 6px">{_cm}</p>')
+    _vl = _vote_lines(s["bioguide"], "Senate")
+    if _vl:
+        parts.append('<p style="margin:0 0 6px"><strong>Recorded votes:</strong> '
+                     + " · ".join(_vl) + '</p>')
     if stance:
         src = (f' <span class="muted">— <a href="{esc(stance["source"])}" '
                f'rel="nofollow">{esc(stance["source_name"])}</a></span>'
@@ -14478,7 +14579,7 @@ def build_legislation():
   on our <a href="moratoriums.html">moratorium tracker</a> instead.</p>
   <p>See also: <a href="moratoriums.html">Moratorium tracker</a> ·
   <a href="senate-winners.html">Senate winners 2026</a> ·
-  <a href="house-races.html">House races 2026</a></p>
+  <a href="house-winners.html">House winners 2026</a></p>
 </section>
 
 <script>
@@ -14557,7 +14658,7 @@ def build_senators():
         f'<span class="stat"><b>{cov["senators"]}</b><span>sitting senators</span></span>'
         f'<span class="stat"><b>{cov["documented"]}</b><span>with a documented record</span></span>'
         f'<span class="stat"><b>{cov["graded"]}</b><span>graded on an action</span></span>'
-        f'<span class="stat"><b>{cov["on_ballot_2026"]}</b><span>seats on the 2026 ballot</span></span>')
+        f'<span class="stat"><b>{cov["on_ballot_2026"]}</b><span>seats decided in 2026</span></span>')
 
     jump = '<div class="statelist">' + "".join(
         f'<a href="#state-{abbr.lower()}">{esc(names.get(abbr, abbr))}</a>'
@@ -14656,7 +14757,7 @@ source for one of them, <a href="#method">send it to us</a>.</p></div>
   <ul>
     <li><a href="senate-winners.html">2026 Senate winners</a> — the 35 seats
       decided this year, including the senators-elect not yet on this page.</li>
-    <li><a href="house-races.html">2026 House races</a> — the other chamber.</li>
+    <li><a href="house-winners.html">2026 House winners</a> — the other chamber.</li>
     <li><a href="scorecard.html">Officials scorecard</a> — the same grades,
       plus governors and House members.</li>
     <li><a href="states/index.html">Your state page</a> — everything the site
@@ -15318,8 +15419,8 @@ Full text version with current counts, definitions and latest analysis:
 - [U.S. senators]({SITE_URL}/senators): all 100 sitting senators and their
   documented record on AI data centers (bills, investigations, positions),
   sourced claim by claim.
-- [2026 House races]({SITE_URL}/house-races): every House candidate's
-  documented position on AI data centers.
+- [2026 House winners]({SITE_URL}/house-winners): who won each U.S. House
+  seat in 2026 and each winner's documented record on AI data centers.
 - [Data center energy and water laws by state]({SITE_URL}/data-center-laws):
   enacted state laws and live bills on rates, grid connection, clean energy,
   water use and reporting, each linked to the official bill page.
@@ -15919,10 +16020,11 @@ def build_open_data():
                          "local news", "story tracker"],
         },
         {
-            "title": "Federal officials & candidates on data centers",
+            "title": "Members of Congress on data centers",
             "desc": ("Every cited bill, letter, hearing question and statement "
-                     "on AI data centers by a sitting U.S. senator or a 2026 "
-                     "Senate or House candidate — one row per item, each with "
+                     "on AI data centers by a sitting U.S. senator, a sitting "
+                     "representative, or someone elected to Congress in 2026 "
+                     "— one row per item, each with "
                      "its source URL, date, and the page it appears on. Also "
                      "an RSS feed of new records."),
             "page": "senators",
@@ -15930,7 +16032,7 @@ def build_open_data():
             "csv": "data/candidate-records.csv",
             "schema": None,
             "count": None,
-            "ds_name": "Federal officials and candidates on AI data centers",
+            "ds_name": "Members of Congress on AI data centers",
             "keywords": ["senator", "data center", "congress", "ratepayer",
                          "2026 election", "voting record"],
         },
@@ -16462,7 +16564,7 @@ def main():
         raise SystemExit("senate winner records invalid:\n  " + "\n  ".join(_sw_problems[:20]))
     (WEB / "senate-winners.html").write_text(build_senate_winners(), encoding="utf-8")
     (WEB / "senators.html").write_text(build_senators(), encoding="utf-8")
-    (WEB / "house-races.html").write_text(build_house_races(), encoding="utf-8")
+    (WEB / "house-winners.html").write_text(build_house_winners(), encoding="utf-8")
     if _LEGISLATION_READY:
         (WEB / "legislation.html").write_text(build_legislation(), encoding="utf-8")
     (WEB / "glossary.html").write_text(build_glossary(), encoding="utf-8")
@@ -16537,7 +16639,7 @@ def main():
              "learn", "puc", "executives", "about", "search",
              "data-centers", "environment", "studies", "complaints",
              "clean-energy-laws", "data-center-laws", "officials",
-             "open-data", "senate-winners", "senators", "house-races",
+             "open-data", "senate-winners", "senators", "house-winners",
              "glossary",
              "companies/", "states/", "blog/", "news/", "videos", "map",
              "changes",

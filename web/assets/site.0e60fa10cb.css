@@ -1,4 +1,7 @@
 
+.cmte{display:inline-block;font-size:11.5px;padding:1px 8px;margin-top:3px;
+  border:1px solid var(--rule);border-radius:999px;color:var(--muted);
+  cursor:help;white-space:nowrap}
 :root { --bg:#0b1220; --card:#121c30; --ink:#eaf0f7; --muted:#93a1b5;
         --teal:#2dd4bf; --amber:#fbbf24; --rule:#22304a;
         --tint:rgba(255,255,255,.04); --tint-md:rgba(255,255,255,.07);

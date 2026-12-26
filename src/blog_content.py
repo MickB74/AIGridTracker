@@ -3487,7 +3487,7 @@ which 595 opposed it or asked for delay
                    " South Jersey district where Vineland sits. What the results show, and"
                    " where they cut against the easy story."),
         "body": """Every seat on the 2026 House ballot now has a result on our
-[House race tracker](/house-races.html): 434 with a winner and six still
+[House race tracker](/house-winners.html): 434 with a winner and six still
 open. Each result links to the page it was read from. Most are news
 organizations' calls. Fifty are marked certified because the state itself
 labels its results official.
@@ -3625,12 +3625,12 @@ Dec. 3 and the state by Dec. 11,
 The federal government does not decide whether a data center gets built in
 a given county. The county does. But Congress sets the rules for who pays for
 the transmission lines, and that is the part that shows up on residential
-bills. The [House tracker](/house-races.html) lists each member's cited
+bills. The [House tracker](/house-winners.html) lists each member's cited
 record and the date we read it.
 
 ## See also
 
-- [2026 House race tracker](/house-races.html): all 440 seats, results and
+- [2026 House race tracker](/house-winners.html): all 440 seats, results and
   cited positions.
 - [Nine Senate Seats Flipped. Here Is What the Winners Put in Writing About Data Centers.](/blog/senate-results-data-center-promises-2026)
 - [Officials scorecard](/scorecard.html): votes and signed laws, graded.
@@ -6751,7 +6751,7 @@ San Francisco Supervisor Shamann Walton is [expected to introduce](https://missi
 
 ---
 
-*See also: [California state briefing](../states/california) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-races) · [Senate tracker](../senators)*
+*See also: [California state briefing](../states/california) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-winners) · [Senate tracker](../senators)*
 """,
     },
     {
@@ -6967,7 +6967,7 @@ The already-approved project is not affected by the moratorium. The 180-day cloc
 
 Michigan's House delegation split cleanly on the OBBBA's AI preemption provision (SEC. 43201) — a 10-year ban on state and local enforcement of any law regulating AI systems, broad enough to cover data center zoning. All seven Republicans voted yes; all Democrats voted no. [The Senate stripped it 99-1.](https://clerk.house.gov/Votes/2025145)
 
-What happened next is the interesting part. Our [House race tracker](../house-races) now carries records for five Michigan members:
+What happened next is the interesting part. Our [House race tracker](../house-winners) now carries records for five Michigan members:
 
 **Rep. Rashida Tlaib (MI-12)** introduced [H.R. 9939](https://tlaib.house.gov/posts/rep-tlaib-introduces-a-bill-to-ban-ai-data-centers-on-federal-lands), permanently banning AI data centers over 20 MW on federal lands, and cosponsored [H.R. 8488](https://www.congress.gov/bill/119th-congress/house-bill/8488/text), a site-selection transparency act. She also [issued a statement](https://tlaib.house.gov/posts/tlaib-statement-on-ai-data-center-vote-in-southfield) opposing a Southfield data center, citing residents' concerns about a 267% electricity cost increase.
 
@@ -6989,7 +6989,7 @@ The gubernatorial race adds another dimension. With John James running on local 
 
 ---
 
-*See also: [Michigan state briefing](../states/michigan) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-races)*
+*See also: [Michigan state briefing](../states/michigan) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-winners)*
 """,
     },
     {
@@ -7043,7 +7043,7 @@ Meanwhile, several communities are pushing ballot questions of their own. The Oh
 
 ## Ohio's congressional delegation is split
 
-Six of Ohio's 15 U.S. House members have taken documented positions on data center policy, and they divide neatly into three camps. Our [House race tracker](../house-races) carries each record with its source.
+Six of Ohio's 15 U.S. House members have taken documented positions on data center policy, and they divide neatly into three camps. Our [House race tracker](../house-winners) carries each record with its source.
 
 **Guardrails**: Rep. Greg Landsman (OH-1) has introduced [three separate bills](https://landsman.house.gov/posts/landsman-introduced-third-ai-data-center-bill-in-congress) — a FERC cost-shifting study, the [No Harm Data Centers Act](https://landsman.house.gov/posts/landsman-leads-new-bill-requiring-big-tech-to-pay-for-data-centers-and-no-ndas) (which would ban NDAs between developers and elected officials), and an EPA environmental study. Rep. Emilia Sykes (OH-13) has pushed for consumer protections at [House Science Committee hearings](https://sykes.house.gov/media/press-releases/ranking-member-sykes-presses-for-consumer-protections-as-data-centers-expand-across-ohio) and added data center water-study provisions to the [Water Resources Development Act](https://sykes.house.gov/media/press-releases/rep-sykes-advances-bipartisan-water-infrastructure-bill-with-key-wins-for-northeast-ohio). Rep. Marcy Kaptur (OH-9) [warned on the House floor](https://kaptur.house.gov/media-center/press-releases/ranking-member-kaptur-floor-remarks-2026-energy-and-water-development) that unchecked data center growth could raise average U.S. electricity costs by 8% by 2030.
 
@@ -7059,7 +7059,7 @@ The state's Joint Data Center Committee hearings are the other pressure point. T
 
 ---
 
-*See also: [Ohio state briefing](../states/ohio) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-races)*
+*See also: [Ohio state briefing](../states/ohio) · [National moratorium tracker](../moratoriums) · [House race tracker](../house-winners)*
 """,
     },
     {

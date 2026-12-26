@@ -207,7 +207,14 @@ its own constants.
     request), which reads `#write-<st>` from the URL so state pages can
     deep-link into it pre-filled.
   - `HOUSE_RACES_2026` — the 2026 U.S. House ballot: 435 voting districts
-    plus 5 non-voting delegates, 1,161 filed candidates. **The roster lives in
+    plus 5 non-voting delegates, 1,161 filed candidates. **The race page
+    was retired on 2026-12-19**: `house-races.html` redirects to
+    `house-winners.html` (`build_house_winners()`), which shows only who won
+    each seat and, until the new Congress is seated on 2027-01-03, the
+    member who still holds it (`_hw_rows()`, `_HOUSE_SEATED`). State pages
+    and the records download follow the same rule. Losing candidates stay
+    in the data for the roster/result join but are not published; do not
+    rebuild the candidate tables. **The roster lives in
     `data/house_races_2026.json`, not in Python** — 440 districts is ~2,500
     lines of pure roster, and inlining it the way `senate_races.py` does would
     bury the curated part under data nobody hand-edits. Only `AI_RECORDS`,
@@ -217,6 +224,18 @@ its own constants.
     primary-sourced roster, per-item `source` + `date`, full-name keys,
     `unrecorded` for silence. Coverage starts near zero by construction and the
     page says so — this is a complete *ballot* with an almost-empty *record*.
+  - **Committee seats and recorded votes** (added 2026-12-19) live in
+    `data/committees.json` (`scripts/refresh_committees.py`) and
+    `data/roll_calls.json` (`scripts/refresh_roll_calls.py`), both keyed by
+    bioguide ID and rendered on `senators.html`, `house-winners.html` and
+    the state pages (`_committee_flags()`, `_vote_lines()`). A committee
+    seat is jurisdiction, not a position: it renders as an outlined label,
+    never a grade. A vote is shown as cast, linked to the chamber's own
+    roll call, and belongs to whoever held the seat that day, so a seat
+    that changed hands shows it under the outgoing member's name. The vote
+    list is curated by hand in the script; add one only after reading the
+    roll call, and label cloture and other procedural votes as procedural.
+    Neither script is wired into CI.
   - **Election results** live in `data/election_results_2026.json`, not on
     either roster: `{"senate": {"TX": {...}}, "house": {"TX-33": {...}}}`,
     loaded by `race_common.load_results()` and attached to each race as
