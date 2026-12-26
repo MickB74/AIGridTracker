@@ -8223,11 +8223,11 @@ def build_moratoriums():
 </section>
 """
     return page(
-        (f"Data center moratoriums by state: {enacted} in force "
+        (f"Data center moratorium tracker: {enacted} in force "
          f"({_build_dt.date.today().strftime('%b %Y')})"),
-        f"As of {BUILD_DATE_LONG}: {total} data center moratoriums and "
-        f"community actions across {n_states} states, {enacted} in force, "
-        f"each with a primary source and end date.",
+        f"Search {total} data center moratoriums and local pauses across "
+        f"{n_states} states by county or town. {enacted} are in force as of "
+        f"{BUILD_DATE_LONG}. Updated daily.",
         body, f"{SITE_URL}/moratoriums",
         og_image=_og_image("moratoriums"), modified=BUILD_DATE,
         og_extra='<link rel="alternate" type="application/rss+xml" '
@@ -9520,11 +9520,11 @@ def _project_plain_size(p):
 # description (<=155), h1, lede (plain text, replaces the `note` lede).
 PROJECT_SEO = {
     "meta-prometheus": {
-        "title": "Meta Prometheus Data Center in New Albany, Ohio: Power Use",
+        "title": "Meta Prometheus Data Center, Ohio: Status, Size and Power",
         "description": (
-            "Meta's Prometheus AI supercluster in New Albany, Ohio: how much "
-            "power it uses, its on-site gas plants, nuclear deals and a "
-            "sourced timeline of every step."),
+            "Is Meta's Prometheus AI data center in New Albany, Ohio built? "
+            "Its status, size{epoch_mw_paren}, on-site gas plants, tax "
+            "breaks and sourced timeline."),
         "h1": "Meta Prometheus data center, New Albany, Ohio",
         "lede": (
             "Prometheus is Meta's first AI supercluster, which Meta describes "
@@ -9597,7 +9597,10 @@ def _seo_text(text, pid):
     now = _epoch_now(pid)
     sentence = (f"Epoch AI estimates about {now[0]} of IT power online today."
                 if now else "")
-    return " ".join(text.replace("{epoch_sentence}", sentence).split())
+    paren = f" ({now[0]} per Epoch AI)" if now else ""
+    text = text.replace("{epoch_sentence}", sentence)
+    text = text.replace("{epoch_mw_paren}", paren)
+    return " ".join(text.split())
 
 
 def _project_faq(seo, pid=""):
@@ -10283,7 +10286,8 @@ def build_project_page(p, news_group=None):
 """
     return page(
         seo.get("title") or _project_title(p, status["stage"]),
-        seo.get("description") or _project_description(p, status),
+        _seo_text(seo["description"], pid) if seo.get("description")
+        else _project_description(p, status),
         body, f"{SITE_URL}/projects/{pid}", depth=1,
         modified=BUILD_DATE,
         og_image=_og_image(f"state-{slugify(state_name)}"),
