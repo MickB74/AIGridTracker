@@ -64,6 +64,350 @@ cloud provider, data-center developer, or advocacy group.
 
 BLOG_STORIES = [
     {
+        "id": "week-in-review-2026-12-27",
+        "art": "review",
+        "section": "stories",
+        "title": (
+            "Week in Review: Massillon Votes 9-0 Against a Data Center by "
+            "Its High School, Spartanburg Approves a Seventh Under Its "
+            "Moratorium's Own Exemptions, and Georgia Opens the First "
+            "County Vote to Undo a Data Center Rezoning"
+        ),
+        "seo_title": "Massillon's 9-0 vote, Georgia referendum: week review",
+        "date": _dt.date(2026, 12, 27),
+        "author": "GridWatch AI",
+        "tags": ["week in review", "moratorium", "Ohio", "South Carolina",
+                 "Georgia", "Virginia", "Michigan", "Minnesota", "community",
+                 "zoning"],
+        "summary": (
+            "Massillon, Ohio's city council needed a supermajority to kill "
+            "a data center rezoning across from its high school, and got "
+            "there 9-0. Spartanburg County, South Carolina approved its "
+            "seventh data center in five weeks under exemptions written "
+            "into the same moratorium that was supposed to pause its "
+            "growth, and Coweta County, Georgia opened early voting in "
+            "what may be the first U.S. county referendum to undo a data "
+            "center's zoning approval. Plus: a fourth company sues Loudoun "
+            "County over its data center pause, Solon Township's zoning "
+            "ordinance fails to clear a seventh draft, and St. Cloud, "
+            "Minnesota passes a moratorium before a single data center has "
+            "even applied."
+        ),
+        "body": """
+Welcome back to the GridWatch AI Week in Review — our Sunday roundup of the
+most important data center stories from the past seven days, and what they
+mean for communities. This week's throughline is how much daylight there
+can be between a rule on paper and what it actually stops: a planning
+commission's recommendation that still needed a unanimous council vote to
+beat, a moratorium whose own exemptions let seven projects through anyway,
+and a referendum built to settle by ballot a fight that, elsewhere this
+week, is still being fought in a courtroom or a committee room.
+
+---
+
+### 1. Massillon, Ohio: City Council votes 9-0 against a data center across from its high school
+
+**What happened:** On Dec. 21, Massillon City Council voted 9-0 to reject
+Ordinance 106-2026, a rezoning of roughly 10 acres across from Washington
+High School that would have cleared the way for a data center proposed by
+developer LEG Centrum with electricity demand of up to 40 megawatts,
+according to
+[News 5 Cleveland (WEWS)](https://www.news5cleveland.com/news/local-news/oh-stark/massillon-city-council-unanimously-rejects-rezoning-for-proposed-data-center-near-washington-high-school).
+Because the city's Planning Commission had endorsed the rezoning 6-0 in
+October, defeating it required a three-fourths supermajority of the
+nine-member council — so the unanimous vote wasn't just a win, it was the
+only vote count that could have stopped the project. Ward 3 Councilman
+Michael Gregg said he remains "extremely pro-data center" and wants
+Massillon's "community and the citizens to benefit from the positive
+things data centers can bring," but voted no anyway; Councilwoman-at-large
+Holly Bryan-Huth said she didn't believe "any kind of data center would
+need to be right across from our campus." LEG Centrum called it a missed
+"great opportunity."
+
+**Why it matters:** The decision doesn't ban data centers citywide — it
+stops this one site, across from a high school — and council members have
+said they may revisit the city's data-center zoning rules in 2027 to
+decide what, if anything, belongs in Massillon's light-industrial
+districts instead. For now, nothing is built or approved there.
+
+**Context: a favorable planning-commission recommendation raises the bar a
+council has to clear to reverse it.** Many zoning codes, Ohio's among
+them, require a supermajority — often three-fourths — to overturn a
+planning body's recommendation on a rezoning, precisely so a narrow
+council majority can't casually undo a technical body's work. That rule
+cuts both ways: it can protect a developer's win from a council that
+changes its mind, but it also means that when every member opposes a
+project anyway, as Massillon's did, there's no ambiguity about where the
+city stands. Residents fighting a rezoning elsewhere should find out,
+before the vote, whether their own council needs a simple majority or a
+supermajority to go against the planning commission — the number of votes
+needed to win is itself information worth having early. See the
+[Ohio state page](/states/ohio.html), our
+[moratorium tracker](/moratoriums.html), and our look at
+[Ohio's new data center law, HB 176](/blog/ohio-hb-176-data-center-bill-what-it-does-2026).
+
+*Source: [News 5 Cleveland (WEWS), Dec. 22](https://www.news5cleveland.com/news/local-news/oh-stark/massillon-city-council-unanimously-rejects-rezoning-for-proposed-data-center-near-washington-high-school)*
+
+---
+
+### 2. Spartanburg County, South Carolina: the council approves its seventh data center since mid-November — under exemptions to its own moratorium
+
+**What happened:** Spartanburg County Council gave final approval on Dec.
+21 to a data center at 300 Jones Road — a \$1.15 billion conversion of an
+existing cryptocurrency-mining facility into high-performance computing
+space, proposed by SC 1 Mining Site LLC — according to
+[FOX Carolina](https://www.foxcarolina.com/2026/12/22/spartanburg-county-council-gives-final-approval-data-center-300-jones-road/).
+It was the seventh data center project the council has approved since
+Nov. 16 — three of them on Dec. 14 alone, all unanimous — even though the
+county has had a 12-month moratorium on new data center applications in
+place since Sept. 21, as
+[FOX Carolina reported](https://www.foxcarolina.com/2026/09/22/spartanburg-county-council-passes-data-center-moratorium-with-several-amendments/)
+when the moratorium passed. Every one of the seven has moved forward under
+one of two exemptions written into the moratorium itself: one for
+applications already filed before it took effect, and a second, broader
+carve-out for qualifying projects in named industrial parks or on former
+industrial sites, so long as data storage and processing is the primary
+use and capacity stays at or below 65 IT megawatts — which is how the
+Jones Road site, a former mining facility, qualified. At the Jones Road
+hearing, most speakers objected, including to the timing of a vote held
+five days before Christmas and to questions about the facility's water
+use that went unanswered, FOX Carolina reported.
+[404 Media](https://404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers)
+has described the pattern as the county "bypassing" its own pause.
+
+**Why it matters:** A moratorium residents were told would pause the
+county's data center growth has, in practice, paused almost none of it.
+Seven approvals in five weeks under a rule with a headline ban is the
+clearest sign yet that whatever protection the moratorium offers lives in
+its exemption language, not its title.
+
+**Context: a moratorium's exemptions decide what it actually stops.**
+Spartanburg's ordinance formally bars new data center applications, but
+its carve-out for qualifying projects on existing industrial sites, capped
+at 65 megawatts, describes exactly the kind of project that's easiest to
+bring forward quickly — a conversion of an already-permitted industrial
+facility, not a greenfield campus. Before taking a county's moratorium as
+a reason to stop watching its agenda, read the ordinance's exemption
+section, not just its headline ban; the exemptions are usually where the
+real policy lives. See the
+[South Carolina state page](/states/south-carolina.html), the
+[community page for Spartanburg County](/communities/spartanburg-county-sc.html),
+and our [moratorium tracker](/moratoriums.html).
+
+*Sources: [FOX Carolina, Dec. 22](https://www.foxcarolina.com/2026/12/22/spartanburg-county-council-gives-final-approval-data-center-300-jones-road/);
+[FOX Carolina, Sept. 22](https://www.foxcarolina.com/2026/09/22/spartanburg-county-council-passes-data-center-moratorium-with-several-amendments/);
+[404 Media](https://404media.co/south-carolina-county-bypasses-moratorium-approves-3-new-data-centers)*
+
+---
+
+### 3. Coweta County, Georgia: early voting opens in what may be the first U.S. county referendum to undo a data center rezoning
+
+**What happened:** Early voting began Dec. 21 in Coweta County, Georgia on
+a referendum that could overturn the county's approval of Project Sail, a
+roughly \$17 billion data center campus planned for about 800 acres of
+forest, with the vote itself set for Jan. 12, according to
+[DeSmog](https://www.desmog.com/2026/12/21/first-u-s-county-data-center-referendum-begins-in-georgia/)
+and
+[Atlanta News First](https://www.atlantanewsfirst.com/2026/11/26/coweta-county-voters-decide-jan-12-17-billion-data-center-project/).
+County commissioners approved Project Sail's rezoning on a 3-2 vote in
+April, over planning staff's own finding that the proposal didn't match
+the county's comprehensive land-use plan, the
+[Atlanta Journal-Constitution reported](https://www.ajc.com/business/2026/04/coweta-votes-to-turn-this-800-acre-forest-into-17b-data-center-campus)
+at the time. Opponents gathered enough signatures under Georgia law, which
+lets residents of counties over 50,000 people force a referendum on a
+county decision with signatures from at least 10% of registered voters, to
+put the approval itself back on the ballot: a "yes" vote repeals the
+rezoning and bans data centers in the county outright, while a "no" vote
+leaves it and the existing rules in place, per DeSmog. A federal court
+separately dismissed a lawsuit — brought by landowners tied to a different
+proposal, Project Pegasus — that sought to block the referendum from
+happening at all, Atlanta News First reported.
+
+**Why it matters:** This is, by DeSmog's account, the first time a U.S.
+county's voters have been asked to directly overturn a data center
+rezoning at the ballot box, rather than through a council re-vote or a
+courtroom ruling. A repeal would hand opponents elsewhere a template;
+a defeat would show that forcing the vote isn't the same as winning it.
+
+**Context: a citizen referendum and a council re-vote settle a fight
+differently, even when they reach the same result.** A council can revisit
+its own decision — the way Louisville traded its moratorium for a size cap,
+or Lansing's board rescinded its own ban, both of which we've covered —
+because the same body that decided stays in charge of deciding again.
+Georgia's petition-triggered referendum law bypasses that body entirely and
+puts the question straight to registered voters, which means a future
+commission can't simply revisit the outcome at its next meeting the way it
+could its own vote. Whether that makes Coweta's result more durable than a
+council decision is exactly what the next few years will test — but the
+mechanism itself, not just the outcome, is why other counties are watching
+Jan. 12. See the [Georgia state page](/states/georgia.html), the
+[community page for Coweta County](/communities/coweta-county-ga.html), and
+our [moratorium tracker](/moratoriums.html).
+
+*Sources: [DeSmog, Dec. 21](https://www.desmog.com/2026/12/21/first-u-s-county-data-center-referendum-begins-in-georgia/);
+[Atlanta News First, Nov. 26](https://www.atlantanewsfirst.com/2026/11/26/coweta-county-voters-decide-jan-12-17-billion-data-center-project/);
+[Atlanta Journal-Constitution, April 2026](https://www.ajc.com/business/2026/04/coweta-votes-to-turn-this-800-acre-forest-into-17b-data-center-campus)*
+
+---
+
+### 4. Loudoun County, Virginia: a fourth company sues over the data center pause — this time attacking the pause itself
+
+**What happened:** US Kincora Purchaser LLC, an entity affiliated with
+Corscale Data Centers and Affinius Capital, has sued Loudoun County
+alleging that its pause on new data center and substation applications
+amounts to an illegal moratorium under Virginia law, which bars localities
+from enacting them, according to
+[Patch](https://patch.com/virginia/ashburn/loudoun-county-faces-fourth-lawsuit-over-data-center-development-restrictions)
+and
+[Bisnow](https://www.bisnow.com/news/washington-dc/data-center/prologis-equinix-caught-in-crosshairs-of-loudoun-s-data-center-pause).
+It's the fourth company to sue the county since the Board of Supervisors
+approved the pause on Nov. 17, and the first to challenge the pause's
+legality directly rather than a specific denial: Quantum Park LLC and OX
+LLC are separately seeking a combined \$344 million over the county's
+denial of two data center buildings and a substation, and Stack
+Infrastructure has sued over a denied substation, according to
+[WJLA](https://wjla.com/news/local/story/data-center-loudoun-county-lawsuit-substation-pause-board-of-supervisors-damages-ox-quantum-park-virginia-moratorium-land-use-taxes-complaints-public-technology).
+Kincora's own project — an 80-megawatt data center in Sterling — is one of
+28 pending legislative applications Bisnow has identified as affected by
+the pause, the largest single share, seven, belonging to Prologis. County
+Attorney Leo Rogers has told Bisnow the pause is legal but acknowledged a
+"real threat of litigation" from applicants.
+
+**Why it matters:** Four lawsuits in about five weeks, against the county
+widely considered the most important address for data centers in the
+country, means the question of whether a "pause" on processing
+applications is legally different from a banned "moratorium" is no longer
+academic — it's now in front of a judge, with hundreds of millions of
+dollars attached.
+
+**Context: what a local government calls its own policy is an argument,
+not a fact a court has to accept.** Virginia law bars localities from
+enacting outright moratoria on land-use applications, which is exactly why
+Loudoun structured its action as a temporary "pause" on processing rather
+than a formal ban. We saw the same move, with the opposite framing
+problem, in Newark's one-year "moratorium" running up against New Jersey's
+six-month statutory limit, which we
+[covered Dec. 19](/blog/newark-one-year-data-center-moratorium-six-month-law-2026).
+Whichever word a county picks for its own policy, what a court decides it
+functions like is the only thing that actually matters once it's
+challenged. See the [Virginia state page](/states/virginia.html), the
+[community page for Loudoun County](/communities/loudoun-county-va.html),
+and our moratorium tracker.
+
+*Sources: [Patch, Dec. 23](https://patch.com/virginia/ashburn/loudoun-county-faces-fourth-lawsuit-over-data-center-development-restrictions);
+[Bisnow](https://www.bisnow.com/news/washington-dc/data-center/prologis-equinix-caught-in-crosshairs-of-loudoun-s-data-center-pause);
+[WJLA](https://wjla.com/news/local/story/data-center-loudoun-county-lawsuit-substation-pause-board-of-supervisors-damages-ox-quantum-park-virginia-moratorium-land-use-taxes-complaints-public-technology)*
+
+---
+
+### 5. Solon Township, Michigan: residents reject a zoning ordinance's seventh draft as still not enough
+
+**What happened:** Hundreds of Solon Township residents turned out Dec. 18
+to oppose the seventh draft of the township's proposed data center zoning
+ordinance, telling commissioners it still doesn't go far enough on lot
+size and setbacks, according to
+[FOX 17 (Grand Rapids)](https://www.fox17online.com/news/local-news/grand-rapids/solon-township-neighbors-push-back-on-seventh-draft-of-data-center-zoning-ordinance-call-for-stronger-rules).
+Commissioners didn't vote on the draft or announce when they'd take it up
+again. The township's six-month data center moratorium, adopted in part to
+give commissioners time to write permanent rules, expired in August; a
+fifth draft was tabled that same month, and the ordinance has since gone
+through a sixth and now seventh version without reaching a vote.
+
+**Why it matters:** Seven drafts without a vote, after the moratorium
+meant to produce one has already lapsed, means Solon Township currently
+has no zoning rule written specifically for data centers at all — not a
+weak one, none. Whatever eventually passes will apply only to proposals
+not yet filed; anything submitted in the meantime is evaluated under
+whatever general zoning predates the fight.
+
+**Context: when a moratorium expires before the rule it was meant to
+produce, the gap is filled by whatever zoning already existed, not by a
+regulatory vacuum.** A moratorium buys time to write a new rule; it
+doesn't extend itself once its clock runs out, and Solon Township's has
+now run out without a replacement reaching a vote twice over. That matters
+because of what fills the gap: general industrial or commercial zoning
+language usually written with a warehouse or a factory in mind, not a
+server hall's water and power draw. A draft that keeps failing to clear
+committee is, in the meantime, not law — which is a different thing from
+there being no applicable rule at all. See the
+[Michigan state page](/states/michigan.html), the
+[community page for Solon Township](/communities/solon-township-mi.html),
+and our [moratorium tracker](/moratoriums.html).
+
+*Source: [FOX 17 (Grand Rapids), Dec. 19](https://www.fox17online.com/news/local-news/grand-rapids/solon-township-neighbors-push-back-on-seventh-draft-of-data-center-zoning-ordinance-call-for-stronger-rules)*
+
+---
+
+### 6. St. Cloud, Minnesota: the council reverses course and passes a one-year data center moratorium, 7-0
+
+**What happened:** St. Cloud City Council voted 7-0 on Dec. 21 to adopt a
+one-year moratorium on new data center land-use applications and most
+building permits, according to
+[KNSI](https://knsiradio.com/2026/12/21/st-cloud-city-council-approves-one-year-data-center-moratorium-in-7-0-vote/)
+and [WJON](https://wjon.com/st-cloud-data-center-moratorium-2/). It's a
+reversal of sorts: in November, the same council split 4-3 just to agree
+to consider a moratorium at all, after voting down a separate set of
+proposed data center rules outright. The moratorium takes effect 30 days
+after the vote — around Jan. 20, 2027 — and ends automatically once the
+city adopts permanent rules, or after a year if it doesn't; extending it
+further would require another council vote. Community Development
+Director Matt Glaesman said developers have inquired about sites in the
+city, but no formal large-scale data center proposal has actually been
+filed. St. Cloud joins neighboring Waite Park and St. Joseph, both of
+which already passed their own one-year moratoriums.
+
+**Why it matters:** St. Cloud passed its pause before a single application
+was on file — the opposite sequence from Massillon's high-school rezoning
+fight or Spartanburg's exemption-driven approvals above, both of which
+show what happens once a specific project is already moving through a
+process built for something else.
+
+**Context: whether a moratorium arrives before or after a specific project
+is filed changes who it's actually protecting.** A pause adopted
+preemptively, like St. Cloud's, gives a city time to write rules without an
+active applicant's clock running or one site's politics distorting the
+debate. A pause adopted in reaction to a filed or rumored project — the
+more common pattern across this site's moratorium tracker — has to move
+fast enough to freeze that specific application before it's approved, and
+often arrives too late to do even that. Both are legal uses of the same
+tool; only one of them is actually ahead of the problem it's meant to
+solve. See the [Minnesota state page](/states/minnesota.html), the
+[community page for St. Cloud](/communities/st-cloud-mn.html), and our
+[moratorium tracker](/moratoriums.html).
+
+*Sources: [KNSI, Dec. 21](https://knsiradio.com/2026/12/21/st-cloud-city-council-approves-one-year-data-center-moratorium-in-7-0-vote/);
+[WJON](https://wjon.com/st-cloud-data-center-moratorium-2/)*
+
+---
+
+### What to watch next week
+
+- **Massillon, OH** — whether LEG Centrum appeals, refiles elsewhere in the
+  city, or whether council follows through on revisiting data-center
+  zoning for light-industrial land in 2027
+- **Spartanburg County, SC** — whether more projects move forward under
+  the moratorium's exemptions before it expires in June 2027, and whether
+  critics succeed in narrowing the carve-outs
+- **Coweta County, GA** — the Jan. 12 referendum vote itself, and the
+  turnout and margin
+- **Loudoun County, VA** — whether more of the 28 paused applications turn
+  into lawsuits, and any court ruling on whether the pause functions as an
+  illegal moratorium
+- **Solon Township, MI** — whether commissioners schedule a vote on the
+  seventh draft, or produce an eighth
+- **St. Cloud, MN** — the Jan. 20, 2027 effective date, and whether the
+  city starts drafting permanent rules before the moratorium's one-year
+  clock runs out
+
+---
+
+*Every Sunday we cover the week's most important data center stories,
+and explain the underlying concepts. Know
+a story we should cover? Reach out at hello@aigridwatch.com or sign up for
+the newsletter below.*
+""",
+    },
+    {
         "id": "new-york-data-center-law-signed-20-mw-text-36-mw-deal-2026",
         "art": "moratorium",
         "section": "stories",
