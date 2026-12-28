@@ -1314,5 +1314,12 @@
     "locality": "Sedgwick County, KS",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2026-12-28",
+    "id": "logan-ut",
+    "locality": "Logan, UT",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
   }
 ]
