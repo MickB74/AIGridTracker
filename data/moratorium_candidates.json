@@ -42838,7 +42838,7 @@
       "guess_state": null,
       "query": "data center moratorium city council",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-28",
       "status": "new",
       "origin": "news-scan"
     },
@@ -47414,7 +47414,7 @@
       "guess_state": null,
       "query": "data center moratorium city council",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "status": "new",
       "origin": "news-scan"
     },
@@ -47453,7 +47453,7 @@
       "guess_state": null,
       "query": "data center moratorium city council",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "status": "new",
       "origin": "news-scan"
     },
@@ -47531,7 +47531,7 @@
       "guess_state": null,
       "query": "data center ban zoning ordinance town board",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
       "status": "new",
       "origin": "news-scan"
     },
@@ -49289,6 +49289,45 @@
       "last_seen": "2026-12-28",
       "status": "new",
       "origin": "archive-sweep"
+    },
+    {
+      "title": "Osage County Commissioners Extend Data Center Moratorium",
+      "outlet": "Bartlesville Radio",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZE9ocDlhUFN4SE84VHdSWHFTNUFaaEdJMHhjaDd3T3VpSm1EUUVfVXplMEtlU2JiYkt1Q1BJdGJlRktjVmxhSjJSb2NDZVdBdC13M2dyOXNhc2wyT1lzQk1rY0Z6c2loWGIwdUNnTGtTNkUxR1BrT0VVWk5aMjFudWxBMlpCYUlOY2s1Z19uWHhUSXc0cHM5VThfQVhOS0lzVmRJN3RmT0kwakdnWUtPa2pLZURndzl4UndiOFVuZThOS09oUU1pMFVXWGh2WFVvSi00RURiVFRpSkFzU2c?oc=5",
+      "published": "Mon, 21 Dec 2026",
+      "guess_locality": "Osage",
+      "guess_state": null,
+      "query": "data center moratorium county commission approved",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "new",
+      "origin": "news-scan"
+    },
+    {
+      "title": "Okaloosa BCC approves temporary freeze on ‘large-scale’ data centers",
+      "outlet": "Mid Bay News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYkhYdzl0R3p1RERPLWItY09sNmkzVGxEUUdrQkNiekVjbkdCeEVlcXVvUnpFOEJtNHRVM1dhTWdSa1B0enB1YmkzY20wbTVDekR6dFJUVHNlMzRLZzYyd2dTd2c2c0RDSWNfNUkwN1pvRHJ6VFlVMDVGVEZjeXFiWE82a0hucHVKTXZyY3VyWTI4emN6dV9ySVl3?oc=5",
+      "published": "Thu, 10 Dec 2026",
+      "guess_locality": null,
+      "guess_state": null,
+      "query": "data center moratorium county commission approved",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "new",
+      "origin": "news-scan"
+    },
+    {
+      "title": "Top 10 local news stories of 2026: Data center moratorium extended to one year",
+      "outlet": "Herald Bulletin",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQ3hCZHpzUDdYbm8zbU9EU0dkcDY3T054Z3FYRFRaOFU0NnFLMzFLckh2a0hxalVTQW9SZnJ2ZGFqVWNYdlY5cFhnSzl4OHZYU2tNdW04NzFUb2YxbkdVWHJWNDZHYmQ4MWtQVlY2a3VTUjNIWnppYkF1cEtNcE1QVzlWaWUySWd6QVpvNi1uT3N6X2FUdmJPWFp6emY2dExLWXZ1dkZhY2ZGUHI0amtneERQLWR3cnFGd0V2YVNDUi1Rbm5SQW9yd1oyN19tckJYbVVKYzY1dnNYVTdHVzRWMDhRVVdaMVQzTG5QWHNrTHRCb3VnLWtKSFR4ZUNGdDVJdl9WaA?oc=5",
+      "published": "Sat, 26 Dec 2026",
+      "guess_locality": null,
+      "guess_state": null,
+      "query": "data center moratorium extended",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "status": "new",
+      "origin": "news-scan"
     },
     {
       "title": "Marion County Commissioners Direct Staff to Begin 12-Month Data Center Moratorium After Workshop Debate",

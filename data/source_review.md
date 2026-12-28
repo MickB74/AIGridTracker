@@ -1,9 +1,13 @@
 # SOURCES review queue
-_Generated 2026-12-21 · 177 keys_
+_Generated 2026-12-28 · 177 keys_
 
-## dead (3)
+## dead (7)
 - **`ga_house_2024`** — URLError: <urlopen error timed out> · <https://www.house.ga.gov/>
 - **`nuisance_law`** — RemoteDisconnected: Remote end closed connection without response · <https://windhamlaw.com/what-damages-can-you-recover-in-a-data-center-nuisance-lawsuit/>
+- **`sen_rickscott`** — HTTP 404 · <https://www.rickscott.senate.gov/2026/4/sens-rick-scott-roger-marshall-introduce-resolution-supporting-pres-trump-s-ratepayer-protection-pledge>
+- **`tx_sb6`** — URLError: <urlopen error timed out> · <https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB6>
+- **`tx_sb6_2025`** — URLError: <urlopen error timed out> · <https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB6>
+- **`tx_sb6_ll`** — URLError: <urlopen error timed out> · <https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB6>
 - **`usda_land`** — HTTP 404 · <https://www.nass.usda.gov/Publications/Todays_Reports/reports/land0824.pdf>
 
 ## orphan (14)
@@ -22,15 +26,16 @@ _Generated 2026-12-21 · 177 keys_
 - **`usda_quickstats`** — defined but never referenced — delete it or wire it up · <https://quickstats.nass.usda.gov/>
 - **`yahoo_finance`** — defined but never referenced — delete it or wire it up · <https://finance.yahoo.com/>
 
-## flaky (6)
+## flaky (7)
 - **`eia930`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/opendata/browser/electricity/rto/fuel-type-data>
 - **`eia_pilot`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/pressroom/releases/press585.php>
 - **`eia_price_hist`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/electricity/data/state/>
 - **`eia_rates`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a>
 - **`eia_rates_ytd`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b>
 - **`eia_state`** — HTTP 503 — transient, recheck before touching it · <https://www.eia.gov/electricity/state/>
+- **`marcellus_lease`** — HTTP 503 — transient, recheck before touching it · <https://extension.psu.edu/energy/marcellus-shale-and-natural-gas/landowner-leasing-and-royalties>
 
-## blocked (14)
+## blocked (15)
 - **`az_hobbs`** — HTTP 403 — check by hand · <https://news.bloombergtax.com/daily-tax-report-state/arizona-data-center-tax-incentive-pause-signed-by-governor-hobbs>
 - **`btm_gas`** — HTTP 405 — check by hand · <https://naturalgasintel.com/news/on-site-natural-gas-generation-gains-favor-with-hyperscalers-as-bridge-to-grid/>
 - **`datacentermap`** — HTTP 429 — check by hand · <https://www.datacentermap.com/usa/>
@@ -39,6 +44,7 @@ _Generated 2026-12-21 · 177 keys_
 - **`ferc_showcause`** — HTTP 403 — check by hand · <https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration>
 - **`gartner`** — HTTP 403 — check by hand · <https://www.gartner.com/en/newsroom/press-releases/2025-11-17-gartner-says-electricity-demand-for-data-centers-to-grow-16-percent-in-2025-and-double-by-2030>
 - **`iea_2025`** — HTTP 403 — check by hand · <https://www.iea.org/reports/energy-and-ai>
+- **`kleinman`** — HTTP 403 — check by hand · <https://kleinmanenergy.upenn.edu/>
 - **`lbnl`** — HTTP 403 — check by hand · <https://eta.lbl.gov/publications/2024-united-states-data-center-energy>
 - **`reddit`** — HTTP 403 — check by hand · <https://www.reddit.com/>
 - **`sen_fetterman`** — HTTP 403 — check by hand · <https://thehill.com/homenews/senate/5877732-fetterman-ai-data-centers/>
