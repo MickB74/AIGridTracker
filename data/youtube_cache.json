@@ -1,14 +1,6 @@
 {
-  "fetched_at": "2026-12-27T20:34:26.650661+00:00",
+  "fetched_at": "2026-12-28T18:54:23.148456+00:00",
   "items": [
-    {
-      "title": "Can We Agree on 5 Important Issues? Trump, Huang, Data Centers, Teen Mental Health, National Debt",
-      "source": "YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ybWNldGMzcEM5cnlJOVhyY3dnT2RTTVZrZ0Nsd2t0YUY3MkdodVdlelY4azAtMkVjWE9vaUNLT3dYYWw0aXhlSHRiWFE0bTRQcTA4Y3ZB?oc=5",
-      "video_id": "",
-      "published_iso": "2026-12-26T14:00:28+00:00",
-      "states": []
-    },
     {
       "title": "\u201cNow are you finished?\u201d \u201cNO.\u201d Arizonans just fought against a massive Elon Musk data center",
       "source": "More Perfect Union",
@@ -125,6 +117,14 @@
       "states": [
         "Michigan"
       ]
+    },
+    {
+      "title": "AI data center power: from grid to GPU at 800V | PCIM 2026 | ST",
+      "source": "YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEMGxuS1lDeTR2YzJ4dmxtTUsxUUF3RHpxcm5Cell2RHpMWElwS1dIM3c5bkhmVWVBTmlLNXB4N21iM3FoTUZqdlNBUk9GcFBWTzRqQl9R?oc=5",
+      "video_id": "",
+      "published_iso": "2026-07-23T08:47:44+00:00",
+      "states": []
     },
     {
       "title": "Microsoft data center noise in Mount Pleasant, class action lawsuit filed | FOX6 News Milwaukee",
@@ -312,14 +312,6 @@
       "states": []
     },
     {
-      "title": "Inside Google's data centers: Our approach to responsible water use",
-      "source": "YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ULU9LWnBzLWttemljcEhlMFk4UkVBS3NGNWgyQVV6VGNwMEZaY2t6UDhKMm50elA2S3JPcENzYlBERUxvQkNZZ21LLXVDdUt0NFktb0lR?oc=5",
-      "video_id": "",
-      "published_iso": "2025-09-15T13:07:02+00:00",
-      "states": []
-    },
-    {
       "title": "Data Centers' impact on your power grid",
       "source": "YouTube",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fSFJMNVR3SUVhcEJMUXhpUGVTYlBtMFNEX0pPNHROeW1DcVZ3VncwNHVsOWFBaEF5Z2pVQjAtQ1ZWdE9HNjJCdnZmRW9ETF9EcXRDenhR?oc=5",
@@ -336,6 +328,14 @@
       "states": []
     },
     {
+      "title": "Power Distribution for AI Data Centers | Schneider Electric",
+      "source": "YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HV2RUemZTTUROdGptNi1UX1dtR3FPYlhtSDlESUp1ek5LZXQzeW1xcVVHM29iVnBQSWR5R2V4bEVReDRXdEZFTXhuU2VLblRObTVDVUJB?oc=5",
+      "video_id": "",
+      "published_iso": "2025-08-13T13:00:07+00:00",
+      "states": []
+    },
+    {
       "title": "Data Centers and Water Usage",
       "source": "YouTube",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52OERkOVJlajNCNWk1eUtZT1hrbmNHWUxDUmhPVXAxRlk0bWozSkpYNEZvSno0U2d2RnI2eURySXFFS0wxWl92c0ZZWWhnY2w1WjdZenhB?oc=5",
@@ -344,19 +344,19 @@
       "states": []
     },
     {
-      "title": "Powering AI: Data Centers\u2019 Growing Need for Energy and What it Means for the Grid",
-      "source": "YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fRk9FT2dvZU95YXVaYnVLaVQzVWhZNXZTZlhINjROUGJ6NF9FNUF4VGtGOWlQRXZ6YURYcXR0YXVqYXN3cHVfSTBTY2xCTmE0WGkyd1R3?oc=5",
-      "video_id": "",
-      "published_iso": "2025-07-09T13:59:00+00:00",
-      "states": []
-    },
-    {
       "title": "Datacenter Impacts on Municipal Energy, Water, and Air Systems",
       "source": "YouTube",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtYnFkMWN0ODJLa09oTzB6dURBeEpTbk1hWVV4RHBZYXptUDMwNWdkOUtpZ3FhckRRbVhKRzVzUkd4eXRSR2ZQS1RENnRBeHNnQjZzNWV3?oc=5",
       "video_id": "",
       "published_iso": "2025-06-13T11:36:38+00:00",
+      "states": []
+    },
+    {
+      "title": "Data Center Interconnection: Why the Grid Can't Keep Up | AEIC with Dr. Elizabeth Cook",
+      "source": "YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nQ1B5Q0tPY1RsOV95LUdrTDZFbkxmaTdHWlhpOE9oQ29mSVVXMThLV0V2eThSWTNqVFRVNXZhTmNXbVdNVm9wcmdXM1FjSk5hdnVseU1B?oc=5",
+      "video_id": "",
+      "published_iso": "2025-03-25T15:41:16+00:00",
       "states": []
     },
     {
