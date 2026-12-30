@@ -64,6 +64,86 @@ cloud provider, data-center developer, or advocacy group.
 
 BLOG_STORIES = [
     {
+        "id": "de-soto-kansas-data-center-petition-rejected-resolution-2112-2026",
+        "art": "oversight",
+        "section": "stories",
+        "title": (
+            "De Soto's Data Center Petition Cleared the Signature Count by 11. "
+            "The City Threw It Out Over a Missouri Notary, a Missing Sentence "
+            "and Two Projects It Had Already Approved."
+        ),
+        "seo_title": "De Soto, Kansas Data Center Ban Petition Ruled Invalid",
+        "date": _dt.date(2026, 12, 30),
+        "author": "GridWatch AI",
+        "tags": ["Kansas", "De Soto", "Citizen Petition", "Digital Realty",
+                 "Beale Infrastructure", "Edgerton", "El Dorado"],
+        "summary": (
+            "On December 29 the De Soto, Kansas City Council declared a "
+            "citizen petition to ban large data centers invalid instead of "
+            "adopting it or sending it to voters. The city's "
+            "resolution gives three separate reasons, and each one is a "
+            "lesson for the next Kansas town that tries the same route. No "
+            "court has reviewed any of them yet."
+        ),
+        "body": """
+On Tuesday, December 29, the De Soto, Kansas City Council held a special meeting with one item on the [agenda](https://www.desotoks.us/AgendaCenter/ViewFile/Agenda/_12292026-699): a citizen petition asking the city to ban "high impact" data centers or put the ban to a public vote. The council did neither. It [declared the petition invalid](https://www2.ljworld.com/news/general-news/2026/dec/29/de-soto-city-council-declare-citizen-led-petition-to-ban-data-centers-invalid/), by adopting a resolution the city attorney had drafted.
+
+Residents in Edgerton, El Dorado and Emporia used the same state initiative statute against data centers earlier this year. In all three, the question of whether the petition could go forward went to a judge. In De Soto, so far, only the city has answered it. This post walks through what the city's own documents say, because the reasons it gave are the ones every later petition in Kansas will be tested against.
+
+## What the petition asked for
+
+Kansas law, [K.S.A. 12-3013](https://www.ksrevisor.gov/statutes/chapters/ch12/012_030_0013.html), lets city voters propose an ordinance by petition. If enough qualified electors sign, the governing body must either pass the ordinance "without alteration" within 20 days of the clerk's certificate or call an election on it. An ordinance adopted this way cannot be repealed or amended by the council for 10 years. The statute does not apply to "administrative ordinances" or to ordinances subject to an election under another statute.
+
+The De Soto petition, reproduced in the [city's meeting packet](https://drive.google.com/file/d/1hNwPS389ly3EolwqZ1JZGG8DO54ZlWiZ/view), would prohibit installing or operating any data center campus expected to draw 10 megawatts or more, anywhere in the city, including land annexed later. It defines "install and operate" to include "expanding, or modifying."
+
+The timing matters. According to the [resolution](https://drive.google.com/file/d/1LYeUmbAONWh3A1g9f_pn-NboQdrw9bRa/view), the petition was filed with the city clerk on December 3, 2026. That is the same day the council [voted 5-0](https://johnsoncountypost.com/2026/12/10/digital-realty-data-center-de-soto-303639/) to approve a 20-year tax increment financing deal for Digital Realty's campus at Astra Enterprise Park, a project the Johnson County Post reports at $7.5 billion. By then the planning commission had approved Digital Realty's Phase 1 site plan on September 22 and Phase 2 on November 24, and a second developer, Beale Infrastructure, had site plan approval from April 2026 and was already building, the resolution says.
+
+## Reason one: 15 signatures and a notary from across the state line
+
+The petition needed 620 valid signatures. The Johnson County Election Office first reported 627 accepted out of 731 on December 14. After the city attorney questioned the count, the office issued an amended determination on December 22: 631 accepted out of 728. That is a cushion of 11.
+
+The city attorney, Patrick Reavey, wrote in his [memo to the council](https://drive.google.com/file/d/1hNwPS389ly3EolwqZ1JZGG8DO54ZlWiZ/view) that 15 of the accepted signatures sit on two petition pages whose circulator affidavits were sworn in Kansas before a notary commissioned in Jackson County, Missouri. His position is that a Missouri notary cannot administer an oath in Kansas, so those two pages were never verified and their 15 signatures do not count. Remove them and the petition has 616, four short.
+
+The Election Office did not endorse or reject that argument. Its [December 22 letter](https://drive.google.com/file/d/1vNB5JITZnarckPQ4XMXY6PVwrYWUasnG/view) says the commissioner's role "is limited to the verification of signatures" and that it is the city's responsibility to determine the petition's legal sufficiency.
+
+## Reason two: the sheets people signed were not the form the county reviewed
+
+This one would sink the petition even if every signature counted, on the city's reading.
+
+Kansas petition law requires a specific first-person statement above the signature lines: that the signer personally signed, is a registered elector of the state and the city, and has written a correct address. Before circulating, the organizers sent their form to the Johnson County counselor, as the law requires. The counselor's [September 1 advisory opinion](https://drive.google.com/file/d/1JFYbxenJUAB3FnVrcj44q1Fu6LcdNnGo/view) noted that the form appeared to include "the recital required for all petition signers."
+
+The resolution says the sheets actually circulated were a different layout, with ten signature rows instead of eight, and that the recital had been replaced by a repeat of the petition's opening sentence. It counts 79 signature sheets in the 189-page filing and says the recital appears on none of them. Local TV coverage described this as [six missing words](https://www.kmbc.com/article/de-soto-city-council-rejects-data-center-ban-petition/74814420); the resolution describes the whole recital as absent.
+
+Note what the county opinion did and did not cover. It says in plain terms that it is limited to the legality of the form of the question, and that it does not address whether the ordinance is legislative or administrative.
+
+## Reason three: the city says the ban is administrative, because the projects are already approved
+
+This is the argument that reaches beyond De Soto. Under Kansas case law, voters can initiate legislative ordinances, meaning new general policy, but not administrative ones that carry out or undo decisions already made.
+
+Two district courts have looked at nearly the same petition language this year and called it legislative. In El Dorado, a Butler County judge ruled in August that the ban could go to voters, as [Newsweek reported](https://www.newsweek.com/americans-fighting-data-centers-face-lawsuits-from-local-communities-12387964); De Soto's resolution acknowledges that El Dorado voters approved it on November 3 and that the city did not appeal. In Edgerton, the resolution says a Johnson County judge ruled the same way on November 3 and ordered the city to pass the ordinance or hold a vote. Edgerton [has appealed](https://edgertonks.org/why-the-city-is-appealing-the-recent-court-decision/) and says the appeal does not stop its March election.
+
+De Soto's resolution argues its facts are different. Neither El Dorado nor Edgerton had an approved project with vested rights when its petition was filed, it says. De Soto has two, plus roughly 1,100 additional acres that Digital Realty has bought on land already zoned for the use. Because the petition's ban covers "operating," "expanding" and "modifying" with no grandfather clause, the city reads it as cancelling approvals already granted. And because the statute says "without alteration," the council could not adopt a version limited to future projects. The memo warns of litigation in which "alleged damages could be in the billions of dollars," and both De Soto and Edgerton point to a federal suit a developer filed against Trenton, Ohio after voters there banned a data center that was already under construction.
+
+The resolution also makes a broader claim: that any citywide ban on a land use is zoning, and zoning in Kansas has to go through the planning commission, notice and hearing process, not an initiative. Edgerton's own statement says the Johnson County court did not address that question. No Kansas appellate court has.
+
+## What this does and does not settle
+
+The resolution is the city's legal opinion, adopted by the body the petition was addressed to. Residents at the meeting [asked](https://www2.ljworld.com/news/general-news/2026/dec/29/de-soto-city-council-declare-citizen-led-petition-to-ban-data-centers-invalid/) why the council was relying only on its own attorney and not a judge; Reavey answered that he was confident a judge would agree. One resident [told KSHB](https://www.kshb.com/news/local-news/kansas/johnson-county/city-of-de-soto-rejects-citizen-backed-petition-that-sought-to-block-data-center-development) the group plans to "look at every alternative that is available." The resolution anticipates that: it authorizes city officers to defend the decision against "declaratory, injunctive, mandamus, or other judicial relief." As of this writing we have found no court filing. The coverage we read does not report the council's vote tally, so we are not stating one.
+
+For residents elsewhere in Kansas weighing the same route, the documents point to five practical things:
+
+- **Circulate the exact form the county counselor reviewed.** Changing the layout afterward is how the required recital went missing.
+- **Use a Kansas notary for every circulator affidavit.** Two pages cost this petition its margin, on the city's count.
+- **Collect well past the threshold.** Eleven spare signatures was not enough room for a challenge to a single page.
+- **File before approvals are granted.** Edgerton's petition was filed one day before its council approved a site plan, and a judge called it legislative. De Soto's arrived after two.
+- **Draft for the future only.** The council cannot edit a petition ordinance, so a ban that reaches existing projects gives a city its strongest argument for refusing the whole thing.
+
+None of these is a guarantee. They are the points on which De Soto's petition was rejected, and the first two have nothing to do with data centers.
+
+**See also:** the [Digital Realty Astra campus dossier](/projects/digital-realty-astra-desoto-ks.html), the [El Dorado](/communities/el-dorado-ks.html) and [Emporia](/communities/emporia-ks.html) community pages, the [Kansas state page](/states/kansas.html), and the [moratorium tracker](/moratoriums.html). The full set of documents the council had in front of it is in the city's [public meeting folder](https://drive.google.com/drive/folders/1Sw9RYxUiph4NWmYwNOhwFe-MTayOXhwp).
+""",
+    },
+    {
         "id": "yukon-oklahoma-moratorium-beltline-federal-lawsuit-2026",
         "art": "land",
         "section": "stories",
