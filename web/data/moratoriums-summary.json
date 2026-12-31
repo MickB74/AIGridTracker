@@ -1,11 +1,11 @@
 {
   "name": "AI GridWatch moratorium tracker \u2014 summary",
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "license": "CC BY 4.0",
   "source_page": "https://aigridwatch.com/moratoriums",
   "count": 908,
   "states": 49,
-  "enacted": 688,
+  "enacted": 687,
   "proposed": 88,
   "official_sourced": 72,
   "by_state": {
@@ -101,7 +101,7 @@
     },
     "TN": {
       "total": 27,
-      "enacted": 22,
+      "enacted": 21,
       "proposed": 2
     },
     "CA": {
@@ -292,7 +292,6 @@
       "haring-township-mi",
       "bannock-county-id",
       "yankton-county-sd",
-      "loudon-county-tn",
       "bay-county-fl",
       "phillips-county-co",
       "versailles-ky",
@@ -387,7 +386,6 @@
       "ellsworth-me",
       "bannock-county-id",
       "yankton-county-sd",
-      "loudon-county-tn",
       "bay-county-fl",
       "phillips-county-co",
       "versailles-ky",
@@ -477,6 +475,7 @@
       "grand-county-ut",
       "wayne-county-ut",
       "white-pine-county-nv",
+      "tulsa-ok",
       "lowell-ma",
       "bulloch-county-ga",
       "clayton-county-ga",
@@ -500,7 +499,6 @@
       "jefferson-county-co",
       "bannock-county-id",
       "yankton-county-sd",
-      "loudon-county-tn",
       "bay-county-fl",
       "phillips-county-co",
       "versailles-ky",

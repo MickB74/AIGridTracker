@@ -1,9 +1,9 @@
-# PA DEP data-center tracker sync — 2026-12-30
+# PA DEP data-center tracker sync — 2026-12-31
 
 Source: https://gis.dep.pa.gov/DataCenterPermitTracker/
 
 - DEP projects on file: **82**
-- DEP permit records: **433**
+- DEP permit records: **434**
 - Added to projects.json: **0**
 - Refreshed: **0**
 - Skipped (already tracked by hand): **16**
