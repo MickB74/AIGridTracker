@@ -64,6 +64,116 @@ cloud provider, data-center developer, or advocacy group.
 
 BLOG_STORIES = [
     {
+        "id": "wisconsin-data-center-nda-lawsuit-16-agreements-wedc-2027",
+        "art": "oversight",
+        "section": "stories",
+        "title": (
+            "A Wisconsin Lawsuit Puts 16 Data Center Secrecy Agreements in "
+            "Front of a Judge. It Does Not Ask to Stop a Single Project."
+        ),
+        "seo_title": "Wisconsin Data Center NDA Lawsuit: 16 Secrecy Deals Named",
+        "date": _dt.date(2027, 1, 1),
+        "author": "GridWatch AI",
+        "tags": ["Wisconsin", "NDAs", "Public Records", "Open Meetings",
+                 "WEDC", "Meta", "Port Washington", "Janesville",
+                 "Beaver Dam", "Menomonie"],
+        "summary": (
+            "Two resident organizations and three individuals have sued "
+            "Wisconsin's economic development agency, six local governments "
+            "and ten developers in Dane County, asking a judge to void the "
+            "secrecy terms in 16 data center agreements. Everything in the "
+            "complaint is an allegation and no defendant has answered in "
+            "court. Here is what the agreements are said to contain, what "
+            "the suit asks for, and what it leaves alone."
+        ),
+        "body": """
+A complaint dated December 28, 2026 asks a Dane County judge to declare that the secrecy terms in 16 Wisconsin data center agreements are void. The plaintiffs are Great Lakes Neighbors, Inc., which has chapters in Port Washington and Rock County, the Janesville group SNOW Janesville, and three residents of Dunn and Dodge counties. They are represented by the Public Integrity Project, a law firm based in Washington, D.C.
+
+The [48-page complaint](https://publicintegrityproject.org/s/datacentercomplaint) is the source for nearly everything below. It is one side's account. No defendant has filed an answer, no judge has ruled on anything, and the copy the firm published has a blank where the case number and judge would go. [TMJ4's report](https://www.tmj4.com/news/local-news/county-reporting/ozaukee-county/ozaukee-county-neighbors-react-to-latest-open-records-lawsuit-over-wisconsin-data-centers-filed-by-national-firm) links the Dane County docket under case number 2026CV004178.
+
+## Who is being sued
+
+The public defendants are the Wisconsin Economic Development Corporation (WEDC), Rock County, the Town of Beloit, the cities of Janesville, Beaver Dam, Menomonie and Port Washington, and the Beaver Dam Area Development Corporation.
+
+The [complaint](https://publicintegrityproject.org/s/datacentercomplaint) also names ten developers: Meta Platforms, three limited liability companies it alleges are Meta fronts (Balloonist, Cambrin and Degas), Vantage Data Centers, Oracle America, Mortenson Development, Provident Realty, Viridian Acquisitions, and one company the plaintiffs could not identify, listed as "Unknown Developer A." The complaint says the developers are joined because Wisconsin's declaratory judgment statute requires naming anyone whose interests a ruling would affect.
+
+## The 16 agreements
+
+The agreements are attached to the complaint as Exhibits A through P. Fourteen are nondisclosure agreements. Two are development agreements with confidentiality clauses.
+
+| Public body | Counterparty | When signed, per the complaint |
+|---|---|---|
+| WEDC | Balloonist | August 2023 |
+| Rock County | Balloonist | Days after the WEDC agreement |
+| Beaver Dam Area Development Corp. | Balloonist | December 2023 |
+| City of Menomonie | Balloonist | February 2024 |
+| Rock County | Cambrin | Early 2025 |
+| Town of Beloit | Cambrin | February 6, 2025 |
+| Rock County | Mortenson | Late February 2025 |
+| Town of Beloit | Mortenson | Around the same time |
+| WEDC | Vantage | July 14, 2025 |
+| WEDC | Oracle | July 15, 2025 |
+| Rock County | Unknown Developer A | October 2025 |
+| Town of Beloit | Unknown Developer A | October 2025 |
+| City of Janesville | Viridian and Provident (two agreements) | Autumn 2025 |
+| City of Beaver Dam | Degas (development agreement) | Approved December 2, 2024 |
+| City of Port Washington | Vantage (development agreement) | Approved August 19, 2025 |
+
+The plaintiffs challenge two kinds of clause.
+
+**Clauses that make the project's existence confidential.** The complaint says 12 of the 16 agreements do this, either in so many words or in effect. It quotes the Rock County agreement with Balloonist as covering "the existence of the project" and "the entity/company behind the project," and as barring the county from "confirming or commenting on any information." The plaintiffs' argument is that no exception in the public records law lets an official withhold the bare fact that a data center is proposed, and that a meeting notice that leaves that fact out cannot meet the open meetings law's requirement that a notice state the subject matter ["in such form as is reasonably likely to apprise members of the public"](https://docs.legis.wisconsin.gov/statutes/statutes/19/v/84/2).
+
+**Clauses that route records requests through the developer.** The complaint says all 16 agreements require the public body to tell the developer when someone files a records request. Twelve give the developer a window to object. WEDC's standard form, as the complaint describes it, holds disclosure for five business days, then five more if WEDC rejects the developer's objection. Four agreements, all with Balloonist or Cambrin, are described as allowing disclosure only by court order. The plaintiffs set that against two statutes: the requirement to answer a request ["as soon as practicable and without delay"](https://docs.legis.wisconsin.gov/statutes/statutes/19/ii/35/4/a), and the provision that, outside a short list of exceptions, ["no authority is required to notify a record subject"](https://docs.legis.wisconsin.gov/statutes/statutes/19/ii/356/1) before release and no one is entitled to court review of a decision to release.
+
+## The claim against the state agency
+
+The first count is aimed at WEDC alone. State law says WEDC's records are open except, among other things, those on pending projects ["that, in the opinion of the corporation, must remain confidential to protect the competitive nature"](https://docs.legis.wisconsin.gov/statutes/statutes/238/i/08) of the project. The complaint argues that this lets WEDC decide, record by record, what stays confidential, and that its standard nondisclosure form instead lets the developer make the designation. The plaintiffs ask the court to declare WEDC's agreements with Vantage, Oracle and Balloonist void.
+
+WEDC has not responded in court. The Center Square [reported](https://www.newslinelocal.com/2026/12/29/wedc-wisconsin-data-center-developers-face-lawsuit-over-ndas/) that the agency did not immediately answer a request for comment. In October, before the suit, WEDC told [Wisconsin Watch](https://wisconsinwatch.org/2026/10/wisconsin-data-centers-ndas-nondisclosure-agreements-wider-than-previously-known-wedc-economic-development/) that its nondisclosure agreements are "consistent with applicable public records laws" and are "one tool used to facilitate the exchange of business information" while companies weigh investments.
+
+## What the complaint says happened
+
+These are allegations. None has been tested.
+
+- **Janesville.** SNOW Janesville asked on September 9, 2025 for the proposals the city received for the former GM site. The [complaint](https://publicintegrityproject.org/s/datacentercomplaint) says the city signed nondisclosure agreements with the two bidders several weeks later, then denied the request in full, citing "a legally binding Non-Disclosure Agreement." It says the group got the proposals in November, after the council had discussed them in closed session and after the Rock County district attorney threatened a mandamus action.
+- **Menomonie.** The complaint says the city administrator forwarded records requests to the attorney for Balloonist and asked whether his client opposed release, which delayed disclosure by weeks. It quotes an October 2025 denial: "I am bound by a non-disclosure agreement with Balloonist."
+- **Beaver Dam.** The complaint says a December 2024 closed session was noticed as a "Water and Wastewater Agreement" with "Degas LLC," with no mention of Meta or a data center, and that an October 2024 tax district packet referred only to "a developer."
+- **Rock County and Beloit.** The complaint says the county's development manager told Cambrin in April 2025 that a letter of intent could "be handled administratively vs. formal action by the Town Bd. in a public meeting."
+- **Meta.** The complaint's basis for calling the three LLCs Meta fronts is that Degas lists 1 Meta Way in Menlo Park as its principal office in its Wisconsin registration, and that the three share an officer and a lawyer. Ownership of Balloonist and Cambrin is pleaded "on information and belief," which means the plaintiffs are asserting it without claiming direct proof.
+
+## Port Washington says it signed no NDA, and the complaint does not say it did
+
+Port Washington Mayor Ted Neitzke IV told [FOX6](https://www.fox6now.com/news/wisconsin-data-center-lawsuit-challenges-non-disclosure-agreements) that "no Port Washington official has signed a non-disclosure agreement related to the data center project" and that the lawsuit "fails to allege that we did."
+
+On that narrow point the complaint agrees with him. What it challenges in Port Washington is different: the two WEDC agreements with Vantage and Oracle, and a confidentiality clause in the city's own development agreement with Vantage. As quoted in the complaint, that clause requires the city to give Vantage "reasonable advance written notice" before a required disclosure and to "cooperate" if Vantage goes to court to block it. Whether a clause like that is lawful is the question the suit puts to the judge.
+
+Separately, an Ozaukee County judge ruled in November that Port Washington broke the public records law in handling a resident's request about the same project, awarding $100 in damages, $1,000 in punitive damages and attorney's fees, [FOX6 reported](https://www.fox6now.com/news/port-washington-data-center-city-broke-open-records-law-judge-rules). FOX6's account of that ruling describes months of delay in producing records. It does not mention a nondisclosure agreement.
+
+## What the suit does not ask for
+
+The relief section asks for declarations that the clauses are void, an order barring the public defendants from relying on them or signing new ones with the same terms for a data center, and an order barring the developers from enforcing them. It asks for costs.
+
+It does not ask the court to halt construction in Beaver Dam or Port Washington, to undo any approval, to award damages, or to order the release of any specific record. It does not ask to void the two development agreements as a whole, only their notice clauses. A win for the plaintiffs would change how officials handle future requests and meeting notices. It would not, by itself, reopen a decision already made.
+
+## What happens next
+
+The summons gives each defendant 20 days after being served to answer, and WEDC 45 days. No response from any defendant had been reported in court as of January 1.
+
+In the Legislature, Rep. Clint Moses of Menomonie told [Wisconsin Watch](https://wisconsinwatch.org/2026/10/wisconsin-data-centers-ndas-nondisclosure-agreements-wider-than-previously-known-wedc-economic-development/) in October that he plans to reintroduce a bill banning data center nondisclosure agreements in January and to add WEDC to it. His earlier bill covered only local governments and received no hearing.
+
+## If you are filing records requests now
+
+Four things in these documents are usable anywhere in Wisconsin, whatever the court decides:
+
+- **Ask for the agreement itself.** SNOW Janesville requested the nondisclosure agreements after its first request was denied, and received them, with the developers' names redacted.
+- **Ask the state agency, and name the company.** Wisconsin Watch [reported](https://wisconsinwatch.org/2026/10/wisconsin-data-centers-ndas-nondisclosure-agreements-wider-than-previously-known-wedc-economic-development/) that a general request to WEDC for its data center agreements did not turn up all of them, and that a second request listing specific companies produced two more.
+- **Read closed-session notices for unfamiliar LLC names**, then look up the LLC's state registration. The principal office address is what tied Degas to Meta in this complaint.
+- **Read the development agreement's confidentiality section.** A city can truthfully say it signed no NDA and still have agreed to notify the developer of your request.
+
+**See also:** the [Wisconsin state page](/states/wisconsin.html), the [Port Washington](/communities/port-washington-wi.html) and [Janesville](/communities/janesville-wi.html) community pages, the [OpenAI Stargate Wisconsin](/projects/openai-stargate-wisconsin.html) and [Meta Beaver Dam](/projects/meta-beaver-dam-wi.html) project dossiers, and the [moratorium tracker](/moratoriums.html).
+""",
+    },
+    {
         "id": "de-soto-kansas-data-center-petition-rejected-resolution-2112-2026",
         "art": "oversight",
         "section": "stories",

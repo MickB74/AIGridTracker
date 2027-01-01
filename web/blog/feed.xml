@@ -6,6 +6,13 @@
   <description>Analysis and explainers on data center development, grid impact, and community advocacy.</description>
   <atom:link href="https://aigridwatch.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Wisconsin Lawsuit Puts 16 Data Center Secrecy Agreements in Front of a Judge. It Does Not Ask to Stop a Single Project.</title>
+      <link>https://aigridwatch.com/blog/wisconsin-data-center-nda-lawsuit-16-agreements-wedc-2027</link>
+      <guid>https://aigridwatch.com/blog/wisconsin-data-center-nda-lawsuit-16-agreements-wedc-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Two resident organizations and three individuals have sued Wisconsin&#x27;s economic development agency, six local governments and ten developers in Dane County, asking a judge to void the secrecy terms in 16 data center agreements. Everything in the complaint is an allegation and no defendant has answered in court. Here is what the agreements are said to contain, what the suit asks for, and what it leaves alone.</description>
+    </item>
+    <item>
       <title>De Soto&#x27;s Data Center Petition Cleared the Signature Count by 11. The City Threw It Out Over a Missouri Notary, a Missing Sentence and Two Projects It Had Already Approved.</title>
       <link>https://aigridwatch.com/blog/de-soto-kansas-data-center-petition-rejected-resolution-2112-2026</link>
       <guid>https://aigridwatch.com/blog/de-soto-kansas-data-center-petition-rejected-resolution-2112-2026</guid>
@@ -137,13 +144,6 @@
       <guid>https://aigridwatch.com/blog/botetourt-google-foia-ruling-walk-on-vote-2026</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>A Virginia circuit judge voided Botetourt County&#x27;s 2025 deal with Google and ordered construction stopped, because supervisors voted on it after a closed session without saying what it was. The county can hold a proper hearing and vote again. Here is what the ruling says, and what it does not.</description>
-    </item>
-    <item>
-      <title>Week in Review: Loudoun County Pauses Data Centers for a Year, Minneapolis&#x27;s New Rules Die in a Failed Veto Override, and a New York Town&#x27;s Ban Hits a Legal Snag</title>
-      <link>https://aigridwatch.com/blog/week-in-review-2026-11-22</link>
-      <guid>https://aigridwatch.com/blog/week-in-review-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The country&#x27;s largest data center market, Loudoun County, Virginia, paused new approvals for 12 months this week — and half a dozen other local governments landed in just as many different places on the same spectrum. Minneapolis&#x27;s new data center ordinance died when the council fell short of the votes to override a mayoral veto; Rochester, Minnesota banned data centers outright with a 5-1 vote; San Francisco extended its own moratorium for the second time; a New York town&#x27;s 3-2 vote to ban data centers may not survive a landowner protest petition; and Olyphant, Pennsylvania took a $101 million settlement instead of a fight. Plus: Effingham County, Georgia approved OpenAI&#x27;s site plan while punting its moratorium decision to January, and Hillsboro, Oregon renewed its pause for a third time.</description>
     </item>
 </channel>
 </rss>
