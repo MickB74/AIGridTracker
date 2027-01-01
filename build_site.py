@@ -44,6 +44,7 @@ from src.permit_lookup import (
 )
 from src.constants import (
     STATE_RATE_TREND,
+    STATE_POLICY_NOTES,
     AI_COMPETITORS_DF, STATE_STUDIES,
     STATE_GRID_PROFILES, STATE_DC_DF, STATE_DC_NATIONAL,
     STATE_PUCS_DF, MORATORIUMS_DF,
@@ -2430,13 +2431,39 @@ def _state_lead_sentence(state, moras, dc_count, twh, plain=False):
                 f"{'s' if n_total != 1 else ''} in {state}: "
                 f"{', '.join(parts)}.")
     else:
-        mora = (f"AI GridWatch has no documented data center moratorium or "
-                f"pushback action on record in {state}.")
+        note = STATE_POLICY_NOTES.get(state)
+        mora = note["lede"] if note else (
+            f"AI GridWatch has no documented data center moratorium or "
+            f"pushback action on record in {state}.")
     fac = (f" The state has {dc_count:,} tracked data center facilit"
            f"{'ies' if dc_count != 1 else 'y'} using an estimated {twh:.1f} TWh "
            f"of electricity a year." if dc_count else "")
     text = f"As of {BUILD_DATE_LONG}, {mora}{fac}"
     return text if plain else esc(text)
+
+
+def _state_policy_note_html(state, moras):
+    """Sourced explanation of why a state has no moratorium rows.
+
+    Only rendered while the state has none: once a row exists, the
+    pushback table is the record and this note would contradict it.
+    """
+    note = STATE_POLICY_NOTES.get(state)
+    if not note or len(moras):
+        return ""
+    items = []
+    for it in note["items"]:
+        links = (f'<a href="{esc(it["source"])}" rel="nofollow">'
+                 f'{esc(it["source_label"])}</a>')
+        if it.get("also"):
+            links += (f'; <a href="{esc(it["also"])}" rel="nofollow">'
+                      f'{esc(it["also_label"])}</a>')
+        items.append(f'<li>{esc(it["text"])} <span class="muted">'
+                     f'Source: {links}.</span></li>')
+    as_of = _build_dt.date.fromisoformat(note["as_of"]).strftime("%B %-d, %Y")
+    return (f'<section><h2>{esc(note["heading"])}</h2>'
+            f'<ul>{"".join(items)}</ul>'
+            f'<p class="muted">Sources read {as_of}.</p></section>')
 
 
 def _rate_trend_html(state):
@@ -2750,6 +2777,7 @@ def build_state(state, news_only=None):
   <div class="stat"><b>{prof['gco2']}</b><span>grid gCO&#8322;/kWh · water stress: {esc(prof['water_stress'])}</span></div>
 </div>
 {provenance_html("STATE_DC_DF")}
+{_state_policy_note_html(state, moras)}
 {_rate_trend_html(state)}
 {_html_sections_grouped(grouped)}
 {muni_html}

@@ -8027,6 +8027,54 @@ STATE_GRID_PROFILES = {
 # comparison); `y2020` is the full-year 2020 average from EIA's historical
 # state price file (the file stops at 2020). Nominal dollars, not inflation-
 # adjusted. This shows THAT rates moved, never WHY: no cause is attributed.
+# Why a state has no moratorium rows, where the reason is a documented one.
+# Shown on the state page in place of the bare "nothing on record" sentence.
+# Same discipline as the LOCAL_* tables: every item carries the primary
+# `source` it was read from, and the entry carries the `as_of` date of that
+# read. Say only what the source says; a non-binding resolution is not a
+# moratorium and must not be entered in MORATORIUMS as one.
+STATE_POLICY_NOTES = {
+    "West Virginia": {
+        "as_of": "2027-01-01",
+        "lede": ("AI GridWatch has no data center moratorium on record in "
+                 "West Virginia, where state law exempts certified data "
+                 "centers from county and municipal zoning."),
+        "heading": "Why West Virginia has no local moratoriums",
+        "items": [
+            {"text": ("State law takes certified projects out of local "
+                      "control. Under W. Va. Code \u00a75B-2-21b, enacted by "
+                      "HB 2014 (passed April 12, 2025, in effect 90 days "
+                      "from passage), certified high impact data centers "
+                      "\u201cmay not be subject to\u201d county or municipal "
+                      "zoning, noise, lighting, development or land use "
+                      "ordinances, or to local building permitting. The same "
+                      "section bars counties and municipalities from "
+                      "enacting or enforcing rules that limit a certified "
+                      "project. It applies to projects the state has "
+                      "certified."),
+             "source": "https://code.wvlegislature.gov/5B-2-21B/",
+             "source_label": "W. Va. Code \u00a75B-2-21b"},
+            {"text": ("Putnam County adopted a resolution, not a pause. On "
+                      "September 29, 2026 the County Commission voted "
+                      "unanimously to approve the \u201cPutnam County "
+                      "Resolution on the Presence of Hyperscale Data Centers "
+                      "in West Virginia Communities.\u201d As read at the "
+                      "meeting, it states what the county expects of "
+                      "developers: paying for water, sewer and power "
+                      "upgrades, funding water-feasibility studies, and "
+                      "limiting noise and light. It does not pause or "
+                      "prohibit any project."),
+             "source": ("https://putnamcountywv.gov/commission/wp-content/"
+                        "uploads/sites/2/2026/07/2026-9-29-3.pdf"),
+             "source_label": "Putnam County Commission minutes, Sept. 29, 2026",
+             "also": ("https://wvmetronews.com/2026/09/29/putnam-county-"
+                      "commission-approves-data-center-resolution-developers-"
+                      "must-comply-with-county-rules-going-forward/"),
+             "also_label": "resolution text as reported by WV MetroNews"},
+        ],
+    },
+}
+
 STATE_RATE_TREND = {
     "Alabama": {"y2020": 12.58, "ytd25": 16.05, "ytd26": 16.53},
     "Alaska": {"y2020": 22.57, "ytd25": 26.18, "ytd26": 27.38},
