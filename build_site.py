@@ -2776,7 +2776,6 @@ def build_state(state, news_only=None):
   <div class="stat"><b>{prof['rate'] * 100:.1f}&cent;</b><span>residential rate per kWh</span></div>
   <div class="stat"><b>{prof['gco2']}</b><span>grid gCO&#8322;/kWh · water stress: {esc(prof['water_stress'])}</span></div>
 </div>
-{provenance_html("STATE_DC_DF")}
 {_state_policy_note_html(state, moras)}
 {_rate_trend_html(state)}
 {_html_sections_grouped(grouped)}
