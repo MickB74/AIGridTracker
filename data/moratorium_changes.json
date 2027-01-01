@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-02",
-    "id": "waterford-township-mi",
-    "locality": "Waterford Township, MI",
-    "kind": "status_changed",
-    "detail": "Enacted \u2192 Expired"
-  },
-  {
     "date": "2026-10-04",
     "id": "tulare-county-ca",
     "locality": "Tulare County, CA",
@@ -1235,6 +1228,111 @@
     "date": "2026-12-28",
     "id": "logan-ut",
     "locality": "Logan, UT",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "hays-county-tx",
+    "locality": "Hays County, TX",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "saginaw-mi",
+    "locality": "Saginaw, MI",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "wendell-nc",
+    "locality": "Wendell, NC",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "fluvanna-county-va",
+    "locality": "Fluvanna County, VA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "luther-ok",
+    "locality": "Luther, OK",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "bulloch-county-ga",
+    "locality": "Bulloch County, GA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "clayton-county-ga",
+    "locality": "Clayton County, GA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "marietta-ga",
+    "locality": "Marietta, GA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "mitchell-county-ia",
+    "locality": "Mitchell County, IA",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "loudon-county-tn",
+    "locality": "Loudon County, TN",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "phillips-county-co",
+    "locality": "Phillips County, CO",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "versailles-ky",
+    "locality": "Versailles, KY",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "georgetown-ky",
+    "locality": "Georgetown, KY",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "shelby-county-ky",
+    "locality": "Shelby County, KY",
+    "kind": "status_changed",
+    "detail": "Enacted \u2192 Expired"
+  },
+  {
+    "date": "2027-01-01",
+    "id": "pawhuska-ok",
+    "locality": "Pawhuska, OK",
     "kind": "status_changed",
     "detail": "Enacted \u2192 Expired"
   }

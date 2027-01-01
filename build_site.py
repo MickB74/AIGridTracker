@@ -4646,13 +4646,13 @@ def build_story_tracker(stories, videos=None, groups=None, locality_slugs=None):
 </script>
 """
     return page(
-        f"Data center news by town and county: "
-        f"{len(stories) // 1000 * 1000:,}+ local stories"
+        f"Local data center news: {len(stories) // 1000 * 1000:,}+ stories "
+        f"by town and county"
         if len(stories) >= 1000 else
-        "Data center news by town and county: every local story",
-        f"Search {len(stories):,} local news stories about data centers by "
-        f"town or county: zoning fights, moratoriums, power bills, water and "
-        f"noise. Updated daily.",
+        "Local data center news: every story by town and county",
+        f"Data center news for your town or county: "
+        f"{len(stories):,} local stories on zoning votes, moratoriums, power "
+        f"bills, water and noise. Updated daily.",
         body, f"{SITE_URL}/story-tracker", depth=0,
         jsonld=[
             _breadcrumb(("Home", SITE_URL),
@@ -8286,11 +8286,10 @@ def build_moratoriums():
 </section>
 """
     return page(
-        (f"Data center moratorium tracker: {enacted} in force "
-         f"({_build_dt.date.today().strftime('%b %Y')})"),
-        f"Search {total} data center moratoriums and local pauses across "
-        f"{n_states} states by county or town. {enacted} are in force as of "
-        f"{BUILD_DATE_LONG}. Updated daily.",
+        f"Data center moratoriums by state & county: {enacted} in force",
+        f"List and map of {total} data center moratoriums, bans and pauses "
+        f"in {n_states} states. Look up your county or town: {enacted} "
+        f"in force as of {BUILD_DATE_LONG}.",
         body, f"{SITE_URL}/moratoriums",
         og_image=_og_image("moratoriums"), modified=BUILD_DATE,
         og_extra='<link rel="alternate" type="application/rss+xml" '
@@ -10790,10 +10789,10 @@ def build_projects():
 </script>
 """
     return page(
-        "Data center projects tracker: proposals & outcomes",
-        f"{total} identified data center projects tracked from proposal to "
-        f"decision across {n_states} states — each with sources, a derived "
-        f"stage, and a dated intelligence log.",
+        f"Data center projects: {total} tracked by stage, with permits",
+        f"{total} data center projects in {n_states} states: rumored, in "
+        f"review, approved, under construction or denied. Permit records "
+        f"and a dated timeline for each.",
         body, f"{SITE_URL}/projects",
         jsonld=[
             _breadcrumb(("Home", SITE_URL),
